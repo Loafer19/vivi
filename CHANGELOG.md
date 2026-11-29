@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Fixed
+- **No audio on Windows** (#118): the player no longer pins mpv to a Linux-only audio output list (`pipewire,pulse,alsa,null`), so Windows libmpv can use WASAPI and the Settings output device actually takes effect. Video still plays without an audio device (`audio-fallback-to-null`).
 - **AppImage AppStream metadata is found**: the image ships `io.github.loafer19.vivi.desktop`, so appimagetool looks for `io.github.loafer19.vivi.appdata.xml` (the same id as the metainfo) instead of warning that `vivi.appdata.xml` is missing. The source `vivi.desktop` used by AUR and Nix is unchanged.
 
 ## [0.16.6] - 2026-11-22
