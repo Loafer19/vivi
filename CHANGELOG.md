@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+### Added
+- **Library search from Home** (Ctrl+F): a Search icon in the Home header and **Ctrl+F** open the library-wide search (videos and music) from Home, a folder, or the docked library while a file plays. The field takes the keyboard focus; **Esc** clears and closes it before anything else (then the library). Ctrl+F no longer toggles fullscreen (F still does).
+- **Artist / album line under the player title**: the top bar shows the artist and album (or whatever secondary metadata exists: tags, plugin metadata, stream titles) dimmer under the title. Untagged files and the idle window show the title alone.
+- **Smarter library search**: one matcher for Home, Videos, Music, the docked library and the `search` MCP tool. It ranks the best match first (exact word and word start, then letters in order such as `sntl` → Sintel, then typos) and forgives typing mistakes: one wrong, missing, extra or swapped letter in words of 4-7 letters, two in longer words. Case and diacritics are ignored (`cafe` finds *Café*, `елка` finds *Ёлка*; `й`, `ї`, `ґ` fold to `и`, `і`, `г`). A Ukrainian or English query is also tried as typed on the other keyboard layout (`ghbdsn` finds *Привіт*; ЙЦУКЕН ↔ QWERTY including `і ї є ґ`) and transliterated (`сінтел` ↔ `sintel`), ranked below direct matches. Typing waits about 0.1 s after the last key; the library index is rebuilt once on first start (a few seconds for 100k files).
+
+### Changed
+- **Brighter titles**: the playing title in the top bar and the Home title, breadcrumb and headings use the primary text colour instead of the dim one (the breadcrumb and title light up in the accent on hover).
+- **New defaults** (existing settings keep their saved values): *Keep shown while the pointer is over a bar* is **on**, and the volume control is the **Flat bar** instead of the cone. Only an installation without a saved choice sees them; *Customize* and *Settings → Interface → Auto-hide* still change both.
+
 ### Fixed
 - **No audio on Windows** (#118): the player no longer pins mpv to a Linux-only audio output list (`pipewire,pulse,alsa,null`), so Windows libmpv can use WASAPI and the Settings output device actually takes effect. Video still plays without an audio device (`audio-fallback-to-null`).
 - **AppImage AppStream metadata is found**: the image ships `io.github.loafer19.vivi.desktop`, so appimagetool looks for `io.github.loafer19.vivi.appdata.xml` (the same id as the metainfo) instead of warning that `vivi.appdata.xml` is missing. The source `vivi.desktop` used by AUR and Nix is unchanged.
