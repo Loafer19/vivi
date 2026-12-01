@@ -35,9 +35,6 @@ export global Playback {
     callback toggle-play();
     callback open-file();
     callback seek(float);
-    // The seek bar is being dragged: a fast, throttled seek (src/player.rs `seek_scrub`);
-    // `seek` follows on release with the exact position.
-    callback scrub(float);
     callback volume-changed(float);
     callback toggle-mute();
     callback toggle-fullscreen();
