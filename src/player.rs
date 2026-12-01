@@ -53,8 +53,11 @@ impl Player {
         let mpv = Mpv::with_initializer(|init| {
             init.set_property("vo", "libmpv")?;
             init.set_property("hwdec", "auto-safe")?;
-            // Fall back to a null sink so video still plays without an audio device.
-            init.set_property("ao", "pipewire,pulse,alsa,null")?;
+            // Don't pin `ao`; mpv autoprobes (WASAPI on Windows, PipeWire/Pulse/ALSA
+            // on Linux, CoreAudio on macOS). A hardcoded Linux-only list sent
+            // playback to null on Windows and blocked audio-device selection
+            // (mpv uses the device's AO only when the ao list is empty). Fall
+            // back to a null sink so video still plays without an audio device.
             init.set_property("audio-fallback-to-null", "yes")?;
             init.set_property("keep-open", "yes")?;
             init.set_property("idle", "yes")?;

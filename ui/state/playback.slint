@@ -2,6 +2,8 @@
 // repeat/shuffle, A-B loop and seekbar extras (chapters, waveform, range).
 export global Playback {
     in-out property <string> media-title: "";
+    // Artist · album of the playing track (src/nowplaying.rs); "" when the file has no tags.
+    in-out property <string> media-sub: "";
     in-out property <bool> playing: false;
     in-out property <float> position: 0;
     in-out property <float> duration: 0;
