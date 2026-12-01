@@ -4,8 +4,8 @@
 
 ### Added
 - **Karaoke text styles, backgrounds, and pitch shift**:
-  - **Three Karaoke text styles** (*Stage* keeps the centred scrolling full-stage view; *Classic* shows two lines with word-level wipe and smooth per-line fill fallback for line-synced LRCs; *Neon* adds an audio-reactive glow pulsing with live level and beat data).
-  - **Karaoke backgrounds**: *None* (radial accent stage), *Cover art* (blurred, gently breathing track artwork), or any of the eight **Music Visualizer** modes dimmed behind the lyrics.
+  - **Three Karaoke text styles** (*Stage* keeps the centred scrolling full-stage view; *Classic* shows two lines with word-level wipe and smooth per-line fill fallback for line-synced LRCs; *Neon* adds an audio-reactive glow pulsing with live level and beat data). A new installation (no saved Karaoke style) defaults to *Classic*.
+  - **Karaoke backgrounds**: *None* (radial accent stage), *Cover art* (blurred, gently breathing track artwork), or any of the eight **Music Visualizer** modes dimmed behind the lyrics. A new installation (no saved Karaoke background) defaults to *Cover art*.
   - **Per-session pitch shift** (`-12..+12` semitones, tempo unchanged): `-` / `=` (`+`) step by ±1 semitone and `0` resets to `0 st`, plus steppers in the Karaoke header, side panel (*Playback → Lyrics* and *Audio → Synchronization*), and command palette entries. Uses mpv's `rubberband` filter with automatic fallback to FFmpeg's built-in `lavfi` pitch graph on builds without `librubberband`, and resets on track change unless *Keep pitch shift across tracks* is enabled under *Settings → Playback → Karaoke*.
 - **Library search from Home** (Ctrl+F): a Search icon in the Home header and **Ctrl+F** open the library-wide search (videos and music) from Home, a folder, or the docked library while a file plays. The field takes the keyboard focus; **Esc** clears and closes it before anything else (then the library). Ctrl+F no longer toggles fullscreen (F still does).
 - **Artist / album line under the player title**: the top bar shows the artist and album (or whatever secondary metadata exists: tags, plugin metadata, stream titles) dimmer under the title. Untagged files and the idle window show the title alone.
@@ -13,7 +13,7 @@
 
 ### Changed
 - **Brighter titles**: the playing title in the top bar and the Home title, breadcrumb and headings use the primary text colour instead of the dim one (the breadcrumb and title light up in the accent on hover).
-- **New defaults** (existing settings keep their saved values): *Keep shown while the pointer is over a bar* is **on**, and the volume control is the **Flat bar** instead of the cone. Only an installation without a saved choice sees them; *Customize* and *Settings → Interface → Auto-hide* still change both.
+- **New defaults** (existing settings keep their saved values): *Keep shown while the pointer is over a bar* is **on**, and the volume control is the **Flat bar** instead of the cone. Karaoke defaults to the **Classic** text style and a blurred **Cover art** background; pitch shift still resets to 0 st on each track unless *Keep pitch shift across tracks* is on. Only an installation without a saved choice sees them; *Customize* and *Settings → Interface → Auto-hide* still change the bar options, and *Settings → Playback → Karaoke* still changes the Karaoke ones.
 
 ### Fixed
 - **No audio on Windows** (#118): the player no longer pins mpv to a Linux-only audio output list (`pipewire,pulse,alsa,null`), so Windows libmpv can use WASAPI and the Settings output device actually takes effect. Video still plays without an audio device (`audio-fallback-to-null`).
