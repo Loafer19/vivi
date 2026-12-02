@@ -45,6 +45,12 @@
     <binary>vivi</binary>
   </provides>
   <releases>
+    <release version="0.16.7" date="2026-12-02">
+      <url type="details">https://github.com/Loafer19/vivi/releases/tag/v0.16.7</url>
+      <description>
+        <p>Library-wide search from Home (Ctrl+F) with smarter matching (ranking, typos, diacritics, UA/EN keyboard layout and transliteration), an artist / album line under the player title, brighter titles, new defaults for clean installs, a fix for no audio on Windows, and the AppImage's AppStream metadata is found.</p>
+      </description>
+    </release>
     <release version="0.16.6" date="2026-11-22">
       <url type="details">https://github.com/Loafer19/vivi/releases/tag/v0.16.6</url>
       <description>

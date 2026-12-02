@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.16.7] - 2026-12-02
+
+Highlights: **library-wide search from Home** (Ctrl+F) with **smarter matching** (ranking, typos, diacritics, UA/EN keyboard layout and transliteration); an **artist / album line** under the player title and **brighter titles**; **new defaults** for clean installs (keep-hover on, Flat bar volume); **no audio on Windows** fixed (#118); the AppImage's AppStream metadata is found.
+
 ### Added
 - **Library search from Home** (Ctrl+F): a Search icon in the Home header and **Ctrl+F** open the library-wide search (videos and music) from Home, a folder, or the docked library while a file plays. The field takes the keyboard focus; **Esc** clears and closes it before anything else (then the library). Ctrl+F no longer toggles fullscreen (F still does).
 - **Artist / album line under the player title**: the top bar shows the artist and album (or whatever secondary metadata exists: tags, plugin metadata, stream titles) dimmer under the title. Untagged files and the idle window show the title alone.
