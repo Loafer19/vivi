@@ -162,9 +162,7 @@ curl -fLO "@DL@/$A" &amp;&amp; chmod +x "$A"
 Invoke-WebRequest "@DL@/$f" -OutFile $f
 .\$f</code></pre></div></div><!--/if:setup_x64-->
 <div class="way"><h3>Scoop</h3><p>Installs the portable build from the manifest in the repo, with a Start menu shortcut and a <code>vivi</code> command.</p><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>scoop install https://raw.githubusercontent.com/Loafer19/vivi/master/packaging/scoop/vivi.json</code></pre></div></div>
-<div class="way" id="way-winget"><h3>winget</h3><p>Not in the winget catalog yet: install from the manifest in the repo. Allowing local manifests needs an admin terminal once.</p><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>winget settings --enable LocalManifestFiles
-git clone https://github.com/Loafer19/vivi
-winget install --manifest .\vivi\packaging\winget</code></pre></div></div>
+<div class="way" id="way-winget"><h3>winget</h3><p>In the winget catalog. Installs the per-user installer (x64 and arm64).</p><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>winget install vivi</code></pre></div></div>
 <div class="way"><h3>Portable zip (PowerShell)</h3><p>Windows 10/11, x64 or arm64, nothing installed: the zip has <code>vivi.exe</code> and <code>libmpv-2.dll</code>.</p><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>@PICK_PORTABLE@
 Invoke-WebRequest "@DL@/$f" -OutFile vivi.zip
 Expand-Archive vivi.zip "$env:LOCALAPPDATA\Programs" -Force
@@ -198,8 +196,7 @@ curl -fLO "@DL@/$A" &amp;&amp; chmod +x "$A"</code></pre></div></div>
 Invoke-WebRequest "@DL@/$f" -OutFile $f
 .\$f /SILENT</code></pre></div></div><!--/if:setup_x64-->
 <div class="way"><h3>Scoop</h3><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>scoop update vivi</code></pre></div></div>
-<div class="way"><h3>winget</h3><p>Run it where you cloned the repo: pull the updated manifest, then upgrade from it.</p><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>git -C vivi pull
-winget upgrade --manifest .\vivi\packaging\winget</code></pre></div></div>
+<div class="way"><h3>winget</h3><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>winget upgrade vivi</code></pre></div></div>
 <div class="way"><h3>Portable zip (PowerShell)</h3><p>Remove the old folder and unpack the new release. Settings are kept.</p><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>Remove-Item -Recurse "$env:LOCALAPPDATA\Programs\vivi-*-windows-*"
 @PICK_PORTABLE@
 Invoke-WebRequest "@DL@/$f" -OutFile vivi.zip
@@ -224,7 +221,7 @@ sudo pacman -R vivi-git</code></pre></div></div>
 <div data-for="windows" hidden>
 <!--if:setup_x64--><div class="way"><h3>Installer</h3><p>Settings → Apps → Vivi → Uninstall, or:</p><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>&amp; "$env:LOCALAPPDATA\Programs\Vivi\unins000.exe"</code></pre></div></div><!--/if:setup_x64-->
 <div class="way"><h3>Scoop</h3><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>scoop uninstall vivi</code></pre></div></div>
-<div class="way"><h3>winget</h3><p>Run it where you cloned the repo.</p><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>winget uninstall --manifest .\vivi\packaging\winget</code></pre></div></div>
+<div class="way"><h3>winget</h3><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>winget uninstall vivi</code></pre></div></div>
 <div class="way"><h3>Portable zip (PowerShell)</h3><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>Remove-Item -Recurse "$env:LOCALAPPDATA\Programs\vivi-*-windows-*"</code></pre></div></div>
 <div class="way"><h3>Settings and library</h3><p>Uninstalling keeps them. To start from scratch, remove these too:</p><div class="code"><button type="button" class="copy" aria-label="Copy command">Copy</button><pre><code>Remove-Item -Recurse -Force -ErrorAction SilentlyContinue "$HOME\.config\vivi", "$HOME\.local\share\vivi", "$HOME\.local\state\vivi", "$HOME\.cache\vivi"</code></pre></div></div>
 </div>
