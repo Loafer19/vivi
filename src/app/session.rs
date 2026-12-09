@@ -58,7 +58,7 @@ fn fetch_web_thumb(a: &AppWindow, target: String) {
             let url = match store::youtube_id(&target) {
                 Some(id) => format!("https://i.ytimg.com/vi/{id}/hqdefault.jpg"),
                 None => {
-                    let out = std::process::Command::new("yt-dlp")
+                    let out = crate::util::command("yt-dlp")
                         .args(["--no-playlist", "--skip-download", "--print", "thumbnail"])
                         .arg(&target)
                         .stderr(std::process::Stdio::null())

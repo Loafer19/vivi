@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- **No console window flashes on Windows** (#120): when a track starts or library thumbnails are generated, Vivi runs ffmpeg (and, for other features, fpcalc or yt-dlp) in the background. Release builds of Vivi have no console of their own, so each of these console tools briefly opened one, and a Windows Terminal set to reuse windows came to the front over the player. These tools are now started without a console window.
+
 ## [0.16.7] - 2026-12-02
 
 Highlights: **library-wide search from Home** (Ctrl+F) with **smarter matching** (ranking, typos, diacritics, UA/EN keyboard layout and transliteration); an **artist / album line** under the player title and **brighter titles**; **new defaults** for clean installs (keep-hover on, Flat bar volume); **no audio on Windows** fixed (#118); the AppImage's AppStream metadata is found.

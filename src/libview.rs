@@ -1846,7 +1846,7 @@ pub(crate) fn reveal(path: &str) {
     #[cfg(target_os = "macos")]
     let r = std::process::Command::new("open").arg("-R").arg(p).spawn();
     #[cfg(target_os = "windows")]
-    let r = std::process::Command::new("explorer")
+    let r = crate::util::command("explorer")
         .arg(format!("/select,{}", p.display()))
         .spawn();
     #[cfg(not(any(target_os = "macos", target_os = "windows")))]

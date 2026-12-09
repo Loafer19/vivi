@@ -42,6 +42,22 @@ pub fn strings(v: impl IntoIterator<Item = impl Into<SharedString>>) -> ModelRc<
     ))
 }
 
+/// A [`std::process::Command`] for `program`. On Windows the child gets no console
+/// window (`CREATE_NO_WINDOW`): release builds of Vivi are a GUI app without a console,
+/// so every console tool it starts (ffmpeg, fpcalc, yt-dlp) would otherwise flash one,
+/// and a Windows Terminal set to reuse windows would come to the front (#120).
+pub fn command(program: impl AsRef<std::ffi::OsStr>) -> std::process::Command {
+    #[cfg_attr(not(windows), allow(unused_mut))]
+    let mut cmd = std::process::Command::new(program);
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+        const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+        cmd.creation_flags(CREATE_NO_WINDOW);
+    }
+    cmd
+}
+
 /// True when an executable `name` is in `PATH` (with `.exe` on Windows). A plain file
 /// lookup: nothing is spawned, so it is cheap enough for the UI thread at startup.
 pub fn in_path(name: &str) -> bool {

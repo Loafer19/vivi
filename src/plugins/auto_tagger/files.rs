@@ -226,7 +226,7 @@ pub fn fingerprint_with(path: &Path) -> Result<(u32, String, &'static str), Stri
 
 /// Run `fpcalc -json` if it is installed.
 pub(crate) fn fpcalc(path: &Path) -> Option<(u32, String)> {
-    let out = std::process::Command::new("fpcalc")
+    let out = crate::util::command("fpcalc")
         .arg("-json")
         .arg(path)
         .output()

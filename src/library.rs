@@ -808,7 +808,7 @@ pub fn make_thumb(m: &Media) -> Option<PathBuf> {
         "scale={THUMB_W}:{THUMB_H}:force_original_aspect_ratio=decrease,pad={THUMB_W}:{THUMB_H}:(ow-iw)/2:(oh-ih)/2"
     );
     let run = |ss: f64| {
-        let mut cmd = std::process::Command::new("ffmpeg");
+        let mut cmd = crate::util::command("ffmpeg");
         cmd.args(["-v", "error", "-nostdin"]);
         if ss > 0.0 {
             // Input seeking; skipped for audio so the attached cover picture is used.
@@ -840,7 +840,7 @@ pub fn make_art(path: &str, out: &Path) {
     }
     let tmp = out.with_extension("tmp.png");
     let audio = kind_of(Path::new(path)) == Some(MediaKind::Audio);
-    let mut cmd = std::process::Command::new("ffmpeg");
+    let mut cmd = crate::util::command("ffmpeg");
     cmd.args(["-v", "error", "-nostdin", "-y"]);
     if !audio {
         cmd.args(["-ss", "5"]);
