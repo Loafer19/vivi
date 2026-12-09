@@ -256,7 +256,7 @@ impl Plugin for AutoTagger {
             "open-folder" => {
                 if let Some(r) = idx().and_then(|i| self.results.get(i)) {
                     if let Some(d) = r.path.parent() {
-                        let _ = std::process::Command::new("xdg-open").arg(d).spawn();
+                        crate::settings::open_url(&d.to_string_lossy());
                     }
                 }
             }

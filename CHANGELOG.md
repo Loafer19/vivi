@@ -4,6 +4,7 @@
 
 ### Fixed
 - **No console window flashes on Windows** (#120): when a track starts or library thumbnails are generated, Vivi runs ffmpeg (and, for other features, fpcalc or yt-dlp) in the background. Release builds of Vivi have no console of their own, so each of these console tools briefly opened one, and a Windows Terminal set to reuse windows came to the front over the player. These tools are now started without a console window.
+- **Auto-tagger: "Open folder" works on Windows and macOS**: the button in the Auto-tagger results always ran `xdg-open`, which only exists on Linux. It now uses the same cross-platform opener as the rest of the app (Explorer on Windows, Finder on macOS).
 
 ## [0.16.7] - 2026-12-02
 
