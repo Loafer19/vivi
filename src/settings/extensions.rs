@@ -364,7 +364,7 @@ pub(crate) fn browse(r: &mut Rows) {
 
 pub(crate) fn open_url(u: &str) {
     #[cfg(target_os = "windows")]
-    let r = std::process::Command::new("explorer").arg(u).spawn();
+    let r = crate::util::command("explorer").arg(u).spawn();
     #[cfg(target_os = "macos")]
     let r = std::process::Command::new("open").arg(u).spawn();
     #[cfg(not(any(target_os = "windows", target_os = "macos")))]
