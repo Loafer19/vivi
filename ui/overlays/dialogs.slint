@@ -169,7 +169,7 @@ if Overlays.onboarding-open: OnboardingDialog {
     step <=> Settings.onboarding-step;
     theme: Settings.theme; accent: Settings.accent-name;
     accents: Settings.accent-names; swatches: Settings.accent-colors;
-    keys: Settings.onboarding-keys; actions: Settings.onboarding-actions;
+    keys: Settings.onboarding-keys; keys2: Settings.onboarding-keys2; actions: Settings.onboarding-actions;
     set-theme(t) => { Settings.setting-changed("interface.theme", t); }
     set-accent(a) => { Settings.setting-changed("interface.accent", a); }
     finish() => { Settings.onboarding-done(); root.focused(); }

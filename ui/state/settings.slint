@@ -16,6 +16,8 @@ export global Settings {
     in-out property <string> theme: "system";
     in-out property <int> onboarding-step;
     in-out property <[string]> onboarding-keys;
+    // Second key of an onboarding row ("K" for Space / K), or "" for one key.
+    in-out property <[string]> onboarding-keys2;
     in-out property <[string]> onboarding-actions;
     callback setting-changed(string, string);
     callback refresh(int, string, bool);
