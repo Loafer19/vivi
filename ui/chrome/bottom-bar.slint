@@ -30,7 +30,7 @@ export component BottomBar inherits Rectangle {
     accessible-role: AccessibleRole.text;
     accessible-label: "Playback controls";
 
-    background: Theme.dark ? Theme.panel(#181818, 0.95) : Theme.panel(Theme.bar-solid, 0.94);
+    background: Theme.panel(Theme.dark ? Theme.bar-dark : Theme.bar-solid, Theme.dark ? 0.95 : 0.94);
     y: root.win-h - self.height + (AutoHide.anim == 2 ? (1 - root.reveal) * self.height : 0);
     height: root.bar.height;
     opacity: AutoHide.anim == 1 ? root.reveal : 1;

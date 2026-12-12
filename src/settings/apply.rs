@@ -164,17 +164,28 @@ fn apple_interface_style() -> Option<String> {
     }
 }
 
+/// `(dark, oled)` for `interface.theme`. OLED is the dark theme with pure-black
+/// surfaces. Unknown values stay dark, as they did before OLED existed.
+/// Comparison ignores case and surrounding whitespace.
+pub(crate) fn theme_flags(theme: &str, system_is_dark: bool) -> (bool, bool) {
+    match theme.trim().to_ascii_lowercase().as_str() {
+        "light" => (false, false),
+        "oled" => (true, true),
+        "system" => (system_is_dark, false),
+        _ => (true, false),
+    }
+}
+
 pub fn apply_theme(a: &AppWindow, c: &Config) {
     let t = a.global::<Theme>();
-    t.set_dark(match c.interface.theme.as_str() {
-        "light" => false,
-        "system" => system_dark(),
-        _ => true,
-    });
+    let (dark, oled) = theme_flags(&c.interface.theme, system_dark());
+    t.set_oled(oled);
+    t.set_dark(dark);
     t.set_accent(hex(&c.interface.accent));
     t.set_bar_duo(config::bar_icons_name(&c.interface.bar_icons) == "Two-tone");
-    a.global::<crate::Settings>()
-        .set_accent_name(c.interface.accent.clone().into());
+    let settings = a.global::<crate::Settings>();
+    settings.set_accent_name(c.interface.accent.clone().into());
+    settings.set_theme(c.interface.theme.trim().to_ascii_lowercase().into());
     crate::app::wiring::autohide::configure(a, &c.interface);
     t.set_panel_glass(match c.interface.panel_glass.as_str() {
         "solid" => 0,
@@ -569,6 +580,18 @@ mod tests {
         assert!(!system_dark_from_macos_interface_style(Some("Light")));
         assert!(!system_dark_from_macos_interface_style(Some("")));
         assert!(!system_dark_from_macos_interface_style(None));
+    }
+
+    #[test]
+    fn oled_theme_is_dark_with_the_oled_flag() {
+        assert_eq!(theme_flags("oled", false), (true, true));
+        assert_eq!(theme_flags(" OLED ", true), (true, true));
+        assert_eq!(theme_flags("dark", false), (true, false));
+        assert_eq!(theme_flags("light", true), (false, false));
+        assert_eq!(theme_flags("system", true), (true, false));
+        assert_eq!(theme_flags("system", false), (false, false));
+        // Unknown values stay dark and are not OLED.
+        assert_eq!(theme_flags("nope", false), (true, false));
     }
 
     #[test]

@@ -3,6 +3,8 @@ import { Duo } from "duo.slint";
 // Design tokens from Figma "VLC Redesign" (Dark/* and Light/* styles). Switched at runtime.
 export global Theme {
     in-out property <bool> dark: true;
+    // Pure black (#000000) surfaces. OLED implies dark: apply_theme sets both.
+    in-out property <bool> oled: false;
     in-out property <color> accent: #D37918;
     // Player top and bottom bar icons: two-tone (default) or single-tone
     // (Settings → General → Appearance → Player bar icons, `interface.bar_icons`).
@@ -20,40 +22,42 @@ export global Theme {
     out property <color> accent-bright: dark ? accent.brighter(25%) : accent.darker(10%);
     out property <color> accent-dim: accent.darker(20%);
     out property <color> accent-bg: dark ? accent.mix(#000000, 22%) : accent.mix(#EDEDED, 30%);
-    out property <color> bg-a1: dark ? #222222 : #D5D5D5;
-    out property <color> bg-a3: dark ? #1B1B1B : #DDDDDD;
-    out property <color> bg-a4: dark ? #191919 : #EDEDED;
-    out property <color> bg-b1: dark ? #0E0E0E : #E7E7E7;
+    out property <color> bg-a1: oled ? #121212 : dark ? #222222 : #D5D5D5;
+    out property <color> bg-a3: oled ? #0D0D0D : dark ? #1B1B1B : #DDDDDD;
+    out property <color> bg-a4: oled ? #080808 : dark ? #191919 : #EDEDED;
+    out property <color> bg-b1: oled ? #000000 : dark ? #0E0E0E : #E7E7E7;
     out property <color> bg-b2: #090909; // text on accent
-    out property <color> bar: dark ? #191919ED : #EDEDEDF0;
-    out property <color> bar-solid: dark ? #191919 : #EDEDED;
+    out property <color> bar: oled ? #000000 : dark ? #191919ED : #EDEDEDF0;
+    out property <color> bar-solid: oled ? #000000 : dark ? #191919 : #EDEDED;
     out property <color> fg-1: dark ? #EAEAEA : #161616;
     out property <color> fg-2: dark ? #C6C6C6 : #2E2E2E;
     out property <color> fg-a1: dark ? #969696 : #3C3C3C;
     out property <color> fg-a2: dark ? #8F8F8F : #3B3B3B;
     out property <color> fg-a3: dark ? #6B6B6B : #6B6B6B;
-    out property <color> divider: dark ? #373737 : #ACACAC;
+    out property <color> divider: oled ? #242424 : dark ? #373737 : #ACACAC;
     out property <length> gap: 10px;
 
     // Surfaces
-    out property <color> surface: dark ? #232323 : #E9E9E9;       // dialog card
-    out property <color> surface-head: dark ? #111111 : #DCDCDC;  // dialog title strip
-    out property <color> popup: dark ? #1F1F1F : #E2E2E2;         // menus, dropdown lists
-    out property <color> popup-hover: dark ? #262626 : #DADADA;
+    out property <color> surface: oled ? #0F0F0F : dark ? #232323 : #E9E9E9;       // dialog card
+    out property <color> surface-head: oled ? #000000 : dark ? #111111 : #DCDCDC;  // dialog title strip
+    out property <color> popup: oled ? #0E0E0E : dark ? #1F1F1F : #E2E2E2;         // menus, dropdown lists
+    out property <color> popup-hover: oled ? #181818 : dark ? #262626 : #DADADA;
     out property <color> hover: dark ? #FFFFFF0D : #0000000D;     // faint row hover
-    out property <color> bar-dark: dark ? #181818F2 : bar;        // bottom control bar
-    out property <color> bar-line: dark ? #212121 : divider;
+    out property <color> bar-dark: oled ? #000000 : dark ? #181818F2 : bar;        // bottom control bar
+    out property <color> bar-line: oled ? #1B1B1B : dark ? #212121 : divider;
 
-    out property <color> button: dark ? #161616 : #D4D4D4;        // secondary dialog button
-    out property <color> popup-line: dark ? #2B2B2B : #D0D0D0;
+    out property <color> button: oled ? #0D0D0D : dark ? #161616 : #D4D4D4;        // secondary dialog button
+    out property <color> popup-line: oled ? #242424 : dark ? #2B2B2B : #D0D0D0;
     out property <color> edge: dark ? #000000 : #CFCFCF;          // slider knob outline
     // Form fields (text fields, slider tracks, inactive toggles)
-    out property <color> field: dark ? #0B0B0B : #F6F6F6;
-    out property <color> field-raised: dark ? #222222 : #DADADA;
+    out property <color> field: oled ? #000000 : dark ? #0B0B0B : #F6F6F6;
+    out property <color> field-raised: oled ? #141414 : dark ? #222222 : #DADADA;
     out property <color> field-knob: dark ? #444444 : #BDBDBD;
-    // Onboarding theme cards always preview both themes
+    // Onboarding theme cards preview each theme, independent of the live one.
     out property <color> preview-dark: #0E0E0E;
     out property <color> preview-dark-bar: #191919;
+    out property <color> preview-oled: #000000;
+    out property <color> preview-oled-bar: #0D0D0D;
     out property <color> preview-light: #E7E7E7;
     out property <color> preview-light-bar: #D5D5D5;
 

@@ -12,7 +12,7 @@ instant startup, a simple interface by default with deep customization when you 
 ## Features
 - Plays nearly any format via libmpv (OpenGL render API), `hwdec=auto-safe`; only the hardware-decoding interop for the GPU vivi renders on is loaded (VA-API on Mesa, CUDA on NVIDIA; override with `[playback] hwdec_interop`)
 - Wayland (Hyprland) and X11 — Slint winit + femtovg backend
-- UI based on the Figma "VLC Redesign": thick seek bar with hover time, Figma icons, dark theme
+- UI based on the Figma "VLC Redesign": thick seek bar with hover time, Figma icons, light, dark and OLED (pure black) themes
 - Controls and cursor auto-hide after 2 s of inactivity (Settings → Interface → Auto-hide); subtitles move above the bar when it's shown
 - Side panel with **Subtitles / Audio / Video / Playback** tabs:
   - subtitle & audio track selection, external subtitle files, delays, subtitle size/position
@@ -32,7 +32,7 @@ instant startup, a simple interface by default with deep customization when you 
 - MPRIS2 (Linux): media keys, `playerctl`, Waybar/desktop widgets with title, artist and cover art
 - Queue (add, drop, reorder, remove), saved `.m3u` playlists, resume where you left off, recent files
 - Open via file dialog (XDG portal), command line (multiple files are queued), or drag & drop (X11, Windows, macOS; on Wayland see below)
-- Settings (`Ctrl+,`) with search, Basic/Advanced mode and tooltips: dark/light theme, accent color, resume, default speed, hwdec, preferred audio/subtitle languages, volume cap, subtitle size, auto-load, privacy. Saved to `~/.config/vivi/config.toml`
+- Settings (`Ctrl+,`) with search, Basic/Advanced mode and tooltips: System, Light, Dark and OLED (pure black) themes, accent color, resume, default speed, hwdec, preferred audio/subtitle languages, volume cap, subtitle size, auto-load, privacy. Saved to `~/.config/vivi/config.toml`
 - Library sidebar with an icon rail and history: home screen (Continue Watching, Listen Again, frequent folders/playlists/artists, Favorites, Recently Added/Played), Video folders with breadcrumb, Streams, Music by songs/albums/artists/genres, playlists, search (Ctrl+F; ranked, forgives typos, ignores case and diacritics, reads a UA/EN keyboard-layout slip such as `ghbdsn` → Привіт and transliteration such as `сінтел` ↔ `sintel`), sort, grid/list, right-click menu, thumbnails via ffmpeg
 - Streams hub (Library → Streams): open a URL (m3u, YouTube etc. via yt-dlp) or search from one bar with history; Recent, Favorites, Radio, TV and Music tabs with the same cards and ★ everywhere; a now-playing card with ★, lyrics, record and download
 - Customizable bottom bar (16 items, re-order/remove/add) with Minimal / Default / Power profiles
@@ -189,7 +189,7 @@ Settings has a **Controls** group (#92) with four pages:
 Settings (#97) groups every page into cards, one per section, with the section's title, an optional subtitle and its buttons (for example *Add folder…* and *Rescan* on Library folders). Rows that only matter while another option is on (log file, scroll direction, ReplayGain details) fold away while it is off. Search lists matches by page.
 
 - **General**: Language; *Startup* (welcome tour, check for updates); *Diagnostics* (log file and level).
-- **Interface**: *Appearance* (theme, accent color, bar icons, panel transparency); *Toolbar*; *Auto-hide*; *Window*; *Hints*.
+- **Interface**: *Appearance* (theme: System, Light, Dark or OLED, accent color, bar icons, panel transparency); *Toolbar*; *Auto-hide*; *Window*; *Hints*.
   - *Panel transparency* (#95, `interface.panel_glass`: Solid / Slightly transparent (default) / Transparent): how much of the video shows through the player's top and bottom bars, the library docked over it, the side panel and plugin drawers. Solid makes them opaque.
   - *Auto-hide* (#98): *Hide controls* After a delay (default) / Only in fullscreen / Never (`interface.autohide_mode`); the rows below fold away while it is Never. *Delay* 0.5–30 s in half seconds (`interface.autohide_secs`; older whole-second values still read). What hides: *top bar*, *bottom bar* and *mouse pointer*, each on its own (`autohide_top`, `autohide_bottom`, `autohide_cursor`; pointing at the top edge still shows the top bar). Keep shown *while paused* (on), *while a panel or menu is open* (on: the side panel, the docked library, a plugin drawer or a menu), *while the pointer is over a bar* (on) and *for audio only* (off) (`autohide_keep_*`). *Show with the mouse*: any movement (default), movement that ignores small bumps (about 12 px), or only near the top or bottom edge (`autohide_wake`: `move` / `nudge` / `edge`). *Show with the keyboard*: any key (default), seek and volume keys for about 1.5 s, or no keys (`autohide_keys`: `any` / `seek` / `none`). *Animation*: Instant (default) / Fade / Slide (`autohide_anim`). The defaults are the old behaviour, except that the docked library, a plugin drawer and a menu keep the bars shown too, and since this release so does the pointer over a bar (existing settings keep what they saved).
   - *Window* has:

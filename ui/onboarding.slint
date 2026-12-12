@@ -5,18 +5,21 @@ import { Modal } from "core/modal.slint";
 
 component ThemeCard inherits Rectangle {
     in property <string> name;
-    in property <bool> dark;
+    // "dark" | "oled" | "light". The mini preview, not the live theme.
+    in property <string> preview;
     in property <bool> selected;
     in property <length> w: 200px;
     callback clicked();
+    property <color> canvas: preview == "oled" ? Theme.preview-oled : preview == "light" ? Theme.preview-light : Theme.preview-dark;
+    property <color> strip: preview == "oled" ? Theme.preview-oled-bar : preview == "light" ? Theme.preview-light-bar : Theme.preview-dark-bar;
     width: w; height: w * 0.75; border-radius: Metrics.radius-xl;
     background: Theme.bg-a1;
     border-width: 2px; border-color: selected ? Theme.accent : transparent;
     // Mini player preview
     Rectangle {
         x: 12px; y: 12px; width: parent.width - 24px; height: root.height - 58px; border-radius: Metrics.radius-md;
-        background: dark ? Theme.preview-dark : Theme.preview-light;
-        Rectangle { y: parent.height - 22px; height: 22px; border-radius: Metrics.radius-md; background: dark ? Theme.preview-dark-bar : Theme.preview-light-bar;
+        background: root.canvas;
+        Rectangle { y: parent.height - 22px; height: 22px; border-radius: Metrics.radius-md; background: root.strip;
             Rectangle { x: 8px; y: 4px; width: parent.width - 16px; height: 3px; background: Theme.accent; }
             Rectangle { x: (parent.width - 16px) / 2; y: 10px; width: 16px; height: 9px; border-radius: Metrics.radius-xs; background: Theme.accent; }
         }
@@ -28,7 +31,10 @@ component ThemeCard inherits Rectangle {
 export component OnboardingDialog inherits Modal {
     label: "Welcome to vivi";
     in-out property <int> step: 0;
-    in property <bool> dark: true;
+    // Saved choice ("dark" | "oled" | "light" | "system"), not Theme.dark: OLED is also dark.
+    in property <string> theme: "system";
+    // System follows the desktop scheme, so it highlights the Dark or Light card it resolves to.
+    property <string> shown: (theme == "dark" || theme == "oled" || theme == "light") ? theme : (Theme.dark ? "dark" : "light");
     in property <string> accent;
     in property <[string]> accents;
     in property <[color]> swatches;
@@ -40,6 +46,10 @@ export component OnboardingDialog inherits Modal {
 
     // Compact layout for small windows.
     property <bool> compact: root.width < 700px || root.height < 520px;
+    property <length> theme-gap: root.compact ? 10px : 20px;
+    // Three cards in one row. 48 px is the compact side padding (32) plus slack so the
+    // clipped card does not cut the third card off.
+    property <length> theme-w: root.compact ? min(160px, (root.card-w - 48px - (2 * root.theme-gap)) / 3) : 200px;
     card-width: 1090px;
     card-height: 640px;
     inset: root.compact ? 16px : 48px;
@@ -75,9 +85,10 @@ export component OnboardingDialog inherits Modal {
             spacing: root.compact ? 12px : 22px; alignment: center;
             Text { text: "Select your preferred theme and color."; wrap: word-wrap; color: Theme.fg-1; font-size: root.compact ? Metrics.font-h3 : Metrics.font-xxl; font-weight: 600; horizontal-alignment: center; }
             HorizontalLayout {
-                spacing: root.compact ? 10px : 20px; alignment: center;
-                ThemeCard { w: root.compact ? min(150px, (root.width - 80px) / 2) : 200px; name: "Dark"; dark: true; selected: root.dark; clicked => { root.set-theme("dark"); } }
-                ThemeCard { w: root.compact ? min(150px, (root.width - 80px) / 2) : 200px; name: "Light"; dark: false; selected: !root.dark; clicked => { root.set-theme("light"); } }
+                spacing: root.theme-gap; alignment: center;
+                ThemeCard { w: root.theme-w; name: "Dark"; preview: "dark"; selected: root.shown == "dark"; clicked => { root.set-theme("dark"); } }
+                ThemeCard { w: root.theme-w; name: "OLED"; preview: "oled"; selected: root.shown == "oled"; clicked => { root.set-theme("oled"); } }
+                ThemeCard { w: root.theme-w; name: "Light"; preview: "light"; selected: root.shown == "light"; clicked => { root.set-theme("light"); } }
             }
             HorizontalLayout {
                 spacing: root.compact ? 8px : 12px; alignment: center;

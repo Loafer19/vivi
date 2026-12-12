@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Added
+- **OLED theme** (#123): Settings → Interface → Theme and the first-run theme step offer *OLED*, a pure-black (`#000000`) variant of the dark theme. Elevated surfaces stay a step above black, with visible dividers, so cards, dialogs, menus and sidebars still read. `interface.theme = "oled"`. It applies at once. System stays the default.
+
 ### Fixed
 - **No console window flashes on Windows** (#120): when a track starts or library thumbnails are generated, Vivi runs ffmpeg (and, for other features, fpcalc or yt-dlp) in the background. Release builds of Vivi have no console of their own, so each of these console tools briefly opened one, and a Windows Terminal set to reuse windows came to the front over the player. These tools are now started without a console window.
 - **Auto-tagger: "Open folder" works on Windows and macOS**: the button in the Auto-tagger results always ran `xdg-open`, which only exists on Linux. It now uses the same cross-platform opener as the rest of the app (Explorer on Windows, Finder on macOS).

@@ -302,7 +302,7 @@ pub(crate) fn all_rows(c: &Config, devices: &[String]) -> Vec<(SettingRow, bool)
     // ---------- Interface ----------
     r.cat("Interface")
         .header("Appearance")
-        .seg("interface.theme", "Theme", "Dark or light interface colors. System default follows the desktop color scheme when it can be detected, and Light when it cannot (for example a bare session with no portal).", &cap(&c.interface.theme), &["Dark", "Light", "System"]);
+        .seg("interface.theme", "Theme", "System, Light, Dark or OLED (pure black) interface colors. System follows the desktop color scheme when it can be detected, and Light when it cannot (for example a bare session with no portal).", &theme_label(&c.interface.theme), &["System", "Light", "Dark", "OLED"]);
     r.push(
         "interface.accent",
         "Accent color",
@@ -721,6 +721,18 @@ pub(crate) fn cap(s: &str) -> String {
     c.next()
         .map(|f| f.to_uppercase().chain(c).collect())
         .unwrap_or_default()
+}
+
+/// Label of `interface.theme` for the Settings segmented control.
+/// "oled" is "OLED"; anything else is the stored word with a capital first letter.
+pub(crate) fn theme_label(s: &str) -> String {
+    match s.trim().to_ascii_lowercase().as_str() {
+        "oled" => "OLED".into(),
+        "dark" => "Dark".into(),
+        "light" => "Light".into(),
+        "system" => "System".into(),
+        _ => cap(s.trim()),
+    }
 }
 
 pub(crate) fn aspect_label(v: &str) -> String {

@@ -373,7 +373,7 @@ pub fn setup(app: &AppWindow, player: &Rc<Player>, cfg: AppState, log: bool) {
                     // in here holds the shared state while it calls into the UI.
                     let mut c = Config::clone(&cfg.config());
                     match id.as_str() {
-                        "interface.theme" => c.interface.theme = v.to_lowercase(),
+                        "interface.theme" => c.interface.theme = v.trim().to_lowercase(),
                         id if schema::has(id) => {
                             schema::set(&mut c, id, v);
                             if id == "general.remote_control" {
@@ -766,6 +766,32 @@ mod tests {
         }
         assert_eq!(mpv_color("#FF0000", 50), "#7FFF0000");
         assert_eq!(lead_num("10 s"), 10);
+    }
+    #[test]
+    fn theme_selector_includes_oled() {
+        let opts = |theme: &str| {
+            let mut c = Config::default();
+            c.interface.theme = theme.into();
+            let row = all_rows(&c, &[])
+                .into_iter()
+                .find(|(r, _)| r.id.as_str() == "interface.theme")
+                .unwrap()
+                .0;
+            let options: Vec<String> = row.options.iter().map(|o| o.to_string()).collect();
+            (row.value.to_string(), options)
+        };
+        let (value, options) = opts("system");
+        assert_eq!(value, "System");
+        assert_eq!(
+            options,
+            ["System", "Light", "Dark", "OLED"]
+                .map(String::from)
+                .to_vec()
+        );
+        assert_eq!(opts("oled").0, "OLED");
+        assert_eq!(opts("OLED").0, "OLED");
+        assert_eq!(opts("dark").0, "Dark");
+        assert_eq!(opts("light").0, "Light");
     }
     #[test]
     fn pages_are_cards() {

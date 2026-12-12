@@ -41,7 +41,7 @@ pub struct PluginState {
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
 #[serde(default)]
 pub struct Interface {
-    /// "dark" | "light" | "system"
+    /// "system" | "dark" | "light" | "oled". "system" follows the desktop scheme.
     pub theme: String,
     /// Accent color as `#RRGGBB`.
     pub accent: String,
@@ -1121,6 +1121,22 @@ mod toolbar_tests {
         assert_eq!(Interface::default().theme, "system");
         let i: Interface = toml::from_str("theme = \"dark\"").unwrap();
         assert_eq!(i.theme, "dark");
+    }
+
+    #[test]
+    fn oled_theme_parses_and_round_trips() {
+        assert_eq!(Interface::default().theme, "system");
+        // A missing key stays the default.
+        let i: Interface = toml::from_str("").unwrap();
+        assert_eq!(i.theme, "system");
+        for theme in ["system", "dark", "light", "oled"] {
+            let i: Interface = toml::from_str(&format!("theme = \"{theme}\"")).unwrap();
+            assert_eq!(i.theme, theme);
+            let again: Interface = toml::from_str(&toml::to_string(&i).unwrap()).unwrap();
+            assert_eq!(again.theme, theme);
+            let pretty = toml::to_string_pretty(&i).unwrap();
+            assert!(pretty.contains(&format!("theme = \"{theme}\"")), "{pretty}");
+        }
     }
 
     #[test]
