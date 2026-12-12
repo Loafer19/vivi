@@ -18,6 +18,7 @@ pub struct Config {
     pub network: Network,
     pub performance: Performance,
     pub recording: Recording,
+    pub karaoke: Karaoke,
     /// Home widgets: order, on / off, size.
     pub home: crate::home::Home,
     /// Values of settings that started as placeholders, keyed by their `stub.…` setting
@@ -271,6 +272,62 @@ pub struct Performance {
     pub framedrop: bool,
     /// mpv `video-sync`.
     pub video_sync: String,
+}
+
+pub const KARAOKE_STYLES: [&str; 3] = ["Stage", "Classic", "Neon"];
+pub const KARAOKE_BACKGROUNDS: [&str; 10] = [
+    "None",
+    "Cover art",
+    "Spectrometer",
+    "Scope",
+    "Spectrum",
+    "Envelope",
+    "Radial",
+    "Particles",
+    "Pitch",
+    "VU Meter",
+];
+
+/// Default Karaoke text style for a config with no saved choice.
+pub const KARAOKE_STYLE_DEFAULT: &str = "Classic";
+/// Default Karaoke background for a config with no saved choice.
+pub const KARAOKE_BACKGROUND_DEFAULT: &str = "Cover art";
+
+pub fn normalize_karaoke_style(s: &str) -> &'static str {
+    KARAOKE_STYLES
+        .iter()
+        .copied()
+        .find(|k| k.eq_ignore_ascii_case(s.trim()))
+        .unwrap_or(KARAOKE_STYLE_DEFAULT)
+}
+
+pub fn normalize_karaoke_background(s: &str) -> &'static str {
+    KARAOKE_BACKGROUNDS
+        .iter()
+        .copied()
+        .find(|k| k.eq_ignore_ascii_case(s.trim()))
+        .unwrap_or(KARAOKE_BACKGROUND_DEFAULT)
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
+#[serde(default)]
+pub struct Karaoke {
+    /// "Stage" | "Classic" | "Neon"
+    pub style: String,
+    /// "None" | "Cover art" | one of the 8 visualizer mode names.
+    pub background: String,
+    /// Keep per-session pitch shift across track changes.
+    pub keep_pitch: bool,
+}
+
+impl Default for Karaoke {
+    fn default() -> Self {
+        Self {
+            style: KARAOKE_STYLE_DEFAULT.into(),
+            background: KARAOKE_BACKGROUND_DEFAULT.into(),
+            keep_pitch: false,
+        }
+    }
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize, PartialEq)]
@@ -674,6 +731,24 @@ mod tests {
         assert_eq!(show_key("The.Wand.s02e11.1080p.mkv"), "the wand");
         assert_eq!(show_key("Show 1x05.mkv"), "show");
         assert_eq!(show_key("movie.mkv"), "movie");
+    }
+    #[test]
+    fn karaoke_defaults() {
+        let k = Karaoke::default();
+        assert_eq!(k.style, "Classic");
+        assert_eq!(k.background, "Cover art");
+        assert!(!k.keep_pitch);
+        assert_eq!(normalize_karaoke_style(""), "Classic");
+        assert_eq!(normalize_karaoke_style("stage"), "Stage");
+        assert_eq!(normalize_karaoke_background(""), "Cover art");
+        assert_eq!(normalize_karaoke_background("none"), "None");
+        let c: Config = toml::from_str("").unwrap();
+        assert_eq!(c.karaoke, k);
+        let c: Config =
+            toml::from_str("[karaoke]\nstyle = \"Stage\"\nbackground = \"None\"\n").unwrap();
+        assert_eq!(c.karaoke.style, "Stage");
+        assert_eq!(c.karaoke.background, "None");
+        assert!(!c.karaoke.keep_pitch);
     }
     #[test]
     fn roundtrip() {
