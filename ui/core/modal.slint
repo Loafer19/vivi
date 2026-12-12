@@ -18,6 +18,12 @@ export component Modal inherits Rectangle {
     in property <brush> scrim: Theme.scrim;
     // Clicking the scrim reports dismissed(); off for dialogs with unsaved edits.
     in property <bool> dismiss-on-scrim: true;
+    // Card drop shadow; onboarding softens it.
+    in property <color> card-shadow-color: Theme.shadow;
+    in property <length> card-shadow-blur: 24px;
+    in property <length> card-shadow-offset-y: 10px;
+    // Card entrance (onboarding fades it in).
+    in property <float> card-opacity: 1;
     // Screen-reader name of the dialog (used on the dismiss scrim).
     in property <string> label: "Dialog";
     out property <length> card-w: card.width;
@@ -37,7 +43,8 @@ export component Modal inherits Rectangle {
         y: max(root.inset / 2, (root.height - root.lift - self.height) / 2);
         background: root.card-background; border-radius: root.card-radius;
         border-width: root.bordered ? 1px : 0; border-color: Theme.bg-a1;
-        drop-shadow-blur: 24px; drop-shadow-offset-y: 10px; drop-shadow-color: Theme.shadow;
+        drop-shadow-blur: root.card-shadow-blur; drop-shadow-offset-y: root.card-shadow-offset-y; drop-shadow-color: root.card-shadow-color;
+        opacity: root.card-opacity;
         clip: true;
         TouchArea { }
         @children

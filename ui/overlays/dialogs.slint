@@ -167,9 +167,9 @@ if Overlays.customize-open: CustomizeDialog {
 if Overlays.onboarding-open: OnboardingDialog {
     width: root.width; height: root.height;
     step <=> Settings.onboarding-step;
-    dark: Theme.dark; accent: Settings.accent-name;
+    theme: Settings.theme; accent: Settings.accent-name;
     accents: Settings.accent-names; swatches: Settings.accent-colors;
-    keys: Settings.onboarding-keys; actions: Settings.onboarding-actions;
+    keys: Settings.onboarding-keys; keys2: Settings.onboarding-keys2; actions: Settings.onboarding-actions;
     set-theme(t) => { Settings.setting-changed("interface.theme", t); }
     set-accent(a) => { Settings.setting-changed("interface.accent", a); }
     finish() => { Settings.onboarding-done(); root.focused(); }
