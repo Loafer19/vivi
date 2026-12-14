@@ -2,8 +2,15 @@
 
 ## [Unreleased]
 
+## [0.16.8] - 2026-12-14
+
+Highlights: a **pure-black OLED theme** (#123), a **polished first-run onboarding**; **no console window flashes on Windows** (#120, #121); the Auto-tagger's **Open folder** works on Windows and macOS (#122).
+
 ### Added
 - **OLED theme** (#123): Settings → Interface → Theme and the first-run theme step offer *OLED*, a pure-black (`#000000`) variant of the dark theme. Elevated surfaces stay a step above black, with visible dividers, so cards, dialogs, menus and sidebars still read. `interface.theme = "oled"`. It applies at once. System stays the default.
+
+### Changed
+- **Onboarding polish** (#125): the first-run theme step shows four theme cards in the order *System*, *Light*, *Dark*, *OLED*; the *System* card gets a split light / dark preview, and *System* is highlighted only when it is the saved choice. Shortcut rows draw each key as its own keycap (`Space` / `K`, `←` / `→`, `↑` / `↓`). The welcome text is shorter, each step fades in, and the dialog has a softer shadow.
 
 ### Fixed
 - **No console window flashes on Windows** (#120): when a track starts or library thumbnails are generated, Vivi runs ffmpeg (and, for other features, fpcalc or yt-dlp) in the background. Release builds of Vivi have no console of their own, so each of these console tools briefly opened one, and a Windows Terminal set to reuse windows came to the front over the player. These tools are now started without a console window.
@@ -559,7 +566,7 @@ Milestone M8 (v0.8): Figma fidelity. Each part has a side-by-side Figma vs Vivi 
 - `Player::cmd` quoted arguments with mpv's `%len%` syntax, which `mpv_command_string` does not understand. Adding a subtitle or audio file from the menu failed. Arguments are now double-quoted with escapes.
 
 ### Changed
-- **Menus** (#34): the main menu, its submenus and the library context menus (file, folder, playlist, group) now match the Figma frames, including sizes, icons, shortcut hints and checked rows. New entries: Stop (`S`), Record, Hide UI (`Ctrl+\`), Open Folder, Mark as Watched, Show in File Explorer, Go to Source, Add Subtitle/Audio Tracks, Add to Playlist, Properties & Metadata, and Clear Progress.
+- **Menus** (#34): the main menu, its submenus and the library context menus (file, folder, playlist, group) now match the Figma frames, including sizes, icons, shortcut hints and checked rows. New entries: Stop (`S`), Record, Hide UI (`Ctrl+`), Open Folder, Mark as Watched, Show in File Explorer, Go to Source, Add Subtitle/Audio Tracks, Add to Playlist, Properties & Metadata, and Clear Progress.
 - **Sort, view and dropdowns** (#35): the sort and view menus follow Figma, with the active sort shown as checked and a new "Largest First" sort. The library can sort by unwatched or watched. Settings uses the new Figma dropdown in place of ComboBox.
 - **Library sidebar** (#36): it was rebuilt with a 50 px icon rail (Home, Videos, Songs, Streaming, Playlists, Recent, Add), back and forward history, a breadcrumb that collapses to "…" when long, an item count, and sort, view and search buttons. The Home screen shows these sections: Continue Watching, Listen Again, Frequently Visited Folders and Playlists, Frequently Listened Artists, Favorites, Recently Added and Recently Played. During playback the sidebar stays docked on the left. The Music root, Network (with recent stream URLs) and Recent views were added.
 - **Cone volume control** (#37): the outline and gradient fill now match the Figma states.
