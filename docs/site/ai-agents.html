@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vivi MCP server – control the Vivi media player from Claude, Cursor and AI agents</title>
+<title>Video player with MCP: control Vivi from Claude, Cursor and AI agents</title>
 <meta name="description" content="Control the Vivi media player from AI agents with the vivi-mcp Model Context Protocol server: example prompts, setup for Claude Desktop, Cursor, Claude Code and VS Code, and all 58 tools.">
 <link rel="icon" href="img/vivi.svg">
 <meta name="theme-color" content="#0e0e0e">
@@ -74,7 +74,7 @@ section[id]{scroll-margin-top:120px}
 </div></header>
 <main>
 <section class="mhero">
-  <h1>Control Vivi from <span>AI agents</span></h1>
+  <h1>A video player with <span>MCP</span> for AI agents</h1>
   <p><code>vivi-mcp</code> is a tiny <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server: ask Claude, Cursor
   or any MCP client to play, search, queue, subtitle, bookmark, loop and inspect media in a running Vivi.</p>
   <div class="cta"><a class="btn primary" href="#setup"><i data-lucide="terminal"></i>Set it up</a>
@@ -313,5 +313,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.
 <script type="module" src="js/mcp-install.js"></script>
 <footer><a href="compare.html">Compare players</a> · <a href="https://plugins.viviplayer.app/">Plugins</a><br>Vivi is <a href="https://github.com/Loafer19/vivi/blob/master/LICENSE">MIT licensed</a> ·
 site icons from <a href="https://lucide.dev">Lucide</a> (ISC)</footer>
+<script defer src="js/track.js"></script>
 </body>
 </html>

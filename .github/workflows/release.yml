@@ -402,7 +402,8 @@ jobs:
               fi
             done
             AUR="[Arch PKGBUILD](https://github.com/${GITHUB_REPOSITORY}/tree/master/packaging/aur/vivi-bin)"
-            SCRIPT="[install script](https://viviplayer.app/#install)"
+            SCRIPT="[install script](https://viviplayer.app/?utm_source=github&utm_medium=release-notes#install)"
+            PLUGINS="Plugins: [plugins.viviplayer.app](https://plugins.viviplayer.app/?utm_source=github&utm_medium=release-notes)"
             echo "| Linux x64 | $(join "$(link AppImage "vivi-${V}-linux-x64.AppImage")") | $(join "$(link Flatpak "vivi-${V}-linux-x64.flatpak")" "$(link 'tar.gz (needs mpv)' "vivi-${V}-linux-x64.tar.gz")" "$AUR" "$SCRIPT") |"
             if has "vivi-${V}-linux-arm64.AppImage" || has "vivi-${V}-linux-arm64.tar.gz"; then
               echo "| Linux arm64 | $(join "$(link AppImage "vivi-${V}-linux-arm64.AppImage")") | $(join "$(link 'tar.gz (needs mpv)' "vivi-${V}-linux-arm64.tar.gz")" "$SCRIPT") |"
@@ -412,6 +413,8 @@ jobs:
             fi
             echo
             echo "Checksums: [SHA256SUMS](${DL}/SHA256SUMS)."
+            echo
+            echo "$PLUGINS"
           } >> notes.md
           cat notes.md
       - name: GitHub Release

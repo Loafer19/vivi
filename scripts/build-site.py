@@ -27,10 +27,12 @@ MARKET = "https://plugins.viviplayer.app"
 # Per page: (description, sitemap priority). Canonical URLs always point at viviplayer.app,
 # also on the GitHub Pages mirror (loafer19.github.io/vivi), so search engines index one copy.
 PAGES = {
-    "index.html": ("Vivi is a fast, lightweight desktop media player for Linux written in Rust on top of mpv: "
-                   "plugins, music visualizer, synced lyrics, library and a clean light, dark or OLED UI.", "1.0"),
-    "ai-agents.html": ("Control the Vivi media player from Claude, Cursor, Claude Code and other AI agents with the vivi-mcp MCP server: example prompts, setup and all 47 tools.", "0.5"),
-    "compare.html": ("How the Vivi media player compares with mpv, VLC, MPC-HC, IINA, Celluloid and foobar2000: features, measured size, start time and memory, licenses and platforms.", "0.6"),
+    "index.html": ("Vivi is a free, fast and lightweight desktop media player for Windows, Linux and macOS, written in "
+                   "Rust on top of mpv: plugins, music visualizer, karaoke lyrics, library and a light, dark or OLED UI.", "1.0"),
+    "ai-agents.html": ("A video player with MCP: the vivi-mcp server lets Claude, Cursor, Claude Code and other AI agents control "
+                       "the Vivi media player. Example prompts, setup and all 58 tools (Linux and macOS).", "0.5"),
+    "compare.html": ("Looking for a VLC alternative or an mpv GUI? Vivi compared with mpv, VLC, MPC-HC, IINA, Celluloid and "
+                     "foobar2000: features, measured size, start time and memory, licenses and platforms.", "0.6"),
 }
 JSONLD = {
     "@context": "https://schema.org",
@@ -45,6 +47,7 @@ JSONLD = {
     "image": SITE + "/img/og.png",
     "screenshot": [SITE + "/img/player.png", SITE + "/img/library-home.png", SITE + "/img/visualizer.png"],
     "license": "https://opensource.org/licenses/MIT",
+    "isAccessibleForFree": True,
     "codeRepository": "https://github.com/Loafer19/vivi",
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
 }
@@ -76,8 +79,92 @@ def seo(name: str, text: str) -> str:
         '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
     ]
     if name == "index.html":
-        tags.append('<script type="application/ld+json">' + json.dumps(JSONLD) + "</script>")
+        tags.append('<script type="application/ld+json">' + json.dumps(jsonld(VERSION)) + "</script>")
     return text.replace("</title>", "</title>\n" + "\n".join(tags), 1)
+
+
+VERSION = ""  # latest release version, set in main() before the pages are written
+
+
+def jsonld(version: str) -> dict:
+    data = dict(JSONLD)
+    if version:
+        data["softwareVersion"] = version
+    return data
+
+
+# Short descriptions in other languages, for AI assistants and search snippets. The site itself is
+# English only, so there are no translated pages and no hreflang links; these texts live in llms.txt.
+TRANSLATED = {
+    "id": "Vivi adalah pemutar media desktop gratis dan open source (lisensi MIT) untuk Windows, Linux, dan macOS, "
+           "ditulis dengan Rust di atas mpv: ringan, dengan pustaka media, lirik karaoke, visualizer musik, dan plugin.",
+    "vi": "Vivi là trình phát đa phương tiện miễn phí, mã nguồn mở (giấy phép MIT) cho Windows, Linux và macOS, "
+           "viết bằng Rust trên nền mpv: nhẹ, có thư viện, lời bài hát karaoke, hiệu ứng hình ảnh cho nhạc và plugin.",
+    "es": "Vivi es un reproductor multimedia de escritorio gratuito y de código abierto (licencia MIT) para Windows, Linux y macOS, "
+           "escrito en Rust sobre mpv: ligero, con biblioteca, letras en karaoke, visualizador de música y plugins.",
+    "pt-BR": "O Vivi é um reprodutor de mídia para desktop gratuito e de código aberto (licença MIT) para Windows, Linux e macOS, "
+             "escrito em Rust sobre o mpv: leve, com biblioteca, letras em karaokê, visualizador de música e plugins.",
+    "zh": "Vivi 是一款免费开源（MIT 许可证）的桌面媒体播放器，支持 Windows、Linux 和 macOS，"
+          "使用 Rust 编写并基于 mpv：轻量，带媒体库、卡拉 OK 歌词、音乐可视化效果和插件。",
+}
+
+
+def llms_txt(version: str, files: dict[str, str]) -> str:
+    """/llms.txt: a plain summary of Vivi for AI assistants and LLM search, with the current version."""
+    dl = f"https://github.com/{REPO}/releases/download/v{version}"
+    lines = [
+        "# Vivi",
+        "",
+        f"> {PAGES['index.html'][0]}",
+        "",
+        f"Current version: {version}. Free and open source under the MIT license. "
+        "Desktop only: there is no mobile app.",
+        "",
+        "## Platforms",
+        "",
+        "- Windows 10/11 (x64 and arm64): per-user installer or portable zip; winget (`winget install vivi`) and Scoop.",
+        "- Linux (x64 and arm64): AppImage, Flatpak bundle, tarball (needs the system mpv/libmpv), install script, Arch PKGBUILD.",
+        "- macOS (Apple silicon): app zip, unsigned and best effort.",
+        "",
+        "## Features",
+        "",
+        "- Plays what mpv plays, with hardware decoding, on Wayland, X11, Windows and macOS.",
+        "- Media library: Home screen with widgets, video folders, music by album, artist and genre, playlists, resume, search.",
+        "- Karaoke lyrics: full-screen synced lyrics with word highlight; lyrics from .lrc files, tags or LRCLIB.",
+        "- Music visualizer, 10-band equalizer, ReplayGain volume leveling, gapless playback and crossfade.",
+        "- Subtitles: load files, search OpenSubtitles, per-file offsets; bookmarks, chapters, A-B loop, sleep timer, miniplayer.",
+        "- Auto-tagger for music files, Free Music (Creative Commons and public domain), network streams, radio and IPTV.",
+        "- Plugins from the marketplace (SponsorBlock, YouTube, Discord, phone remote and more) and any mpv Lua or JavaScript script.",
+        "- MCP server `vivi-mcp` for AI agents such as Claude and Cursor (Linux and macOS).",
+        "- Light, dark, system and pure-black OLED themes.",
+        "",
+        "## Install",
+        "",
+        "- Linux one-liner: `curl -fsSL https://viviplayer.app/install.sh | sh`",
+        f"- All downloads: https://github.com/{REPO}/releases/latest",
+    ]
+    for kind, label in [("setup_x64", "Windows installer x64"), ("appimage_x64", "Linux AppImage x64"),
+                        ("mac", "macOS Apple silicon zip")]:
+        if kind in files:
+            lines.append(f"- {label}: {dl}/{files[kind]}")
+    lines += [
+        f"- Install options for every system: {SITE}/#install",
+        "",
+        "## Pages",
+        "",
+        f"- [Home and downloads]({SITE}/): landing page with downloads for every system",
+        f"- [Comparison with mpv, VLC and others]({SITE}/compare.html): VLC alternative and mpv GUI comparison",
+        f"- [AI agents and the MCP server]({SITE}/ai-agents.html): video player with MCP",
+        f"- [Plugin marketplace]({MARKET}/)",
+        f"- [Source code](https://github.com/{REPO})",
+        f"- [Feature reference](https://github.com/{REPO}/blob/master/docs/features.md)",
+        f"- [Changelog](https://github.com/{REPO}/blob/master/CHANGELOG.md)",
+        "",
+        "## In other languages",
+        "",
+    ]
+    lines += [f"- {lang}: {text}" for lang, text in TRANSLATED.items()]
+    return "\n".join(lines) + "\n"
 
 
 def sitemap(out: Path) -> None:
@@ -278,12 +365,15 @@ def main() -> None:
     tar = assets.get(files.get("tar_x64"), {}).get("browser_download_url")
     if tar and (n := installed_size(tar)):
         sizes["installed"] = n
+    global VERSION
+    VERSION = version
     print(f"release v{version}: {', '.join(f'{k}={v}' for k, v in files.items())}")
     print(f"sizes: {', '.join(f'{k}={v:,}' for k, v in sizes.items()) or 'unknown'}")
     for page in OUT.glob("*.html"):
         text = fill_downloads(page.read_text().replace("@VIVI_VERSION@", version), version, files, sizes)
         page.write_text(seo(page.name, inline_icons(text)))
     sitemap(OUT)
+    (OUT / "llms.txt").write_text(llms_txt(version, files))
     missing = [
         (page.name, ref)
         for page in OUT.glob("*.html")
