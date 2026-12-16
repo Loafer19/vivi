@@ -4,7 +4,7 @@
     scripts/bump-packaging.py <version> <dist-dir-with-SHA256SUMS> <commit>
 
 Updates packaging/aur/*/PKGBUILD + .SRCINFO, packaging/arch/vivi-bin/PKGBUILD, packaging/flathub/ (git tag/commit,
-cargo-sources.json, metainfo releases and screenshot URLs), packaging/winget/ and
+cargo-sources.json, metainfo releases and screenshot URLs), packaging/winget/ (Inno setup, x64 and arm64) and
 packaging/scoop/. The release itself is not touched; nothing is published.
 
 Asset names (since v0.16.5): vivi-X.Y.Z-linux-x64.tar.gz (folder vivi-X.Y.Z-linux-x64 inside),
@@ -91,13 +91,56 @@ if f'<release version="{ver}"' not in s:
     s = s.replace("<releases>\n", f"<releases>\n    {rel}\n", 1)
 fm.write_text(s)
 
+def release_date():
+    """Release date (YYYY-MM-DD, UTC) of v<ver>: VIVI_RELEASE_DATE, else the GitHub release's
+    published_at, else today."""
+    if os.environ.get("VIVI_RELEASE_DATE"):
+        return os.environ["VIVI_RELEASE_DATE"]
+    import json, urllib.request
+    req = urllib.request.Request(f"https://api.github.com/repos/Loafer19/vivi/releases/tags/v{ver}",
+                                 headers={"Accept": "application/vnd.github+json"})
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            published = json.load(r).get("published_at") or ""
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}.*", published):
+            return published[:10]
+    except OSError as e:
+        print(f"warning: release date of v{ver} not readable ({e}); using today", file=sys.stderr)
+    return str(datetime.date.today())
+
+
+# winget: the per-user Inno setup for x64 and arm64, as published in microsoft/winget-pkgs.
 w = P / "winget"
+setup = {a: sums.get(f"vivi-{ver}-windows-{a}-setup.exe") for a in ("x64", "arm64")}
+missing = [a for a, h in setup.items() if not h]
+if missing:
+    sys.exit(f"SHA256SUMS has no Windows setup for {missing}")
+date = release_date()
+
+
+def winget_installer_sha(s):
+    """Set each InstallerSha256 to the setup of the Architecture listed above it."""
+    out, arch = [], None
+    for line in s.splitlines(keepends=True):
+        m = re.match(r"\s*- Architecture: (\S+)", line)
+        if m:
+            arch = m.group(1)
+        if re.match(r"\s*InstallerSha256:", line):
+            if arch not in setup:
+                sys.exit(f"winget installer: unexpected architecture {arch!r}")
+            line = re.sub(r"InstallerSha256: .*", f"InstallerSha256: {setup[arch].upper()}", line)
+        out.append(line)
+    return "".join(out)
+
+
 for f in w.glob("*.yaml"):
     s = re.sub(r"^PackageVersion: .*", f"PackageVersion: {ver}", f.read_text(), flags=re.M)
     s = rename_assets(re.sub(r"v\d+\.\d+\.\d+", f"v{ver}", s))
-    s = re.sub(r"^ReleaseDate: .*", f"ReleaseDate: {datetime.date.today()}", s, flags=re.M)
-    # Indented under Installers:, so keep the leading spaces.
-    s = re.sub(r"^([ \t]*)InstallerSha256: .*", f"\\g<1>InstallerSha256: {win.upper()}", s, flags=re.M)
+    s = re.sub(r"^ReleaseDate: .*", f"ReleaseDate: {date}", s, flags=re.M)
+    s = winget_installer_sha(s)
     f.write_text(s)
 sc = P / "scoop/vivi.json"
 s = sc.read_text()
