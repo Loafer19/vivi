@@ -134,7 +134,7 @@ def llms_txt(version: str, files: dict[str, str]) -> str:
         "- Music visualizer, 10-band equalizer, ReplayGain volume leveling, gapless playback and crossfade.",
         "- Subtitles: load files, search OpenSubtitles, per-file offsets; bookmarks, chapters, A-B loop, sleep timer, miniplayer.",
         "- Auto-tagger for music files, Free Music (Creative Commons and public domain), network streams, radio and IPTV.",
-        "- Plugins from the marketplace (SponsorBlock, YouTube, Discord, phone remote and more) and any mpv Lua or JavaScript script.",
+        "- Plugins from the marketplace (YouTube Music, YouTube, Chapters & Previews, SponsorBlock, phone remote and more) and any mpv Lua or JavaScript script.",
         "- MCP server `vivi-mcp` for AI agents such as Claude and Cursor (Linux and macOS).",
         "- Light, dark, system and pure-black OLED themes.",
         "",

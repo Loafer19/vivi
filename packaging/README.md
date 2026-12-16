@@ -42,7 +42,8 @@ yt-dlp is not bundled in the sandbox.
 
 - `aur/`: AUR packages `vivi-bin` (release tarball) and `vivi-git` (source), with `.SRCINFO`; see `aur/README.md`.
 - `flathub/`: Flathub manifest, cargo sources and metainfo for the submission; see `flathub/README.md`.
-- `winget/`, `scoop/`: Windows package manifests (portable zip).
+- `winget/`: winget manifests for the per-user Inno setup installer (x64 and arm64), matching the package published in microsoft/winget-pkgs.
+- `scoop/`: Scoop manifest (portable zip).
 
 All four are bumped to each release by the release workflow (`scripts/bump-packaging.py`, job `packaging`) and checked by `.github/workflows/packaging.yml`. Nothing is published automatically.
 
