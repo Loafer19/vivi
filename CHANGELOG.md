@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+## [0.16.9] - 2026-12-20
+
+Highlights: **the purple screen on Windows** fixed (#127, a regression in 0.16.8); the **AppImage shows its name and icon in the Ubuntu dock** (#130); **keyboard shortcuts for playback speed** (`<` / `>`, `Backspace`; #129); **`serde_json` updated** to fix three security advisories.
+
+### Added
+- **Playback speed shortcuts** (#129): `<` slows playback down and `>` speeds it up by the **Speed step** (Settings → Controls → Seeking & Steps; 0.05, 0.1 or 0.25, default 0.05), within 0.25×–4×. `Backspace` resets the speed to 1×. The top-bar speed chip and the side panel update at once. The keys do nothing while no file is loaded. mpv's `[` / `]` stay on the lyrics offset.
+
+### Fixed
+- **Purple screen on Windows** (#127): in 0.16.8 the Windows builds shipped a newer libmpv whose render API defaults to the `gpu-next` renderer. With it, the picture turned purple while a video played and showed a frame only when paused, on any MP4, and sometimes in fullscreen. Vivi now asks libmpv for the stable `gpu` renderer explicitly and falls back cleanly on older libmpv builds that do not know this option. The Windows libmpv download is also pinned to the known-good build `20261111`.
+- **AppImage name and icon in the Ubuntu dock** (#130): launched from an AppImage, Vivi reported the window class `AppRun`, which did not match `StartupWMClass=vivi` in its desktop file, so the dock showed a generic icon without the name. Vivi now sets its app id to `vivi`, so the dock shows its name and icon.
+
+### Security
+- **`serde_json` 1.0.154 → 1.0.157**: fixes RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659. Yanked crates are replaced too: `serde`, `serde_core` and `serde_derive` 1.0.229 → 1.0.230, `pin-project-lite` 0.2.17 → 0.2.19, `owned_ttf_parser` 0.25.1 → 0.25.3 (with `ab_glyph` 0.2.32 → 0.2.33).
+
 ## [0.16.8] - 2026-12-14
 
 Highlights: a **pure-black OLED theme** (#123), a **polished first-run onboarding**; **no console window flashes on Windows** (#120, #121); the Auto-tagger's **Open folder** works on Windows and macOS (#122).
