@@ -115,6 +115,12 @@
         <p>Everything from the unpublished v0.16.2 tag, plus SQLite compiled into the binary so the AppImage builds on Ubuntu 22.04.</p>
       </description>
     </release>
+    <release version="0.16.2" date="2026-11-10">
+      <url type="details">https://github.com/Loafer19/vivi/releases/tag/v0.16.2</url>
+      <description>
+        <p>Lower idle CPU and RAM, accessibility and empty states, a player-menu fix, a SQLite security update, and System default theme for new installs.</p>
+      </description>
+    </release>
     <release version="0.16.1" date="2026-11-07">
       <url type="details">https://github.com/Loafer19/vivi/releases/tag/v0.16.1</url>
     </release>
@@ -129,6 +135,9 @@
     </release>
     <release version="0.13.1" date="2026-10-20">
       <url type="details">https://github.com/Loafer19/vivi/releases/tag/v0.13.1</url>
+    </release>
+    <release version="0.13.0" date="2026-10-20">
+      <url type="details">https://github.com/Loafer19/vivi/releases/tag/v0.13.0</url>
     </release>
     <release version="0.12.0" date="2026-10-18">
       <url type="details">https://github.com/Loafer19/vivi/releases/tag/v0.12.0</url>

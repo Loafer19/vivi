@@ -25,14 +25,42 @@
   <launchable type="desktop-id">io.github.loafer19.vivi.desktop</launchable>
   <url type="homepage">https://viviplayer.app</url>
   <url type="bugtracker">https://github.com/Loafer19/vivi/issues</url>
+  <url type="contribute">https://github.com/Loafer19/vivi</url>
   <url type="vcs-browser">https://github.com/Loafer19/vivi</url>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/Loafer19/vivi/master/docs/screenshots/library-home.png</image>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Loafer19/vivi/master/docs/screenshots/library-home.png</image>
       <caption>Home with Continue Watching and widgets</caption>
     </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/master/docs/screenshots/player.png</image>
+      <caption>Video playback with the controls</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/master/docs/screenshots/library-music.png</image>
+      <caption>Music library by albums</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/master/docs/screenshots/equalizer-presets.png</image>
+      <caption>Audio equalizer and presets</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/master/docs/screenshots/panel-subtitles.png</image>
+      <caption>Subtitle settings</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/master/docs/screenshots/extensions.png</image>
+      <caption>Downloadable plugins</caption>
+    </screenshot>
   </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#f2e8ff</color>
+    <color type="primary" scheme_preference="dark">#3a2a5c</color>
+  </branding>
   <content_rating type="oars-1.1"/>
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
   <supports>
     <control>pointing</control>
     <control>keyboard</control>
