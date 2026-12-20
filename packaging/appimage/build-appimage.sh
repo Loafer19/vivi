@@ -58,10 +58,12 @@ ln -s vivi.png "$APPDIR/.DirIcon"
 # metainfo, launched through io.github.loafer19.vivi.desktop (same id as Flatpak).
 install -d "$APPDIR/usr/share/metainfo"
 # The catalog validates with Ubuntu 22.04's appstream 0.15, which predates
-# <developer> and vcs-browser urls, so those become the older forms here.
+# <developer> and vcs-browser/contribute urls, so <developer> becomes the older form and the rest is dropped
+# here, like <branding> (scheme_preference), which only Flathub uses.
 # Keep the upstream launchable (io.github.loafer19.vivi.desktop) so it matches
 # the desktop file and appimagetool finds this metainfo.
-sed -e '/<url type="vcs-browser">/d' \
+sed -e '/<url type="vcs-browser">/d' -e '/<url type="contribute">/d' \
+  -e '/<branding>/,/<\/branding>/d' \
   -e '/<developer id=/,/<\/developer>/c\  <developer_name>Loafer19</developer_name>' \
   "$ROOT/packaging/flatpak/io.github.loafer19.vivi.metainfo.xml" \
   > "$APPDIR/usr/share/metainfo/io.github.loafer19.vivi.appdata.xml"
