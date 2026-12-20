@@ -1,13 +1,13 @@
 {
-    "version": "0.16.8",
+    "version": "0.16.9",
     "description": "Fast, minimal media player built on mpv",
     "homepage": "https://github.com/Loafer19/vivi",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Loafer19/vivi/releases/download/v0.16.8/vivi-0.16.8-windows-x64-portable.zip",
-            "hash": "062bb463dda880af7254f09abf9df7af3b08c2537c729e02fc385f3a526932b7",
-            "extract_dir": "vivi-0.16.8-windows-x64-portable"
+            "url": "https://github.com/Loafer19/vivi/releases/download/v0.16.9/vivi-0.16.9-windows-x64-portable.zip",
+            "hash": "9896d2bfb9ae1fc44ef4242f6863c26da5d0f2f83f88560966155d08627a7c0e",
+            "extract_dir": "vivi-0.16.9-windows-x64-portable"
         }
     },
     "bin": "vivi.exe",

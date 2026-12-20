@@ -1,7 +1,7 @@
 # Maintainer: Loafer19 <https://github.com/Loafer19>
 # Builds the latest master from source.
 pkgname=vivi-git
-pkgver=0.16.8.r0.g8ee7a87
+pkgver=0.16.9.r0.ga79e32e
 pkgrel=1
 pkgdesc="Fast, minimal media player built on mpv (Slint UI) - development version"
 arch=('x86_64' 'aarch64')

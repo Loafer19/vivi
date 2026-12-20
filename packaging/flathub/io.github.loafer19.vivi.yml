@@ -148,8 +148,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Loafer19/vivi.git
-        tag: v0.16.8
-        commit: 8ee7a87ae49b3489b770fdc4e089757b985ce62d
+        tag: v0.16.9
+        commit: a79e32e78adb1120f565d5c5dbb7bc23fa23c8b8
       - type: file
         path: io.github.loafer19.vivi.metainfo.xml
       - cargo-sources.json
