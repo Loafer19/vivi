@@ -80,6 +80,20 @@ pub(crate) fn wire(
             A::SeekBack => p.seek_rel(-step),
             A::VolumeUp => p.add_volume(vstep),
             A::VolumeDown => p.add_volume(-vstep),
+            A::SpeedStep | A::SpeedReset if !a.global::<crate::Playback>().get_has_media() => {
+                return false;
+            }
+            A::SpeedStep => {
+                let step = mouse::speed_step();
+                let delta = if s == "<" { -step } else { step };
+                let cur = p.get("speed").and_then(|v| v.parse().ok()).unwrap_or(1.0);
+                p.set("speed", &mouse::speed_after(cur, delta).to_string());
+                crate::status::refresh();
+            }
+            A::SpeedReset => {
+                p.set("speed", "1");
+                crate::status::refresh();
+            }
             A::Fullscreen => toggle_fs(),
             A::Miniplayer => {
                 if a.global::<crate::Playback>().get_has_media() {

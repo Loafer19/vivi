@@ -135,6 +135,11 @@ pub fn configure(c: &Controls) {
     CONTROLS.with(|s| *s.borrow_mut() = c.clone());
 }
 
+/// Configured playback speed step (`controls.speed_step`).
+pub fn speed_step() -> f64 {
+    CONTROLS.with(|s| s.borrow().speed_step)
+}
+
 fn steps() -> (f64, f64, f64) {
     let n = |a: &std::sync::atomic::AtomicU32| a.load(Ordering::Relaxed) as f64;
     (
@@ -161,6 +166,7 @@ fn run(a: &AppWindow, p: &Player, d: Do) -> bool {
         Do::Speed(step) => {
             let cur = p.get("speed").and_then(|s| s.parse().ok()).unwrap_or(1.0);
             p.set("speed", &speed_after(cur, step).to_string());
+            crate::status::refresh();
         }
     }
     true

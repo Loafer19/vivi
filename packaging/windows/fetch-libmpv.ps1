@@ -4,8 +4,11 @@
 # Needs GH_TOKEN for `gh release download`.
 param([ValidateSet('x64', 'arm64')] [string] $Arch = 'x64', [switch] $AddToPath)
 $ErrorActionPreference = 'Stop'
+# Pinned to the known-good 20261111 build (mpv v0.42.0-38-gbcde6b93c, prior to mpv#18845
+# switching the libmpv render API default to gpu-next, which caused #127).
+$tag = '20261111'
 $pattern = @{ x64 = 'mpv-dev-x86_64-2*'; arm64 = 'mpv-dev-aarch64-2*' }[$Arch]
-gh release download -R shinchiro/mpv-winbuild-cmake -p $pattern -O mpv-dev.7z --clobber
+gh release download $tag -R shinchiro/mpv-winbuild-cmake -p $pattern -O mpv-dev.7z --clobber
 7z x mpv-dev.7z -ompv -y | Out-Null
 Get-ChildItem mpv
 $vs = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath

@@ -459,7 +459,7 @@ pub(crate) fn all_rows(c: &Config, devices: &[String]) -> Vec<(SettingRow, bool)
         .toggle("playback.precise_seek", "Seek precisely", "Land on the exact frame instead of the nearest keyframe. Slower on some files.", c.playback.precise_seek)
         .header("Volume and speed")
         .choice("audio.volume_step", "Volume step", "Volume change for ↑ and ↓.", &format!("{} %", c.audio.volume_step), &["1 %", "2 %", "5 %", "10 %"])
-        .choice("controls.speed_step", "Speed step", "Speed change of the side panel's speed slider and of the scroll wheel when it is set to Speed (Mouse).", &schema::get(c, "controls.speed_step"), &speed_steps);
+        .choice("controls.speed_step", "Speed step", "Speed change for < and >, the side panel's speed slider, and the scroll wheel when it is set to Speed (Mouse).", &schema::get(c, "controls.speed_step"), &speed_steps);
 
     r.cat("Keyboard Shortcuts").header("Player");
     for (t, k) in crate::keymap::rows() {

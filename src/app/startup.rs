@@ -25,6 +25,9 @@ pub(crate) fn init() -> Result<(), slint::PlatformError> {
         .backend_name("winit".into())
         .renderer_name(renderer.into())
         .select()?;
+    // Match `StartupWMClass=vivi` in packaging/vivi.desktop so Wayland `app_id` and X11
+    // `WM_CLASS` stay "vivi" instead of "AppRun" when launched from an AppImage (#130).
+    let _ = slint::set_xdg_app_id("vivi");
     Ok(())
 }
 

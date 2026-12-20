@@ -140,6 +140,8 @@ Debugging: `VIVI_LOG=1` (position/track log), `VIVI_MPV_DEBUG=1` (verbose mpv lo
 | ← | Seek back (Shift: long skip) |
 | ↑ | Volume up |
 | ↓ | Volume down |
+| < / > | Playback speed down / up |
+| Backspace | Reset playback speed (1×) |
 | F | Fullscreen |
 | P | Miniplayer on / off |
 | M | Mute |
@@ -179,7 +181,7 @@ Debugging: `VIVI_LOG=1` (position/track log), `VIVI_MPV_DEBUG=1` (verbose mpv lo
 
 Settings has a **Controls** group (#92) with four pages:
 
-- **Seeking & Steps** (*Skip Amounts* in 0.15; #97): *Seeking*: short skip (`←` / `→`), long skip (`Shift` + `←` / `→`), *Seek precisely* (`playback.precise_seek`, moved here from Playback); *Volume and speed*: volume step (`↑` / `↓`) and **Speed step** (0.05, 0.1 or 0.25; default 0.05, the step the side panel's speed slider always had). The speed step is the step of the side panel's speed slider (Playback → Speed, next to the speed value chip) and of the scroll wheel set to *Speed*. Vivi has no speed keys of its own: mpv's `[` / `]` are the lyrics offset.
+- **Seeking & Steps** (*Skip Amounts* in 0.15; #97): *Seeking*: short skip (`←` / `→`), long skip (`Shift` + `←` / `→`), *Seek precisely* (`playback.precise_seek`, moved here from Playback); *Volume and speed*: volume step (`↑` / `↓`) and **Speed step** (0.05, 0.1 or 0.25; default 0.05, the step the side panel's speed slider always had). The speed step is the step of the `<` / `>` speed shortcuts (`Backspace` resets to 1×; mpv's `[` / `]` stay on lyrics offset), the side panel's speed slider (Playback → Speed, next to the speed value chip) and the scroll wheel set to *Speed*.
 - **Keyboard Shortcuts**: the table above.
 - **Mouse**: what a button does on the video. *Left click*, *Left double-click*, *Middle click*, *Back button (4)* and *Forward button (5)* each pick one of Play / pause, Mute, Fullscreen, Next in queue, Previous in queue, Short / Long skip forward or backward, or Nothing. Defaults are the old behaviour: click plays / pauses, double-click toggles fullscreen (a double-click also counts as two clicks, so with the defaults playback is unchanged), the other buttons do nothing. **Scroll wheel** over the video picks Volume (volume step), Speed (speed step), Seek (short skip) or Nothing (the default; the volume control's own wheel is unchanged), with *Reverse scroll direction*. Right-click (context menu) and dropping files are fixed. Stored as `[controls]` `mouse_click`, `mouse_double_click`, `mouse_middle`, `mouse_back`, `mouse_forward` (action ids such as `play-pause`, `skip-forward`, `none`), `wheel`, `wheel_reverse` and `speed_step`; the placeholder wheel rows of older versions (`stub.controls.wheel`, `stub.controls.reverse`) are carried over once, and unknown values fall back to the defaults.
 - **Remotes**: *Phone remote control* (installs, enables or opens the settings of the Remote Control extension) and *Allow AI agents and scripts* (the local control socket for vivi-mcp, `general.remote_control`; it used to be under General). *Connect to…* writes a `vivi-mcp` entry into Claude Desktop, Cursor or VS Code when their config (or install) is found, with a `.bak` backup; it is idempotent and does not clobber other servers. The top bar's remote chip shows only while one of them is on (the extension running: enabled and loaded, or turned off but running until restart, which the tooltip says; or the socket allowed and open) and opens this page; turning *Allow AI agents and scripts* on or off applies at once.
