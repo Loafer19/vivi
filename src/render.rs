@@ -5,24 +5,164 @@
 
 mod sw;
 
-use libmpv2::render::{OpenGLInitParams, RenderContext, RenderParam, RenderParamApiType};
 use libmpv2::Mpv;
+use libmpv2_sys as sys;
 use slint::{ComponentHandle, GraphicsAPI, RenderingState};
-use std::ffi::{c_void, CString};
+use std::ffi::{c_char, c_int, c_void, CStr, CString};
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex};
 
-type ProcFn<'a> = &'a dyn Fn(&std::ffi::CStr) -> *const c_void;
+/// `MPV_RENDER_PARAM_RENDERER` (added in mpv PR #18845 alongside the `gpu-next` default).
+/// Not yet exposed in `libmpv2-sys 4.0`, so defined directly from `mpv/render.h`.
+const MPV_RENDER_PARAM_RENDERER: sys::mpv_render_param_type = 23;
 
-fn get_proc_address(ctx: &usize, name: &str) -> *mut c_void {
-    // SAFETY: ctx points at a `ProcFn` that is alive for the duration of
-    // `RenderContext::new` (mpv resolves all GL symbols during creation).
-    let f: &ProcFn = unsafe { &*(*ctx as *const ProcFn) };
-    // GL symbol names never contain NUL; a name that did is simply "not found".
-    let Ok(name) = CString::new(name) else {
+type ProcFn<'a> = &'a dyn Fn(&CStr) -> *const c_void;
+
+unsafe extern "C" fn gl_gpa(ctx: *mut c_void, name: *const c_char) -> *mut c_void {
+    if ctx.is_null() || name.is_null() {
         return std::ptr::null_mut();
-    };
-    f(&name) as *mut c_void
+    }
+    // SAFETY: `ctx` points at a `ProcFn` alive for the duration of
+    // `mpv_render_context_create` (mpv resolves all GL symbols during creation).
+    let f: &ProcFn = unsafe { &*(ctx as *const ProcFn) };
+    // SAFETY: mpv passes a valid NUL-terminated GL symbol name.
+    let name = unsafe { CStr::from_ptr(name) };
+    f(name) as *mut c_void
+}
+
+unsafe extern "C" fn on_gl_update(ctx: *mut c_void) {
+    if ctx.is_null() {
+        return;
+    }
+    // SAFETY: `ctx` is a `Box<slint::Weak<crate::AppWindow>>` owned by `GlRenderContext`
+    // and kept alive until after `mpv_render_context_free` unregisters this callback.
+    let w = unsafe { &*(ctx as *const slint::Weak<crate::AppWindow>) }.clone();
+    let _ = slint::invoke_from_event_loop(move || {
+        if let Some(a) = w.upgrade() {
+            a.window().request_redraw();
+        }
+    });
+}
+
+/// Whether `mpv_render_context_create` rejected `MPV_RENDER_PARAM_RENDERER` because this
+/// `libmpv` predates mpv PR #18845 (and therefore already uses the `gpu` renderer).
+fn should_retry_without_renderer(err: c_int) -> bool {
+    err == sys::mpv_error_MPV_ERROR_NOT_IMPLEMENTED
+        || err == sys::mpv_error_MPV_ERROR_INVALID_PARAMETER
+}
+
+/// OpenGL `mpv_render_context` wrapper that requests the `gpu` renderer explicitly on
+/// newer `libmpv` builds (avoiding `gpu-next` render regressions such as #127) and falls
+/// back cleanly on older `libmpv` builds that do not know `MPV_RENDER_PARAM_RENDERER`.
+struct GlRenderContext {
+    raw: *mut sys::mpv_render_context,
+    cb_ctx: *mut slint::Weak<crate::AppWindow>,
+}
+
+impl GlRenderContext {
+    fn new(mpv: &Mpv, gpa: ProcFn, weak: slint::Weak<crate::AppWindow>) -> Result<Self, c_int> {
+        let mut gl_init = sys::mpv_opengl_init_params {
+            get_proc_address: Some(gl_gpa),
+            get_proc_address_ctx: (&gpa as *const ProcFn) as *mut c_void,
+        };
+        let renderer = c"gpu";
+        let mut with_renderer = [
+            sys::mpv_render_param {
+                type_: sys::mpv_render_param_type_MPV_RENDER_PARAM_API_TYPE,
+                data: sys::MPV_RENDER_API_TYPE_OPENGL.as_ptr() as *mut c_void,
+            },
+            sys::mpv_render_param {
+                type_: sys::mpv_render_param_type_MPV_RENDER_PARAM_OPENGL_INIT_PARAMS,
+                data: (&mut gl_init as *mut sys::mpv_opengl_init_params).cast(),
+            },
+            sys::mpv_render_param {
+                type_: MPV_RENDER_PARAM_RENDERER,
+                data: renderer.as_ptr() as *mut c_void,
+            },
+            sys::mpv_render_param {
+                type_: sys::mpv_render_param_type_MPV_RENDER_PARAM_INVALID,
+                data: std::ptr::null_mut(),
+            },
+        ];
+        let mut raw: *mut sys::mpv_render_context = std::ptr::null_mut();
+        // SAFETY: mpv handle outlives `GlRenderContext` (Arc kept in the notifier closure);
+        // `gl_init` and `renderer` stay alive for the call, and params end with INVALID.
+        let mut err = unsafe {
+            sys::mpv_render_context_create(&mut raw, mpv.ctx.as_ptr(), with_renderer.as_mut_ptr())
+        };
+        if err < 0 && should_retry_without_renderer(err) {
+            raw = std::ptr::null_mut();
+            let mut fallback = [
+                sys::mpv_render_param {
+                    type_: sys::mpv_render_param_type_MPV_RENDER_PARAM_API_TYPE,
+                    data: sys::MPV_RENDER_API_TYPE_OPENGL.as_ptr() as *mut c_void,
+                },
+                sys::mpv_render_param {
+                    type_: sys::mpv_render_param_type_MPV_RENDER_PARAM_OPENGL_INIT_PARAMS,
+                    data: (&mut gl_init as *mut sys::mpv_opengl_init_params).cast(),
+                },
+                sys::mpv_render_param {
+                    type_: sys::mpv_render_param_type_MPV_RENDER_PARAM_INVALID,
+                    data: std::ptr::null_mut(),
+                },
+            ];
+            // SAFETY: same as above, without `MPV_RENDER_PARAM_RENDERER`.
+            err = unsafe {
+                sys::mpv_render_context_create(&mut raw, mpv.ctx.as_ptr(), fallback.as_mut_ptr())
+            };
+        }
+        if err < 0 || raw.is_null() {
+            return Err(err);
+        }
+        let cb_ctx = Box::into_raw(Box::new(weak));
+        // SAFETY: `raw` is a live render context and `cb_ctx` is freed only in `Drop`
+        // after `mpv_render_context_free`.
+        unsafe {
+            sys::mpv_render_context_set_update_callback(raw, Some(on_gl_update), cb_ctx.cast());
+        }
+        Ok(Self { raw, cb_ctx })
+    }
+
+    fn render(&self, fbo: i32, w: i32, h: i32, flip_y: bool) -> Result<(), c_int> {
+        let mut fbo = sys::mpv_opengl_fbo {
+            fbo,
+            w,
+            h,
+            internal_format: 0,
+        };
+        let mut flip: c_int = i32::from(flip_y);
+        let mut params = [
+            sys::mpv_render_param {
+                type_: sys::mpv_render_param_type_MPV_RENDER_PARAM_OPENGL_FBO,
+                data: (&mut fbo as *mut sys::mpv_opengl_fbo).cast(),
+            },
+            sys::mpv_render_param {
+                type_: sys::mpv_render_param_type_MPV_RENDER_PARAM_FLIP_Y,
+                data: (&mut flip as *mut c_int).cast(),
+            },
+            sys::mpv_render_param {
+                type_: sys::mpv_render_param_type_MPV_RENDER_PARAM_INVALID,
+                data: std::ptr::null_mut(),
+            },
+        ];
+        // SAFETY: `self.raw` is a live render context; params end with INVALID.
+        let err = unsafe { sys::mpv_render_context_render(self.raw, params.as_mut_ptr()) };
+        if err < 0 {
+            Err(err)
+        } else {
+            Ok(())
+        }
+    }
+}
+
+impl Drop for GlRenderContext {
+    fn drop(&mut self) {
+        // SAFETY: `raw` is valid; freeing it stops update callbacks before dropping `cb_ctx`.
+        unsafe {
+            sys::mpv_render_context_free(self.raw);
+            drop(Box::from_raw(self.cb_ctx));
+        }
+    }
 }
 
 /// Minimal GL state reset before mpv draws. femtovg leaves textures, programs, buffers,
@@ -227,7 +367,7 @@ pub fn attach(
 ) -> Result<(), slint::SetRenderingNotifierError> {
     let weak = app.as_weak();
     WINDOW.with(|w| *w.borrow_mut() = Some(weak.clone()));
-    let mut ctx: Option<RenderContext> = None;
+    let mut ctx: Option<GlRenderContext> = None;
     let mut gl: Option<GlReset> = None;
     let mpv_sw = mpv.clone();
     let notifier = app.window().set_rendering_notifier(move |state, api| {
@@ -268,10 +408,8 @@ pub fn attach(
                     if let Some(g) = &gl {
                         g.apply();
                     }
-                    if let Err(e) =
-                        rc.render::<usize>(0, size.width as i32, size.height as i32, true)
-                    {
-                        eprintln!("vivi: mpv render error: {e:?}");
+                    if let Err(e) = rc.render(0, size.width as i32, size.height as i32, true) {
+                        eprintln!("vivi: mpv render error: {e}");
                     }
                 }
             }
@@ -302,36 +440,15 @@ fn create(
     mpv: &Arc<Mpv>,
     gpa: ProcFn,
     weak: &slint::Weak<crate::AppWindow>,
-) -> Option<RenderContext> {
-    let ptr = &gpa as *const ProcFn as usize;
-    // SAFETY: mpv handle outlives the render context (Arc kept in the notifier closure).
-    let handle = unsafe { &mut *mpv.ctx.as_ptr() };
-    match RenderContext::new(
-        handle,
-        vec![
-            RenderParam::ApiType(RenderParamApiType::OpenGl),
-            RenderParam::InitParams(OpenGLInitParams {
-                get_proc_address,
-                ctx: ptr,
-            }),
-        ],
-    ) {
-        Ok(mut rc) => {
-            let w = weak.clone();
-            rc.set_update_callback(move || {
-                let w = w.clone();
-                let _ = slint::invoke_from_event_loop(move || {
-                    if let Some(a) = w.upgrade() {
-                        a.window().request_redraw();
-                    }
-                });
-            });
+) -> Option<GlRenderContext> {
+    match GlRenderContext::new(mpv, gpa, weak.clone()) {
+        Ok(rc) => {
             READY.store(true, Ordering::Release);
             slint::Timer::single_shot(std::time::Duration::ZERO, run_waiting);
             Some(rc)
         }
         Err(e) => {
-            eprintln!("vivi: mpv render context failed: {e:?}");
+            eprintln!("vivi: mpv render context failed: {e}");
             // Do not retry every frame; queued files still load (audio plays).
             WANTED.store(false, Ordering::Release);
             slint::Timer::single_shot(std::time::Duration::ZERO, run_waiting);
@@ -342,7 +459,25 @@ fn create(
 
 #[cfg(test)]
 mod tests {
-    use super::pick_interop;
+    use super::{pick_interop, should_retry_without_renderer, MPV_RENDER_PARAM_RENDERER};
+    use libmpv2_sys as sys;
+
+    #[test]
+    fn renderer_param_fallback_matches_old_libmpv_errors() {
+        assert_eq!(MPV_RENDER_PARAM_RENDERER, 23);
+        assert!(should_retry_without_renderer(
+            sys::mpv_error_MPV_ERROR_NOT_IMPLEMENTED
+        ));
+        assert!(should_retry_without_renderer(
+            sys::mpv_error_MPV_ERROR_INVALID_PARAMETER
+        ));
+        assert!(!should_retry_without_renderer(
+            sys::mpv_error_MPV_ERROR_UNSUPPORTED
+        ));
+        assert!(!should_retry_without_renderer(
+            sys::mpv_error_MPV_ERROR_SUCCESS
+        ));
+    }
 
     #[test]
     fn interop_follows_config_hwdec_and_gl_vendor() {

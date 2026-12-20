@@ -19,6 +19,10 @@ pub enum Action {
     SeekBack,
     VolumeUp,
     VolumeDown,
+    /// `<` / `>`: playback speed down / up by `controls.speed_step`.
+    SpeedStep,
+    /// `Backspace`: reset playback speed to 1×.
+    SpeedReset,
     Fullscreen,
     Miniplayer,
     Mute,
@@ -168,6 +172,8 @@ pub const BINDINGS: &[Binding] = &[
     b(A::SeekBack, &[N(Key::LeftArrow)], Any, Any, "Seek back (Shift: long skip)", "←").no_alt(),
     b(A::VolumeUp, &[N(Key::UpArrow)], Any, Any, "Volume up", "↑"),
     b(A::VolumeDown, &[N(Key::DownArrow)], Any, Any, "Volume down", "↓"),
+    b(A::SpeedStep, &[T("<"), T(">")], Off, Any, "Playback speed down / up", "<  >"),
+    b(A::SpeedReset, &[N(Key::Backspace)], Off, Off, "Reset playback speed (1×)", "Backspace"),
     b(A::Fullscreen, &[T("f")], Any, Any, "Fullscreen", "F"),
     b(A::Miniplayer, &[T("p")], Off, Any, "Miniplayer on / off", "P"),
     b(A::Mute, &[T("m")], Any, Any, "Mute", "M"),
@@ -431,7 +437,16 @@ mod tests {
             Some(A::Settings),
             "Ctrl+, still Settings"
         );
-        assert_eq!(lookup("<", true, false, false), None);
+        assert_eq!(lookup("<", true, false, false), Some(A::SpeedStep));
+        assert_eq!(lookup("<", false, false, false), Some(A::SpeedStep));
+        assert_eq!(lookup(">", true, false, false), Some(A::SpeedStep));
+        assert_eq!(lookup("<", true, true, false), None);
+        assert_eq!(
+            lookup(&key(Key::Backspace), false, false, false),
+            Some(A::SpeedReset)
+        );
+        assert_eq!(lookup(&key(Key::Backspace), true, false, false), None);
+        assert_eq!(lookup(&key(Key::Backspace), false, true, false), None);
         assert_eq!(shown(A::EqToggle), "Alt+Shift+E");
         // The Skip button (Skip Intro & Credits; SponsorBlock used these keys before).
         assert_eq!(lookup("k", false, false, true), Some(A::SkipSegment));
