@@ -115,6 +115,11 @@ thread_local! {
     static TICK: Cell<Option<crate::ticker::Task>> = const { Cell::new(None) };
 }
 
+/// Drop the Streams hub's player. The hub tick only borrows it (#134).
+pub fn release() {
+    with(|h| h.player = None);
+}
+
 fn with<R>(f: impl FnOnce(&mut Hub) -> R) -> R {
     HUB.with(|h| f(&mut h.borrow_mut()))
 }

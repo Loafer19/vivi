@@ -432,6 +432,13 @@ thread_local! {
     static TICK_TASK: Cell<Option<crate::ticker::Task>> = const { Cell::new(None) };
 }
 
+/// Drop the registry. It holds the player; the tick only borrows it (#134).
+pub fn release() {
+    REG.with(|r| {
+        r.borrow_mut().take();
+    });
+}
+
 /// Run `f` with the registry (UI thread only). Not re-entrant.
 fn with<R>(f: impl FnOnce(&mut Registry) -> R) -> Option<R> {
     REG.with(|r| r.try_borrow_mut().ok()?.as_mut().map(f))

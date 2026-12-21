@@ -19,6 +19,12 @@ pub fn setup(app: &AppWindow, player: &Rc<Player>, log: bool) {
 #[cfg(not(target_os = "linux"))]
 pub fn setup(_app: &AppWindow, _player: &Rc<Player>, _log: bool) {}
 
+/// Drop the MPRIS bridge (it holds the player). No-op where MPRIS is not built (#134).
+pub fn release() {
+    #[cfg(target_os = "linux")]
+    linux::release();
+}
+
 #[cfg(target_os = "linux")]
 mod linux {
     use super::*;
@@ -38,6 +44,12 @@ mod linux {
 
     thread_local! {
         static BRIDGE: RefCell<Option<Bridge>> = const { RefCell::new(None) };
+    }
+
+    pub fn release() {
+        BRIDGE.with(|b| {
+            b.borrow_mut().take();
+        });
     }
 
     pub fn setup(app: &AppWindow, player: &Rc<Player>, log: bool) {

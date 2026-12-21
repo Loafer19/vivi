@@ -97,6 +97,13 @@ thread_local! {
     static TICK: slint::Timer = slint::Timer::default();
 }
 
+/// Drop the player kept for the status chips. The refresh timer does not hold it (#134).
+pub fn release() {
+    CTX.with(|c| {
+        c.borrow_mut().take();
+    });
+}
+
 fn num(p: &Player, name: &str) -> Option<f64> {
     p.get(name)
         .filter(|v| v != "no")

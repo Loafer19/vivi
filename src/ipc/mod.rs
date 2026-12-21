@@ -436,6 +436,15 @@ pub fn bound() -> bool {
     }
 }
 
+/// Drop the control-socket UI state (it holds the player). The socket file is
+/// removed by [`cleanup`] (#134).
+pub fn release() {
+    #[cfg(unix)]
+    IPC.with(|i| {
+        i.borrow_mut().take();
+    });
+}
+
 /// On exit: remove our control socket and the mpv IPC socket the Remote Control
 /// plugin opened (`$XDG_RUNTIME_DIR/vivi-mpv-<pid>.sock`).
 pub fn cleanup() {

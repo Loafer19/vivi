@@ -134,6 +134,13 @@ thread_local! {
     static TICK: slint::Timer = slint::Timer::default();
 }
 
+/// Drop the sleep timer's player. Its callback looks the player up; it does not own it (#134).
+pub fn release() {
+    CTX.with(|c| {
+        c.borrow_mut().take();
+    });
+}
+
 fn ctx() -> Option<(AppWindow, Rc<Player>, crate::app::state::AppState)> {
     CTX.with(|c| {
         let c = c.borrow();

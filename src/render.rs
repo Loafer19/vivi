@@ -308,9 +308,21 @@ pub fn gl_started() -> bool {
     GL_STARTED.load(Ordering::Acquire)
 }
 
-/// Free the software-mode render context; call before the player (mpv core) goes away.
+/// Free the software-mode render context and drop commands still waiting on a
+/// context. Call before the player (mpv core) goes away. The GL context is not
+/// here: it lives in the window callback and is freed by dropping the window,
+/// which must happen while the core is still alive.
 pub fn release() {
     sw::release();
+    discard_waiting();
+}
+
+/// Drop files and commands queued until a render context exists. Each one holds
+/// an `Arc` of the mpv core.
+pub fn discard_waiting() {
+    drop(std::mem::take(
+        &mut *WAITING.lock().unwrap_or_else(|e| e.into_inner()),
+    ));
 }
 
 /// Set once anything asked for playback; from then on the context is (re)created as

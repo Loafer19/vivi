@@ -149,6 +149,13 @@ thread_local! {
     static DOWNLOADS_LINE: RefCell<String> = const { RefCell::new(String::new()) };
 }
 
+/// Drop the tray state (it holds the player) (#134).
+pub fn release() {
+    UI.with(|u| {
+        u.borrow_mut().take();
+    });
+}
+
 /// Whether the tray icon is up (so the close button may hide instead of quit).
 pub fn active() -> bool {
     #[cfg(target_os = "linux")]

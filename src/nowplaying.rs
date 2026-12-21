@@ -295,6 +295,11 @@ thread_local! {
     static TICK: Cell<Option<crate::ticker::Task>> = const { Cell::new(None) };
 }
 
+/// Drop the now-playing player. The poll only borrows it (#134).
+pub fn release() {
+    ST.with(|s| s.borrow_mut().player = None);
+}
+
 fn has_path() -> bool {
     ST.with(|s| {
         s.borrow()

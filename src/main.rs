@@ -112,7 +112,7 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
     let app = AppWindow::new()?;
     let log = std::env::var_os("VIVI_LOG").is_some();
 
-    let (player, events) = Player::new(app::wiring::events::wake)?;
+    let (player, events, mpv_events) = Player::new(app::wiring::events::wake)?;
     let player = Rc::new(player);
     let cfg = app::state::AppState::new(config::Config::load());
     app::startup::setup_features(&app, &player, &cfg, log);
@@ -125,12 +125,18 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
     if let Some(id) = links.iter().find_map(|a| plugins::packages::deep_link(a)) {
         open_plugin_link(&app, &id);
     }
-    let p = player.clone();
     let interop = {
         let c = cfg.config();
         (c.playback.hwdec_interop.clone(), c.playback.hwdec.clone())
     };
-    render::attach(&app, player.mpv.clone(), interop)?;
+    if let Err(e) = render::attach(&app, player.mpv.clone(), interop) {
+        // The window never ran, but thread-locals already hold the player. Leaving
+        // here the ordinary way destroys mpv inside ExitProcess on Windows (#134).
+        quit_player(&app, &player);
+        destroy_player(app, player, mpv_events);
+        return Err(e.into());
+    }
+    let p = player.clone();
     // Opening goes through render::when_ready, so these load once the render context exists.
     let mut it = cli.iter();
     if let Some(first) = it.next() {
@@ -156,7 +162,12 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
     // The loop runs until Quit (not until the last window closes), so closing can hide
     // the window to the tray while playback continues (src/tray.rs).
     winstate::restore(&app, &cfg.config());
-    app.show()?;
+    if let Err(e) = app.show() {
+        drop(p);
+        quit_player(&app, &player);
+        destroy_player(app, player, mpv_events);
+        return Err(e.into());
+    }
     winstate::shown(&app, &cfg.config());
     let looped = slint::run_event_loop_until_quit();
     // The OpenGL window could not be created (no usable driver): restart in software mode
@@ -165,23 +176,92 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
     if cfg.update_with(|c| winstate::save(&app, c)) == Some(true) {
         cfg.save_or_log();
     }
+    // The extra `Rc` from opening the CLI files. The local `player` has to be the
+    // last one when `destroy_player` drops it.
+    drop(p);
+    quit_player(&app, &player);
+    // Relaunch before `mpv_terminate_destroy`, which can hang on a stuck script.
+    // The old process still exits: `destroy_player` arms a timeout.
+    let failed = if let Err(e) = looped {
+        if relaunch && app::startup::relaunch_software(&e.to_string()) {
+            None
+        } else {
+            Some(e)
+        }
+    } else {
+        None
+    };
+    destroy_player(app, player, mpv_events);
+    if let Some(e) = failed {
+        return Err(e.into());
+    }
+    Ok(())
+}
+
+/// Hide the window, free the software render context, and tell mpv to quit.
+/// The GL render context stays until [`destroy_player`] drops the window, while
+/// this player still holds the core.
+fn quit_player(app: &AppWindow, player: &Player) {
     let _ = app.hide();
     render::release();
     player.save_position();
     // Scripts get their shutdown event and their download tools are stopped.
     player.shutdown(std::time::Duration::from_secs(3));
     ipc::cleanup();
-    if let Err(e) = looped {
-        if !(relaunch && app::startup::relaunch_software(&e.to_string())) {
-            return Err(e.into());
-        }
-    }
-    // mpv waits for every script to finish; one stuck in a loop must not keep Vivi running.
+}
+
+/// Drop every main-thread owner of the player, then the player itself.
+///
+/// libmpv's destructor (`mpv_terminate_destroy`) waits for libmpv's threads. On
+/// Windows those slots used to live in thread-local storage and run from
+/// `ExitProcess`, after the system had already stopped every other thread, so
+/// `vivi.exe` stayed in Task Manager with exit code 0 (#134).
+fn destroy_player(
+    app: AppWindow,
+    player: Rc<Player>,
+    mpv_events: std::thread::JoinHandle<()>,
+) {
+    // The window callback owns the GL render context and one `Arc<Mpv>`. Free
+    // that context while `player` still keeps the core alive.
+    drop(app);
+    release_player_slots();
+    // A script stuck in `quit` must not keep Vivi running. This thread is not an
+    // mpv client, so it can still exit if the destructor waits forever. Armed
+    // before the join: the event thread may be the one that is stuck.
     std::thread::spawn(|| {
         std::thread::sleep(std::time::Duration::from_secs(5));
         std::process::exit(0);
     });
-    Ok(())
+    // Its `Arc` has to be gone before the last drop, and must not be the last
+    // drop. `mpv_terminate_destroy` then runs on this stack.
+    let _ = mpv_events.join();
+    render::discard_waiting();
+    let refs = Rc::strong_count(&player);
+    let owners = std::sync::Arc::strong_count(&player.mpv);
+    if refs != 1 || owners != 1 {
+        eprintln!("vivi: shutdown left {refs} player refs and {owners} mpv owners");
+    }
+    drop(player);
+}
+
+/// Clear thread-locals that hold `Rc<Player>` or, through it, the mpv core.
+/// Slots that only keep a `Weak<AppWindow>` stay as they are.
+fn release_player_slots() {
+    app::wiring::events::release();
+    app::wiring::autohide::release();
+    bookmarks::release();
+    menus::release();
+    status::release();
+    tray::release();
+    plugins::release();
+    viz::release();
+    sleep::release();
+    transitions::release();
+    downloads::release();
+    streams::release();
+    nowplaying::release();
+    desktop::release();
+    ipc::release();
 }
 
 pub(crate) fn playlist_items() -> slint::ModelRc<Item> {

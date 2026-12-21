@@ -301,6 +301,13 @@ thread_local! {
     static TICK: Cell<Option<crate::ticker::Task>> = const { Cell::new(None) };
 }
 
+/// Drop the downloads panel's player. The refresh tick only borrows it (#134).
+pub fn release() {
+    UI.with(|u| {
+        u.borrow_mut().take();
+    });
+}
+
 fn arm() {
     TICK.with(|slot| {
         crate::ticker::ensure(slot, std::time::Duration::from_millis(500), || {
