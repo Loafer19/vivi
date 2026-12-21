@@ -2,7 +2,22 @@
 
 use crate::*;
 use slint::{ComponentHandle, Model};
+use std::cell::RefCell;
 use std::rc::Rc;
+
+thread_local! {
+    /// Screenshot hook (`VIVI_VOLUME`). Owns `Rc<Player>` until it fires (#134).
+    static VOLUME: RefCell<Option<slint::Timer>> = const { RefCell::new(None) };
+}
+
+/// Drop the volume timer if a screenshot run quit before it fired (#134).
+pub(crate) fn release() {
+    VOLUME.with(|slot| {
+        if let Some(timer) = slot.borrow_mut().take() {
+            timer.stop();
+        }
+    });
+}
 
 pub(crate) fn items(v: impl IntoIterator<Item = (String, String, bool)>) -> slint::ModelRc<Item> {
     let v: Vec<Item> = v
@@ -224,7 +239,18 @@ pub(crate) fn side_panel(app: &AppWindow, player: &Rc<Player>, log: bool) {
             .and_then(|v| v.parse::<f64>().ok())
         {
             let p = player.clone();
-            slint::Timer::single_shot(Duration::from_millis(2000), move || p.set_volume(v));
+            // Kept, not `single_shot`, so shutdown can drop the player it owns (#134).
+            let timer = slint::Timer::default();
+            timer.start(
+                slint::TimerMode::SingleShot,
+                Duration::from_millis(2000),
+                move || p.set_volume(v),
+            );
+            VOLUME.with(|slot| {
+                if let Some(prev) = slot.borrow_mut().replace(timer) {
+                    prev.stop();
+                }
+            });
         }
         // `VIVI_PLUGIN_CMDS="free-music open|free-music chip Jazz"`: plugin commands,
         // one every 4 s (screenshots of plugin dialogs).

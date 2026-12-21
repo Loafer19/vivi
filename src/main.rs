@@ -245,6 +245,11 @@ fn destroy_player(app: AppWindow, player: Rc<Player>, mpv_events: std::thread::J
 fn release_player_slots() {
     app::wiring::events::release();
     app::wiring::autohide::release();
+    // The position ticker and two single-shots are not window callbacks.
+    // Drop them while `destroy_player` still holds the player (#134).
+    app::session::release();
+    app::panel::release();
+    ticker::release();
     bookmarks::release();
     menus::release();
     status::release();

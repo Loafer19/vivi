@@ -7,7 +7,8 @@
 //! that is armed for the next due task. A task that falls due within a quarter of its
 //! interval (at most [`MAX_SLACK`]) of an earlier wake-up runs with it, so tasks with
 //! nearby intervals share wake-ups instead of each waking the event loop. Frame tasks
-//! ([`frames`]) never run early. [`stop`] ends a task; the timer stops when none is left.
+//! ([`frames`]) never run early. [`stop`] ends a task; [`release`] drops every task.
+//! The timer stops when none is left.
 
 use std::cell::{Cell, RefCell};
 use std::rc::Rc;
@@ -83,6 +84,24 @@ pub fn clear(slot: &Cell<Option<Task>>) {
     if let Some(t) = slot.take() {
         stop(t);
     }
+}
+
+/// Drop every callback and stop the shared timer.
+///
+/// Call this on the UI thread before the last `Rc<Player>` is dropped. A task
+/// may own the player (the resume-position ticker does). Leaving that callback
+/// in this thread-local destroys mpv from `ExitProcess` on Windows (#134).
+pub fn release() {
+    // Stop first, so a queued wake cannot run a callback this is about to drop.
+    TIMER.with(|t| t.stop());
+    SCHED.with(|s| {
+        let mut s = s.borrow_mut();
+        for e in &s.tasks {
+            e.alive.set(false);
+        }
+        s.tasks.clear();
+        s.armed = None;
+    });
 }
 
 fn add(every: Duration, slack: Duration, f: impl FnMut() + 'static) -> Task {
@@ -220,6 +239,35 @@ mod tests {
         let first = next_due(&s).unwrap();
         assert!(take_due(&mut s, first - Duration::from_millis(1)).is_empty());
         assert_eq!(take_due(&mut s, first).len(), 1);
+    }
+
+    #[test]
+    fn release_drops_task_callbacks() {
+        let held = Rc::new(Cell::new(0));
+        let job_held = held.clone();
+        SCHED.with(|s| {
+            let mut s = s.borrow_mut();
+            s.next_id += 1;
+            s.tasks.push(Entry {
+                id: s.next_id,
+                every: Duration::from_secs(5),
+                slack: Duration::ZERO,
+                due: Instant::now() + Duration::from_secs(5),
+                job: Rc::new(RefCell::new(move || {
+                    job_held.set(job_held.get() + 1);
+                })),
+                alive: Rc::new(Cell::new(true)),
+            });
+            s.armed = Some(Instant::now());
+        });
+        assert_eq!(Rc::strong_count(&held), 2);
+        release();
+        assert_eq!(Rc::strong_count(&held), 1);
+        SCHED.with(|s| {
+            let s = s.borrow();
+            assert!(s.tasks.is_empty());
+            assert!(s.armed.is_none());
+        });
     }
 
     #[test]
