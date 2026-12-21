@@ -248,8 +248,9 @@ mod tests {
         SCHED.with(|s| {
             let mut s = s.borrow_mut();
             s.next_id += 1;
+            let id = s.next_id;
             s.tasks.push(Entry {
-                id: s.next_id,
+                id,
                 every: Duration::from_secs(5),
                 slack: Duration::ZERO,
                 due: Instant::now() + Duration::from_secs(5),
