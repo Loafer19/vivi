@@ -216,11 +216,7 @@ fn quit_player(app: &AppWindow, player: &Player) {
 /// Windows those slots used to live in thread-local storage and run from
 /// `ExitProcess`, after the system had already stopped every other thread, so
 /// `vivi.exe` stayed in Task Manager with exit code 0 (#134).
-fn destroy_player(
-    app: AppWindow,
-    player: Rc<Player>,
-    mpv_events: std::thread::JoinHandle<()>,
-) {
+fn destroy_player(app: AppWindow, player: Rc<Player>, mpv_events: std::thread::JoinHandle<()>) {
     // The window callback owns the GL render context and one `Arc<Mpv>`. Free
     // that context while `player` still keeps the core alive.
     drop(app);
