@@ -152,6 +152,13 @@ thread_local! {
     static TICK: slint::Timer = slint::Timer::default();
 }
 
+/// Drop the crossfade player's handle. The timer looks it up; it does not own it (#134).
+pub fn release() {
+    CTX.with(|c| {
+        c.borrow_mut().take();
+    });
+}
+
 fn ctx() -> Option<Ctx> {
     CTX.with(|c| c.borrow().clone())
 }

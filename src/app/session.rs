@@ -2,7 +2,30 @@
 
 use crate::*;
 use slint::ComponentHandle;
+use std::cell::{Cell, RefCell};
 use std::rc::Rc;
+
+thread_local! {
+    /// Resume-position ticker. Its callback owns `Rc<Player>` (#134).
+    static POSITION: Cell<Option<crate::ticker::Task>> = const { Cell::new(None) };
+    /// 300 ms after a file loads. The callback owns `Rc<Player>` until it fires.
+    static LOADED: RefCell<Option<slint::Timer>> = const { RefCell::new(None) };
+}
+
+/// Drop the position ticker and the file-loaded timer, if it has not fired.
+///
+/// Both own `Rc<Player>`. `ticker::release` also clears the ticker; this drops
+/// the single-shot, which lives in the Slint timer, not in the scheduler (#134).
+pub(crate) fn release() {
+    if let Some(task) = POSITION.with(Cell::take) {
+        crate::ticker::stop(task);
+    }
+    LOADED.with(|slot| {
+        if let Some(timer) = slot.borrow_mut().take() {
+            timer.stop();
+        }
+    });
+}
 
 /// Error toast of a network stream that failed to open (shown without media too),
 /// with Retry (re-opens `url`) and Copy. It stays up long enough to use them.
@@ -120,31 +143,43 @@ pub(crate) fn on_file_loaded(a: &AppWindow, p: &Rc<Player>, log: bool) {
     }
     let p = p.clone();
     let w = a.as_weak();
-    slint::Timer::single_shot(Duration::from_millis(300), move || {
-        let Some(a) = w.upgrade() else { return };
-        let t: f64 = p.mpv.get_property("time-pos").unwrap_or(0.0);
-        if log {
-            eprintln!("loaded, start at {t:.2}");
-        }
-        if t > 5.0 {
-            let s = t as i64;
-            let msg = format!("Resumed from {}:{:02}:{:02}", s / 3600, s / 60 % 60, s % 60);
-            a.global::<crate::Notices>()
-                .set_resume_offer(msg.as_str().into());
-            a.global::<crate::Notices>().set_resume_text(msg.into());
-            let w = a.as_weak();
-            slint::Timer::single_shot(Duration::from_secs(8), move || {
-                if let Some(a) = w.upgrade() {
-                    a.global::<crate::Notices>().set_resume_text("".into());
-                }
-            });
-        } else {
-            // Hide the previous file's resume prompt, not a toast shown since the file
-            // loaded (a subtitle Subtitle Search loaded from its cache at once).
-            let n = a.global::<crate::Notices>();
-            if n.get_resume_text() == n.get_resume_offer() {
-                n.set_resume_text("".into());
+    // Kept, not `single_shot`: the callback owns the player until it fires, and
+    // shutdown has to drop that owner before the last `Rc` (#134).
+    let timer = slint::Timer::default();
+    timer.start(
+        slint::TimerMode::SingleShot,
+        Duration::from_millis(300),
+        move || {
+            let Some(a) = w.upgrade() else { return };
+            let t: f64 = p.mpv.get_property("time-pos").unwrap_or(0.0);
+            if log {
+                eprintln!("loaded, start at {t:.2}");
             }
+            if t > 5.0 {
+                let s = t as i64;
+                let msg = format!("Resumed from {}:{:02}:{:02}", s / 3600, s / 60 % 60, s % 60);
+                a.global::<crate::Notices>()
+                    .set_resume_offer(msg.as_str().into());
+                a.global::<crate::Notices>().set_resume_text(msg.into());
+                let w = a.as_weak();
+                slint::Timer::single_shot(Duration::from_secs(8), move || {
+                    if let Some(a) = w.upgrade() {
+                        a.global::<crate::Notices>().set_resume_text("".into());
+                    }
+                });
+            } else {
+                // Hide the previous file's resume prompt, not a toast shown since the file
+                // loaded (a subtitle Subtitle Search loaded from its cache at once).
+                let n = a.global::<crate::Notices>();
+                if n.get_resume_text() == n.get_resume_offer() {
+                    n.set_resume_text("".into());
+                }
+            }
+        },
+    );
+    LOADED.with(|slot| {
+        if let Some(prev) = slot.borrow_mut().replace(timer) {
+            prev.stop();
         }
     });
 }
@@ -244,9 +279,14 @@ pub(crate) fn queue_and_resume(app: &AppWindow, player: &Rc<Player>, log: bool) 
     });
     // Save the resume position periodically so a crash or kill keeps it.
     let p = player.clone();
-    crate::ticker::every(Duration::from_secs(5), move || {
+    let task = crate::ticker::every(Duration::from_secs(5), move || {
         if p.get("pause").as_deref() == Some("no") {
             p.save_position();
+        }
+    });
+    POSITION.with(|slot| {
+        if let Some(prev) = slot.replace(Some(task)) {
+            crate::ticker::stop(prev);
         }
     });
 }

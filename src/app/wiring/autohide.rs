@@ -118,6 +118,13 @@ thread_local! {
     static RUN: RefCell<Option<Rc<dyn Fn()>>> = RefCell::new(None);
 }
 
+/// Drop the hide callback. It holds the player; the timer only calls back into it (#134).
+pub(crate) fn release() {
+    RUN.with(|r| {
+        r.borrow_mut().take();
+    });
+}
+
 /// Re-evaluate visibility and the subtitle margin; arm a one-shot for the hide
 /// deadline only while something can actually hide (#107).
 pub(crate) fn reconsider() {

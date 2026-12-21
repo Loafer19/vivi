@@ -305,6 +305,13 @@ fn player() -> Option<Rc<Player>> {
     PLAYER.with(|p| p.borrow().clone())
 }
 
+/// Drop the player kept for bookmark seeks (#134).
+pub fn release() {
+    PLAYER.with(|p| {
+        p.borrow_mut().take();
+    });
+}
+
 /// Rebuild the side-panel list and the seek-bar markers for the playing file.
 pub fn refresh() {
     let Some(a) = app() else { return };

@@ -137,6 +137,13 @@ thread_local! {
     static CTX: RefCell<Option<Ctx>> = const { RefCell::new(None) };
 }
 
+/// Drop the visualizer's player. The frame task only borrows it (#134).
+pub fn release() {
+    CTX.with(|c| {
+        c.borrow_mut().take();
+    });
+}
+
 type Ctx = (slint::Weak<AppWindow>, Rc<Player>, Rc<RefCell<Viz>>);
 
 /// The visualizer as a plugin: enabling/disabling shows or hides it; modes are picked

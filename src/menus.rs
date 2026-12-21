@@ -538,6 +538,13 @@ thread_local! {
     static REFRESH: RefCell<Option<Rc<dyn Fn()>>> = RefCell::new(None);
 }
 
+/// Drop the open-menu refresh callback (it holds the player) (#134).
+pub fn release() {
+    REFRESH.with(|f| {
+        f.borrow_mut().take();
+    });
+}
+
 /// Rebuild the open menu (and its submenu) so package entries that arrive after it
 /// opened — a script finishing `load-script`, or `vivi-menu` show/hide — show up (#103).
 pub fn refresh_open() {
