@@ -57,6 +57,23 @@ pub(crate) fn delay_secs(v: f64) -> f64 {
     }
 }
 
+/// Subtitle bottom margin (`sub-margin-y`) that lifts subtitles above the bottom bar
+/// while it is shown. Returns `None` before the window has been laid out
+/// (`logical_height <= 1.0`): dividing by that height would give a huge margin that
+/// mpv rejects ("sub-margin-y=51862: Raw(-9)"), since the option must be <= 600.
+/// The result is clamped to 0..=600.
+fn sub_margin_y(bar: bool, logical_height: f32) -> Option<i64> {
+    if logical_height.is_nan() || logical_height <= 1.0 {
+        return None;
+    }
+    let margin = if bar {
+        22 + (72.0 * 720.0 / logical_height) as i64
+    } else {
+        22
+    };
+    Some(margin.clamp(0, 600))
+}
+
 /// Apply Settings → Interface → Auto-hide.
 pub(crate) fn configure(a: &AppWindow, i: &config::Interface) {
     CFG.with(|c| {
@@ -259,16 +276,12 @@ pub(crate) fn wire(app: &AppWindow, player: &Rc<Player>) {
                 .window()
                 .size()
                 .to_logical(a.window().scale_factor())
-                .height
-                .max(1.0);
-            let margin = if bar {
-                22 + (72.0 * 720.0 / h) as i64
-            } else {
-                22
-            };
-            if sub_margin.get() != margin {
-                sub_margin.set(margin);
-                hp.set("sub-margin-y", &margin.to_string());
+                .height;
+            if let Some(margin) = sub_margin_y(bar, h) {
+                if sub_margin.get() != margin {
+                    sub_margin.set(margin);
+                    hp.set("sub-margin-y", &margin.to_string());
+                }
             }
             TIMER.with(|t| {
                 if can_hide && want {
@@ -291,6 +304,31 @@ pub(crate) fn wire(app: &AppWindow, player: &Rc<Player>) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn sub_margin_waits_for_the_window_size() {
+        assert_eq!(sub_margin_y(true, 0.0), None);
+        assert_eq!(sub_margin_y(false, 0.0), None);
+        assert_eq!(sub_margin_y(true, 1.0), None);
+    }
+
+    #[test]
+    fn sub_margin_is_clamped_for_tiny_windows() {
+        assert_eq!(sub_margin_y(true, 2.0), Some(600));
+        assert_eq!(sub_margin_y(true, 40.0), Some(600));
+    }
+
+    #[test]
+    fn sub_margin_lifts_subtitles_above_the_bar() {
+        assert_eq!(sub_margin_y(true, 720.0), Some(94));
+        assert_eq!(sub_margin_y(true, 1080.0), Some(70));
+    }
+
+    #[test]
+    fn sub_margin_is_small_when_the_bar_is_hidden() {
+        assert_eq!(sub_margin_y(false, 720.0), Some(22));
+        assert_eq!(sub_margin_y(false, 2.0), Some(22));
+    }
 
     #[test]
     fn delay_is_half_seconds_within_range() {
