@@ -235,7 +235,9 @@ pub fn setup(app: &AppWindow, player: &Rc<Player>, cfg: crate::app::state::AppSt
                 .ok();
         });
     }
-    #[cfg(not(target_os = "linux"))]
+    #[cfg(target_os = "windows")]
+    windows_ipc::start(tx);
+    #[cfg(not(any(target_os = "linux", target_os = "windows")))]
     drop(tx);
 }
 
@@ -411,9 +413,131 @@ pub fn forward(files: &[String]) -> bool {
     .is_ok()
 }
 
-#[cfg(not(target_os = "linux"))]
+#[cfg(target_os = "windows")]
+pub fn forward(files: &[String]) -> bool {
+    windows_ipc::forward(files)
+}
+
+#[cfg(not(any(target_os = "linux", target_os = "windows")))]
 pub fn forward(_files: &[String]) -> bool {
     false
+}
+
+#[cfg(target_os = "windows")]
+mod windows_ipc {
+    use super::{drain, Cmd};
+    use std::io::{BufRead, BufReader, Write};
+    use std::net::{SocketAddr, TcpListener, TcpStream};
+    use std::path::PathBuf;
+    use std::sync::mpsc::Sender;
+    use std::time::{Duration, SystemTime, UNIX_EPOCH};
+
+    fn port_file() -> PathBuf {
+        let base = std::env::var_os("LOCALAPPDATA")
+            .map(PathBuf::from)
+            .unwrap_or_else(std::env::temp_dir);
+        base.join("vivi").join("instance.port")
+    }
+
+    fn gen_token() -> String {
+        let t = SystemTime::now()
+            .duration_since(UNIX_EPOCH)
+            .map_or(0, |d| d.as_nanos());
+        let pid = std::process::id() as u128;
+        format!("{:032x}", t ^ pid.wrapping_mul(0x9E37_79B9_7F4A_7C15))
+    }
+
+    pub fn start(tx: Sender<Cmd>) {
+        if std::env::var_os("VIVI_NEW_WINDOW").is_some() {
+            return;
+        }
+        let token = gen_token();
+        let _ = std::thread::Builder::new()
+            .name("vivi-single-instance".into())
+            .spawn(move || {
+                let Ok(listener) = TcpListener::bind("127.0.0.1:0") else {
+                    return;
+                };
+                let Ok(addr) = listener.local_addr() else {
+                    return;
+                };
+                let pf = port_file();
+                if let Some(p) = pf.parent() {
+                    let _ = std::fs::create_dir_all(p);
+                }
+                let _ = std::fs::write(&pf, format!("{}\n{}\n", addr.port(), token));
+                for stream in listener.incoming().flatten() {
+                    let _ = stream.set_read_timeout(Some(Duration::from_millis(500)));
+                    let _ = stream.set_write_timeout(Some(Duration::from_millis(500)));
+                    let Ok(mut out) = stream.try_clone() else {
+                        continue;
+                    };
+                    let mut lines = BufReader::new(stream).lines();
+                    let Some(Ok(tok)) = lines.next() else {
+                        continue;
+                    };
+                    if tok.trim() != token {
+                        continue;
+                    }
+                    let mut files = Vec::new();
+                    for l in lines.flatten() {
+                        let s = l.trim().to_string();
+                        if s == "--END--" {
+                            break;
+                        }
+                        if !s.is_empty() {
+                            files.push(s);
+                        }
+                    }
+                    let _ = out.write_all(b"OK\n");
+                    let _ = out.flush();
+                    let _ = tx.send(Cmd::Open(files));
+                    let _ = slint::invoke_from_event_loop(drain);
+                }
+            });
+    }
+
+    pub fn forward(files: &[String]) -> bool {
+        if std::env::var_os("VIVI_NEW_WINDOW").is_some() {
+            return false;
+        }
+        let Ok(raw) = std::fs::read_to_string(port_file()) else {
+            return false;
+        };
+        let mut it = raw.lines();
+        let Some(port) = it.next().and_then(|s| s.trim().parse::<u16>().ok()) else {
+            return false;
+        };
+        let Some(token) = it.next().map(str::trim).filter(|s| !s.is_empty()) else {
+            return false;
+        };
+        let addr = SocketAddr::from(([127, 0, 0, 1], port));
+        let Ok(mut stream) = TcpStream::connect_timeout(&addr, Duration::from_millis(180)) else {
+            return false;
+        };
+        let _ = stream.set_read_timeout(Some(Duration::from_millis(400)));
+        let _ = stream.set_write_timeout(Some(Duration::from_millis(400)));
+        let mut buf = format!("{token}\n");
+        for f in files {
+            let p = std::path::Path::new(f);
+            let full = if p.exists() {
+                std::fs::canonicalize(p)
+                    .map(|c| c.to_string_lossy().trim_start_matches(r"\\?\").to_string())
+                    .unwrap_or_else(|_| f.clone())
+            } else {
+                f.clone()
+            };
+            buf.push_str(&full);
+            buf.push('\n');
+        }
+        buf.push_str("--END--\n");
+        if stream.write_all(buf.as_bytes()).is_err() || stream.flush().is_err() {
+            return false;
+        }
+        let mut resp = String::new();
+        let mut reader = BufReader::new(stream);
+        reader.read_line(&mut resp).is_ok() && resp.trim() == "OK"
+    }
 }
 
 #[cfg(target_os = "linux")]
