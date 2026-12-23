@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
 PackageIdentifier: Loafer19.Vivi
-PackageVersion: 0.16.9
+PackageVersion: 0.16.10
 InstallerType: inno
 Scope: user
 UpgradeBehavior: install
@@ -12,13 +12,13 @@ AppsAndFeaturesEntries:
     Publisher: Popelyshyn Ruslan
     ProductCode: '{B9287A0D-104B-47DD-A6DA-D9551641F5A7}_is1'
     InstallerType: inno
-ReleaseDate: 2026-12-20
+ReleaseDate: 2026-12-23
 Installers:
   - Architecture: x64
-    InstallerUrl: https://github.com/Loafer19/vivi/releases/download/v0.16.9/vivi-0.16.9-windows-x64-setup.exe
-    InstallerSha256: C426704B65A6CA5542BD1A9EAFAAF86B3BC89BF1462F2CE72BD220DE07B4805B
+    InstallerUrl: https://github.com/Loafer19/vivi/releases/download/v0.16.10/vivi-0.16.10-windows-x64-setup.exe
+    InstallerSha256: 5DB59C6E4D0BD73CB6A2CA9F3FE96C1563C84305584C4DBA42606A616284F736
   - Architecture: arm64
-    InstallerUrl: https://github.com/Loafer19/vivi/releases/download/v0.16.9/vivi-0.16.9-windows-arm64-setup.exe
-    InstallerSha256: 064363065355DF6EE22078F525FDE84FEB7A29CEA795DC39F7AB9C1E7E4C1015
+    InstallerUrl: https://github.com/Loafer19/vivi/releases/download/v0.16.10/vivi-0.16.10-windows-arm64-setup.exe
+    InstallerSha256: 7511741BAB2C6C95D795F1382B128FF032454670DFD11171A8411C6C2B7CAF34
 ManifestType: installer
 ManifestVersion: 1.10.0
