@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+## [0.16.10] - 2026-12-23
+
+Highlights: **Vivi no longer stays open on Windows after its window is closed** (#134); on Windows, **files opened from Explorer go to the running Vivi window** (#136); the **Flatpak moves to runtime 26.08 and mpv 0.41.0** with a **fuller metainfo**, and the **AppImage metainfo** works on older appstream (#133); a **subtitle margin error at startup** is fixed.
+
+### Changed
+- **Flatpak runtime 26.08 and mpv 0.41.0** (#133): the Flatpak now builds on `org.freedesktop.Platform` 26.08 with mpv v0.41.0, because mpv 0.40.0 does not build against FFmpeg 8 in 26.08. The Flathub submission manifest gets the same runtime and mpv.
+- **Fuller Flatpak metainfo** (#133): the upstream metainfo adds a contribute link, six captioned screenshots, branding colors and a display requirement. The Flathub metainfo gains the missing 0.16.2 and 0.13.0 release entries.
+
+### Fixed
+- **Vivi staying open on Windows after closing** (#134): after the window was closed, `vivi.exe` could stay in Task Manager, and the installer then reported Vivi as still running. libmpv was shut down too late, during process exit, after Windows had already stopped its threads. Vivi now frees the player while libmpv's threads are still alive, so the process exits cleanly.
+- **Opening files from Explorer on Windows** (#136): opening a video from Explorer started a new Vivi window every time. A new launch now sends its files to the running Vivi window and exits. `VIVI_NEW_WINDOW=1` still opens a separate window. Thanks to @thexjacob.
+- **AppImage on older appstream** (#133): the AppImage's copied metainfo drops the contribute link and branding, which Ubuntu 22.04's appstream 0.15 does not know.
+- **Subtitle margin error at startup**: before the window had a size, Vivi sent `sub-margin-y=51862` to mpv, which rejected it (`Raw(-9)`). Vivi now waits until the window has a height and keeps the margin within 0–600.
+
 ## [0.16.9] - 2026-12-20
 
 Highlights: **the purple screen on Windows** fixed (#127, a regression in 0.16.8); the **AppImage shows its name and icon in the Ubuntu dock** (#130); **keyboard shortcuts for playback speed** (`<` / `>`, `Backspace`; #129); **`serde_json` updated** to fix three security advisories.
