@@ -62,6 +62,8 @@ impl Player {
             init.set_property("keep-open", "yes")?;
             init.set_property("idle", "yes")?;
             init.set_property("input-default-bindings", "no")?;
+            init.set_property("osd-level", 0i64)?;
+            init.set_property("osd-bar", "no")?;
             init.set_property("volume-max", 150i64)?;
             // mpv's built-in OSD scripts (stats, console, select, positioning, commands)
             // are not reachable in vivi (no default bindings, its own UI); each is a Lua
