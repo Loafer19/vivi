@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Changed
+- **No top bar on Home under a native title bar** (#154): with nothing playing, the top bar (the duplicate **Open file** icon and the "Vivi Media Player" title) is hidden, so the library starts right under the window's title bar. The bar stays while media is loaded, including the library opened over playback, and in fullscreen or a frameless window, where it holds **Close**. Suggested by @abtxph01 in #154.
 - **Header buttons moved** (#154): **Settings** left the top bar and now sits at the very bottom of the library icon rail, below **Extensions**; **Fullscreen** left the top bar and stays in the player control bar (a custom bar layout without it gets a Fullscreen button at the bar's end). `F` / `F11` and `Ctrl+,` are unchanged.
 - **Karaoke header**: the lyrics timing offset stepper is now in the full-screen karaoke header, and the pitch stepper moved to the `⋯` menu.
 

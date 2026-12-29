@@ -230,6 +230,12 @@ export component AppWindow inherits Window {
     animate bottom-k { duration: 180ms; easing: ease-out; }
     property <float> top-v: AutoHide.anim == 0 ? (root.top-on ? 1 : 0) : root.top-k;
     property <float> bottom-v: AutoHide.anim == 0 ? (root.bottom-on ? 1 : 0) : root.bottom-k;
+    // Home under a native title bar has no top bar (#154): with nothing playing it only
+    // repeated the window title and duplicated Open file. It stays while media is loaded
+    // or opening, and when the window has no native title bar (frameless or fullscreen),
+    // where it holds the Close button.
+    property <bool> home-top-hidden: !Playback.has-media && !Playback.opening && !root.no-frame && !root.fullscreen;
+    property <length> top-h: root.home-top-hidden ? 0px : 40px;
 
     // Rust moves focus back to the player after Esc closed an overlay.
     public function focus-main() { fs.focus(); }
@@ -355,11 +361,12 @@ export component AppWindow inherits Window {
         // The docked library hides with the other controls during playback.
         visible: !self.docked || root.show-ui;
         sidebar: self.docked;
-        x: 0; y: 40px;
+        x: 0; y: root.top-h;
         width: self.docked ? min(427px, root.width) : root.width;
-        // Idle: only the 40px title bar. While playing, also keep clear of the bottom bar
+        // Idle: only the 40px title bar, unless it is hidden on Home (top-h is then 0).
+        // While playing, also keep clear of the bottom bar
         // (docked sidebar and full-screen library both sit above it).
-        height: root.height - 40px - (Playback.has-media ? root.bar-h : 0px);
+        height: root.height - root.top-h - (Playback.has-media ? root.bar-h : 0px);
         items: Library.items; continue-items: Library.continue; recent-items: Library.recent; pinned-items: Library.pinned;
         listen-items: Library.listen; folder-items: Library.folders; list-items: Library.lists; artist-items: Library.artists;
         nav: Library.nav; smart: Library.smart; crumb-keys: Library.crumb-keys; crumb-labels: Library.crumb-labels;
@@ -400,6 +407,7 @@ export component AppWindow inherits Window {
         // Slint 1.18 centers elements that omit x/y; without this the 40px title
         // bar sits in the middle of the window and covers library empty-state buttons.
         x: 0; y: 0;
+        visible: !root.home-top-hidden;
         width: 100%; height: 40px;
         reveal: root.top-v;
         // Native title bar present unless the window is frameless or fullscreen (#152).
@@ -585,6 +593,7 @@ export component AppWindow inherits Window {
     OverlayDialogs {
         width: 100%; height: 100%;
         bar-h: root.bar-h;
+        top-h: root.top-h;
         plugin-command(o, n, a) => { root.plugin-command(o, n, a); }
         focused => { fs.focus(); }
     }

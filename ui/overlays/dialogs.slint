@@ -27,12 +27,14 @@ import { PaletteDialog } from "../palette.slint";
 
 export component OverlayDialogs inherits Rectangle {
     in property <length> bar-h;
+    // Height of the top bar above the content: 40px, or 0 when it is hidden on Home (#154).
+    in property <length> top-h: 40px;
     callback plugin-command(string, string, string);
     callback focused();
     background: transparent;
     // Keep menus below the 40px title bar (and above the player bar when it is
     // showing) and cap their height so a long list like Sort can scroll.
-    property <length> menu-top: 44px;
+    property <length> menu-top: root.top-h + 4px;
     property <length> menu-bot: 4px + (Playback.has-media ? root.bar-h : 0px);
     property <length> menu-max-h: max(144px, root.height - menu-top - menu-bot);
 
