@@ -6592,6 +6592,18 @@ msgstr "Пауза на время караоке"
 msgid "Preview · click a line to jump"
 msgstr "Предпросмотр · нажмите на строку для перехода"
 
+msgid "Install or enable Torrent Streaming to open magnet links"
+msgstr "Установите или включите Torrent Streaming, чтобы открывать magnet-ссылки"
+
+msgid "Install or enable Torrent Streaming to open .torrent links"
+msgstr "Установите или включите Torrent Streaming, чтобы открывать ссылки .torrent"
+
+msgid "Default: {key} (leave blank to disable)"
+msgstr "По умолчанию: {key} (оставьте пустым, чтобы отключить)"
+
+msgid "Use a shortcut with Alt or Ctrl, e.g. Alt+T"
+msgstr "Используйте сочетание клавиш с Alt или Ctrl, например Alt+T"
+
 #~ msgid "Click a line to jump there   ·   [  ]  offset ±0.1 s   ·   Shift  ±0.5 s   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
 #~ msgstr "Нажмите на строку для перехода   ·   [  ]  сдвиг ±0,1 с   ·   Shift  ±0,5 с   ·   L  Выкл. / Текст / Караоке   ·   Ctrl L  поиск"
 
