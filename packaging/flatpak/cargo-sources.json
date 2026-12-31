@@ -8081,7 +8081,7 @@
     },
     {
         "type": "inline",
-        "contents": "{\"files\":{},\"package\":\"ab2f4ff70bd33dde7eeb4f4cc8d227d919fdbb45227c26ea72e4e343fb9ffd7b\"}",
+        "contents": "{\"package\": \"ab2f4ff70bd33dde7eeb4f4cc8d227d919fdbb45227c26ea72e4e343fb9ffd7b\", \"files\": {}}",
         "dest": "cargo/vendor/zbus-5.19.2",
         "dest-filename": ".cargo-checksum.json"
     },
@@ -8120,7 +8120,7 @@
     },
     {
         "type": "inline",
-        "contents": "{\"files\":{},\"package\":\"c7c03dd632319a517712c52b4839b3ea69b4fe702dc4d695886db808dc5307bd\"}",
+        "contents": "{\"package\": \"c7c03dd632319a517712c52b4839b3ea69b4fe702dc4d695886db808dc5307bd\", \"files\": {}}",
         "dest": "cargo/vendor/zbus_macros-5.19.2",
         "dest-filename": ".cargo-checksum.json"
     },
@@ -8133,7 +8133,7 @@
     },
     {
         "type": "inline",
-        "contents": "{\"files\":{},\"package\":\"812a12be4ead7a59e18ea8f047d08add0066b73bc62fc1467066a2472ae088dd\"}",
+        "contents": "{\"package\": \"812a12be4ead7a59e18ea8f047d08add0066b73bc62fc1467066a2472ae088dd\", \"files\": {}}",
         "dest": "cargo/vendor/zbus_names-4.3.5",
         "dest-filename": ".cargo-checksum.json"
     },
@@ -8367,7 +8367,7 @@
     },
     {
         "type": "inline",
-        "contents": "{\"files\":{},\"package\":\"e00fd8728c81d48b67a05acc60dae50faeefd3e22affd54593d1012f6d766346\"}",
+        "contents": "{\"package\": \"e00fd8728c81d48b67a05acc60dae50faeefd3e22affd54593d1012f6d766346\", \"files\": {}}",
         "dest": "cargo/vendor/zvariant-5.15.2",
         "dest-filename": ".cargo-checksum.json"
     },
@@ -8380,7 +8380,7 @@
     },
     {
         "type": "inline",
-        "contents": "{\"files\":{},\"package\":\"ef2672456ba1cb54b5eaec136e63135b3c7495fb938e53b28a62e633496d486d\"}",
+        "contents": "{\"package\": \"ef2672456ba1cb54b5eaec136e63135b3c7495fb938e53b28a62e633496d486d\", \"files\": {}}",
         "dest": "cargo/vendor/zvariant_derive-5.15.1",
         "dest-filename": ".cargo-checksum.json"
     },
@@ -8393,7 +8393,7 @@
     },
     {
         "type": "inline",
-        "contents": "{\"files\":{},\"package\":\"4ffb822eb6f6c1e6270fb5b36ed350e44ac6ae864ac333f9e055d72007b507da\"}",
+        "contents": "{\"package\": \"4ffb822eb6f6c1e6270fb5b36ed350e44ac6ae864ac333f9e055d72007b507da\", \"files\": {}}",
         "dest": "cargo/vendor/zvariant_utils-4.2.1",
         "dest-filename": ".cargo-checksum.json"
     },
