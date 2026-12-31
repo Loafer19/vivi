@@ -1,0 +1,6599 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: vivi\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Vivi-Autonym: Русский\n"
+
+msgid " · could not save next to the video ({})"
+msgstr " · не удалось сохранить рядом с видео ({})"
+
+msgid " · saved as {}"
+msgstr " · сохранено как {}"
+
+msgid "(optional)"
+msgstr "(необязательно)"
+
+msgid "- / =  pitch ±1 st   ·   0  reset   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
+msgstr "- / =  тон ±1 пт   ·   0  сброс   ·   L  Выкл. / Текст / Караоке   ·   Ctrl L  поиск"
+
+msgid ".lrc file"
+msgstr "Файл .lrc"
+
+msgid "0 picks the number automatically."
+msgstr "0 — автоматический выбор."
+
+msgid "1.0 is the normal size."
+msgstr "1,0 — обычный размер."
+
+msgid "100 is the bottom edge of the picture; lower values move subtitles up."
+msgstr "100 — нижний край кадра. Уменьшите значение, чтобы поднять субтитры."
+
+msgid "15 min"
+msgstr "15 мин"
+
+msgid "1:1 Original"
+msgstr "1:1 Оригинал"
+
+msgid "24 hours"
+msgstr "24 часа"
+
+msgid "30 min"
+msgstr "30 мин"
+
+msgid "3–6 min"
+msgstr "3–6 мин"
+
+msgid "6 hours"
+msgstr "6 часов"
+
+msgid "60 min"
+msgstr "60 мин"
+
+msgid "7 days"
+msgstr "7 дней"
+
+msgid "80s"
+msgstr "80-е"
+
+msgid "90s"
+msgstr "90-е"
+
+msgid "A = {}, set B"
+msgstr "A = {}, задайте B"
+
+msgid "A double-click also counts as two clicks."
+msgstr "Двойной щелчок также считается двумя одиночными."
+
+msgid "A fast, minimal media player built on mpv. Plays nearly anything, remembers your place, and stays out of your way."
+msgstr "Быстрый минималистичный медиаплеер на базе mpv. Воспроизводит почти всё, запоминает место остановки и не мешает просмотру."
+
+msgid "A few keys worth knowing"
+msgstr "Полезные клавиши"
+
+msgid "A playlist called “{}” already exists."
+msgstr "Плейлист «{}» уже существует."
+
+msgid "A-B Loop"
+msgstr "Цикл A-B"
+
+msgid "A-B loop cleared"
+msgstr "Цикл A-B сброшен"
+
+msgid "A-B loop: clear"
+msgstr "Цикл A-B: сбросить"
+
+msgid "A-B loop: nudge the last set point by one frame"
+msgstr "Цикл A-B: сдвинуть последнюю точку на один кадр"
+
+msgid "A-B loop: set A / set B / clear"
+msgstr "Цикл A-B: задать A / задать B / сбросить"
+
+msgid "A-B loop: set A here"
+msgstr "Цикл A-B: задать A здесь"
+
+msgid "A-B loop: set B here"
+msgstr "Цикл A-B: задать B здесь"
+
+msgid "A-B loop: {}"
+msgstr "Цикл A-B: {}"
+
+msgid "AI agents and scripts"
+msgstr "ИИ-агенты и скрипты"
+
+msgid "About"
+msgstr "О программе"
+
+msgid "About vivi"
+msgstr "О Vivi"
+
+msgid "Accent color"
+msgstr "Цвет акцента"
+
+msgid "Accent colour {}"
+msgstr "Цвет акцента {}"
+
+msgid "AcoustID API key"
+msgstr "Ключ API AcoustID"
+
+msgid "AcoustID match from the plugin: looking up MusicBrainz…"
+msgstr "Совпадение AcoustID от плагина: поиск в MusicBrainz…"
+
+msgid "AcoustID: no match for the fingerprint"
+msgstr "AcoustID: нет совпадения для отпечатка"
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Add Audio Tracks"
+msgstr "Добавить аудиодорожки"
+
+msgid "Add Audio Track…"
+msgstr "Добавить аудиодорожку…"
+
+msgid "Add File"
+msgstr "Добавить файл"
+
+msgid "Add Folder"
+msgstr "Добавить папку"
+
+msgid "Add Subtitle File…"
+msgstr "Добавить файл субтитров…"
+
+msgid "Add Subtitle Tracks"
+msgstr "Добавить дорожки субтитров"
+
+msgid "Add Subtitles"
+msgstr "Добавить субтитры"
+
+msgid "Add a folder to the library"
+msgstr "Добавить папку в медиатеку"
+
+msgid "Add a vivi-mcp entry to {path} (a .bak backup is kept)."
+msgstr "Добавить vivi-mcp в {path} с резервной копией .bak."
+
+msgid "Add audio track"
+msgstr "Добавить аудиодорожку"
+
+msgid "Add audio tracks"
+msgstr "Добавить аудиодорожки"
+
+msgid "Add bookmark"
+msgstr "Добавить закладку"
+
+msgid "Add bookmark (Ctrl+B)"
+msgstr "Добавить закладку (Ctrl+B)"
+
+msgid "Add files"
+msgstr "Добавить файлы"
+
+msgid "Add files or drop them on the window."
+msgstr "Добавьте файлы или перетащите их в окно."
+
+msgid "Add files to the playlist"
+msgstr "Добавить файлы в плейлист"
+
+msgid "Add files to the queue"
+msgstr "Добавить файлы в очередь"
+
+msgid "Add file…"
+msgstr "Добавить файл…"
+
+msgid "Add folder"
+msgstr "Добавить папку"
+
+msgid "Add folders"
+msgstr "Добавить папки"
+
+msgid "Add folders in Settings → Library, or open a file to start this collection."
+msgstr "Добавьте папки в разделе «Настройки → Медиатека» или откройте файл."
+
+msgid "Add folder…"
+msgstr "Добавить папку…"
+
+msgid "Add library folder"
+msgstr "Добавить папку в медиатеку"
+
+msgid "Add recent stream {}"
+msgstr "Добавить недавний поток {}"
+
+msgid "Add subtitle file"
+msgstr "Добавить файл субтитров"
+
+msgid "Add subtitle tracks"
+msgstr "Добавить дорожки субтитров"
+
+msgid "Add subtitles"
+msgstr "Добавить субтитры"
+
+msgid "Add the folders that hold your videos and music. Vivi scans them, including sub-folders."
+msgstr "Добавьте папки с видео и музыкой. Vivi проверит и вложенные папки."
+
+msgid "Add to My playlists"
+msgstr "В мои плейлисты"
+
+msgid "Add to Playlist"
+msgstr "В плейлист"
+
+msgid "Add to Queue"
+msgstr "В очередь"
+
+msgid "Add to favorites"
+msgstr "В избранное"
+
+msgid "Add to queue"
+msgstr "В очередь"
+
+msgid "Add to queue: {}"
+msgstr "Добавить в очередь: {}"
+
+msgid "Add {}"
+msgstr "Добавить {}"
+
+msgid "Added to My playlists. It refreshes itself; see the My playlists source."
+msgstr "Добавлено в «Мои плейлисты». Обновляется автоматически; см. источник «Мои плейлисты»."
+
+msgid "Added to the ReplayGain value."
+msgstr "Прибавляется к значению ReplayGain."
+
+msgid "Added to “{}”"
+msgstr "Добавлено в «{}»"
+
+msgid "Added {artist} — {title} to the queue"
+msgstr "Добавлено в очередь: {artist} — {title}"
+
+msgid "Added {artist} — {title} to the queue (downloaded copy)"
+msgstr "Добавлено в очередь: {artist} — {title} (загруженная копия)"
+
+msgid "Added {n} item to the queue"
+msgid_plural "Added {n} items to the queue"
+msgstr[0] "В очередь добавлен {n} элемент"
+msgstr[1] "В очередь добавлено {n} элемента"
+msgstr[2] "В очередь добавлено {n} элементов"
+
+msgid "Added {} to the queue"
+msgstr "В очередь добавлено {}"
+
+msgid "Added “{}” to the queue"
+msgstr "В очередь добавлено «{}»"
+
+msgid "Adds LRCLIB lyrics to the review: MP3 gets SYLT + USLT, FLAC/Ogg/Opus a LYRICS comment, M4A ©lyr (LRC text)."
+msgstr "Добавляет тексты LRCLIB в предпросмотр: MP3 получает SYLT + USLT, FLAC/Ogg/Opus — комментарий LYRICS, M4A — ©lyr (текст LRC)."
+
+msgid "Adjustments"
+msgstr "Коррекция"
+
+msgid "Advanced Options"
+msgstr "Дополнительные параметры"
+
+msgid "After N items"
+msgstr "Через N файлов"
+
+msgid "After a delay"
+msgstr "С задержкой"
+
+msgid "After you skip an intro or credits by hand, the button offers to skip them automatically for that show from now on."
+msgstr "После первого ручного пропуска заставки или титров Vivi предложит пропускать их автоматически в этом сериале."
+
+msgid "Album"
+msgstr "Альбом"
+
+msgid "Album A-Z"
+msgstr "Альбом А–Я"
+
+msgid "Album Z-A"
+msgstr "Альбом Я–А"
+
+msgid "Album art"
+msgstr "Обложка альбома"
+
+msgid "Album art: the visuals take up to five main colors of the playing song's cover (a gradient from bass to treble), made readable on the theme; a cover with one clear color gives that color, and covers without one (black and white, grey) keep the theme accent. Frequency: a hue per frequency, warm bass to cool treble."
+msgstr "Обложка альбома: визуализация берёт до пяти основных цветов обложки текущей песни (градиент от баса к высоким), подобранных так, чтобы их было видно на теме; обложка с одним явным цветом даёт этот цвет, а обложки без него (чёрно-белые, серые) оставляют цвет темы. Частота: свой оттенок у каждой частоты, от тёплого баса к холодным высоким."
+
+msgid "Album artist"
+msgstr "Исполнитель альбома"
+
+msgid "Album: {}"
+msgstr "Альбом: {}"
+
+msgid "Albums"
+msgstr "Альбомы"
+
+msgid "All"
+msgstr "Все"
+
+msgid "All / Marketplace"
+msgstr "Все / Маркетплейс"
+
+msgid "All files"
+msgstr "Все файлы"
+
+msgid "All shortcuts: press ? at any time."
+msgstr "Все сочетания клавиш: нажмите ? в любой момент."
+
+msgid "All sources"
+msgstr "Все источники"
+
+msgid "Allow & install"
+msgstr "Разрешить и установить"
+
+msgid "Allow AI agents and scripts"
+msgstr "Разрешить ИИ-агентов и скрипты"
+
+msgid "Already bookmarked at {}"
+msgstr "На {} уже есть закладка"
+
+msgid "Already in My playlists"
+msgstr "Уже в «Моих плейлистах»"
+
+msgid "Already in the download queue"
+msgstr "Уже в очереди загрузки"
+
+msgid "Also add files whose names start with a dot."
+msgstr "Добавлять и файлы, чьи имена начинаются с точки."
+
+msgid "Also store lyrics found on LRCLIB with the song: a .lrc file next to it (never replaces one) or embedded in its tags (a tag backup is kept, Auto-tagger → Restore)."
+msgstr "Также сохранять тексты, найденные в LRCLIB, вместе с песней: файл .lrc рядом (существующий не заменяется) или в тегах (копия тегов сохраняется, Автотеги → Восстановить)."
+
+msgid "Alternatives: {}"
+msgstr "Другие варианты: {}"
+
+msgid "Always"
+msgstr "Всегда"
+
+msgid "Always (fastest, lowest quality)"
+msgstr "Всегда (самый быстрый режим, низкое качество)"
+
+msgid "Always skip the {} of this show"
+msgstr "Всегда пропускать {} в этом сериале"
+
+msgid "Ambient"
+msgstr "Эмбиент"
+
+msgid "Animation"
+msgstr "Анимация"
+
+msgid "Another plugin is being installed"
+msgstr "Идёт установка другого плагина"
+
+msgid "Any bitrate"
+msgstr "Любой битрейт"
+
+msgid "Any country"
+msgstr "Любая страна"
+
+msgid "Any genre"
+msgstr "Любой жанр"
+
+msgid "Any group"
+msgstr "Любая группа"
+
+msgid "Any key"
+msgstr "Любая клавиша"
+
+msgid "Any key shows the controls for the whole delay. Seek and volume keys can show them for about a second and a half instead, and other keys not at all."
+msgstr "Любая клавиша показывает панель на всё время задержки. Можно показывать её на полторы секунды только при перемотке и изменении громкости."
+
+msgid "Any language"
+msgstr "Любой язык"
+
+msgid "Any length"
+msgstr "Любая длительность"
+
+msgid "Any licence"
+msgstr "Любая лицензия"
+
+msgid "Any mood"
+msgstr "Любое настроение"
+
+msgid "Any mouse movement"
+msgstr "Любое движение мыши"
+
+msgid "App"
+msgstr "Приложение"
+
+msgid "AppImage"
+msgstr "AppImage"
+
+msgid "Appearance"
+msgstr "Внешний вид"
+
+msgid "Apply all"
+msgstr "Применить всё"
+
+msgid "Apply field"
+msgstr "Применить поле"
+
+msgid "Apply selected"
+msgstr "Применить выбранное"
+
+msgid "Arabic"
+msgstr "Арабский"
+
+msgid "Artist"
+msgstr "Исполнитель"
+
+msgid "Artist (optional)"
+msgstr "Исполнитель (необязательно)"
+
+msgid "Artist A-Z"
+msgstr "Исполнитель А–Я"
+
+msgid "Artist Z-A"
+msgstr "Исполнитель Я–А"
+
+msgid "Artist: {}"
+msgstr "Исполнитель: {}"
+
+msgid "Artists"
+msgstr "Исполнители"
+
+msgid "Ask GitHub for a newer Vivi release when Vivi starts. Nothing else is sent. Settings → About can also check now."
+msgstr "При запуске проверять на GitHub, вышла ли новая версия Vivi. Иные данные не отправляются. Ручная проверка доступна в «Настройки → О программе»."
+
+msgid "Asking more sources and fetching cover art…"
+msgstr "Поиск в других источниках и загрузка обложки…"
+
+msgid "Aspect Ratio"
+msgstr "Соотношение сторон"
+
+msgid "Aspect ratio"
+msgstr "Соотношение сторон"
+
+msgid "Attack"
+msgstr "Атака"
+
+msgid "Attribution (Copy credit; also saved in the tags and a .licence.txt):"
+msgstr "Авторство (Копировать авторство; также сохраняется в тегах и файле .licence.txt):"
+
+msgid "Attribution copied to the clipboard"
+msgstr "Сведения об авторе скопированы"
+
+msgid "Audio"
+msgstr "Звук"
+
+msgid "Audio Delay"
+msgstr "Задержка звука"
+
+msgid "Audio Settings…"
+msgstr "Настройки звука…"
+
+msgid "Audio Visualizer"
+msgstr "Визуализация звука"
+
+msgid "Audio menu"
+msgstr "Меню звука"
+
+msgid "Audio only"
+msgstr "Только звук"
+
+msgid "Audio visualizer"
+msgstr "Визуализация звука"
+
+msgid "Audio visualizer, {}"
+msgstr "Визуализация звука, {}"
+
+msgid "Audio: {}"
+msgstr "Звук: {}"
+
+msgid "Australia"
+msgstr "Австралия"
+
+msgid "Austria"
+msgstr "Австрия"
+
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Auto pre-amp / prevent clipping"
+msgstr "Автоусиление и защита от перегрузки"
+
+msgid "Auto-hide"
+msgstr "Автоскрытие"
+
+msgid "Auto-load exact matches"
+msgstr "Автозагрузка точных совпадений"
+
+msgid "Auto-sync (plugin)"
+msgstr "Автосинхронизация (плагин)"
+
+msgid "Auto-sync to audio"
+msgstr "Автосинхронизация со звуком"
+
+msgid "Auto-tag the playing file"
+msgstr "Подобрать теги текущего файла"
+
+msgid "Auto-tag this file…"
+msgstr "Подобрать теги файла…"
+
+msgid "Auto-tagger"
+msgstr "Автотеги"
+
+msgid "Auto-tagger · Done"
+msgstr "Автотеги · Готово"
+
+msgid "Auto-tagger · Review changes"
+msgstr "Автотеги · Проверка правок"
+
+msgid "Auto-tagger: could not clear the cache: {}"
+msgstr "Автотеги: не удалось очистить кэш: {}"
+
+msgid "Auto-tagger: forgot the cached results of {}"
+msgstr "Автотеги: забыты кэшированные результаты {}"
+
+msgid "Auto-tagger: identifying untagged songs needs an AcoustID key (Extensions → Auto-tagger)"
+msgstr "Автотеги: для распознавания песен без тегов нужен ключ AcoustID (Расширения → Автотеги)"
+
+msgid "Auto-tagger: the identified file is gone"
+msgstr "Автотеги: распознанный файл исчез"
+
+msgid "Auto-tagger: {tagged} tagged, {failed} failed"
+msgstr "Автотеги: обработано {tagged}, ошибок: {failed}"
+
+msgid "Auto-tagger: {} tagged"
+msgstr "Автотеги: обработано {}"
+
+msgid "Auto-tag…"
+msgstr "Подобрать теги…"
+
+msgid "Automatic"
+msgstr "Автоматически"
+
+msgid "Automatic (any method)"
+msgstr "Авто (любой способ)"
+
+msgid "Automatic (safe)"
+msgstr "Авто (безопасно)"
+
+msgid "Available items"
+msgstr "Доступные элементы"
+
+msgid "Available plugins"
+msgstr "Доступные плагины"
+
+msgid "B = {}, set A"
+msgstr "B = {}, задайте A"
+
+msgid "BOTTOM BAR  (left → right)"
+msgstr "НИЖНЯЯ ПАНЕЛЬ  (слева → направо)"
+
+msgid "BUILD"
+msgstr "СБОРКА"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Back 10 s"
+msgstr "Назад на 10 с"
+
+msgid "Back 10s"
+msgstr "Назад 10 с"
+
+msgid "Back button (4)"
+msgstr "Кнопка «Назад» (4)"
+
+msgid "Back to the player"
+msgstr "К плееру"
+
+msgid "Back to {}"
+msgstr "Вернуться к {}"
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Backups kept in ~/.local/share/vivi/tag-backups · Undo restores tags, covers and names"
+msgstr "Копии хранятся в ~/.local/share/vivi/tag-backups. Отмена вернёт теги, обложки и имена."
+
+msgid "Backward 10s"
+msgstr "Назад на 10 с"
+
+msgid "Banding Removal Radius"
+msgstr "Радиус сглаживания полос"
+
+msgid "Bar"
+msgstr "Полоса"
+
+msgid "Bar density"
+msgstr "Плотность столбцов"
+
+msgid "Bars"
+msgstr "Столбцы"
+
+msgid "Bass"
+msgstr "Бас"
+
+msgid "Behind the lyrics: None, blurred breathing Cover art, or any music visualizer mode dimmed under the text."
+msgstr "За текстом: Нет, размытая пульсирующая Обложка или любой приглушённый режим музыкального визуализатора."
+
+msgid "Belgium"
+msgstr "Бельгия"
+
+msgid "Best available"
+msgstr "Лучшее доступное"
+
+msgid "Best match"
+msgstr "Лучшее совпадение"
+
+msgid "Between tracks"
+msgstr "Между треками"
+
+msgid "Bg"
+msgstr "Фон"
+
+msgid "Bitrate: {} kbps"
+msgstr "Битрейт: {} кбит/с"
+
+msgid "Bold"
+msgstr "Жирный"
+
+msgid "Bookmark"
+msgstr "Закладка"
+
+msgid "Bookmark at {}"
+msgstr "Закладка на {}"
+
+msgid "Bookmark name"
+msgstr "Название закладки"
+
+msgid "Bookmark note"
+msgstr "Заметка к закладке"
+
+msgid "Bookmarked {}"
+msgstr "Добавлена закладка на {}"
+
+msgid "Bookmarks"
+msgstr "Закладки"
+
+msgid "Border around the letters."
+msgstr "Рамка вокруг букв."
+
+msgid "Bottom"
+msgstr "Снизу"
+
+msgid "Brazil"
+msgstr "Бразилия"
+
+msgid "Brightens or darkens the mid-tones."
+msgstr "Осветляет или затемняет средние тона."
+
+msgid "Brightness"
+msgstr "Яркость"
+
+msgid "Browse"
+msgstr "Обзор"
+
+msgid "Browser view"
+msgstr "Режим просмотра"
+
+msgid "Browse…"
+msgstr "Обзор…"
+
+msgid "Buffer: {} s"
+msgstr "Буфер: {} с"
+
+msgid "Buffering"
+msgstr "Буферизация"
+
+msgid "Buffering. {}"
+msgstr "Буферизация. {}"
+
+msgid "Buffering…"
+msgstr "Буферизация…"
+
+msgid "Build date"
+msgstr "Дата сборки"
+
+msgid "Built-in"
+msgstr "Встроенные"
+
+msgid "Built-in (tags, cover, licence)"
+msgstr "Встроенный (теги, обложка, лицензия)"
+
+msgid "Built-in saves tags, cover, licence and attribution. Offline Downloads (plugin) adds the file to its queue instead, without tags."
+msgstr "Встроенный загрузчик сохраняет теги, обложку, лицензию и авторство. «Офлайн-загрузки» (плагин) вместо этого добавляет файл в свою очередь, без тегов."
+
+msgid "Buttons on the video"
+msgstr "Кнопки поверх видео"
+
+msgid "CC0 / public domain"
+msgstr "CC0 / общественное достояние"
+
+msgid "CREDITS"
+msgstr "БЛАГОДАРНОСТИ"
+
+msgid "Cache"
+msgstr "Кэш"
+
+msgid "Can {}"
+msgstr "Может {}"
+
+msgid "Canada"
+msgstr "Канада"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Cancelled"
+msgstr "Отменено"
+
+msgid "Cancelled · {}"
+msgstr "Отменено · {}"
+
+msgid "Cancelled “{}”"
+msgstr "Отменено «{}»"
+
+msgid "Cartoon"
+msgstr "Мультфильм"
+
+msgid "Catalog updated: {n} plugin, everything is up to date"
+msgid_plural "Catalog updated: {n} plugins, everything is up to date"
+msgstr[0] "Каталог обновлён: {n} плагин, всё актуально"
+msgstr[1] "Каталог обновлён: {n} плагина, всё актуально"
+msgstr[2] "Каталог обновлён: {n} плагинов, всё актуально"
+
+msgid "Catalog: {url}. Last checked {when}."
+msgstr "Каталог: {url}. Последняя проверка: {when}."
+
+msgid "Changed"
+msgstr "Изменено"
+
+msgid "Changelog"
+msgstr "История версий"
+
+msgid "Changes undone"
+msgstr "Изменения отменены"
+
+msgid "Channel name; the filters pick a country or category"
+msgstr "Название канала. Страну и категорию можно выбрать в фильтрах."
+
+msgid "Channel or station name, e.g. news, jazz, bbc"
+msgstr "Канал или станция, например news, jazz, bbc"
+
+msgid "Chapter {}: {}"
+msgstr "Глава {}: {}"
+
+msgid "Chapters"
+msgstr "Главы"
+
+msgid "Chapters named Intro, Opening, OP, Credits, Ending or ED. Markers like “End of intro” and post-credits scenes are not skipped."
+msgstr "Главы с названиями Intro, Opening, OP, Credits, Ending или ED. Метки вроде «End of intro» и сцены после титров не пропускаются."
+
+msgid "Chapters saved to {}"
+msgstr "Главы сохранены в {}"
+
+msgid "Character set of text subtitles; Detect automatically suits most files. Change it when letters show up garbled."
+msgstr "Кодировка субтитров. Для большинства файлов подойдёт автоопределение. Измените её, если текст отображается неверно."
+
+msgid "Check automatically on startup"
+msgstr "Проверять при запуске"
+
+msgid "Check for plugin updates daily"
+msgstr "Ежедневно проверять обновления плагинов"
+
+msgid "Check for updates"
+msgstr "Проверить обновления"
+
+msgid "Check for updates automatically"
+msgstr "Автопроверка обновлений"
+
+msgid "Check now"
+msgstr "Проверить сейчас"
+
+msgid "Checking for plugin updates…"
+msgstr "Проверка обновлений плагинов…"
+
+msgid "Checking for updates…"
+msgstr "Проверка обновлений…"
+
+msgid "Checking…"
+msgstr "Проверка…"
+
+msgid "Chinese"
+msgstr "Китайский"
+
+msgid "Chinese (GB18030)"
+msgstr "Китайский (GB18030)"
+
+msgid "Choose a folder…"
+msgstr "Выбрать папку…"
+
+msgid "Choose an audio file or a folder"
+msgstr "Выберите аудиофайл или папку"
+
+msgid "Choose cover image"
+msgstr "Выбрать обложку"
+
+msgid "Choose download folder"
+msgstr "Выбрать папку для загрузок"
+
+msgid "Choose file…"
+msgstr "Выбрать файл…"
+
+msgid "Choose folder"
+msgstr "Выбрать папку"
+
+msgid "Choose folder: {}"
+msgstr "Выбрать папку: {}"
+
+msgid "Choose, order and remove bottom-bar buttons."
+msgstr "Выберите кнопки нижней панели, измените их порядок или уберите лишние."
+
+msgid "Choose…"
+msgstr "Выбрать…"
+
+msgid "Cividis"
+msgstr "Cividis"
+
+msgid "Classic"
+msgstr "Классический"
+
+msgid "Classic (full width on top)"
+msgstr "Классический (сверху во всю ширину)"
+
+msgid "Classical"
+msgstr "Классика"
+
+msgid "Claude Desktop, Cursor and VS Code were not found. Add vivi-mcp by hand from viviplayer.app/ai-agents.html, or with the Add to Cursor / Add to VS Code buttons there."
+msgstr "Claude Desktop, Cursor и VS Code не найдены. На viviplayer.app/ai-agents.html есть инструкция для ручного подключения vivi-mcp и кнопки подключения к Cursor или VS Code."
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Clear A-B range"
+msgstr "Очистить цикл A-B"
+
+msgid "Clear Progress"
+msgstr "Сбросить позицию"
+
+msgid "Clear Queue"
+msgstr "Очистить очередь"
+
+msgid "Clear Recent"
+msgstr "Очистить недавние"
+
+msgid "Clear URL history"
+msgstr "Очистить историю ссылок"
+
+msgid "Clear bookmarks"
+msgstr "Удалить все закладки"
+
+msgid "Clear cache"
+msgstr "Очистить кэш"
+
+msgid "Clear finished"
+msgstr "Убрать завершённые"
+
+msgid "Clear history"
+msgstr "Очистить историю"
+
+msgid "Clear image cache"
+msgstr "Очистить кэш изображений"
+
+msgid "Clear play history"
+msgstr "Очистить историю воспроизведения"
+
+msgid "Clear queue"
+msgstr "Очистить очередь"
+
+msgid "Clear recent files"
+msgstr "Очистить список недавних файлов"
+
+msgid "Clear recent streams"
+msgstr "Очистить недавние потоки"
+
+msgid "Clear resume positions"
+msgstr "Забыть позиции просмотра"
+
+msgid "Clear search"
+msgstr "Очистить поиск"
+
+msgid "Clears its marked ranges and automatic skipping."
+msgstr "Сбрасывает отмеченные фрагменты и автоматический пропуск."
+
+msgid "Click a line to jump   ·   [  ]  offset ±0.1 s   ·   - / =  pitch ±1 st   ·   0  reset   ·   L  mode   ·   Ctrl L  search"
+msgstr "Нажмите на строку для перехода   ·   [  ]  сдвиг ±0,1 с   ·   - / =  тон ±1 пт   ·   0  сброс   ·   L  режим   ·   Ctrl L  поиск"
+
+msgid "Click a line to re-sync   ·   [  ]  fine-tune ±0.1 s   ·   Shift  ±0.5 s   ·   L  Off / Text / Karaoke"
+msgstr "Нажмите на строку для повторной синхронизации   ·   [  ]  точно ±0,1 с   ·   Shift  ±0,5 с   ·   L  Выкл. / Текст / Караоке"
+
+msgid "Click a line to sync"
+msgstr "Нажмите на строку для синхронизации"
+
+msgid "Click or Enter on the line being sung to sync   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
+msgstr "Нажмите на звучащую строку или Enter для синхронизации   ·   L  Выкл. / Текст / Караоке   ·   Ctrl L  поиск"
+
+msgid "Click the line being sung to sync the lyrics first"
+msgstr "Сначала нажмите на звучащую строку, чтобы синхронизировать текст"
+
+msgid "Clock synchronisation"
+msgstr "Синхронизация времени"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Close Equalizer"
+msgstr "Закрыть эквалайзер"
+
+msgid "Close button"
+msgstr "Кнопка закрытия"
+
+msgid "Close command palette"
+msgstr "Закрыть панель команд"
+
+msgid "Close drawer"
+msgstr "Закрыть боковую панель"
+
+msgid "Close enlarged cover"
+msgstr "Закрыть увеличенную обложку"
+
+msgid "Close extensions"
+msgstr "Закрыть расширения"
+
+msgid "Close karaoke"
+msgstr "Закрыть караоке"
+
+msgid "Close media"
+msgstr "Закрыть медиа"
+
+msgid "Close media (Ctrl+W)"
+msgstr "Закрыть медиа (Ctrl+W)"
+
+msgid "Close panel"
+msgstr "Закрыть панель"
+
+msgid "Close settings"
+msgstr "Закрыть настройки"
+
+msgid "Close the top dialog or panel, then leave miniplayer / fullscreen"
+msgstr "Закрыть верхнее окно или панель, затем выйти из мини-плеера или полноэкранного режима"
+
+msgid "Club"
+msgstr "Клуб"
+
+msgid "Codec"
+msgstr "Кодек"
+
+msgid "Collapse Settings"
+msgstr "Свернуть настройки"
+
+msgid "Color"
+msgstr "Цвет"
+
+msgid "Color Extraction"
+msgstr "Выделение цвета"
+
+msgid "Color Threshold"
+msgstr "Порог цвета"
+
+msgid "Colors"
+msgstr "Цвета"
+
+msgid "Colors & effects"
+msgstr "Цвет и эффекты"
+
+msgid "Comedy"
+msgstr "Комедия"
+
+msgid "Coming soon"
+msgstr "Скоро"
+
+msgid "Comma-separated codes, e.g. en,uk (also picked in the dialog)."
+msgstr "Коды через запятую, например en,uk (их также можно выбрать в диалоге)."
+
+msgid "Command palette"
+msgstr "Панель команд"
+
+msgid "Command palette (Ctrl+K)"
+msgstr "Панель команд (Ctrl+K)"
+
+msgid "Comment"
+msgstr "Комментарий"
+
+msgid "Commercial use OK"
+msgstr "Разрешено коммерческое использование"
+
+msgid "Commit"
+msgstr "Коммит"
+
+msgid "Compact"
+msgstr "Компактный"
+
+msgid "Compact inline"
+msgstr "Компактный в строке"
+
+msgid "Compressor"
+msgstr "Компрессор"
+
+msgid "Cone"
+msgstr "Конус"
+
+msgid "Connect"
+msgstr "Подключить"
+
+msgid "Connect to…"
+msgstr "Подключить к…"
+
+msgid "Connected"
+msgstr "Подключено"
+
+msgid "Connected {name} to {path}"
+msgstr "Подключение {name} к {path} выполнено"
+
+msgid "Contacts api.github.com once per launch. Off by default."
+msgstr "Один запрос к api.github.com при запуске. По умолчанию выключено."
+
+msgid "Context menu"
+msgstr "Контекстное меню"
+
+msgid "Continue Watching"
+msgstr "Продолжить просмотр"
+
+msgid "Continue every file where you left off."
+msgstr "Открывать каждый файл с места остановки."
+
+msgid "Continue watching"
+msgstr "Продолжить просмотр"
+
+msgid "Contrast"
+msgstr "Контраст"
+
+msgid "Control"
+msgstr "Управление"
+
+msgid "Control Vivi from a phone or tablet browser on the same network (QR pairing, PIN). Installs the Remote Control extension."
+msgstr "Управление Vivi из браузера телефона или планшета в той же сети (QR-код, PIN). Установит расширение «Удалённое управление»."
+
+msgid "Control Vivi from a phone or tablet browser on the same network (QR pairing, PIN). The Remote Control extension is installed but off."
+msgstr "Управление Vivi из браузера телефона или планшета в той же сети (QR-код, PIN). Расширение «Удалённое управление» установлено, но выключено."
+
+msgid "Control bar (Customize Player)"
+msgstr "Панель управления (Настройка плеера)"
+
+msgid "Controls"
+msgstr "Управление"
+
+msgid "Copied ✓"
+msgstr "Скопировано ✓"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Copy credit"
+msgstr "Копировать авторство"
+
+msgid "Copy system info"
+msgstr "Копировать сведения о системе"
+
+msgid "Copyright"
+msgstr "Авторские права"
+
+msgid "Could not check for updates"
+msgstr "Не удалось проверить обновления"
+
+msgid "Could not connect: {}"
+msgstr "Не удалось подключиться: {}"
+
+msgid "Could not embed lyrics: {}"
+msgstr "Не удалось встроить текст: {}"
+
+msgid "Could not install {name}: {error}"
+msgstr "Не удалось установить {name}: {error}"
+
+msgid "Could not load the plugin catalog: {}"
+msgstr "Не удалось загрузить каталог плагинов: {}"
+
+msgid "Could not open {name}: {why}"
+msgstr "Не удалось открыть {name}: {why}"
+
+msgid "Could not reach OpenSubtitles; check the internet connection"
+msgstr "Сервис OpenSubtitles недоступен. Проверьте подключение к интернету"
+
+msgid "Could not roll back: {}"
+msgstr "Не удалось вернуть предыдущую версию: {}"
+
+msgid "Could not save lyrics: {}"
+msgstr "Не удалось сохранить текст песни: {}"
+
+msgid "Could not save the playlist: {}"
+msgstr "Не удалось сохранить плейлист: {}"
+
+msgid "Could not save: {}"
+msgstr "Не удалось сохранить: {}"
+
+msgid "Could not uninstall {name}: {error}"
+msgstr "Не удалось удалить {name}: {error}"
+
+msgid "Could not uninstall: {}"
+msgstr "Не удалось удалить: {}"
+
+msgid "Count the songs and videos you play, on this computer only. Smart playlists such as Top this week and Most played are built from it."
+msgstr "Считать локальные запуски песен и видео. На их основе строятся умные плейлисты «Лучшее за неделю» и «Часто воспроизводимые»."
+
+msgid "Counting the current one"
+msgstr "Включая текущий файл"
+
+msgid "Country"
+msgstr "Страна"
+
+msgid "Country or code, e.g. Ukraine or UA"
+msgstr "Страна или код, например Ukraine или UA"
+
+msgid "Cover"
+msgstr "Обложка"
+
+msgid "Cover art"
+msgstr "Обложка"
+
+msgid "Cover image"
+msgstr "Изображение обложки"
+
+msgid "Cover:  embedded"
+msgstr "Обложка:  встроена"
+
+msgid "Cover:  front cover from the Cover Art Archive, if there is one"
+msgstr "Обложка:  лицевая обложка из Cover Art Archive, если она есть"
+
+msgid "Cover:  replaced"
+msgstr "Обложка:  заменена"
+
+msgid "Create playlist"
+msgstr "Создать плейлист"
+
+msgid "Credit the artist"
+msgstr "Указать исполнителя"
+
+msgid "Crop"
+msgstr "Обрезка"
+
+msgid "Crossfade (s)"
+msgstr "Плавный переход (с)"
+
+msgid "Crossfeed"
+msgstr "Подмешивание каналов"
+
+msgid "Culture"
+msgstr "Культура"
+
+msgid "Current"
+msgstr "Текущее"
+
+msgid ""
+"Current\n"
+"{}"
+msgstr ""
+"Текущее\n"
+"{}"
+
+msgid "Current · {}"
+msgstr "Текущее · {}"
+
+msgid "Custom"
+msgstr "Свой"
+
+msgid "Customize"
+msgstr "Настроить"
+
+msgid "Customize Home"
+msgstr "Настроить главную"
+
+msgid "Customize Player"
+msgstr "Настроить плеер"
+
+msgid "Customize on Home"
+msgstr "Настроить на главной"
+
+msgid "Customize player"
+msgstr "Настроить плеер"
+
+msgid "Customize…"
+msgstr "Настроить…"
+
+msgid "Cyrillic (Windows-1251)"
+msgstr "Кириллица (Windows-1251)"
+
+msgid "Czechia"
+msgstr "Чехия"
+
+msgid "Damp"
+msgstr "Демпфирование"
+
+msgid "Dance"
+msgstr "Танцевальная"
+
+msgid "Dark"
+msgstr "Тёмная"
+
+msgid "Data sources: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
+msgstr "Источники данных: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Decode video on the graphics card. Automatic (safe) uses it where it is known to work; Off decodes on the processor."
+msgstr "Декодирование видео на видеокарте. «Авто (безопасно)» использует её там, где поддержка подтверждена; «Выкл.» декодирует на процессоре."
+
+msgid "Decoding"
+msgstr "Декодирование"
+
+msgid "Decoding threads"
+msgstr "Потоки декодирования"
+
+msgid "Deezer / iTunes / Last.fm / Discogs / lyrics {i}/{total}…"
+msgstr "Deezer / iTunes / Last.fm / Discogs / тексты {i}/{total}…"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "Default aspect"
+msgstr "Исходные пропорции"
+
+msgid "Default audio delay (s)"
+msgstr "Задержка звука по умолчанию (с)"
+
+msgid "Default playback speed"
+msgstr "Начальная скорость"
+
+msgid "Deinterlacing"
+msgstr "Устранение чересстрочности"
+
+msgid "Delay"
+msgstr "Задержка"
+
+msgid "Delay / Echo"
+msgstr "Задержка / Эхо"
+
+msgid "Delay Time"
+msgstr "Время задержки"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Delete Bookmark"
+msgstr "Удалить закладку"
+
+msgid "Delete Playlist"
+msgstr "Удалить плейлист"
+
+msgid "Delete Smart Playlist"
+msgstr "Удалить умный плейлист"
+
+msgid "Delete cached lyrics, including songs remembered as not found and your manual picks."
+msgstr "Очистить кэш текстов песен, включая ваши варианты и записи об отсутствии текста."
+
+msgid "Delete every saved bookmark and its saved frame (asks first)."
+msgstr "Удалить все закладки и их кадры после подтверждения."
+
+msgid "Delete playlist"
+msgstr "Удалить плейлист"
+
+msgid "Delete playlist {}"
+msgstr "Удалить плейлист {}"
+
+msgid "Delete {n} bookmark?"
+msgid_plural "Delete {n} bookmarks?"
+msgstr[0] "Удалить {n} закладку?"
+msgstr[1] "Удалить {n} закладки?"
+msgstr[2] "Удалить {n} закладок?"
+
+msgid "Delete {}"
+msgstr "Удалить {}"
+
+msgid "Deleted “{}”"
+msgstr "Удалено «{}»"
+
+msgid "Denmark"
+msgstr "Дания"
+
+msgid "Deprecated — {}"
+msgstr "Устарело — {}"
+
+msgid "Deprecated: {}"
+msgstr "Устарело: {}"
+
+msgid "Design inspired by Juxtopposed's VLC redesign."
+msgstr "В основе оформления — концепция VLC от Juxtopposed."
+
+msgid "Desktop notifications"
+msgstr "Уведомления рабочего стола"
+
+msgid "Desktop notifications from extensions"
+msgstr "Уведомления расширений"
+
+msgid "Detect automatically"
+msgstr "Определять автоматически"
+
+msgid "Detect from chapter names"
+msgstr "По названиям глав"
+
+msgid "Diagnostics"
+msgstr "Диагностика"
+
+msgid "Dialog"
+msgstr "Диалог"
+
+msgid "Direct3D 11 (Windows)"
+msgstr "Direct3D 11 (Windows)"
+
+msgid "Disabled"
+msgstr "Отключено"
+
+msgid "Discard (stop and delete what was saved)"
+msgstr "Отменить и удалить загруженное"
+
+msgid "Discarded"
+msgstr "Отменено и удалено"
+
+msgid "Discarded: {}"
+msgstr "Отменено и удалено: {}"
+
+msgid "Discogs token"
+msgstr "Токен Discogs"
+
+msgid "Discover free music"
+msgstr "Откройте для себя бесплатную музыку"
+
+msgid "Dismiss"
+msgstr "Закрыть"
+
+msgid "Dismiss menu"
+msgstr "Закрыть меню"
+
+msgid "Dismiss {}"
+msgstr "Закрыть {}"
+
+msgid "Dismiss: {}"
+msgstr "Закрыть: {}"
+
+msgid "Display"
+msgstr "Экран"
+
+msgid "Documentary"
+msgstr "Документальное"
+
+msgid "Don't save"
+msgstr "Не сохранять"
+
+msgid "Don't show again"
+msgstr "Больше не показывать"
+
+msgid "Don't synchronise"
+msgstr "Не синхронизировать"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Done · {}"
+msgstr "Готово · {}"
+
+msgid "Dots"
+msgstr "Точки"
+
+msgid "Download"
+msgstr "Скачать"
+
+msgid "Download failed"
+msgstr "Сбой загрузки"
+
+msgid "Download finished"
+msgstr "Загрузка завершена"
+
+msgid "Download folder"
+msgstr "Папка загрузок"
+
+msgid "Download for offline"
+msgstr "Скачать для офлайн-просмотра"
+
+msgid "Download the front cover from the Cover Art Archive."
+msgstr "Загрузить лицевую обложку из Cover Art Archive."
+
+msgid "Download the plugin catalog at most once a day when Vivi starts. Nothing else is sent."
+msgstr "При запуске обновлять каталог плагинов не чаще раза в сутки. Другие данные не отправляются."
+
+msgid "Download with"
+msgstr "Способ загрузки"
+
+msgid "Download {}"
+msgstr "Скачать {}"
+
+msgid "Downloaded"
+msgstr "Загружено"
+
+msgid "Downloaded lyrics"
+msgstr "Загруженные тексты песен"
+
+msgid "Downloading {name} {version}…"
+msgstr "Загрузка {name} {version}…"
+
+msgid "Downloading “{title}” {pct}%"
+msgstr "Загрузка «{title}» {pct}%"
+
+msgid "Downloading…"
+msgstr "Загрузка…"
+
+msgid "Downloads"
+msgstr "Загрузки"
+
+msgid "Downloads ({n} active)"
+msgid_plural "Downloads ({n} active)"
+msgstr[0] "Загрузки ({n} активная)"
+msgstr[1] "Загрузки ({n} активные)"
+msgstr[2] "Загрузки ({n} активных)"
+
+msgid "Downloads from Free Music, Offline Downloads and other extensions show up here."
+msgstr "Здесь появляются загрузки из «Бесплатной музыки», «Офлайн-загрузок» и других расширений."
+
+msgid "Downloads panel"
+msgstr "Панель загрузок"
+
+msgid "Downloads panel button"
+msgstr "Кнопка панели загрузок"
+
+msgid "Downloads panel: paste a link"
+msgstr "Панель загрузок: вставить ссылку"
+
+msgid "Downloads to {}"
+msgstr "Загружает в {}"
+
+msgid "Downloads: {}"
+msgstr "Загрузки: {}"
+
+msgid "Drag files into the box or click here to select files."
+msgstr "Перетащите файлы сюда или нажмите для выбора."
+
+msgid "Drag sideways or use the move buttons"
+msgstr "Перетаскивайте вбок или используйте кнопки перемещения"
+
+msgid "Drag the handle or use the arrows. The switch hides a widget."
+msgstr "Перетащите за маркер или используйте стрелки. Переключатель скрывает виджет."
+
+msgid "Drag to move {}"
+msgstr "Перетащить {}"
+
+msgid "Drag to re-order {}"
+msgstr "Перетащите, чтобы изменить порядок {}"
+
+msgid "Drop files"
+msgstr "Перетащить файлы"
+
+msgid "Drop frames when the system can't keep up"
+msgstr "Пропускать кадры при нехватке ресурсов"
+
+msgid "Drop shadow under the text."
+msgstr "Тень под текстом."
+
+msgid "Dry"
+msgstr "Исходный звук"
+
+msgid "Dry Mix"
+msgstr "Исходный сигнал"
+
+msgid "Dutch"
+msgstr "Нидерландский"
+
+msgid "Each file's AcoustID answer is remembered (by path, size and modification time, at most 300 files) so identifying it again, playing it again or tagging its folder needs no new fingerprint. Clear it to look every file up again."
+msgstr "Ответ AcoustID хранится для 300 файлов с учётом пути, размера и даты изменения. Это ускоряет повторное распознавание. Очистите кэш для новой проверки."
+
+msgid "Each plugin has a tab in the Extensions window (Ctrl+E) with its actions and settings."
+msgstr "В окне расширений (Ctrl+E) у каждого плагина своя вкладка с действиями и настройками."
+
+msgid "Edit Audio Tracks"
+msgstr "Изменить аудиодорожки"
+
+msgid "Edit Subtitle Tracks"
+msgstr "Изменить дорожки субтитров"
+
+msgid "Education"
+msgstr "Образование"
+
+msgid "Effects"
+msgstr "Эффекты"
+
+msgid "Eight visualizer modes for music and radio (anything without video), drawn from what mpv plays, so the equalizer shows: Spectrometer, Scope, Spectrum (Bars, LED, Mountain, Dots), Envelope, Radial (Rays, Cover), Particles, Pitch and VU Meter. Pick a mode with the dropdown or V (Shift+V goes back); Spectrum and Radial have a style picker. Colors follow the theme accent, the song's album art or the frequency."
+msgstr "Восемь режимов визуализации для музыки и радио (всё без видео) рисуются из того, что играет mpv, поэтому виден и эквалайзер: Спектрометр, Осциллограф, Спектр (Столбцы, Светодиоды, Горы, Точки), Огибающая, Радиальный (Лучи, Обложка), Частицы, Тональность и Индикатор уровня звука. Режим выбирается в списке или клавишей V (Shift+V — назад); у Спектра и Радиального есть выбор стиля. Цвета берутся из акцента темы, обложки песни или частоты."
+
+msgid "Elapsed time"
+msgstr "Прошедшее время"
+
+msgid "Electronic"
+msgstr "Электроника"
+
+msgid "Embed"
+msgstr "Встроить"
+
+msgid "Embed cover art"
+msgstr "Встроить обложку"
+
+msgid "Embed in tags"
+msgstr "Встроить в теги"
+
+msgid "Embed in the file's tags"
+msgstr "Встроить в теги файла"
+
+msgid "Embed synced lyrics"
+msgstr "Встроить синхронизированный текст"
+
+msgid "Embedded tags"
+msgstr "Встроенные теги"
+
+msgid "Empty"
+msgstr "Пусто"
+
+msgid "Enable"
+msgstr "Включить"
+
+msgid "Enable audio"
+msgstr "Включить звук"
+
+msgid "Enable subtitles"
+msgstr "Включить субтитры"
+
+msgid "Enable video"
+msgstr "Включить видео"
+
+msgid "Enable {}"
+msgstr "Включить {}"
+
+msgid "Enabled Chapter Thumbnails"
+msgstr "Миниатюры глав включены"
+
+msgid "Enabled Remote Control"
+msgstr "Удалённое управление включено"
+
+msgid "Enabled Scrobbler"
+msgstr "Скробблинг включён"
+
+msgid "End of chapter"
+msgstr "В конце главы"
+
+msgid "End of file"
+msgstr "В конце файла"
+
+msgid "Energetic"
+msgstr "Энергичное"
+
+msgid "English"
+msgstr "Английский"
+
+msgid "Enlarge cover"
+msgstr "Увеличить обложку"
+
+msgid "Enter a title."
+msgstr "Введите название."
+
+msgid "Enter an artist and a title."
+msgstr "Введите исполнителя и название."
+
+msgid "Enter at least one link."
+msgstr "Введите хотя бы одну ссылку."
+
+msgid "Entertainment"
+msgstr "Развлечения"
+
+msgid "Envelope"
+msgstr "Огибающая"
+
+msgid "Epic"
+msgstr "Эпичное"
+
+msgid "Equalizer"
+msgstr "Эквалайзер"
+
+msgid "Equalizer band {}"
+msgstr "Полоса эквалайзера {}"
+
+msgid "Equalizer off"
+msgstr "Эквалайзер выключен"
+
+msgid "Equalizer on / off"
+msgstr "Вкл. / выкл. эквалайзер"
+
+msgid "Equalizer on: {}"
+msgstr "Эквалайзер включён: {}"
+
+msgid "Equalizer preset"
+msgstr "Пресет эквалайзера"
+
+msgid "Equalizer: {}"
+msgstr "Эквалайзер: {}"
+
+msgid "Error: {}"
+msgstr "Ошибка: {}"
+
+msgid "Errors only"
+msgstr "Только ошибки"
+
+msgid "Estonia"
+msgstr "Эстония"
+
+msgid "Even out the volume between tracks with the ReplayGain tags in the files: per track, or per album so an album keeps its own dynamics. Album uses the track value where a file has no album value."
+msgstr "Выровнять громкость по тегам ReplayGain для каждого трека или целого альбома с сохранением его динамики. Если нет данных альбома, используется значение трека."
+
+msgid "Every bookmark is already a chapter"
+msgstr "Все закладки уже включены в главы"
+
+msgid "Every element is movable: drag a tile (or use ‹ ›) to re-order the bottom bar (left → right) and × to remove an item. Click an item below to add it; buttons from your extensions come after the built-in items. The bar under this dialog is a live preview."
+msgstr "Каждый элемент можно перемещать: перетащите плитку (или нажмите ‹ ›), чтобы изменить порядок нижней панели (слева → направо), и ×, чтобы убрать элемент. Нажмите на элемент ниже, чтобы добавить его; кнопки расширений идут после встроенных. Панель под этим окном — живой предпросмотр."
+
+msgid "Every item is already in the player."
+msgstr "Все элементы уже добавлены."
+
+msgid "Every saved bookmark of every file and its saved frame is deleted. This cannot be undone."
+msgstr "Будут удалены закладки и снимки всех файлов. Отменить удаление нельзя."
+
+msgid "Every subtitle file in the folder"
+msgstr "Все файлы субтитров в папке"
+
+msgid "Everything"
+msgstr "Всё"
+
+msgid "Exact-match subtitles loaded: {lang}{note}"
+msgstr "Загружены точные субтитры: {lang}{note}"
+
+msgid "Exact-match subtitles loaded{}"
+msgstr "Загружены точные субтитры{}"
+
+msgid "Exit fullscreen (F)"
+msgstr "Выйти из полноэкранного режима (F)"
+
+msgid "Expand Settings"
+msgstr "Развернуть настройки"
+
+msgid "Export Playlist"
+msgstr "Экспорт плейлиста"
+
+msgid "Export equalizer presets"
+msgstr "Экспорт пресетов эквалайзера"
+
+msgid "Export playlist"
+msgstr "Экспорт плейлиста"
+
+msgid "Export presets (JSON)…"
+msgstr "Экспорт пресетов (JSON)…"
+
+msgid "Exported to {}"
+msgstr "Экспортировано в {}"
+
+msgid "Extensions"
+msgstr "Расширения"
+
+msgid "Extensions (Ctrl+E)"
+msgstr "Расширения (Ctrl+E)"
+
+msgid "Extensions window"
+msgstr "Окно расширений"
+
+msgid "Extensions: All / Marketplace"
+msgstr "Расширения: Все / Маркетплейс"
+
+msgid "Extensions…"
+msgstr "Расширения…"
+
+msgid "FFmpeg metadata"
+msgstr "Метаданные FFmpeg"
+
+msgid "Fade"
+msgstr "Затухание"
+
+msgid "Fade Out"
+msgstr "Затухание"
+
+msgid "Fade out before pausing"
+msgstr "Уменьшать громкость перед паузой"
+
+msgid "Fade the ending track out and the next one in, half of this time each (a short dip, not an overlap). Music only; skipped between tracks of the same album while gapless playback is on."
+msgstr "Половина времени отводится затуханию одного трека, половина — нарастанию следующего. Только для музыки. Не действует внутри альбома при непрерывном воспроизведении."
+
+msgid "Failed"
+msgstr "Ошибка"
+
+msgid "Failed to load: {}"
+msgstr "Не удалось загрузить: {}"
+
+msgid "Failed · {}"
+msgstr "Ошибка · {}"
+
+msgid "Fast"
+msgstr "Быстро"
+
+msgid "Fast, lightweight media player built on libmpv and Slint."
+msgstr "Быстрый и лёгкий медиаплеер на основе libmpv и Slint."
+
+msgid "Faster decoding of H.264 video on slow systems, at some cost in picture quality."
+msgstr "Ускоряет декодирование H.264 на слабых компьютерах ценой снижения качества изображения."
+
+msgid "Favorite"
+msgstr "В избранное"
+
+msgid "Favorites"
+msgstr "Избранное"
+
+msgid "Feature"
+msgstr "Возможность"
+
+msgid "Featured"
+msgstr "Рекомендуемое"
+
+msgid "Features"
+msgstr "Возможности"
+
+msgid "Feedback Gain"
+msgstr "Усиление обратной связи"
+
+msgid "Fetching covers {i}/{total}…"
+msgstr "Загрузка обложек {i}/{total}…"
+
+msgid "Fetching preview…"
+msgstr "Загрузка предпросмотра…"
+
+msgid "Fewer"
+msgstr "Меньше"
+
+msgid "Field"
+msgstr "Поле"
+
+msgid "Fields: {artist} {title} {album} {albumartist} {year} {date} {track} {genre}."
+msgstr "Поля: {artist} {title} {album} {albumartist} {year} {date} {track} {genre}."
+
+msgid "File"
+msgstr "Файл"
+
+msgid "File name"
+msgstr "Имя файла"
+
+msgid "File name pattern"
+msgstr "Шаблон имени файла"
+
+msgid "File or folder to tag"
+msgstr "Файл или папка для тегов"
+
+msgid "File: {}"
+msgstr "Файл: {}"
+
+msgid "Files"
+msgstr "Файлы"
+
+msgid "Files without tags (dB)"
+msgstr "Файлы без тегов (дБ)"
+
+msgid "Fill"
+msgstr "Заполнить"
+
+msgid "Fill 50%"
+msgstr "Заполнить на 50%"
+
+msgid "Fill album, track, date and add a 1000 px cover from Deezer (no account needed)."
+msgstr "Заполнить альбом, трек и дату, добавить обложку 1000 пикселей из Deezer без учётной записи."
+
+msgid "Fill album, track, date, genre and add a 1400 px cover from the iTunes Search API (no account needed)."
+msgstr "Заполнить альбом, трек, дату и жанр, добавить обложку 1400 пикселей из iTunes Search API без учётной записи."
+
+msgid "Filled in by that offer. Format: show name = intro, credits; other show = intro"
+msgstr "Заполняется этим предложением. Формат: название сериала = intro, credits; другой сериал = intro"
+
+msgid "Film Grain Variance"
+msgstr "Интенсивность зерна"
+
+msgid "Filter SomaFM channels by name or genre"
+msgstr "Каналы SomaFM по названию или жанру"
+
+msgid "Filter categories, then channels by name (Go = back to categories)"
+msgstr "Фильтруйте категории, затем каналы по названию («Поиск» = назад к категориям)"
+
+msgid "Filter countries, then channels by name (Go = back to countries)"
+msgstr "Фильтруйте страны, затем каналы по названию («Поиск» = назад к странам)"
+
+msgid "Filter genres, then stations (Go = back to genres)"
+msgstr "Фильтруйте жанры, затем станции («Поиск» = назад к жанрам)"
+
+msgid "Filter your playlists, then channels (Go = back). Add one from the M3U source."
+msgstr "Фильтруйте свои плейлисты, затем каналы («Поиск» = назад). Добавьте плейлист из источника M3U."
+
+msgid "Filters"
+msgstr "Фильтры"
+
+msgid "Find Lyrics"
+msgstr "Найти текст песни"
+
+msgid "Find free music"
+msgstr "Найти бесплатную музыку"
+
+msgid "Find lyrics"
+msgstr "Найти текст песни"
+
+msgid "Find lyrics…"
+msgstr "Найти текст песни…"
+
+msgid "Find online…"
+msgstr "Найти в сети…"
+
+msgid "Find subtitles on OpenSubtitles in the Add Subtitles dialog: by file hash first, then by name, episode (S01E05), year or IMDb id, with a text preview. The pick is remembered per file, and exact matches can load by themselves when a video opens without subtitles."
+msgstr "В окне «Добавить субтитры» поиск OpenSubtitles идёт сначала по хешу файла, затем по названию, серии (S01E05), году или IMDb. Выбор запоминается. Точные совпадения могут загружаться автоматически для видео без субтитров."
+
+msgid "Find the track in Free Music again to download it"
+msgstr "Чтобы скачать трек, снова найдите его в «Бесплатной музыке»"
+
+msgid "Finds confident matches for every audio file; you review before writing."
+msgstr "Ищет точные совпадения для каждого аудиофайла. Проверьте их перед записью."
+
+msgid "Fingerprint: AcoustID plugin (fpcalc)"
+msgstr "Звуковой отпечаток: плагин AcoustID (fpcalc)"
+
+msgid "Fingerprinted by the AcoustID plugin"
+msgstr "Звуковой отпечаток создан плагином AcoustID"
+
+msgid "Fingerprinting and looking up AcoustID…"
+msgstr "Вычисление отпечатка и поиск в AcoustID…"
+
+msgid "Finland"
+msgstr "Финляндия"
+
+msgid "First video only"
+msgstr "Только первое видео"
+
+msgid "Fixed actions"
+msgstr "Назначенные действия"
+
+msgid "Flat"
+msgstr "Ровный"
+
+msgid "Flat bar"
+msgstr "Плоская полоса"
+
+msgid "Flatpak"
+msgstr "Flatpak"
+
+msgid "Flexible space"
+msgstr "Гибкий отступ"
+
+msgid "Flip"
+msgstr "Отразить"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "Folder for Tag library folder; empty = first library folder."
+msgstr "Папка медиатеки для тегов. Если не выбрана, используется первая."
+
+msgid "Folder for snapshots of the video."
+msgstr "Папка для снимков видео."
+
+msgid "Folder with subtitles"
+msgstr "Папка с субтитрами"
+
+msgid "Folders are set in Settings → Library."
+msgstr "Папки выбираются в разделе «Настройки → Медиатека»."
+
+msgid "Folk"
+msgstr "Фолк"
+
+msgid "Follow the audio"
+msgstr "По звуку"
+
+msgid "Follow the display, adjust the audio"
+msgstr "По экрану, подстраивать звук"
+
+msgid "Follow the display, drop frames"
+msgstr "По экрану, пропускать кадры"
+
+msgid "Font"
+msgstr "Шрифт"
+
+msgid "Font family name, e.g. Noto Sans."
+msgstr "Семейство шрифта, например Noto Sans."
+
+msgid "Font size"
+msgstr "Размер шрифта"
+
+msgid "For Jamendo (the biggest catalogue; searched together with the Internet Archive once set). Get a free client ID at https://devportal.jamendo.com (sign up → My Apps → Add application). Only the public client ID is needed, never the secret. The Internet Archive needs no key."
+msgstr "Для поиска в Jamendo вместе с Internet Archive получите бесплатный идентификатор клиента на https://devportal.jamendo.com (зарегистрируйтесь → My Apps → Add application). Нужен только открытый идентификатор. Не вводите секретный ключ. Internet Archive работает без ключа."
+
+msgid "Force these settings on ASS subs"
+msgstr "Применить к субтитрам ASS"
+
+msgid "Forget"
+msgstr "Забыть"
+
+msgid "Forget cached results"
+msgstr "Удалить результаты из кэша"
+
+msgid "Forget the list on the start screen."
+msgstr "Убрать список с главного экрана."
+
+msgid "Forget this show"
+msgstr "Забыть сериал"
+
+msgid "Forget where you left off in every file."
+msgstr "Забыть место остановки во всех файлах."
+
+msgid "Forget which files you played and how often. Smart playlists start over (asks first)."
+msgstr "Сбросить историю и частоту просмотров. После подтверждения умные плейлисты начнут собираться заново."
+
+msgid "Forget {n} play?"
+msgid_plural "Forget {n} plays?"
+msgstr[0] "Забыть {n} воспроизведение?"
+msgstr[1] "Забыть {n} воспроизведения?"
+msgstr[2] "Забыть {n} воспроизведений?"
+
+msgid "Forgot ranges and automatic skipping for “{}”"
+msgstr "Диапазоны и автопропуск для «{}» сброшены"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "Format: show name = 0:30-2:00, 21:10-end; other show = …  The show name is the file name without the episode number."
+msgstr "Формат: название сериала = 0:30-2:00, 21:10-end; другой сериал = …  Название сериала — это имя файла без номера серии."
+
+msgid "Forward"
+msgstr "Вперёд"
+
+msgid "Forward 10 s"
+msgstr "Вперёд на 10 с"
+
+msgid "Forward 10s"
+msgstr "Вперёд на 10 с"
+
+msgid "Forward button (5)"
+msgstr "Кнопка «Вперёд» (5)"
+
+msgid "Frame previews on the seek bar come from the Chapter Thumbnails extension. Without it, the first hover over the seek bar of a video offers to install it (once per session)."
+msgstr "Миниатюры при наведении на шкалу даёт расширение «Миниатюры глав». Если его нет, Vivi раз за сеанс предложит установить его."
+
+msgid "Frame previews — enable Chapter Thumbnails"
+msgstr "Предпросмотр кадров — включить «Миниатюры глав»"
+
+msgid "Frame previews — install Chapter Thumbnails"
+msgstr "Предпросмотр кадров — установить «Миниатюры глав»"
+
+msgid "Frame rate: {} fps"
+msgstr "Частота кадров: {} fps"
+
+msgid "Framing"
+msgstr "Кадрирование"
+
+msgid "France"
+msgstr "Франция"
+
+msgid "Free Music"
+msgstr "Бесплатная музыка"
+
+msgid "Free Music  ›  {}"
+msgstr "Бесплатная музыка  ›  {}"
+
+msgid "Free Music download folder"
+msgstr "Папка загрузок бесплатной музыки"
+
+msgid "Free Music downloads go to {}"
+msgstr "Бесплатная музыка сохраняет файлы в {}"
+
+msgid "French"
+msgstr "Французский"
+
+msgid "Frequency"
+msgstr "Частота"
+
+msgid "Frequently Listened Artists"
+msgstr "Часто слушаемые исполнители"
+
+msgid "Frequently Visited Folders"
+msgstr "Частые папки"
+
+msgid "Frequently Visited Playlists"
+msgstr "Частые плейлисты"
+
+msgid "From"
+msgstr "Из"
+
+msgid "From Computer"
+msgstr "С компьютера"
+
+msgid "From OpenSubtitles"
+msgstr "С OpenSubtitles"
+
+msgid "From computer…"
+msgstr "С компьютера…"
+
+msgid "Full"
+msgstr "Во всю ширину"
+
+msgid "Full bass"
+msgstr "Усиление баса"
+
+msgid "Full bass & treble"
+msgstr "Усиление низких и высоких"
+
+msgid "Full player (P)"
+msgstr "Полный плеер (P)"
+
+msgid "Full treble"
+msgstr "Усиление высоких"
+
+msgid "Fullscreen"
+msgstr "На весь экран"
+
+msgid "Fullscreen (F)"
+msgstr "На весь экран (F)"
+
+msgid "Fullscreen (default, Settings → Controls → Mouse)"
+msgstr "На весь экран (по умолчанию, Настройки → Управление → Мышь)"
+
+msgid "Fwd 10s"
+msgstr "Вперёд 10 с"
+
+msgid "Gain for files that have no ReplayGain tags."
+msgstr "Усиление файлов без тегов ReplayGain."
+
+msgid "Gamma"
+msgstr "Гамма"
+
+msgid "Gapless playback"
+msgstr "Без пауз"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Genre"
+msgstr "Жанр"
+
+msgid "Genre tag, e.g. folk, rock, news"
+msgstr "Жанр, например folk, rock, news"
+
+msgid "Genres"
+msgstr "Жанры"
+
+msgid "Geometry"
+msgstr "Геометрия"
+
+msgid "German"
+msgstr "Немецкий"
+
+msgid "Germany"
+msgstr "Германия"
+
+msgid "Get started"
+msgstr "Начать"
+
+msgid "GitHub answered HTTP {}."
+msgstr "Ответ GitHub — HTTP {}."
+
+msgid "Go to Source"
+msgstr "К источнику"
+
+msgid "Gradient"
+msgstr "Градиент"
+
+msgid "Greece"
+msgstr "Греция"
+
+msgid "Grid"
+msgstr "Сетка"
+
+msgid "Grid View"
+msgstr "Сетка"
+
+msgid "Grid view"
+msgstr "Сетка"
+
+msgid "Group front"
+msgstr "Обложка группы"
+
+msgid "Guide id: {}"
+msgstr "Идентификатор программы: {}"
+
+msgid "Guide off"
+msgstr "Телепрограмма выключена"
+
+msgid "Guide on"
+msgstr "Телепрограмма включена"
+
+msgid "HDR"
+msgstr "HDR"
+
+msgid "HTTP proxy"
+msgstr "HTTP-прокси"
+
+msgid "Happy"
+msgstr "Весёлое"
+
+msgid "Hardware Decoding"
+msgstr "Аппаратное декодирование"
+
+msgid "Hardware-accelerated decoding"
+msgstr "Аппаратно ускоренное декодирование"
+
+msgid "Headphones"
+msgstr "Наушники"
+
+msgid "Heat"
+msgstr "Тепловая карта"
+
+msgid "Hidden. Turn it on to show it here."
+msgstr "Скрыто. Включите, чтобы показать здесь."
+
+msgid "Hide / show the interface"
+msgstr "Скрыть / показать интерфейс"
+
+msgid "Hide UI"
+msgstr "Скрыть интерфейс"
+
+msgid "Hide controls"
+msgstr "Скрывать элементы управления"
+
+msgid "Hide items"
+msgstr "Скрыть элементы"
+
+msgid "Hide preset"
+msgstr "Скрыть пресет"
+
+msgid "Hide the bottom bar"
+msgstr "Скрывать нижнюю панель"
+
+msgid "Hide the mouse pointer"
+msgstr "Скрывать указатель мыши"
+
+msgid "Hide the top bar"
+msgstr "Скрывать верхнюю панель"
+
+msgid "Hide window"
+msgstr "Скрыть окно"
+
+msgid "Hide {}"
+msgstr "Скрыть {}"
+
+msgid "High"
+msgstr "Высокий"
+
+msgid "Highlight color for sliders, toggles and selection."
+msgstr "Цвет ползунков, переключателей и выделения."
+
+msgid "Hints"
+msgstr "Подсказки"
+
+msgid "Hip-hop"
+msgstr "Хип-хоп"
+
+msgid "History"
+msgstr "История"
+
+msgid "Home"
+msgstr "Главная"
+
+msgid "Homepage"
+msgstr "Домашняя страница"
+
+msgid "Horizontal"
+msgstr "По горизонтали"
+
+msgid "How Vivi introduces itself to web servers. Empty uses mpv's default."
+msgstr "Как Vivi представляется веб-серверам. Оставьте поле пустым для стандартного значения mpv."
+
+msgid "How far the volume goes. Above 100% makes quiet files louder but may distort."
+msgstr "Предел громкости. Выше 100% тихие записи звучат громче, но возможны искажения."
+
+msgid "How fast the Spectrometer scrolls."
+msgstr "Скорость прокрутки спектрометра."
+
+msgid "How many bars or dots the Spectrum styles draw across the window."
+msgstr "Количество столбцов или точек спектра по ширине окна."
+
+msgid "How much of a stream is loaded ahead: Low 32 MiB, Normal 150 MiB, High 512 MiB."
+msgstr "Сколько потока загружается заранее: Низкий 32 МиБ, Обычный 150 МиБ, Высокий 512 МиБ."
+
+msgid "How much of the video shows through the player's top and bottom bars, the library, the side panel and plugin drawers. Solid hides the video behind them."
+msgstr "Насколько видео просвечивает сквозь панели плеера, медиатеку, боковую панель и панели плагинов. «Сплошной» полностью скрывает видео за ними."
+
+msgid "How much the log records."
+msgstr "Сколько сведений записывать в журнал."
+
+msgid "How often saved M3U playlist URLs are downloaded again. A broken link keeps the last good copy."
+msgstr "Как часто обновлять плейлисты M3U по сохранённым ссылкам. При ошибке останется последняя рабочая копия."
+
+msgid "How strong the colors are; -100 is black and white."
+msgstr "Насыщенность цветов: -100 — чёрно-белое."
+
+msgid "How strongly the visuals react to the level: Low for loud masters, High for quiet recordings."
+msgstr "Насколько сильно визуализация реагирует на уровень: Низкий для громких записей, Высокий для тихих."
+
+msgid "How the bars hide and come back."
+msgstr "Как панели скрываются и появляются снова."
+
+msgid "Hue"
+msgstr "Оттенок"
+
+msgid "Icon + percent"
+msgstr "Значок и проценты"
+
+msgid "Icons on the player's top and bottom bars: two-tone with an accent detail, or single-tone. Other icons stay two-tone; small icons are always single-tone."
+msgstr "Значки на верхней и нижней панелях плеера могут быть двухцветными с яркой деталью или одноцветными. Остальные значки остаются двухцветными, а мелкие всегда одноцветные."
+
+msgid "Identified: {title} ({score}%)"
+msgstr "Распознано: {title} ({score}%)"
+
+msgid "Identifies songs by their audio (AcoustID fingerprint) or tags, looks them up on MusicBrainz, Deezer, iTunes, Last.fm and Discogs and writes tags, hi-res covers and optional LRCLIB synced lyrics after a preview that shows each field's source. Originals are backed up."
+msgstr "Распознаёт песни по звуковому отпечатку AcoustID или тегам и ищет их в MusicBrainz, Deezer, iTunes, Last.fm и Discogs. Перед записью показывает источник каждого поля. Сохраняет теги, обложки высокого разрешения и по желанию синхронизированные тексты LRCLIB. Создаёт резервные копии оригиналов."
+
+msgid "Identify"
+msgstr "Распознать"
+
+msgid "Identify untagged songs while playing"
+msgstr "Распознавать песни без тегов при прослушивании"
+
+msgid "Image"
+msgstr "Изображение"
+
+msgid "Image cache cleared"
+msgstr "Кэш изображений очищен"
+
+msgid "Images"
+msgstr "Изображения"
+
+msgid "Import a playlist"
+msgstr "Импортировать плейлист"
+
+msgid "Import equalizer presets"
+msgstr "Импорт пресетов эквалайзера"
+
+msgid "Import presets (JSON)…"
+msgstr "Импорт пресетов (JSON)…"
+
+msgid "In the player"
+msgstr "В плеере"
+
+msgid "Include file"
+msgstr "Включить файл"
+
+msgid "Include hidden files"
+msgstr "Показывать скрытые файлы"
+
+msgid "Info"
+msgstr "Сведения"
+
+msgid "Install"
+msgstr "Установить"
+
+msgid "Install Subtitle Auto-Sync (Settings → Extensions → Browse) to align subtitles to the audio"
+msgstr "Чтобы синхронизировать субтитры со звуком, установите Subtitle Auto-Sync в разделе «Настройки → Расширения → Обзор»"
+
+msgid "Install type"
+msgstr "Тип установки"
+
+msgid "Install, update, enable and disable plugins"
+msgstr "Установка, обновление, включение и отключение плагинов"
+
+msgid "Installed"
+msgstr "Установленные"
+
+msgid "Installed plugins or the downloadable catalog."
+msgstr "Установленные плагины или каталог для загрузки."
+
+msgid "Installed {name} {version}"
+msgstr "Установлено: {name} {version}"
+
+msgid "Installed {name} {version} (enable it to load)"
+msgstr "Установлено: {name} {version} (включите для запуска)"
+
+msgid "Installed {}"
+msgstr "Установлено: {}"
+
+msgid "Installed {} · update available"
+msgstr "Установлено: {} · доступно обновление"
+
+msgid "Installed: v{version} ({install})"
+msgstr "Установлено: v{version} ({install})"
+
+msgid "Instant"
+msgstr "Мгновенно"
+
+msgid "Instrumental track: LRCLIB lists no lyrics for it."
+msgstr "Инструментальный трек: в LRCLIB для него нет текста."
+
+msgid "Instrumental · LRCLIB"
+msgstr "Без слов · LRCLIB"
+
+msgid "Interface"
+msgstr "Интерфейс"
+
+msgid "Interface hidden · press {} to show it again"
+msgstr "Интерфейс скрыт · нажмите {}, чтобы вернуть его"
+
+msgid "Interface language"
+msgstr "Язык интерфейса"
+
+msgid "Internet radio (radio-browser.info, SomaFM), iptv-org TV by country and category, your own M3U/IPTV playlists that refresh themselves, favorites, Search all (TV + radio), group and category chips, channel logos as a list or a grid, an XMLTV program guide (now / next) and stream info."
+msgstr "Интернет-радио (radio-browser.info, SomaFM), телеканалы iptv-org по странам и категориям, свои плейлисты M3U/IPTV с автообновлением, избранное, общий поиск по ТВ и радио, фильтры по группам и категориям, логотипы каналов списком или сеткой, телепрограмма XMLTV с текущей и следующей передачами и сведения о потоке."
+
+msgid "Interrupted when Vivi closed"
+msgstr "Прервано при закрытии Vivi"
+
+msgid "Italian"
+msgstr "Итальянский"
+
+msgid "Italy"
+msgstr "Италия"
+
+msgid "Items"
+msgstr "Элементы"
+
+msgid "Its settings and downloaded data are removed."
+msgstr "Настройки и загруженные данные будут удалены."
+
+msgid "Its settings and downloaded data stay, ready if you install it again."
+msgstr "Настройки и загруженные данные сохранятся на случай повторной установки."
+
+msgid "JSON"
+msgstr "JSON"
+
+msgid "Jamendo client ID"
+msgstr "Client ID Jamendo"
+
+msgid "Jamendo is off (no client ID in the settings)."
+msgstr "Jamendo отключён (в настройках не указан Client ID)."
+
+msgid "Jamendo needs a client ID (free at devportal.jamendo.com → Settings → Extensions → Free Music). Showing the Internet Archive only."
+msgstr "Для Jamendo нужен Client ID (бесплатно на devportal.jamendo.com → Настройки → Расширения → Бесплатная музыка). Показан только Internet Archive."
+
+msgid "Jamendo tracks stream here; download them on jamendo.com (Open on Jamendo). Jamendo's API terms do not allow in-app downloads."
+msgstr "Слушайте треки Jamendo здесь, а для скачивания выберите «Открыть на Jamendo». Условия API Jamendo запрещают скачивание из приложения."
+
+msgid "Jamendo: failed"
+msgstr "Jamendo: ошибка"
+
+msgid "Japan"
+msgstr "Япония"
+
+msgid "Japanese"
+msgstr "Японский"
+
+msgid "Japanese (Shift JIS)"
+msgstr "Японский (Shift JIS)"
+
+msgid "Jazz"
+msgstr "Джаз"
+
+msgid "Jump Back In"
+msgstr "Вернуться"
+
+msgid "Jump over intros and credits without asking; an Undo button shows for a few seconds (Alt+Shift+K undoes later too). Segments from extensions follow the extension's own setting."
+msgstr "Пропускать заставки и титры без запроса. Кнопка отмены видна несколько секунд. Для отмены позже нажмите Alt+Shift+K. Для фрагментов от расширений действуют настройки самих расширений."
+
+msgid "Jump to this line: "
+msgstr "Перейти к строке: "
+
+msgid "Jump to this line: instrumental"
+msgstr "Перейти к строке: инструментал"
+
+msgid "Jump to this line: {}"
+msgstr "Перейти к строке: {}"
+
+msgid "Jump to {}, {}"
+msgstr "Перейти к {}, {}"
+
+msgid "Karaoke"
+msgstr "Караоке"
+
+msgid "Karaoke Background"
+msgstr "Фон караоке"
+
+msgid "Karaoke Style"
+msgstr "Стиль караоке"
+
+msgid "Karaoke background"
+msgstr "Фон караоке"
+
+msgid "Karaoke background: {}"
+msgstr "Фон караоке: {}"
+
+msgid "Karaoke lyrics view"
+msgstr "Текст в режиме караоке"
+
+msgid "Karaoke style: {}"
+msgstr "Стиль караоке: {}"
+
+msgid "Karaoke text style"
+msgstr "Стиль текста караоке"
+
+msgid "Karaoke: Next background"
+msgstr "Караоке: следующий фон"
+
+msgid "Karaoke: Next text style"
+msgstr "Караоке: следующий стиль текста"
+
+msgid "Karaoke: {}"
+msgstr "Караоке: {}"
+
+msgid "Karaoke: {}, {}"
+msgstr "Караоке: {}, {}"
+
+msgid "Keep a play history"
+msgstr "Сохранять историю воспроизведения"
+
+msgid "Keep a read-ahead cache. Automatic uses it for network streams only."
+msgstr "Загружать данные заранее в кэш. В автоматическом режиме — только для сетевых потоков."
+
+msgid "Keep current"
+msgstr "Оставить текущий вариант"
+
+msgid "Keep downloaded lyrics"
+msgstr "Сохранять загруженные тексты песен"
+
+msgid "Keep downloaded subtitles as <video>.<lang>.srt beside the file (else in the cache)."
+msgstr "Сохранять загруженные субтитры рядом с видео как <video>.<lang>.srt. Иначе они останутся в кэше."
+
+msgid "Keep its data"
+msgstr "Сохранить данные"
+
+msgid "Keep pitch shift across tracks"
+msgstr "Сохранять тональность при смене трека"
+
+msgid "Keep shown for audio only"
+msgstr "Не скрывать при воспроизведении аудио"
+
+msgid "Keep shown while a panel or menu is open"
+msgstr "Не скрывать при открытой панели или меню"
+
+msgid "Keep shown while paused"
+msgstr "Не скрывать на паузе"
+
+msgid "Keep shown while the pointer is over a bar"
+msgstr "Не скрывать, пока указатель над панелью"
+
+msgid "Keep the current semitone pitch shift when opening the next track instead of resetting to 0 st."
+msgstr "При переходе к следующему треку сохранять текущий сдвиг тональности в полутонах, а не сбрасывать его до 0 полутонов."
+
+msgid "Keep the screen on while a video plays."
+msgstr "Не выключать экран при воспроизведении видео."
+
+msgid "Keep window above other windows"
+msgstr "Поверх всех окон"
+
+msgid "Keeps the picture in time with the sound on slow systems."
+msgstr "Сохранять синхронность изображения и звука на медленных компьютерах."
+
+msgid "Keyboard Shortcuts"
+msgstr "Сочетания клавиш"
+
+msgid "Keyboard shortcuts"
+msgstr "Сочетания клавиш"
+
+msgid "Kids"
+msgstr "Детям"
+
+msgid "Knee Radius"
+msgstr "Радиус сглаживания порога"
+
+msgid "Korean"
+msgstr "Корейский"
+
+msgid "L cycles Off, Text and Karaoke"
+msgstr "L переключает режимы «Выкл.», «Текст» и «Караоке»"
+
+msgid "LED"
+msgstr "Светодиоды"
+
+msgid "LED peak caps"
+msgstr "Светодиодные отметки пиков"
+
+msgid "LRCLIB (cached)"
+msgstr "LRCLIB (из кэша)"
+
+msgid "LRCLIB plain"
+msgstr "LRCLIB без синхронизации"
+
+msgid "LRCLIB synced"
+msgstr "LRCLIB с синхронизацией"
+
+msgid "Land on the exact frame instead of the nearest keyframe. Slower on some files."
+msgstr "Переходить к точному кадру вместо ближайшего ключевого. В некоторых файлах это медленнее."
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Language codes in order of preference, separated by commas, e.g. uk,en."
+msgstr "Коды языков через запятую в порядке предпочтения, например uk,en."
+
+msgid "Language of menus and dialogs."
+msgstr "Язык меню и диалоговых окон."
+
+msgid "Language: {lang}  ·  {downloads}"
+msgstr "Язык: {lang}  ·  {downloads}"
+
+msgid "Languages"
+msgstr "Языки"
+
+msgid "Large"
+msgstr "Крупный"
+
+msgid "Large hall"
+msgstr "Большой зал"
+
+msgid "Largest First"
+msgstr "Сначала самые большие"
+
+msgid "Last.fm API key"
+msgstr "Ключ API Last.fm"
+
+msgid "Latvia"
+msgstr "Латвия"
+
+msgid "Left"
+msgstr "Слева"
+
+msgid "Left click"
+msgstr "Щелчок левой кнопкой"
+
+msgid "Left double-click"
+msgstr "Двойной щелчок левой кнопкой"
+
+msgid "Length"
+msgstr "Длительность"
+
+msgid "Library"
+msgstr "Медиатека"
+
+msgid "Library folder"
+msgstr "Папка медиатеки"
+
+msgid "Library folder: {}"
+msgstr "Папка медиатеки: {}"
+
+msgid "Library folders"
+msgstr "Папки медиатеки"
+
+msgid "Licence"
+msgstr "Лицензия"
+
+msgid "Licence unknown: check the source page before reusing."
+msgstr "Лицензия неизвестна: перед повторным использованием проверьте страницу источника."
+
+msgid "Licence: {}"
+msgstr "Лицензия: {}"
+
+msgid "License"
+msgstr "Лицензия"
+
+msgid "Light"
+msgstr "Светлая"
+
+msgid "Light (non-reference frames)"
+msgstr "Лёгкий (неопорные кадры)"
+
+msgid "Line {n}: “{url}” is not a stream URL (http, https, rtsp, rtmp, udp, srt…)."
+msgstr "Строка {n}: «{url}» не является адресом потока (http, https, rtsp, rtmp, udp, srt…)."
+
+msgid "Link crop sides"
+msgstr "Связать стороны обрезки"
+
+msgid "Link to download"
+msgstr "Ссылка для скачивания"
+
+msgid "List"
+msgstr "Список"
+
+msgid "List View"
+msgstr "Список"
+
+msgid "List this plugin under Sources in the sidebar and on Home."
+msgstr "Показывать плагин в разделе «Источники» на боковой панели и на главной."
+
+msgid "List view"
+msgstr "Список"
+
+msgid "Listen Again"
+msgstr "Послушать снова"
+
+msgid "Lithuania"
+msgstr "Литва"
+
+msgid "Live"
+msgstr "Живой звук"
+
+msgid "Live stream · click the line being sung to sync"
+msgstr "Прямой эфир · нажмите на строку, которая звучит сейчас, чтобы синхронизировать"
+
+msgid "Lo-fi"
+msgstr "Lo-fi"
+
+msgid "Load"
+msgstr "Загрузить"
+
+msgid "Load add-ons on startup"
+msgstr "Загружать дополнения при запуске"
+
+msgid "Load enabled mpv scripts and downloaded plugins when Vivi starts."
+msgstr "При запуске Vivi загружать включённые скрипты mpv и скачанные плагины."
+
+msgid "Load exact matches automatically"
+msgstr "Автоматически загружать точные совпадения"
+
+msgid "Load exact matches automatically when a video opens without subtitles"
+msgstr "Автоматически загружать точные совпадения при открытии видео без субтитров"
+
+msgid "Load from Computer…"
+msgstr "Загрузить с компьютера…"
+
+msgid "Load more"
+msgstr "Загрузить ещё"
+
+msgid "Load playlist {}"
+msgstr "Загрузить плейлист {}"
+
+msgid "Load subtitle files (.srt, .ass, …) found next to the video."
+msgstr "Загружать файлы субтитров (.srt, .ass и другие) из папки с видео."
+
+msgid "Load subtitle files automatically"
+msgstr "Автоматически загружать файлы субтитров"
+
+msgid "Load {}"
+msgstr "Загрузить {}"
+
+msgid "Loaded"
+msgstr "Загружено"
+
+msgid "Loaded {}"
+msgstr "Загружено: {}"
+
+msgid "Loading countries…"
+msgstr "Загрузка списка стран…"
+
+msgid "Loading playlist…"
+msgstr "Загрузка плейлиста…"
+
+msgid "Loading subtitles"
+msgstr "Загрузка субтитров"
+
+msgid "Loading the catalog…"
+msgstr "Загрузка каталога…"
+
+msgid "Loading {}…"
+msgstr "Загрузка {}…"
+
+msgid "Loading…"
+msgstr "Загрузка…"
+
+msgid "Location"
+msgstr "Расположение"
+
+msgid "Log details"
+msgstr "Подробность журнала"
+
+msgid "Log file"
+msgstr "Файл журнала"
+
+msgid "Logged-in users get more downloads per day."
+msgstr "После входа в аккаунт доступно больше скачиваний в день."
+
+msgid "Logo"
+msgstr "Логотип"
+
+msgid "Long skip"
+msgstr "Большой шаг перемотки"
+
+msgid "Long skip backward"
+msgstr "Большой шаг назад"
+
+msgid "Long skip forward"
+msgstr "Большой шаг вперёд"
+
+msgid "Longest"
+msgstr "Сначала самые длинные"
+
+msgid "Look of the current mode"
+msgstr "Оформление текущего режима"
+
+msgid "Looking for lyrics…"
+msgstr "Поиск текста песни…"
+
+msgid "Loop File"
+msgstr "Повторять файл"
+
+msgid "Loop end"
+msgstr "Конец повтора"
+
+msgid "Loop end 0.5 s later"
+msgstr "Конец повтора на 0,5 с позже"
+
+msgid "Loop point {point}: {time}"
+msgstr "Точка повтора {point}: {time}"
+
+msgid "Loop point {point}: {time} (set {next} next)"
+msgstr "Точка повтора {point}: {time} (далее задайте {next})"
+
+msgid "Loop start"
+msgstr "Начало повтора"
+
+msgid "Loop start 0.5 s earlier"
+msgstr "Начало повтора на 0,5 с раньше"
+
+msgid "Loop {a} → {b} ({point} set)"
+msgstr "Повтор {a} → {b} (задана точка {point})"
+
+msgid "Looping {a} → {b}"
+msgstr "Повтор {a} → {b}"
+
+msgid "Loudness normalization is on"
+msgstr "Нормализация громкости включена"
+
+msgid "Low"
+msgstr "Низкий"
+
+msgid "Lower the gain where ReplayGain would push the peaks of a track past full scale."
+msgstr "Снижать усиление, если с ReplayGain пики трека превысят допустимый уровень."
+
+msgid "Lowers the volume before pausing"
+msgstr "Плавно снижать громкость перед паузой"
+
+msgid "Lyrics"
+msgstr "Текст песни"
+
+msgid "Lyrics cache cleared"
+msgstr "Кэш текстов песен очищен"
+
+msgid "Lyrics display"
+msgstr "Отображение текста песни"
+
+msgid "Lyrics display: Off / Text / Karaoke"
+msgstr "Текст песни: Выкл. / Текст / Караоке"
+
+msgid "Lyrics embedded in the file's tags"
+msgstr "Текст песни встроен в теги файла"
+
+msgid "Lyrics offset +0.1 s"
+msgstr "Сдвиг текста на +0,1 с"
+
+msgid "Lyrics offset +{} s"
+msgstr "Сдвиг текста на +{} с"
+
+msgid "Lyrics offset {}"
+msgstr "Сдвиг текста: {}"
+
+msgid "Lyrics offset {} (double-click to reset)"
+msgstr "Сдвиг текста: {} (двойной щелчок для сброса)"
+
+msgid "Lyrics offset {} s"
+msgstr "Сдвиг текста на {} с"
+
+msgid "Lyrics offset −0.1 s"
+msgstr "Сдвиг текста на −0,1 с"
+
+msgid "Lyrics saved for this track"
+msgstr "Текст песни сохранён для этого трека"
+
+msgid "Lyrics timing offset ±0.1 s (Shift: 0.5 s)"
+msgstr "Сдвиг текста ±0,1 с (Shift: 0,5 с)"
+
+msgid "Lyrics: {}"
+msgstr "Текст песни: {}"
+
+msgid "M3U / IPTV playlist"
+msgstr "Плейлист M3U / IPTV"
+
+msgid "MIT License"
+msgstr "Лицензия MIT"
+
+msgid "Machine"
+msgstr "Машинный перевод"
+
+msgid "Magma"
+msgstr "Магма"
+
+msgid "Make quiet and loud passages more even while playing (dynamic range compression)."
+msgstr "Выравнивать тихие и громкие фрагменты при воспроизведении с помощью сжатия динамического диапазона."
+
+msgid "Make video thumbnails and album covers with ffmpeg (if installed), cached in ~/.cache/vivi/thumbs."
+msgstr "Создавать миниатюры видео и обложки альбомов с помощью установленного ffmpeg. Кэш хранится в ~/.cache/vivi/thumbs."
+
+msgid "Makeup Gain"
+msgstr "Компенсация усиления"
+
+msgid "Manage"
+msgstr "Управлять"
+
+msgid "Manual lyrics removed"
+msgstr "Текст, добавленный вручную, удалён"
+
+msgid "Mark"
+msgstr "Отметить"
+
+msgid "Mark as Unwatched"
+msgstr "Отметить как непросмотренное"
+
+msgid "Mark as Watched"
+msgstr "Отметить как просмотренное"
+
+msgid "Mark intro / credits here"
+msgstr "Отметить здесь заставку или титры"
+
+msgid "Mark range for this show"
+msgstr "Отметить фрагмент для сериала"
+
+msgid "Maximum volume"
+msgstr "Максимальная громкость"
+
+msgid "Media"
+msgstr "Медиа"
+
+msgid "Media files"
+msgstr "Медиафайлы"
+
+msgid "Medium"
+msgstr "Средний"
+
+msgid "Medium (B-frames)"
+msgstr "Средний (B-кадры)"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Metadata and artwork"
+msgstr "Метаданные и обложки"
+
+msgid "Metal"
+msgstr "Метал"
+
+msgid "Middle click"
+msgstr "Щелчок средней кнопкой"
+
+msgid "Mini player"
+msgstr "Мини-плеер"
+
+msgid "Minimal"
+msgstr "Минимальный"
+
+msgid "Minimize to tray"
+msgstr "Сворачивать в область уведомлений"
+
+msgid "Minimize to tray keeps music and radio playing with an icon in the system tray (click it to bring Vivi back). Without a system tray, closing quits."
+msgstr "После сворачивания музыка и радио продолжат играть. Чтобы вернуть Vivi, нажмите значок в области уведомлений. Если её нет, при закрытии окна плеер завершит работу."
+
+msgid "Miniplayer"
+msgstr "Мини-плеер"
+
+msgid "Miniplayer (P)"
+msgstr "Мини-плеер (P)"
+
+msgid "Miniplayer on / off"
+msgstr "Вкл. / выкл. мини-плеер"
+
+msgid "Minutes"
+msgstr "Минуты"
+
+msgid "Moldova"
+msgstr "Молдова"
+
+msgid "Mono"
+msgstr "Моно"
+
+msgid "More"
+msgstr "Ещё"
+
+msgid "More Settings"
+msgstr "Другие настройки"
+
+msgid "More information"
+msgstr "Подробнее"
+
+msgid "More options (several URLs, playlist name)"
+msgstr "Дополнительно (несколько ссылок, название плейлиста)"
+
+msgid "More options: {}"
+msgstr "Дополнительно: {}"
+
+msgid "Most played"
+msgstr "Часто воспроизводимые"
+
+msgid "Most played right now"
+msgstr "Популярно сейчас"
+
+msgid "Most voted stations"
+msgstr "Станции с наибольшим числом голосов"
+
+msgid "Mountain"
+msgstr "Горы"
+
+msgid "Mouse"
+msgstr "Мышь"
+
+msgid "Mouse movement, ignoring small bumps"
+msgstr "Движение мыши без мелких смещений"
+
+msgid "Mouse near the top or bottom edge"
+msgstr "Указатель у верхнего или нижнего края"
+
+msgid "Move down"
+msgstr "Переместить вниз"
+
+msgid "Move left"
+msgstr "Переместить влево"
+
+msgid "Move right"
+msgstr "Переместить вправо"
+
+msgid "Move up"
+msgstr "Переместить вверх"
+
+msgid "Move {} down"
+msgstr "Переместить {} вниз"
+
+msgid "Move {} up"
+msgstr "Переместить {} вверх"
+
+msgid "Movies"
+msgstr "Фильмы"
+
+msgid "Music"
+msgstr "Музыка"
+
+msgid "Music Visualizer"
+msgstr "Визуализатор музыки"
+
+msgid "Music and radio (no video)"
+msgstr "Музыка и радио (без видео)"
+
+msgid "Music and radio without a video track."
+msgstr "Музыка и радио без видеодорожки."
+
+msgid "Music: SomaFM"
+msgstr "Музыка: SomaFM"
+
+msgid "Music: genres"
+msgstr "Музыка: жанры"
+
+msgid "MusicBrainz recording"
+msgstr "Запись MusicBrainz"
+
+msgid "MusicBrainz release"
+msgstr "Релиз MusicBrainz"
+
+msgid "MusicBrainz search"
+msgstr "Поиск в MusicBrainz"
+
+msgid "Mute"
+msgstr "Выключить звук"
+
+msgid "Mute {}"
+msgstr "Выключить звук: {}"
+
+msgid "My playlists"
+msgstr "Мои плейлисты"
+
+msgid "NOW PLAYING"
+msgstr "СЕЙЧАС ИГРАЕТ"
+
+msgid "NVDEC (NVIDIA)"
+msgstr "NVDEC (NVIDIA)"
+
+msgid "Names containing the video's name"
+msgstr "Имена, содержащие название видео"
+
+msgid "Needs Vivi {} or newer"
+msgstr "Требуется Vivi {} или новее"
+
+msgid "Negate Colors"
+msgstr "Инвертировать цвета"
+
+msgid "Neon"
+msgstr "Неон"
+
+msgid "Netherlands"
+msgstr "Нидерланды"
+
+msgid "Network"
+msgstr "Сеть"
+
+msgid "Network Streams"
+msgstr "Сетевые потоки"
+
+msgid "Network URL"
+msgstr "Сетевой адрес"
+
+msgid "Network streams: lyrics are looked up when the stream title changes. The song's start is unknown, so they start as a list; with synced lyrics, click the line being sung to sync them."
+msgstr "В сетевом потоке поиск текста запускается при смене названия трека. Время начала песни неизвестно, поэтому сначала текст показан списком. Если есть временные метки, нажмите на строку, которая звучит сейчас."
+
+msgid "Never"
+msgstr "Никогда"
+
+msgid "Never played"
+msgstr "Ещё не воспроизводилось"
+
+msgid "New"
+msgstr "Новое"
+
+msgid "New Playlist"
+msgstr "Новый плейлист"
+
+msgid "New Playlist…"
+msgstr "Новый плейлист…"
+
+msgid "New Preset"
+msgstr "Новый пресет"
+
+msgid "New playlist"
+msgstr "Новый плейлист"
+
+msgid "Newest"
+msgstr "Самые новые"
+
+msgid "Newest First"
+msgstr "Сначала новые"
+
+msgid "News"
+msgstr "Новости"
+
+msgid "Next"
+msgstr "Далее"
+
+msgid "Next / previous in queue"
+msgstr "Следующий / предыдущий в очереди"
+
+msgid "Next / previous visualizer mode (music and radio)"
+msgstr "Следующий / предыдущий режим визуализации (музыка и радио)"
+
+msgid "Next Item"
+msgstr "Следующий элемент"
+
+msgid "Next equalizer preset (turns it on)"
+msgstr "Следующий пресет эквалайзера (включает его)"
+
+msgid "Next in queue"
+msgstr "Следующий в очереди"
+
+msgid "Next visualizer mode"
+msgstr "Следующий режим визуализации"
+
+msgid "Night"
+msgstr "Ночь"
+
+msgid "No A-B loop point to move (Alt+A sets A)"
+msgstr "Нет точки цикла A-B для сдвига (Alt+A задаёт A)"
+
+msgid "No OpenGL driver: software rendering, video may be slow"
+msgstr "Нет драйвера OpenGL: программный вывод, видео может идти медленно"
+
+msgid "No OpenGL driver: video output is off, audio still plays"
+msgstr "Нет драйвера OpenGL: вывод видео выключен, звук воспроизводится"
+
+msgid "No audio tracks"
+msgstr "Нет аудиодорожек"
+
+msgid "No bookmarks to clear"
+msgstr "Нет закладок для удаления"
+
+msgid "No bookmarks yet"
+msgstr "Закладок пока нет"
+
+msgid "No candidates"
+msgstr "Нет вариантов"
+
+msgid "No chapters"
+msgstr "Нет глав"
+
+msgid "No cover"
+msgstr "Нет обложки"
+
+msgid "No downloaded plugins yet. Open Browse to install some."
+msgstr "Загруженных плагинов пока нет. Для установки откройте «Обзор»."
+
+msgid "No downloads yet"
+msgstr "Загрузок пока нет"
+
+msgid "No fade"
+msgstr "Без затухания"
+
+msgid "No favorite streams yet"
+msgstr "В избранном пока нет потоков"
+
+msgid "No favorites yet"
+msgstr "В избранном пока пусто"
+
+msgid "No folders yet"
+msgstr "Папок пока нет"
+
+msgid "No keys"
+msgstr "Никакие клавиши"
+
+msgid "No lyrics"
+msgstr "Нет текста песни"
+
+msgid "No lyrics for this track yet."
+msgstr "Для этого трека пока нет текста."
+
+msgid "No lyrics found"
+msgstr "Текст песни не найден"
+
+msgid "No lyrics found. Try another spelling, or only the title."
+msgstr "Текст песни не найден. Проверьте написание или укажите только название."
+
+msgid "No lyrics to embed"
+msgstr "Нет текста для встраивания"
+
+msgid "No lyrics to save"
+msgstr "Нет текста для сохранения"
+
+msgid "No lyrics to shift for this track"
+msgstr "У трека нет текста для сдвига"
+
+msgid "No match found on MusicBrainz"
+msgstr "В MusicBrainz совпадений нет"
+
+msgid "No matching commands."
+msgstr "Подходящих команд нет."
+
+msgid "No matching files"
+msgstr "Подходящих файлов нет"
+
+msgid "No matching settings"
+msgstr "Подходящих настроек нет"
+
+msgid "No music services"
+msgstr "Нет музыкальных сервисов"
+
+msgid "No network stream is playing. Pick a radio station or TV channel in Library → Streams."
+msgstr "Сетевой поток не воспроизводится. Выберите радиостанцию или телеканал в разделе «Медиатека → Потоки»."
+
+msgid "No playlists yet"
+msgstr "Плейлистов пока нет"
+
+msgid "No playlists yet. Load an M3U URL in the M3U / IPTV source, then Add to My playlists."
+msgstr "Плейлистов пока нет. Загрузите ссылку M3U в источнике «M3U / IPTV», затем нажмите «В мои плейлисты»."
+
+msgid "No plugin offers a drawer panel: turn one on in Extensions"
+msgstr "Ни один плагин не даёт выдвижную панель: включите такой в разделе «Расширения»"
+
+msgid "No presets yet. Save one from the side panel → Subtitles."
+msgstr "Пресетов пока нет. Сохраните пресет на боковой панели → Субтитры."
+
+msgid "No recent streams"
+msgstr "Нет недавних потоков"
+
+msgid "No recent streams yet"
+msgstr "Недавних потоков пока нет"
+
+msgid "No releases published yet."
+msgstr "Выпусков пока нет."
+
+msgid "No rights reserved: use it for anything."
+msgstr "Права не оговорены: используйте как угодно."
+
+msgid "No saved playlists"
+msgstr "Нет сохранённых плейлистов"
+
+msgid "No scripts yet. Put mpv .lua or .js scripts in {} and press Rescan."
+msgstr "Скриптов пока нет. Поместите скрипты mpv с расширением .lua или .js в {} и нажмите «Сканировать заново»."
+
+msgid "No settings"
+msgstr "Нет настроек"
+
+msgid "No special permissions"
+msgstr "Особые разрешения не требуются"
+
+msgid "No subtitle file"
+msgstr "Нет файла субтитров"
+
+msgid "No subtitle files in this folder."
+msgstr "В этой папке нет файлов субтитров."
+
+msgid "No subtitle tracks"
+msgstr "Нет дорожек субтитров"
+
+msgid "No subtitles found. Try another query, an IMDb id (tt…) or more languages."
+msgstr "Субтитры не найдены. Измените запрос, введите идентификатор IMDb (tt…) или добавьте языки."
+
+msgid "No such file"
+msgstr "Файл не найден"
+
+msgid "No tag backup for this file"
+msgstr "Для этого файла нет резервной копии тегов"
+
+msgid "No videos in this folder."
+msgstr "В этой папке нет видео."
+
+msgid "None"
+msgstr "Нет"
+
+msgid "Normal"
+msgstr "Обычный"
+
+msgid "Normal speed"
+msgstr "Обычная скорость"
+
+msgid "Normalize loudness"
+msgstr "Нормализовать громкость"
+
+msgid "Norway"
+msgstr "Норвегия"
+
+msgid "Not available for {} yet"
+msgstr "Для {} пока недоступно"
+
+msgid "Not loaded: \"Load add-ons on startup\" is off"
+msgstr "Не загружено: «Загружать дополнения при запуске» выключено"
+
+msgid "Not loaded: disabled"
+msgstr "Не загружено: выключено"
+
+msgid "Not played for a month"
+msgstr "Не воспроизводилось месяц"
+
+msgid "Not set"
+msgstr "Не задано"
+
+msgid "Note (optional)"
+msgstr "Заметка (необязательно)"
+
+msgid "Notes: {}"
+msgstr "Заметки: {}"
+
+msgid "Nothing"
+msgstr "Ничего"
+
+msgid "Nothing found"
+msgstr "Ничего не найдено"
+
+msgid "Nothing found. Try other words, another genre or fewer filters."
+msgstr "Ничего не найдено. Измените запрос, выберите другой жанр или уберите часть фильтров."
+
+msgid "Nothing here yet"
+msgstr "Здесь пока пусто"
+
+msgid "Nothing here yet. It fills in as you use Vivi."
+msgstr "Здесь пока пусто. Раздел заполнится по мере использования Vivi."
+
+msgid "Nothing in the library matches “{}”. Try another search, or add more folders."
+msgstr "В медиатеке ничего не найдено по запросу «{}». Измените запрос или добавьте папки."
+
+msgid "Nothing is playing"
+msgstr "Ничего не воспроизводится"
+
+msgid "Nothing matches yet"
+msgstr "Совпадений пока нет"
+
+msgid "Nothing on Home"
+msgstr "На главной пусто"
+
+msgid "Nothing playing"
+msgstr "Ничего не воспроизводится"
+
+msgid "Nothing selected to change"
+msgstr "Не выбрано, что изменить"
+
+msgid "Nothing to change: tags already match"
+msgstr "Нечего менять: теги уже совпадают"
+
+msgid "Nothing to skip here"
+msgstr "Здесь нечего пропускать"
+
+msgid "Nothing to undo"
+msgstr "Нечего отменять"
+
+msgid "Nothing was written"
+msgstr "Изменения не записаны"
+
+msgid "Nothing yet"
+msgstr "Пока пусто"
+
+msgid "Now playing: {}"
+msgstr "Сейчас играет: {}"
+
+msgid "Now playing: {}, {}"
+msgstr "Сейчас играет: {}, {}"
+
+msgid "OK"
+msgstr "ОК"
+
+msgid "OLED"
+msgstr "OLED"
+
+msgid "Off"
+msgstr "Выкл."
+
+msgid "Off (decode on the processor)"
+msgstr "Выкл. (декодирование на процессоре)"
+
+msgid "Off hides lyrics, Text is the overlay on the player, Karaoke is the full-screen view. L cycles the three."
+msgstr "«Выкл.» скрывает текст песни, «Текст» показывает его поверх видео, «Караоке» — на весь экран. Клавиша L переключает режимы."
+
+msgid "Off hides the controls of a paused video too."
+msgstr "При отключении элементы управления скрываются и на паузе."
+
+msgid "Off plays only the sound of video files."
+msgstr "При отключении воспроизводится только звук видеофайлов."
+
+msgid "Off plays video without sound."
+msgstr "При отключении видео воспроизводится без звука."
+
+msgid "Off, repeat the current file, or repeat the whole queue."
+msgstr "Без повтора, повтор текущего файла или всей очереди."
+
+msgid "Off: files open paused, ready to play."
+msgstr "Выкл.: файлы открываются на паузе и готовы к воспроизведению."
+
+msgid "Offer to always skip for a show"
+msgstr "Предлагать постоянный пропуск для сериала"
+
+msgid "Offline Downloads is not enabled; using the built-in downloader."
+msgstr "«Офлайн-загрузки» отключены; используется встроенный загрузчик."
+
+msgid "Offline Downloads queue"
+msgstr "Очередь «Офлайн-загрузок»"
+
+msgid "Offset"
+msgstr "Сдвиг"
+
+msgid "Oldest First"
+msgstr "Сначала старые"
+
+msgid "One"
+msgstr "Один"
+
+msgid "One Skip button for intros, credits and the segments extensions such as SponsorBlock find: from chapter names, your per-show ranges or the extension. Skip, ask or off per category, Undo after automatic skips, Alt+K / Alt+Shift+K."
+msgstr "Одна кнопка «Пропустить» для заставок, титров и фрагментов, найденных расширениями вроде SponsorBlock. Vivi учитывает названия глав, ваши отметки для сериала и данные расширений. Для каждой категории можно включить пропуск, включить запрос подтверждения или отключить пропуск. Автопропуск можно отменить. Клавиши Alt+K и Alt+Shift+K."
+
+msgid "One frame back / forward (paused; 1 s while playing)"
+msgstr "На кадр назад / вперёд (на паузе; 1 с при воспроизведении)"
+
+msgid "Online video"
+msgstr "Онлайн-видео"
+
+msgid "Only in fullscreen"
+msgstr "Только на весь экран"
+
+msgid "Opacity of the text color."
+msgstr "Непрозрачность текста."
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Open Advanced Settings"
+msgstr "Открыть расширенные настройки"
+
+msgid "Open Equalizer"
+msgstr "Открыть эквалайзер"
+
+msgid "Open Extensions"
+msgstr "Открыть расширения"
+
+msgid "Open File(s)"
+msgstr "Открыть файл(ы)"
+
+msgid "Open Folder"
+msgstr "Открыть папку"
+
+msgid "Open Media"
+msgstr "Открыть медиа"
+
+msgid "Open Music"
+msgstr "Открыть музыку"
+
+msgid "Open Network Stream"
+msgstr "Открыть сетевой поток"
+
+msgid "Open Recent"
+msgstr "Недавние файлы"
+
+msgid "Open Source"
+msgstr "Открыть источник"
+
+msgid "Open Stream / URL…"
+msgstr "Открыть поток или ссылку…"
+
+msgid "Open Vivi at the size and place it had when it was closed."
+msgstr "Запоминать размер и положение окна Vivi при закрытии."
+
+msgid "Open Vivi at the size it had when it was closed. Wayland compositors choose where windows open."
+msgstr "Запоминать размер окна Vivi при закрытии. В Wayland положение окна выбирает оконный менеджер."
+
+msgid "Open a file first"
+msgstr "Сначала откройте файл"
+
+msgid "Open a file, or add folders in Settings → Library (Ctrl+,). Drop files anywhere to play."
+msgstr "Откройте файл или добавьте папки в разделе «Настройки → Медиатека» (Ctrl+,). Для воспроизведения перетащите файлы в любую часть окна."
+
+msgid "Open a local control socket for vivi-mcp (MCP server for AI agents). Off: agents and scripts are refused at once."
+msgstr "Открыть локальный сокет управления для vivi-mcp (MCP-сервера для ИИ-агентов). При отключении доступ агентов и скриптов сразу блокируется."
+
+msgid "Open a local file or click the folder bar to choose a folder."
+msgstr "Откройте локальный файл или нажмите на панель папок, чтобы выбрать папку."
+
+msgid "Open catalog"
+msgstr "Открыть каталог"
+
+msgid "Open file"
+msgstr "Открыть файл"
+
+msgid "Open files or add them to the queue"
+msgstr "Открыть файлы или добавить их в очередь"
+
+msgid "Open folder"
+msgstr "Открыть папку"
+
+msgid "Open it first, then favorite a stream"
+msgstr "Сначала откройте поток, затем добавьте его в избранное"
+
+msgid "Open media"
+msgstr "Открыть медиа"
+
+msgid "Open on Internet Archive"
+msgstr "Открыть в Internet Archive"
+
+msgid "Open on Jamendo"
+msgstr "Открыть на Jamendo"
+
+msgid "Open release page"
+msgstr "Открыть страницу выпуска"
+
+msgid "Open stream"
+msgstr "Открыть поток"
+
+msgid "Open {}"
+msgstr "Открыть {}"
+
+msgid "Open {} ({})"
+msgstr "Открыть {} ({})"
+
+msgid "OpenSubtitles API key"
+msgstr "Ключ API OpenSubtitles"
+
+msgid "OpenSubtitles Pick"
+msgstr "Выбор в OpenSubtitles"
+
+msgid "OpenSubtitles did not answer in time; try again"
+msgstr "OpenSubtitles не ответил вовремя. Повторите попытку"
+
+msgid "OpenSubtitles error {}"
+msgstr "Ошибка OpenSubtitles: {}"
+
+msgid "OpenSubtitles needs an API key. Get a free one at opensubtitles.com/consumers and enter it in Settings → Extensions → Subtitle Search."
+msgstr "Для OpenSubtitles нужен ключ API. Получите его бесплатно на opensubtitles.com/consumers и укажите в разделе «Настройки → Расширения → Поиск субтитров»."
+
+msgid "OpenSubtitles rejected the API key or login"
+msgstr "OpenSubtitles отклонил ключ API или данные для входа"
+
+msgid "OpenSubtitles sent an empty subtitle file"
+msgstr "OpenSubtitles отправил пустой файл субтитров"
+
+msgid "OpenSubtitles: answer too large"
+msgstr "OpenSubtitles: слишком большой ответ"
+
+msgid "OpenSubtitles: daily download limit reached"
+msgstr "OpenSubtitles: исчерпан суточный лимит скачиваний"
+
+msgid "OpenSubtitles: login failed"
+msgstr "OpenSubtitles: не удалось войти"
+
+msgid "OpenSubtitles: network error"
+msgstr "OpenSubtitles: ошибка сети"
+
+msgid "OpenSubtitles: too many requests, try again later"
+msgstr "OpenSubtitles: слишком много запросов. Повторите позже"
+
+msgid "OpenSubtitles: unexpected redirect"
+msgstr "OpenSubtitles: неожиданное перенаправление"
+
+msgid "OpenSubtitles: unreadable answer"
+msgstr "OpenSubtitles: ответ не удалось прочитать"
+
+msgid "OpenSubtitles: {} (check the API key and login)"
+msgstr "OpenSubtitles: {} (проверьте ключ API и данные для входа)"
+
+msgid "Opening. {}"
+msgstr "Открытие. {}"
+
+msgid "Opening…"
+msgstr "Открытие…"
+
+msgid "Opens a prefilled GitHub issue"
+msgstr "Открывает подготовленное обращение на GitHub"
+
+msgid "Opens submenu"
+msgstr "Открывает подменю"
+
+msgid "Opens the preview dialog for the current file."
+msgstr "Открывает окно предпросмотра для текущего файла."
+
+msgid "Opens the search and browse dialog."
+msgstr "Открывает окно поиска и обзора."
+
+msgid "Optional XMLTV guide URL(s) (.xml or .xml.gz) for channels with a tvg-id, in addition to the playlist's own url-tvg. Only the next 12 hours are kept."
+msgstr "Дополнительные адреса телепрограмм XMLTV (.xml или .xml.gz) для каналов с tvg-id помимо url-tvg из плейлиста. Сохраняются только ближайшие 12 часов."
+
+msgid "Optional. Genre from Last.fm's top tags; create a free key at last.fm/api/account/create."
+msgstr "Необязательно. Жанр по популярным тегам Last.fm. Бесплатный ключ доступен на last.fm/api/account/create."
+
+msgid "Optional. Register a free application at acoustid.org/new-application for audio fingerprint matching; without it songs are matched by tags or file name."
+msgstr "Необязательно. Для распознавания по звуковому отпечатку зарегистрируйте бесплатное приложение на acoustid.org/new-application. Иначе поиск идёт по тегам или имени файла."
+
+msgid "Optional. Year, genre/style and cover from Discogs; personal access token from discogs.com/settings/developers."
+msgstr "Необязательно. Год, жанр, стиль и обложка из Discogs. Личный токен доступа можно получить на discogs.com/settings/developers."
+
+msgid "Order"
+msgstr "Порядок"
+
+msgid "Original tags restored"
+msgstr "Исходные теги восстановлены"
+
+msgid "Other codes…"
+msgstr "Другие коды…"
+
+msgid "Other colors can be set as #RRGGBB in config.toml."
+msgstr "Другие цвета можно задать в config.toml в формате #RRGGBB."
+
+msgid "Outline Color"
+msgstr "Цвет обводки"
+
+msgid "Outline color"
+msgstr "Цвет обводки"
+
+msgid "Outline thickness"
+msgstr "Толщина обводки"
+
+msgid "Output"
+msgstr "Вывод"
+
+msgid "Output Device"
+msgstr "Устройство вывода"
+
+msgid "Output device"
+msgstr "Устройство вывода"
+
+msgid "Over 6 min"
+msgstr "Дольше 6 мин"
+
+msgid "Over the video, together with the bars."
+msgstr "Поверх видео вместе с панелями."
+
+msgid "Override Embedded Style"
+msgstr "Заменить встроенный стиль"
+
+msgid "PNG keeps every pixel; JPG and WebP files are smaller."
+msgstr "PNG сохраняет каждый пиксель. Файлы JPG и WebP занимают меньше места."
+
+msgid "Pan & scan to fill"
+msgstr "Заполнить экран с обрезкой"
+
+msgid "Panel transparency"
+msgstr "Прозрачность панелей"
+
+msgid "Particles"
+msgstr "Частицы"
+
+msgid "Party"
+msgstr "Вечеринка"
+
+msgid "Passthrough"
+msgstr "Сквозная передача"
+
+msgid "Password (optional)"
+msgstr "Пароль (необязательно)"
+
+msgid "Paste a URL or search"
+msgstr "Вставьте ссылку или начните поиск"
+
+msgid "Paste a link to download"
+msgstr "Вставьте ссылку для скачивания"
+
+msgid "Paste a playlist URL or path (.m3u / .m3u8), or Choose file…"
+msgstr "Вставьте ссылку или путь к плейлисту (.m3u / .m3u8) или «Выбрать файл…»"
+
+msgid "Paste a stream or video URL, or type to search"
+msgstr "Вставьте ссылку на поток или видео либо введите запрос"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Paused"
+msgstr "Приостановлено"
+
+msgid "Paused · {done} of {total}"
+msgstr "Приостановлено · {done} из {total}"
+
+msgid "Pausing after {n} file (this one included)"
+msgid_plural "Pausing after {n} files (this one included)"
+msgstr[0] "Пауза после {n} файла (включая этот)"
+msgstr[1] "Пауза после {n} файлов (включая этот)"
+msgstr[2] "Пауза после {n} файлов (включая этот)"
+
+msgid "Pausing at the end of this chapter"
+msgstr "Пауза в конце этой главы"
+
+msgid "Pausing at the end of this file"
+msgstr "Пауза в конце этого файла"
+
+msgid "Pausing in {}"
+msgstr "Пауза через {}"
+
+msgid "Per category or source"
+msgstr "По категории или источнику"
+
+msgid "Per-show presets"
+msgstr "Пресеты сериалов"
+
+msgid "Per-show ranges"
+msgstr "Интервалы для каждого сериала"
+
+msgid "Percent"
+msgstr "Проценты"
+
+msgid "Performance"
+msgstr "Производительность"
+
+msgid "Phone or tablet"
+msgstr "Телефон или планшет"
+
+msgid "Phone remote control"
+msgstr "Управление с телефона"
+
+msgid "Pick the download folder with a dialog."
+msgstr "Выбрать папку загрузок в диалоговом окне."
+
+msgid "Pick up scripts added since Vivi started."
+msgstr "Найти скрипты, добавленные после запуска Vivi."
+
+msgid "Picture"
+msgstr "Изображение"
+
+msgid "Pitch"
+msgstr "Тональность"
+
+msgid "Pitch +1 semitone"
+msgstr "Тональность +1 полутон"
+
+msgid "Pitch +1 semitone (tempo unchanged)"
+msgstr "Тональность +1 полутон (темп без изменений)"
+
+msgid "Pitch Shift"
+msgstr "Сдвиг тональности"
+
+msgid "Pitch {} (double-click to reset)"
+msgstr "Тональность: {} (двойной щелчок для сброса)"
+
+msgid "Pitch −1 semitone"
+msgstr "Тональность −1 полутон"
+
+msgid "Pitch −1 semitone (tempo unchanged)"
+msgstr "Тональность −1 полутон (темп без изменений)"
+
+msgid "Pitch: {}"
+msgstr "Тональность: {}"
+
+msgid "Plain"
+msgstr "Обычный"
+
+msgid "Plain lyrics"
+msgstr "Текст без синхронизации"
+
+msgid "Plain lyrics have no timing to shift"
+msgstr "У текста без синхронизации нет временных меток для сдвига"
+
+msgid "Plain thin"
+msgstr "Обычный тонкий"
+
+msgid "Plain, {count}: {first}"
+msgstr "Без синхронизации, {count}: {first}"
+
+msgid "Play"
+msgstr "Воспроизвести"
+
+msgid "Play / pause"
+msgstr "Воспроизведение / пауза"
+
+msgid "Play / pause (default, Settings → Controls → Mouse)"
+msgstr "Воспроизведение / пауза (по умолчанию, Настройки → Управление → Мышь)"
+
+msgid "Play a local file first"
+msgstr "Сначала запустите локальный файл"
+
+msgid "Play backwards (mpv play-direction)"
+msgstr "Воспроизводить в обратном направлении (play-direction в mpv)"
+
+msgid "Play controls"
+msgstr "Управление воспроизведением"
+
+msgid "Play from Here"
+msgstr "Воспроизвести отсюда"
+
+msgid "Play music tracks back to back without a gap. Video and streams are not affected."
+msgstr "Воспроизводить музыку без пауз между треками. На видео и потоки это не влияет."
+
+msgid "Play now"
+msgstr "Воспроизвести сейчас"
+
+msgid "Play {}"
+msgstr "Воспроизвести {}"
+
+msgid "Playback"
+msgstr "Воспроизведение"
+
+msgid "Playback by libmpv (mpv.io) · Interface by Slint (slint.dev)"
+msgstr "Воспроизведение — libmpv (mpv.io) · Интерфейс — Slint (slint.dev)"
+
+msgid "Playback controls"
+msgstr "Управление воспроизведением"
+
+msgid "Playback speed"
+msgstr "Скорость воспроизведения"
+
+msgid "Playback speed down / up"
+msgstr "Замедлить / ускорить воспроизведение"
+
+msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is installed but off."
+msgstr "Сведения о прослушанных треках отправляет расширение Scrobbler (Last.fm, ListenBrainz). Оно установлено, но отключено."
+
+msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is not installed: Install opens it in Extensions, where it asks for its permissions first."
+msgstr "Сведения о прослушанных треках отправляет расширение Scrobbler (Last.fm, ListenBrainz). Оно не установлено. Нажмите «Установить», чтобы открыть его в разделе «Расширения» и проверить запрашиваемые разрешения."
+
+msgid "Player"
+msgstr "Плеер"
+
+msgid "Player bar icons"
+msgstr "Значки на панелях плеера"
+
+msgid "Player side drawer"
+msgstr "Боковая панель плеера"
+
+msgid "Playing at {}"
+msgstr "Воспроизведение на скорости {}"
+
+msgid "Playing {artist} — {title}"
+msgstr "Сейчас играет {artist} — {title}"
+
+msgid "Playing {artist} — {title} (downloaded copy)"
+msgstr "Сейчас играет {artist} — {title} (загруженная копия)"
+
+msgid "Playing {}"
+msgstr "Сейчас играет {}"
+
+msgid "Playlist"
+msgstr "Плейлист"
+
+msgid "Playlist Details"
+msgstr "Сведения о плейлисте"
+
+msgid "Playlist Name"
+msgstr "Название плейлиста"
+
+msgid "Playlist name"
+msgstr "Название плейлиста"
+
+msgid "Playlist path or URL (.m3u / .m3u8), Choose file…, or a TV channel name"
+msgstr "Путь или ссылка на плейлист (.m3u / .m3u8), «Выбрать файл…» или название телеканала"
+
+msgid "Playlist thumbnail"
+msgstr "Миниатюра плейлиста"
+
+msgid "Playlists"
+msgstr "Плейлисты"
+
+msgid "Plugin"
+msgstr "Плагин"
+
+msgid "Plugin catalog"
+msgstr "Каталог плагинов"
+
+msgid "Plugin catalog on the web"
+msgstr "Каталог плагинов в интернете"
+
+msgid "Plugin updates available: {} (Settings → Extensions)"
+msgstr "Доступны обновления плагинов: {} («Настройки → Расширения»)"
+
+msgid "Plugins"
+msgstr "Плагины"
+
+msgid "Plugins that can notify (for example when a download finishes) show a system notification. Off: the message shows in the player instead."
+msgstr "Плагины, которые могут уведомлять (например, когда загрузка завершается), показывают системное уведомление. Выкл.: сообщение появляется в плеере."
+
+msgid "Poland"
+msgstr "Польша"
+
+msgid "Polish"
+msgstr "Польский"
+
+msgid "Pop"
+msgstr "Поп"
+
+msgid "Pop-up slider"
+msgstr "Всплывающий ползунок"
+
+msgid "Popular"
+msgstr "Популярное"
+
+msgid "Popup"
+msgstr "Всплывающее окно"
+
+msgid "Portugal"
+msgstr "Португалия"
+
+msgid "Portuguese (BR)"
+msgstr "Португальский (Бразилия)"
+
+msgid "Position"
+msgstr "Положение"
+
+msgid "Position in Sources"
+msgstr "Место в разделе «Источники»"
+
+msgid "Position on Home"
+msgstr "Место на главной"
+
+msgid "Posterize"
+msgstr "Постеризация"
+
+msgid "Power"
+msgstr "Расширенный"
+
+msgid "Preamp"
+msgstr "Предусиление"
+
+msgid "Preamp (dB)"
+msgstr "Предусиление (дБ)"
+
+msgid "Preferred audio language"
+msgstr "Предпочтительный язык аудио"
+
+msgid "Preferred language"
+msgstr "Предпочтительный язык"
+
+msgid "Preferred video quality"
+msgstr "Предпочтительное качество видео"
+
+msgid "Preset name"
+msgstr "Название пресета"
+
+msgid "Preset saved for “{}”"
+msgstr "Пресет для «{}» сохранён"
+
+msgid "Press ? or Esc to close · also in Settings → Controls → Keyboard Shortcuts"
+msgstr "Нажмите ? или Esc для выхода · также в разделе «Настройки → Управление → Сочетания клавиш»"
+
+msgid "Press Go for the most popular stations"
+msgstr "Нажмите «Поиск», чтобы показать самые популярные станции"
+
+msgid "Press Go to show favorites"
+msgstr "Нажмите «Поиск», чтобы показать избранное"
+
+msgid "Press Go to show recently played streams"
+msgstr "Нажмите «Поиск», чтобы показать недавние потоки"
+
+msgid "Press once at the start of the intro (or credits) and again at its end."
+msgstr "Нажмите один раз в начале заставки или титров и ещё раз в конце."
+
+msgid "Prevent clipping"
+msgstr "Предотвращать перегрузку"
+
+msgid "Preview only"
+msgstr "Только прослушивание"
+
+msgid "Preview ready{}"
+msgstr "Предпросмотр готов{}"
+
+msgid "Preview text (uses one download)"
+msgstr "Предпросмотр текста (расходует одну загрузку)"
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Previous Item"
+msgstr "Предыдущий элемент"
+
+msgid "Previous in queue"
+msgstr "Предыдущий в очереди"
+
+msgid "Previous tags, cover and name restored"
+msgstr "Прежние теги, обложка и имя восстановлены"
+
+msgid "Previous tags, covers and file names restored"
+msgstr "Прежние теги, обложки и имена файлов восстановлены"
+
+msgid "Previous visualizer mode"
+msgstr "Предыдущий режим визуализации"
+
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+msgid "Profile"
+msgstr "Профиль"
+
+msgid "Profile: {}"
+msgstr "Профиль: {}"
+
+msgid "Program guide (XMLTV)"
+msgstr "Телепрограмма (XMLTV)"
+
+msgid "Progress bar"
+msgstr "Полоса воспроизведения"
+
+msgid "Progress bar: {}"
+msgstr "Полоса воспроизведения: {}"
+
+msgid "Properties & Metadata"
+msgstr "Свойства и метаданные"
+
+msgid "Properties: {}"
+msgstr "Свойства: {}"
+
+msgid "Proposed"
+msgstr "Предложено"
+
+msgid "Proxy"
+msgstr "Прокси"
+
+msgid "Public Domain Mark"
+msgstr "Знак общественного достояния"
+
+msgid "Public domain"
+msgstr "Общественное достояние"
+
+msgid "Puts back the tags of the playing file from before the first auto-tag."
+msgstr "Возвращает теги текущего файла в состояние до первого автотегирования."
+
+msgid "QR code"
+msgstr "QR-код"
+
+msgid "Quality picked for online videos (links and streams played with yt-dlp)."
+msgstr "Качество, выбранное для онлайн-видео (ссылки и потоки, которые играет yt-dlp)."
+
+msgid "Queue"
+msgstr "Очередь"
+
+msgid "Queue is empty"
+msgstr "Очередь пуста"
+
+msgid "Queue {}"
+msgstr "Очередь {}"
+
+msgid "Queued"
+msgstr "В очереди"
+
+msgid "Queued {}"
+msgstr "В очереди: {}"
+
+msgid "Queued {}."
+msgstr "В очереди: {}."
+
+msgid "Quit"
+msgstr "Выйти"
+
+msgid "Quit Vivi"
+msgstr "Выйти из Vivi"
+
+msgid "RELEASE NOTES"
+msgstr "ЧТО НОВОГО"
+
+msgid "RMS / Peak"
+msgstr "RMS / пик"
+
+msgid "Radial"
+msgstr "Радиальный"
+
+msgid "Radio"
+msgstr "Радио"
+
+msgid "Radio & TV"
+msgstr "Радио и ТВ"
+
+msgid "Radio lyrics"
+msgstr "Тексты песен на радио"
+
+msgid "Radio: by country"
+msgstr "Радио: по странам"
+
+msgid "Radio: by genre"
+msgstr "Радио: по жанрам"
+
+msgid "Radio: search"
+msgstr "Радио: поиск"
+
+msgid "Radio: top voted"
+msgstr "Радио: по голосам"
+
+msgid "Range starts at {}; mark again at its end"
+msgstr "Начало фрагмента — {}. Нажмите ещё раз в конце"
+
+msgid "Rating: {rating} / 10 ({votes})"
+msgstr "Оценка: {rating} / 10 ({votes})"
+
+msgid "Ratio"
+msgstr "Соотношение"
+
+msgid "Rays"
+msgstr "Лучи"
+
+msgid "Read ahead (s)"
+msgstr "Предварительная загрузка (с)"
+
+msgid "Recent"
+msgstr "Недавние"
+
+msgid "Recent files cleared"
+msgstr "Список недавних файлов очищен"
+
+msgid "Recent streams"
+msgstr "Недавние потоки"
+
+msgid "Recently Added"
+msgstr "Недавно добавленные"
+
+msgid "Recently Played"
+msgstr "Недавно воспроизведённые"
+
+msgid "Recently played"
+msgstr "Недавно воспроизведённые"
+
+msgid "Recommended"
+msgstr "Рекомендуется"
+
+msgid "Record"
+msgstr "Записать"
+
+msgid "Recording"
+msgstr "Запись"
+
+msgid "Recording stopped · saved to {}"
+msgstr "Запись остановлена · сохранено в {}"
+
+msgid "Recording to {path} · press {key} to stop"
+msgstr "Запись в {path} · нажмите {key} для остановки"
+
+msgid "Refresh"
+msgstr "Обновить"
+
+msgid "Refresh my playlists"
+msgstr "Обновить мои плейлисты"
+
+msgid "Refreshed. {}."
+msgstr "Обновлено. {}."
+
+msgid "Refreshing your playlists…"
+msgstr "Обновление ваших плейлистов…"
+
+msgid "Refreshing…"
+msgstr "Обновление…"
+
+msgid "Refuse HTTPS streams whose certificate the system does not trust."
+msgstr "Отклонять потоки HTTPS, если система не доверяет их сертификату."
+
+msgid "Reggae"
+msgstr "Регги"
+
+msgid "Relaxing"
+msgstr "Расслабляющее"
+
+msgid "Release"
+msgstr "Спад"
+
+msgid "Release: {}"
+msgstr "Релиз: {}"
+
+msgid "Remember the playback position"
+msgstr "Запоминать позицию воспроизведения"
+
+msgid "Remember window size and position"
+msgstr "Запоминать размер и положение окна"
+
+msgid "Remix allowed"
+msgstr "Ремиксы разрешены"
+
+msgid "Remote Control is on: pair a phone, change the port or the PIN in its settings."
+msgstr "Удалённое управление включено. В его настройках можно подключить телефон, изменить порт или ПИН-код."
+
+msgid "Remote control: agent socket and phone remote are on"
+msgstr "Удалённое управление: сокет агента и пульт на телефоне включены"
+
+msgid "Remote control: the agent socket (vivi-mcp) is on"
+msgstr "Удалённое управление: сокет агента (vivi-mcp) включён"
+
+msgid "Remote control: the agent socket is on; the phone remote is turned off and stops after restart"
+msgstr "Удалённое управление: сокет агента включён. Пульт на телефоне отключится после перезапуска"
+
+msgid "Remote control: the phone remote is on"
+msgstr "Удалённое управление: пульт на телефоне включён"
+
+msgid "Remote control: the phone remote is turned off and stops after restart"
+msgstr "Удалённое управление: пульт на телефоне отключится после перезапуска"
+
+msgid "Remotes"
+msgstr "Удалённое управление"
+
+msgid "Remove"
+msgstr "Убрать"
+
+msgid "Remove from Favorites"
+msgstr "Убрать из избранного"
+
+msgid "Remove from Recent"
+msgstr "Убрать из недавних"
+
+msgid "Remove from Recent: {}"
+msgstr "Убрать из недавних: {}"
+
+msgid "Remove from bar"
+msgstr "Убрать с панели"
+
+msgid "Remove from favorites"
+msgstr "Убрать из избранного"
+
+msgid "Remove from list"
+msgstr "Убрать из списка"
+
+msgid "Remove from queue"
+msgstr "Убрать из очереди"
+
+msgid "Remove from the library"
+msgstr "Убрать из медиатеки"
+
+msgid "Remove selected"
+msgstr "Убрать выбранное"
+
+msgid "Remove the comb-like lines of interlaced video (TV recordings, DVDs). Automatic only does it for interlaced video."
+msgstr "Убирать «гребёнку» на видео с чересстрочной развёрткой (телезаписи, DVD). В автоматическом режиме обработка применяется только к таким видео."
+
+msgid "Remove {}"
+msgstr "Убрать {}"
+
+msgid "Removed playlist {}"
+msgstr "Плейлист {} убран"
+
+msgid "Removed {}"
+msgstr "Убрано: {}"
+
+msgid "Removed {} from favorites"
+msgstr "Убрано из избранного: {}"
+
+msgid "Rename"
+msgstr "Переименовать"
+
+msgid "Rename {}"
+msgstr "Переименовать {}"
+
+msgid "Rendering"
+msgstr "Отрисовка"
+
+msgid "Reorder {}"
+msgstr "Изменить порядок: {}"
+
+msgid "Repeat"
+msgstr "Повтор"
+
+msgid "Repeat Queue"
+msgstr "Повторять очередь"
+
+msgid "Replace"
+msgstr "Заменить"
+
+msgid "Replace cover"
+msgstr "Заменить обложку"
+
+msgid "Replay"
+msgstr "Воспроизвести снова"
+
+msgid "ReplayGain"
+msgstr "ReplayGain"
+
+msgid "ReplayGain ({}) and loudness normalization are on"
+msgstr "Включены ReplayGain ({}) и нормализация громкости"
+
+msgid "ReplayGain ({}) is on"
+msgstr "ReplayGain ({}) включён"
+
+msgid "Report a bug"
+msgstr "Сообщить об ошибке"
+
+msgid "Required. Create a free consumer key at opensubtitles.com/consumers."
+msgstr "Обязательное поле. Получите бесплатный ключ на opensubtitles.com/consumers."
+
+msgid "Rescan"
+msgstr "Сканировать заново"
+
+msgid "Rescan scripts"
+msgstr "Найти скрипты заново"
+
+msgid "Reset"
+msgstr "Сбросить"
+
+msgid "Reset Home Widgets"
+msgstr "Сбросить виджеты на главной"
+
+msgid "Reset Home widgets to the defaults?"
+msgstr "Вернуть стандартные виджеты на главной?"
+
+msgid "Reset offset"
+msgstr "Сбросить сдвиг"
+
+msgid "Reset pick"
+msgstr "Сбросить выбор"
+
+msgid "Reset picture"
+msgstr "Сбросить настройки изображения"
+
+msgid "Reset pitch to 0 st"
+msgstr "Вернуть исходную тональность (0 полутонов)"
+
+msgid "Reset playback speed (1×)"
+msgstr "Сбросить скорость воспроизведения (1×)"
+
+msgid "Reset to default"
+msgstr "Вернуть значение по умолчанию"
+
+msgid "Reset {} to default"
+msgstr "Вернуть значение по умолчанию для {}"
+
+msgid "Resize window to fit video"
+msgstr "Подогнать окно под видео"
+
+msgid "Restarts the timer"
+msgstr "Перезапускает таймер"
+
+msgid "Restore"
+msgstr "Восстановить"
+
+msgid "Restore original tags"
+msgstr "Восстановить исходные теги"
+
+msgid "Results"
+msgstr "Результаты"
+
+msgid "Results for “{}”"
+msgstr "Результаты по запросу «{}»"
+
+msgid "Results, grid"
+msgstr "Результаты, сетка"
+
+msgid "Resume"
+msgstr "Продолжить"
+
+msgid "Resume positions cleared"
+msgstr "Сохранённые позиции воспроизведения удалены"
+
+msgid "Resume {}"
+msgstr "Продолжить {}"
+
+msgid "Resume ▸"
+msgstr "Продолжить ▸"
+
+msgid "Resumed from {}"
+msgstr "Продолжено с {}"
+
+msgid "Resync"
+msgstr "Синхронизировать заново"
+
+msgid "Retry"
+msgstr "Повторить"
+
+msgid "Reverb"
+msgstr "Реверберация"
+
+msgid "Reverse"
+msgstr "Реверс"
+
+msgid "Reverse scroll direction"
+msgstr "Обратить направление прокрутки"
+
+msgid "Review all files…"
+msgstr "Просмотреть все файлы…"
+
+msgid "Review changes…"
+msgstr "Проверить изменения…"
+
+msgid "Review tags"
+msgstr "Проверить теги"
+
+msgid "Right"
+msgstr "Справа"
+
+msgid "Right-click"
+msgstr "Щелчок правой кнопкой"
+
+msgid "Right-click on a library item"
+msgstr "Правый щелчок по элементу медиатеки"
+
+msgid "Right-click on the player"
+msgstr "Правый щелчок по плееру"
+
+msgid "Rock"
+msgstr "Рок"
+
+msgid "Roll back"
+msgstr "Вернуть прежнюю версию"
+
+msgid "Rolled back to {}. Restart Vivi to use it"
+msgstr "Восстановлена версия {}. Перезапустите Vivi, чтобы её применить"
+
+msgid "Romania"
+msgstr "Румыния"
+
+msgid "Romantic"
+msgstr "Романтичное"
+
+msgid "Rotate"
+msgstr "Повернуть"
+
+msgid "Rotate 90°"
+msgstr "Повернуть на 90°"
+
+msgid "Run"
+msgstr "Запустить"
+
+msgid "Russian"
+msgstr "Русский"
+
+msgid "S is ⅓ of the row, M is ⅔, L is full width."
+msgstr "S — треть строки, M — две трети, L — вся ширина."
+
+msgid "Sad"
+msgstr "Грустное"
+
+msgid "Same name as the video"
+msgstr "Как у видео"
+
+msgid "Saturation"
+msgstr "Насыщенность"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Save .lrc"
+msgstr "Сохранить .lrc"
+
+msgid "Save .lrc next to the song"
+msgstr "Сохранить .lrc рядом с песней"
+
+msgid "Save a log"
+msgstr "Сохранить журнал"
+
+msgid "Save as .lrc"
+msgstr "Сохранить как .lrc"
+
+msgid "Save as Playlist"
+msgstr "Сохранить как плейлист"
+
+msgid "Save bookmarks as chapters"
+msgstr "Сохранить закладки как главы"
+
+msgid "Save chapters…"
+msgstr "Сохранить главы…"
+
+msgid "Save next to the video"
+msgstr "Сохранить рядом с видео"
+
+msgid "Save preset for this show"
+msgstr "Сохранить пресет для этого сериала"
+
+msgid "Save queue as playlist"
+msgstr "Сохранить очередь как плейлист"
+
+msgid "Save recordings to"
+msgstr "Папка для записей"
+
+msgid "Save snapshots to"
+msgstr "Папка для снимков"
+
+msgid "Save the current queue as a playlist to see it here."
+msgstr "Сохраните текущую очередь как плейлист, чтобы он появился здесь."
+
+msgid "Save the queue from the side panel, or create a playlist to see it here."
+msgstr "Сохраните очередь с боковой панели или создайте плейлист, чтобы он появился здесь."
+
+msgid "Saved per file"
+msgstr "Сохраняется для каждого файла"
+
+msgid "Saved per track · [ ] ±0.1 s, Shift ±0.5 s"
+msgstr "Для каждого трека · [ ] ±0,1 с, с Shift ±0,5 с"
+
+msgid "Saved the queue as a playlist"
+msgstr "Очередь сохранена как плейлист"
+
+msgid "Saved to {}"
+msgstr "Сохранено в {}"
+
+msgid "Saved {start}–{end} for “{show}”"
+msgstr "Сохранён отрезок {start}–{end} для «{show}»"
+
+msgid "Saved {}"
+msgstr "Сохранено {}"
+
+msgid "Saved “{}”"
+msgstr "Сохранено «{}»"
+
+msgid "Saved “{}” to Playlists"
+msgstr "«{}» добавлено в плейлисты"
+
+msgid "Saves delays, subtitle size/position and track languages for “{}”. Applied automatically to other episodes."
+msgstr "Сохраняет задержки, размер и положение субтитров, а также языки дорожек для «{}». Настройки автоматически применяются к другим сериям."
+
+msgid "Scanned for video and music, sub-folders included. Vivi also rescans on start."
+msgstr "Поиск видео и музыки включает вложенные папки. При запуске Vivi проверяет их снова."
+
+msgid "Scanning folder…"
+msgstr "Проверка папки…"
+
+msgid "Scanning…"
+msgstr "Поиск файлов…"
+
+msgid "Scope"
+msgstr "Осциллограф"
+
+msgid "Scripts folder"
+msgstr "Папка скриптов"
+
+msgid "Scrobbling"
+msgstr "Скробблинг"
+
+msgid "Scroll wheel"
+msgstr "Колесо мыши"
+
+msgid "Scrolling down raises the volume or speed and seeks forward."
+msgstr "Прокрутка вниз повышает громкость или скорость и перематывает вперёд."
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Search (Ctrl+F)"
+msgstr "Поиск (Ctrl+F)"
+
+msgid "Search all (TV + radio)"
+msgstr "Искать везде (ТВ и радио)"
+
+msgid "Search and browse Creative Commons and public-domain music from Jamendo, the Internet Archive and the Free Music Archive: genres, moods, licence filters, album and artist pages, play similar, the licence on every track and on the now-playing card, and Internet Archive downloads with tags, cover and licence attribution that play from disk once saved (Jamendo tracks link to jamendo.com for downloading)."
+msgstr "Ищите музыку по лицензиям Creative Commons и произведения в общественном достоянии в каталогах Jamendo, Internet Archive и Free Music Archive. Доступны фильтры по жанру, настроению и лицензии, страницы альбомов и исполнителей, а также подбор похожих треков. Лицензия указана у каждого трека и в карточке воспроизведения. Файлы из Internet Archive можно сохранить вместе с тегами, обложкой и сведениями о лицензии и слушать с диска. Для скачивания треков Jamendo откройте ссылку на jamendo.com."
+
+msgid "Search failed: {}"
+msgstr "Ошибка поиска: {}"
+
+msgid "Search library"
+msgstr "Поиск в медиатеке"
+
+msgid "Search lyrics online (LRCLIB)"
+msgstr "Искать тексты песен в интернете (LRCLIB)"
+
+msgid "Search lyrics…"
+msgstr "Найти текст песни…"
+
+msgid "Search online…"
+msgstr "Найти в интернете…"
+
+msgid "Search settings"
+msgstr "Поиск по настройкам"
+
+msgid "Search songs, artists, albums, genres…"
+msgstr "Поиск песен, исполнителей, альбомов, жанров…"
+
+msgid "Search subtitles online"
+msgstr "Найти субтитры в интернете"
+
+msgid "Search the library"
+msgstr "Искать в медиатеке"
+
+msgid "Searching"
+msgstr "Идёт поиск"
+
+msgid "Searching LRCLIB…"
+msgstr "Поиск в LRCLIB…"
+
+msgid "Searching MusicBrainz…"
+msgstr "Поиск в MusicBrainz…"
+
+msgid "Searching OpenSubtitles by file hash…"
+msgstr "Поиск в OpenSubtitles по хешу файла…"
+
+msgid "Searching OpenSubtitles…"
+msgstr "Поиск в OpenSubtitles…"
+
+msgid "Searching TV and radio…"
+msgstr "Поиск телеканалов и радиостанций…"
+
+msgid "Searching iptv-org channels…"
+msgstr "Поиск каналов iptv-org…"
+
+msgid "Searching radio-browser.info…"
+msgstr "Поиск на radio-browser.info…"
+
+msgid "Searching {a} and {b}…"
+msgstr "Поиск в {a} и {b}…"
+
+msgid "Searching {}…"
+msgstr "Поиск в {}…"
+
+msgid "Search…"
+msgstr "Поиск…"
+
+msgid "Seconds of a stream to load ahead."
+msgstr "Сколько секунд потока загружать заранее."
+
+msgid "Security"
+msgstr "Безопасность"
+
+msgid "Seek"
+msgstr "Перемотка"
+
+msgid "Seek (Shift: long skip)"
+msgstr "Перемотка (Shift: большой шаг)"
+
+msgid "Seek and volume keys, briefly"
+msgstr "Кратко при перемотке и изменении громкости с клавиатуры"
+
+msgid "Seek back (Shift: long skip)"
+msgstr "Назад (Shift: большой шаг)"
+
+msgid "Seek forward (Shift: long skip)"
+msgstr "Вперёд (Shift: большой шаг)"
+
+msgid "Seek precisely"
+msgstr "Точная перемотка"
+
+msgid "Seek step for Shift + ← and →."
+msgstr "Шаг перемотки для Shift + ← и →."
+
+msgid "Seek step for ← and →."
+msgstr "Шаг перемотки для ← и →."
+
+msgid "Seekbar"
+msgstr "Полоса перемотки"
+
+msgid "Seeking"
+msgstr "Перемотка"
+
+msgid "Seeking & Steps"
+msgstr "Перемотка и шаг"
+
+msgid "Select Files"
+msgstr "Выбрать файлы"
+
+msgid "Select a match first"
+msgstr "Сначала выберите совпадение"
+
+msgid "Select a result to preview its lyrics."
+msgstr "Выберите результат, чтобы посмотреть текст песни."
+
+msgid "Select a result to see its details. Exact matches were made for this very file and need no syncing."
+msgstr "Выберите результат, чтобы увидеть подробности. Точные совпадения подготовлены для этого файла и уже синхронизированы."
+
+msgid "Select a result to see the details."
+msgstr "Выберите результат, чтобы увидеть подробности."
+
+msgid "Select a stream first"
+msgstr "Сначала выберите поток"
+
+msgid "Select a subtitle first"
+msgstr "Сначала выберите субтитры"
+
+msgid "Select a track first"
+msgstr "Сначала выберите трек"
+
+msgid "Select at least one subtitle file"
+msgstr "Выберите хотя бы один файл субтитров"
+
+msgid "Select your preferred theme and color."
+msgstr "Выберите тему и цвет."
+
+msgid "Sends artist, title, album and duration to lrclib.net (radio: the stream title). Results are cached; songs not found are asked again after a week."
+msgstr "На lrclib.net отправляются исполнитель, название, альбом и длительность (для радио — название потока). Результаты кэшируются; ненайденные песни запрашиваются снова через неделю."
+
+msgid "Sensitivity"
+msgstr "Чувствительность"
+
+msgid "Sent “{}” to Offline Downloads (credit: Copy credit)"
+msgstr "«{}» отправлено в «Офлайн-загрузки» (авторство: «Копировать авторство»)"
+
+msgid "Sepia Intensity"
+msgstr "Интенсивность сепии"
+
+msgid "Series"
+msgstr "Сериалы"
+
+msgid "Set A / B"
+msgstr "Задать A / B"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Settings (Ctrl+,)"
+msgstr "Настройки (Ctrl+,)"
+
+msgid "Settings category"
+msgstr "Раздел настроек"
+
+msgid "Settings…"
+msgstr "Настройки…"
+
+msgid "Shadow"
+msgstr "Тень"
+
+msgid "Sharpen Sigma"
+msgstr "Сигма фильтра резкости"
+
+msgid "Shift the sound of every file by this much; per-show presets can override it."
+msgstr "Сдвигает звук во всех файлах на это значение. Пресеты отдельных сериалов имеют приоритет."
+
+msgid "Shifts all colors around the color wheel."
+msgstr "Сдвигает все оттенки по цветовому кругу."
+
+msgid "Short skip"
+msgstr "Малый шаг"
+
+msgid "Short skip backward"
+msgstr "Малый шаг назад"
+
+msgid "Short skip forward"
+msgstr "Малый шаг вперёд"
+
+msgid "Shortest"
+msgstr "Сначала короткие"
+
+msgid "Show"
+msgstr "Показать"
+
+msgid "Show Preset"
+msgstr "Пресет сериала"
+
+msgid "Show Queue"
+msgstr "Показать очередь"
+
+msgid "Show Statistics"
+msgstr "Показать статистику"
+
+msgid "Show UI"
+msgstr "Показать интерфейс"
+
+msgid "Show all streams"
+msgstr "Показать все потоки"
+
+msgid "Show all {n} item"
+msgid_plural "Show all {n} items"
+msgstr[0] "Показать всё ({n} элемент)"
+msgstr[1] "Показать всё ({n} элемента)"
+msgstr[2] "Показать всё ({n} элементов)"
+
+msgid "Show all: {}"
+msgstr "Показать все: {}"
+
+msgid "Show in File Explorer"
+msgstr "Показать в Проводнике"
+
+msgid "Show in Sources"
+msgstr "Показывать в «Источниках»"
+
+msgid "Show in folder"
+msgstr "Показать в папке"
+
+msgid "Show on Home"
+msgstr "Показывать на главной"
+
+msgid "Show preset"
+msgstr "Пресет сериала"
+
+msgid "Show stations as a list or as a grid of logos. The buttons in the browser's header switch it too."
+msgstr "Показывать станции списком или сеткой логотипов. Вид можно переключить и кнопками над списком станций."
+
+msgid "Show subtitles when a file has them."
+msgstr "Показывать субтитры, если они есть в файле."
+
+msgid "Show the first-run introduction again."
+msgstr "Снова показать вводное руководство."
+
+msgid "Show the picture in this shape. Automatic uses the video's own."
+msgstr "Задаёт пропорции изображения. В автоматическом режиме используются пропорции видео."
+
+msgid "Show this plugin's widgets on the Home screen."
+msgstr "Показывать виджеты этого плагина на главной."
+
+msgid "Show window"
+msgstr "Показать окно"
+
+msgid "Show with the keyboard"
+msgstr "Показывать с клавиатуры"
+
+msgid "Show with the mouse"
+msgstr "Показывать мышью"
+
+msgid "Show {}"
+msgstr "Показать {}"
+
+msgid "Shows skipped automatically"
+msgstr "Сериалы с автоматическим пропуском"
+
+msgid "Shows the now-playing title, codec, bitrate and buffer of the current stream."
+msgstr "Показывает название, кодек, битрейт и буфер текущего потока."
+
+msgid "Shuffle"
+msgstr "Перемешать"
+
+msgid "Shuffle Queue"
+msgstr "Перемешать очередь"
+
+msgid "Side drawer"
+msgstr "Выдвижная панель"
+
+msgid "Side drawer: {}"
+msgstr "Выдвижная панель: {}"
+
+msgid "Sidebar"
+msgstr "Боковая панель"
+
+msgid "Sidebar → Sources"
+msgstr "Боковая панель → Источники"
+
+msgid "Similar"
+msgstr "Похожие"
+
+msgid "Similar to This Track"
+msgstr "Похожие на этот трек"
+
+msgid "Similar to {}"
+msgstr "Похожие на {}"
+
+msgid "Similarity"
+msgstr "Сходство"
+
+msgid "Single-tone"
+msgstr "Одноцветные"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Size of {}"
+msgstr "Размер {}"
+
+msgid "Ska"
+msgstr "Ска"
+
+msgid "Skip"
+msgstr "Пропустить"
+
+msgid "Skip Intro & Credits"
+msgstr "Пропуск заставки и титров"
+
+msgid "Skip automatically"
+msgstr "Пропускать автоматически"
+
+msgid "Skip intro, credits or segment (the Skip button)"
+msgstr "Пропустить заставку, титры или фрагмент (кнопка «Пропустить»)"
+
+msgid "Skip segment"
+msgstr "Пропустить фрагмент"
+
+msgid "Skip the H.264 loop filter"
+msgstr "Пропускать контурный фильтр H.264"
+
+msgid "Skip undone: playing the {}"
+msgstr "Пропуск отменён: воспроизводится {}"
+
+msgid "Skip {}"
+msgstr "Пропустить {}"
+
+msgid "Skipped"
+msgstr "Пропущено"
+
+msgid "Skipped {}"
+msgstr "Пропущено {}"
+
+msgid "Skipped {} · Undo"
+msgstr "Пропущено {} · Отменить"
+
+msgid "Sleep Timer"
+msgstr "Таймер сна"
+
+msgid "Sleep after items"
+msgstr "Таймер сна по числу файлов"
+
+msgid "Sleep minutes"
+msgstr "Таймер сна в минутах"
+
+msgid "Sleep timer"
+msgstr "Таймер сна"
+
+msgid "Sleep timer — {}"
+msgstr "Таймер сна — {}"
+
+msgid "Sleep timer: paused"
+msgstr "Таймер сна: пауза"
+
+msgid "Slide"
+msgstr "Скольжение"
+
+msgid "Slightly transparent"
+msgstr "Слегка прозрачный"
+
+msgid "Slovakia"
+msgstr "Словакия"
+
+msgid "Slow"
+msgstr "Медленно"
+
+msgid "Small"
+msgstr "Малый"
+
+msgid "Smart"
+msgstr "Умный"
+
+msgid "Smart playlists fill themselves from what you play. Play a few songs and come back."
+msgstr "Умные плейлисты составляются по истории прослушивания. Послушайте несколько песен и загляните сюда снова."
+
+msgid "Smooth playback"
+msgstr "Плавное воспроизведение"
+
+msgid "Snapshot"
+msgstr "Снимок"
+
+msgid "Snapshot saved"
+msgstr "Снимок сохранён"
+
+msgid "Snapshots"
+msgstr "Снимки"
+
+msgid "Soft"
+msgstr "Мягкий"
+
+msgid "Soft rock"
+msgstr "Софт-рок"
+
+msgid "Solid"
+msgstr "Сплошной"
+
+msgid "Song title"
+msgstr "Название песни"
+
+msgid "Songs"
+msgstr "Песни"
+
+msgid "Sort"
+msgstr "Сортировка"
+
+msgid "Sort by name"
+msgstr "По имени"
+
+msgid "Soundtrack"
+msgstr "Саундтрек"
+
+msgid "Source"
+msgstr "Источник"
+
+msgid "Source code"
+msgstr "Исходный код"
+
+msgid "Source: {}"
+msgstr "Источник: {}"
+
+msgid "Sources"
+msgstr "Источники"
+
+msgid "Sources: {} · lyrics embedding off"
+msgstr "Источники: {} · встраивание текстов выключено"
+
+msgid "Sources: {} · lyrics: LRCLIB"
+msgstr "Источники: {} · тексты песен из LRCLIB"
+
+msgid "Spain"
+msgstr "Испания"
+
+msgid "Spanish"
+msgstr "Испанский"
+
+msgid "Spectrometer"
+msgstr "Спектрометр"
+
+msgid "Spectrum"
+msgstr "Спектр"
+
+msgid "Spectrum, Bars style: the falling peak caps as glowing LED blocks instead of thin lines."
+msgstr "В режиме «Спектр» со стилем «Столбцы» падающие индикаторы пиков выглядят как светодиодные блоки вместо тонких линий."
+
+msgid "Speed"
+msgstr "Скорость"
+
+msgid "Speed & Chapters…"
+msgstr "Скорость и главы…"
+
+msgid "Speed change for < and >, the side panel's speed slider, and the scroll wheel when it is set to Speed (Mouse)."
+msgstr "Шаг изменения скорости клавишами < и >, ползунком на боковой панели и колесом мыши, если для него выбрана «Скорость» в разделе «Мышь»."
+
+msgid "Speed of every file when it opens."
+msgstr "Скорость воспроизведения при открытии каждого файла."
+
+msgid "Speed step"
+msgstr "Шаг скорости"
+
+msgid "Speed {}×"
+msgstr "Скорость {}×"
+
+msgid "Sports"
+msgstr "Спорт"
+
+msgid "Stage"
+msgstr "Сцена"
+
+msgid "Stage centres the current line and scrolls smoothly; Classic shows two lines with word or line fill; Neon pulses with the music."
+msgstr "«Сцена» плавно прокручивает текст, удерживая текущую строку по центру; «Классический» показывает две строки с заполнением слов или строки; «Неон» пульсирует в такт музыке."
+
+msgid "Star a stream (★ on its card or in the now-playing card) to keep it here."
+msgstr "Отметьте поток звёздочкой (★ на его карточке или в карточке воспроизведения), чтобы он остался здесь."
+
+msgid "Start / stop recording"
+msgstr "Начать / остановить запись"
+
+msgid "Start over"
+msgstr "Начать сначала"
+
+msgid "Start playing as soon as a file opens"
+msgstr "Воспроизводить сразу после открытия файла"
+
+msgid "Starting values for every video. 0 leaves the picture as it is."
+msgstr "Начальные значения для всех видео. При 0 изображение не меняется."
+
+msgid "Startup"
+msgstr "Запуск"
+
+msgid "Startup volume"
+msgstr "Громкость при запуске"
+
+msgid "Station name, e.g. jazz fm"
+msgstr "Название станции, например jazz fm"
+
+msgid "Station name; the filters narrow it down"
+msgstr "Введите название станции и уточните поиск фильтрами"
+
+msgid "Station: {}"
+msgstr "Станция: {}"
+
+msgid "Stay in front of other windows. The miniplayer always does."
+msgstr "Поверх других окон. Мини-плеер всегда остаётся на переднем плане."
+
+msgid "Stereo"
+msgstr "Стерео"
+
+msgid "Stereo Mode"
+msgstr "Режим стерео"
+
+msgid "Stop"
+msgstr "Остановить"
+
+msgid "Stop Recording"
+msgstr "Остановить запись"
+
+msgid "Stop and close the miniplayer"
+msgstr "Остановить воспроизведение и закрыть мини-плеер"
+
+msgid "Stop recording"
+msgstr "Остановить запись"
+
+msgid "Stop the screensaver during playback"
+msgstr "Отключать заставку экрана при воспроизведении"
+
+msgid "Stream"
+msgstr "Поток"
+
+msgid "Stream URL or search"
+msgstr "Адрес потока или поиск"
+
+msgid "Stream info"
+msgstr "Сведения о потоке"
+
+msgid "Streams"
+msgstr "Потоки"
+
+msgid "Streams hub → Music"
+msgstr "Центр потоков → Музыка"
+
+msgid "Streams you play show here: radio, TV, links you paste and music services."
+msgstr "Здесь появляются потоки, которые вы воспроизводите: радио, ТВ, вставленные ссылки и музыкальные сервисы."
+
+msgid "Streams: Music → {}"
+msgstr "Потоки: Музыка → {}"
+
+msgid "Streams: open a URL"
+msgstr "Потоки: открыть ссылку"
+
+msgid "Streams: {}"
+msgstr "Потоки: {}"
+
+msgid "Strong (all but keyframes)"
+msgstr "Сильный (все кадры, кроме ключевых)"
+
+msgid "Style"
+msgstr "Стиль"
+
+msgid "Submit played tracks to Last.fm / ListenBrainz"
+msgstr "Передавать сведения о прослушанных треках в Last.fm / ListenBrainz"
+
+msgid "Subtitle"
+msgstr "Субтитры"
+
+msgid "Subtitle Search"
+msgstr "Поиск субтитров"
+
+msgid "Subtitle Settings…"
+msgstr "Настройки субтитров…"
+
+msgid "Subtitle Timeline on Seekbar"
+msgstr "Шкала субтитров на полосе перемотки"
+
+msgid "Subtitle and audio adjustments saved for a show from the side panel → Subtitles."
+msgstr "Настройки субтитров и звука для сериала, сохранённые на боковой панели → Субтитры."
+
+msgid "Subtitle delay +{} s"
+msgstr "Задержка субтитров +{} с"
+
+msgid "Subtitle delay {sub_delay} s · audio delay {audio_delay} s · subtitle size {sub_scale} · subtitle position {sub_pos} · subtitle language {sub_lang} · audio language {audio_lang}"
+msgstr "Задержка субтитров {sub_delay} с · задержка звука {audio_delay} с · размер субтитров {sub_scale} · положение субтитров {sub_pos} · язык субтитров {sub_lang} · язык аудио {audio_lang}"
+
+msgid "Subtitle delay {} (double-click to reset)"
+msgstr "Задержка субтитров {} (двойной щелчок для сброса)"
+
+msgid "Subtitle delay {} s"
+msgstr "Задержка субтитров {} с"
+
+msgid "Subtitle download failed (HTTP {})"
+msgstr "Не удалось скачать субтитры (HTTP {})"
+
+msgid "Subtitle font"
+msgstr "Шрифт субтитров"
+
+msgid "Subtitle offset reset"
+msgstr "Смещение субтитров сброшено"
+
+msgid "Subtitle offset {}"
+msgstr "Смещение субтитров {}"
+
+msgid "Subtitle offset {} · saved for this file"
+msgstr "Смещение субтитров {} · сохранено для этого файла"
+
+msgid "Subtitle offset ±0.1 s (Alt+Shift: 1 s), per file"
+msgstr "Смещение субтитров ±0,1 с (Alt+Shift: 1 с), для каждого файла"
+
+msgid "Subtitle offset ±0.1 s (Shift: 1 s), per file"
+msgstr "Смещение субтитров ±0,1 с (Shift: 1 с), для каждого файла"
+
+msgid "Subtitle pick forgotten for this file"
+msgstr "Выбор субтитров для этого файла сброшен"
+
+msgid "Subtitles"
+msgstr "Субтитры"
+
+msgid "Subtitles assigned to {n} video"
+msgid_plural "Subtitles assigned to {n} videos"
+msgstr[0] "Субтитры назначены для {n} видео"
+msgstr[1] "Субтитры назначены для {n} видео"
+msgstr[2] "Субтитры назначены для {n} видео"
+
+msgid "Subtitles loaded{}"
+msgstr "Субтитры загружены{}"
+
+msgid "Subtitles menu"
+msgstr "Меню субтитров"
+
+msgid "Suggest file names"
+msgstr "Предложить имена файлов"
+
+msgid "Suggest seek-bar frame previews"
+msgstr "Предлагать миниатюры кадров при перемотке"
+
+msgid "Swap L/R"
+msgstr "Поменять Л/П"
+
+msgid "Sweden"
+msgstr "Швеция"
+
+msgid "Switzerland"
+msgstr "Швейцария"
+
+msgid "Sync"
+msgstr "Синхронизировать"
+
+msgid "Sync lyrics to this line: "
+msgstr "Синхронизировать текст с этой строкой: "
+
+msgid "Synced"
+msgstr "Синхронизировано"
+
+msgid "Synced lyrics as a karaoke overlay, a full-screen karaoke view with word highlight or a side-drawer list, from your pick, a .lrc file, the file's tags or LRCLIB; click a line to jump there, per-track timing offset, save as .lrc or embed, radio lyrics by stream title, instrumental tracks recognised."
+msgstr "Синхронизированный текст песни можно вывести поверх видео, на весь экран с подсветкой слов или списком на выдвижной панели. Источники — выбранный текст, файл .lrc, теги файла или LRCLIB. Нажмите на строку для перехода к ней. Для каждого трека можно настроить смещение, сохранить текст в .lrc или встроить его в файл. Для радио текст ищется по названию потока. Поддерживается распознавание инструментальных композиций."
+
+msgid "Synced, {count}: {first}"
+msgstr "Синхронизировано, {count}: {first}"
+
+msgid "Synchronization"
+msgstr "Синхронизация"
+
+msgid "Syncing “{}”…"
+msgstr "Синхронизация «{}»…"
+
+msgid "System"
+msgstr "Системная"
+
+msgid "System default"
+msgstr "Как в системе"
+
+msgid "System proxy"
+msgstr "Системный прокси"
+
+msgid "System, Light, Dark or OLED (pure black) interface colors. System follows the desktop color scheme when it can be detected, and Light when it cannot (for example a bare session with no portal)."
+msgstr "Выберите системную, светлую, тёмную или полностью чёрную тему OLED. Системная тема повторяет цветовую схему рабочего стола. Если определить её не удалось, например в сеансе без портала, используется светлая тема."
+
+msgid "TV"
+msgstr "ТВ"
+
+msgid "TV channels"
+msgstr "Телеканалы"
+
+msgid "TV channels named “{}” from iptv-org. Paste a URL or use Choose file… to import a playlist."
+msgstr "Телеканалы «{}» из iptv-org. Для импорта плейлиста вставьте ссылку или нажмите «Выбрать файл…»."
+
+msgid "TV: by category"
+msgstr "ТВ: по категориям"
+
+msgid "TV: by country"
+msgstr "ТВ: по странам"
+
+msgid "Tag file…"
+msgstr "Записать теги в файл…"
+
+msgid "Tag folder…"
+msgstr "Записать теги в папку…"
+
+msgid "Tag library folder"
+msgstr "Записать теги в папку медиатеки"
+
+msgid "Tag the playing file"
+msgstr "Записать теги в текущий файл"
+
+msgid "Tagged"
+msgstr "Теги записаны"
+
+msgid "Tagged + renamed"
+msgstr "Теги записаны, файл переименован"
+
+msgid "Tags / group"
+msgstr "Теги / группа"
+
+msgid "Tags already match."
+msgstr "Теги уже совпадают."
+
+msgid "Tags not written: {}"
+msgstr "Не удалось записать теги: {}"
+
+msgid "Tags: {}"
+msgstr "Теги: {}"
+
+msgid "Take Snapshot"
+msgstr "Сделать снимок"
+
+msgid "Target"
+msgstr "Целевая платформа"
+
+msgid "Techno"
+msgstr "Техно"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Text Color"
+msgstr "Цвет текста"
+
+msgid "Text color"
+msgstr "Цвет текста"
+
+msgid "Text encoding"
+msgstr "Кодировка текста"
+
+msgid "Text opacity"
+msgstr "Непрозрачность текста"
+
+msgid "Text size"
+msgstr "Размер текста"
+
+msgid "Text subtitles only; styled (ASS) subtitles keep their own look."
+msgstr "Только для текстовых субтитров. Субтитры с оформлением (ASS) сохраняют свой стиль."
+
+msgid "The Scrobbler extension is on: accounts, filters and the offline queue are in its settings."
+msgstr "Расширение Scrobbler включено. Учётные записи, фильтры и офлайн-очередь доступны в его настройках."
+
+msgid "The artist allows streaming only, no download."
+msgstr "Исполнитель разрешает слушать трек только онлайн. Скачивание недоступно."
+
+msgid "The artist does not allow downloads of this track (preview only)"
+msgstr "Исполнитель запретил скачивание этого трека. Доступно только предпрослушивание"
+
+msgid "The bar with the title, Open, Library and Settings. Pointing at the top edge still shows it."
+msgstr "Панель с названием и кнопками «Открыть», «Медиатека» и «Настройки». При наведении на верхний край она по-прежнему появляется."
+
+msgid "The bars stay while you read the seek bar or a button's tooltip."
+msgstr "Панели остаются видимыми, пока указатель находится над полосой перемотки или подсказкой к кнопке."
+
+msgid "The catalog has not been downloaded yet. Press Check now."
+msgstr "Каталог ещё не загружен. Нажмите «Проверить сейчас»."
+
+msgid "The end must be after the start"
+msgstr "Конец должен быть позже начала"
+
+msgid "The extension that made this download is off"
+msgstr "Расширение, которое создало эту загрузку, выключено"
+
+msgid "The extension that made this playlist is off"
+msgstr "Расширение, которое создало этот плейлист, выключено"
+
+msgid "The file is gone"
+msgstr "Файл недоступен"
+
+msgid "The play history is empty"
+msgstr "История воспроизведения пуста"
+
+msgid "The playlist will be saved and displayed with this title and thumbnail."
+msgstr "Плейлист будет сохранён и показан с этим названием и миниатюрой."
+
+msgid "The playlist will be saved and displayed with this title."
+msgstr "Плейлист будет сохранён и показан с этим названием."
+
+msgid "The seek bar and the playback buttons."
+msgstr "Полоса перемотки и кнопки воспроизведения."
+
+msgid "The side buttons of mice that have them."
+msgstr "Боковые кнопки мыши, если они есть."
+
+msgid "The side panel, the library, a plugin drawer or a menu."
+msgstr "Боковая панель, медиатека, выдвижная панель плагина или меню."
+
+msgid "The sleep timer (side panel → Playback) lowers the volume over this many seconds, then pauses and restores it. Off pauses at once."
+msgstr "Таймер сна (боковая панель → Воспроизведение) снижает громкость за указанное число секунд, затем ставит на паузу и восстанавливает её. «Выкл.» ставит на паузу сразу."
+
+msgid "The visualizer shows while music or radio (no video) plays"
+msgstr "Визуализатор работает при прослушивании музыки или радио без видео"
+
+msgid "The {kind} of “{show}” will be skipped automatically (Settings → Skip Intro & Credits)"
+msgstr "Автопропуск — {kind} в «{show}» (Настройки → Пропуск заставки и титров)"
+
+msgid "The {name} plugin is deprecated: built into Vivi {version}"
+msgstr "Плагин {name} устарел: встроен в Vivi {version}"
+
+msgid "The {} plugin is deprecated"
+msgstr "Плагин {} устарел"
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Theme accent"
+msgstr "Акцентный цвет"
+
+msgid "These files will be added to the playlist."
+msgstr "Эти файлы будут добавлены в плейлист."
+
+msgid "They are saved with the file and shown on the seek bar. Press + or Ctrl+B."
+msgstr "Закладки сохраняются для этого файла и видны на полосе перемотки. Нажмите + или Ctrl+B."
+
+msgid "Thick"
+msgstr "Толстая"
+
+msgid "Thin"
+msgstr "Тонкая"
+
+msgid "This file has no bookmarks"
+msgstr "В этом файле нет закладок"
+
+msgid "This file has no chapter markers."
+msgstr "В этом файле нет меток глав."
+
+msgid "This plugin has nothing to configure."
+msgstr "У этого плагина нет настроек."
+
+msgid "This plugin is not running yet: restart Vivi"
+msgstr "Плагин ещё не запущен: перезапустите Vivi"
+
+msgid "Threshold"
+msgstr "Порог"
+
+msgid "Thumbnails"
+msgstr "Миниатюры"
+
+msgid "Thumbnails, covers and station logos in ~/.cache/vivi use {used} MB (at most {max} MB; oldest go first). They are made again when needed."
+msgstr "Миниатюры, обложки и логотипы станций в ~/.cache/vivi занимают {used} МБ из {max} МБ. Сначала удаляются самые старые. При необходимости они создаются заново."
+
+msgid "Time without mouse movement before the controls hide."
+msgstr "Время до скрытия кнопок управления, если мышь неподвижна."
+
+msgid "Timing Offset"
+msgstr "Смещение по времени"
+
+msgid "Title"
+msgstr "Название"
+
+msgid "Title A-Z"
+msgstr "Название А–Я"
+
+msgid "Title Z-A"
+msgstr "Название Я–А"
+
+msgid "Title, episode, or IMDb id (tt0133093)"
+msgstr "Название, серия или код IMDb (tt0133093)"
+
+msgid "To This File"
+msgstr "К этому файлу"
+
+msgid "To This Folder"
+msgstr "К этой папке"
+
+msgid "Tone mapping"
+msgstr "Тональная компрессия"
+
+msgid "Tone-map to SDR"
+msgstr "Преобразовать в SDR"
+
+msgid "Toolbar"
+msgstr "Панель инструментов"
+
+msgid "Toolbar profile"
+msgstr "Профиль панели инструментов"
+
+msgid "Top"
+msgstr "Сверху"
+
+msgid "Top this week"
+msgstr "Лучшее за неделю"
+
+msgid "Top this week, Most played and the other smart playlists start over. Your files and playlists are not touched."
+msgstr "«Лучшее за неделю», «Часто воспроизводимые» и другие умные плейлисты начнут формироваться заново. Ваши файлы и плейлисты не изменятся."
+
+msgid "Top voted"
+msgstr "По числу голосов"
+
+msgid "Total length"
+msgstr "Общая длительность"
+
+msgid "Total size"
+msgstr "Общий размер"
+
+msgid "Total time"
+msgstr "Общее время"
+
+msgid "Track"
+msgstr "Трек"
+
+msgid "Track Number Ascending"
+msgstr "По номеру трека ↑"
+
+msgid "Track Number Descending"
+msgstr "По номеру трека ↓"
+
+msgid "Track downloads"
+msgstr "Загрузки треков"
+
+msgid "Tracks"
+msgstr "Дорожки"
+
+msgid "Tracks and languages"
+msgstr "Дорожки и языки"
+
+msgid "Transparent"
+msgstr "Прозрачный"
+
+msgid "Tray menu"
+msgstr "Меню в трее"
+
+msgid "Trending"
+msgstr "В тренде"
+
+msgid "Trusted"
+msgstr "Доверенный"
+
+msgid "Try a different search, or browse a category in the sidebar."
+msgstr "Измените запрос или выберите категорию на боковой панели."
+
+msgid "Try a different search."
+msgstr "Попробуйте другой запрос."
+
+msgid "Turbo"
+msgstr "Турбо"
+
+msgid "Turkey"
+msgstr "Турция"
+
+msgid "Turkish"
+msgstr "Турецкий"
+
+msgid "Turn it on with the switch above to use it."
+msgstr "Включите с помощью переключателя выше."
+
+msgid "Turn on Free Music or install YouTube Music in Extensions (Ctrl+E)."
+msgstr "Включите «Бесплатную музыку» или установите YouTube Music в разделе «Расширения» (Ctrl+E)."
+
+msgid "Turn on some widgets, or play something so they can fill in."
+msgstr "Включите виджеты или запустите воспроизведение, чтобы в них появились данные."
+
+msgid "Turn on the Auto-tagger plugin to review AcoustID matches"
+msgstr "Включите плагин «Автотеги», чтобы проверить совпадения AcoustID"
+
+msgid "Two-tone"
+msgstr "Двухцветные"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Type a command or plugin action"
+msgstr "Введите команду или действие плагина"
+
+msgid "Type something first"
+msgstr "Сначала введите текст"
+
+msgid "URI Ascending"
+msgstr "По URI ↑"
+
+msgid "URI Descending"
+msgstr "По URI ↓"
+
+msgid "URL history"
+msgstr "История ссылок"
+
+msgid "Ukraine"
+msgstr "Украина"
+
+msgid "Ukrainian"
+msgstr "Украинский"
+
+msgid "Ukrainian (KOI8-U)"
+msgstr "Украинский (KOI8-U)"
+
+msgid "Unchanged"
+msgstr "Без изменений"
+
+msgid "Under 3 min"
+msgstr "До 3 мин"
+
+msgid "Undo"
+msgstr "Отменить"
+
+msgid "Undo all"
+msgstr "Отменить всё"
+
+msgid "Undo failed: {}"
+msgstr "Не удалось отменить: {}"
+
+msgid "Undo last skip"
+msgstr "Отменить последний пропуск"
+
+msgid "Undo the last skip or mute"
+msgstr "Отменить последний пропуск или отключение звука"
+
+msgid "Undone"
+msgstr "Действие отменено"
+
+msgid "Unfavorite"
+msgstr "Убрать из избранного"
+
+msgid "Unicode (UTF-8)"
+msgstr "Юникод (UTF-8)"
+
+msgid "Uninstall"
+msgstr "Удалить"
+
+msgid "Uninstall {}?"
+msgstr "Удалить {}?"
+
+msgid "Uninstalled {}. If it is running, it stops when Vivi restarts"
+msgstr "Удалено — {}. Если расширение запущено, оно остановится при перезапуске Vivi"
+
+msgid "Uninstalled. A running script stops when Vivi restarts"
+msgstr "Удалено. Запущенный скрипт остановится при перезапуске Vivi"
+
+msgid "Uninstall…"
+msgstr "Удалить…"
+
+msgid "United Kingdom"
+msgstr "Великобритания"
+
+msgid "United States"
+msgstr "США"
+
+msgid "Unknown licence"
+msgstr "Неизвестная лицензия"
+
+msgid "Unmute {}"
+msgstr "Включить звук для {}"
+
+msgid "Unmuted: the segment plays with sound"
+msgstr "Звук включён: фрагмент воспроизводится со звуком"
+
+msgid "Unticked in the review"
+msgstr "Флажок снят при проверке"
+
+msgid "Unwatched First"
+msgstr "Сначала непросмотренные"
+
+msgid "Update"
+msgstr "Обновить"
+
+msgid "Updated {name} to {version}. Restart Vivi to use the new version"
+msgstr "{name} обновлено до версии {version}. Перезапустите Vivi, чтобы её применить"
+
+msgid "Updates"
+msgstr "Обновления"
+
+msgid "Updates available: {}"
+msgstr "Доступны обновления: {}"
+
+msgid "Uploaded by {user} on {date}"
+msgstr "Автор загрузки — {user}, дата — {date}"
+
+msgid "Uploaded by {}"
+msgstr "Автор загрузки — {}"
+
+msgid "Uploaded on {}"
+msgstr "Дата загрузки — {}"
+
+msgid "Use as chapters"
+msgstr "Использовать как главы"
+
+msgid "Use lyrics"
+msgstr "Использовать текст песни"
+
+msgid "Use plain text"
+msgstr "Использовать обычный текст"
+
+msgid "User agent"
+msgstr "User-Agent"
+
+msgid "Username (optional)"
+msgstr "Имя пользователя (необязательно)"
+
+msgid "VA-API (Linux)"
+msgstr "VA-API (Linux)"
+
+msgid "VU Meter"
+msgstr "Индикатор уровня звука"
+
+msgid "Verify certificates against the system trust store"
+msgstr "Проверять сертификаты по системному хранилищу доверенных сертификатов"
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "Version {}"
+msgstr "Версия {}"
+
+msgid "Version {} available"
+msgstr "Доступна версия {}"
+
+msgid "Vertical"
+msgstr "По вертикали"
+
+msgid "Vertical position"
+msgstr "Положение по вертикали"
+
+msgid "Video"
+msgstr "Видео"
+
+msgid "Video Adjustments…"
+msgstr "Настройки видео…"
+
+msgid "Video menu"
+msgstr "Меню видео"
+
+msgid "Video: {}"
+msgstr "Видео: {}"
+
+msgid "VideoToolbox (macOS)"
+msgstr "VideoToolbox (macOS)"
+
+msgid "Videos"
+msgstr "Видео"
+
+msgid "View"
+msgstr "Вид"
+
+msgid "Viridis"
+msgstr "Viridis"
+
+msgid "Visualizer"
+msgstr "Визуализатор"
+
+msgid "Visualizer style"
+msgstr "Стиль визуализатора"
+
+msgid "Vivi Media Player"
+msgstr "Медиаплеер Vivi"
+
+msgid "Vocal"
+msgstr "Вокал"
+
+msgid "Volume"
+msgstr "Громкость"
+
+msgid "Volume Boost"
+msgstr "Усиление громкости"
+
+msgid "Volume and speed"
+msgstr "Громкость и скорость"
+
+msgid "Volume change for ↑ and ↓."
+msgstr "Шаг изменения громкости клавишами ↑ и ↓."
+
+msgid "Volume control: {}"
+msgstr "Регулировка громкости: {}"
+
+msgid "Volume down"
+msgstr "Тише"
+
+msgid "Volume leveling"
+msgstr "Выравнивание громкости"
+
+msgid "Volume step"
+msgstr "Шаг громкости"
+
+msgid "Volume up"
+msgstr "Громче"
+
+msgid "Volume when Vivi starts."
+msgstr "Громкость при запуске Vivi."
+
+msgid "Vulkan"
+msgstr "Vulkan"
+
+msgid "Warnings"
+msgstr "Предупреждения"
+
+msgid "Watched"
+msgstr "Просмотрено"
+
+msgid "Watched First"
+msgstr "Сначала просмотренные"
+
+msgid "Waterfall speed"
+msgstr "Скорость развёртки спектрограммы"
+
+msgid "Waveform"
+msgstr "Форма волны"
+
+msgid "Waveform (audio)"
+msgstr "Звуковая волна"
+
+msgid "Wayland does not let apps keep themselves on top: use your compositor's pin or always-on-top rule instead. Works on X11, Windows and macOS."
+msgstr "Wayland не позволяет приложениям закреплять свои окна поверх других. Закрепите окно средствами композитора или задайте в нём правило «Поверх всех окон». В X11, Windows и macOS функция работает напрямую."
+
+msgid "Web"
+msgstr "Интернет"
+
+msgid "Web video"
+msgstr "Видео из интернета"
+
+msgid "Website"
+msgstr "Сайт"
+
+msgid "Welcome to Vivi!"
+msgstr "Добро пожаловать в Vivi!"
+
+msgid "Welcome to vivi"
+msgstr "Добро пожаловать в Vivi"
+
+msgid "Welcome tour"
+msgstr "Знакомство с плеером"
+
+msgid "Western (ISO-8859-1)"
+msgstr "Западноевропейская (ISO-8859-1)"
+
+msgid "Western (Windows-1252)"
+msgstr "Западноевропейская (Windows-1252)"
+
+msgid "Wet"
+msgstr "Уровень эффекта"
+
+msgid "What brings hidden controls back. Ignoring small bumps helps with a shaky desk or touchpad."
+msgstr "Что возвращает скрытые элементы управления. Если стол шатается или тачпад слишком чувствителен, можно игнорировать мелкие движения."
+
+msgid "What keeps the video in time: the sound, or the display's refresh rate."
+msgstr "Как синхронизировать видео: по звуку или по частоте обновления экрана."
+
+msgid "What turning the wheel over the video does: volume by the volume step, speed by the speed step, seeking by the short skip (Seeking & Steps)."
+msgstr "Действие колеса мыши над видео. Громкость и скорость меняются на заданный шаг. Для перемотки используется малый шаг из раздела «Перемотка и шаг»."
+
+msgid "What's new"
+msgstr "Что нового"
+
+msgid "What's new: {}"
+msgstr "Что нового: {}"
+
+msgid "When a local song without title / artist tags starts, identify it in the background by its audio fingerprint (AcoustID). When the match is at least 70% sure, the player, the now-playing card, MPRIS and extensions show its title, artist and album; the file is not changed until you review and apply the tags."
+msgstr "Когда в локальной песне нет тегов с названием или исполнителем, Vivi распознаёт её в фоне по аудиоотпечатку AcoustID. При совпадении от 70 % плеер, карточка воспроизведения, MPRIS и расширения покажут название, исполнителя и альбом. Файл изменится, только если вы проверите и примените теги."
+
+msgid "When a local video opens without subtitles in your languages, load the most downloaded subtitle made for that exact file (hash match). Uses one download per new file."
+msgstr "Если в локальном видео нет субтитров на выбранных языках, загрузить самый популярный вариант с точным совпадением по хешу файла. На каждый новый файл расходуется одна загрузка."
+
+msgid "When a video starts, size the window to the video (at most 90 % of the screen). Not while full screen or maximized, and not for windows your window manager tiles."
+msgstr "При запуске видео подгонять окно под размер кадра, занимая до 90 % экрана. Не действует для полноэкранных, развёрнутых и размещённых плиткой окон."
+
+msgid "When the audio fingerprint identifies a song, the review offers a new file name (unticked: renaming is opt-in). Never overwrites a file; characters not allowed in file names become _."
+msgstr "После распознавания песни по аудиоотпечатку при проверке предлагается новое имя файла. Для переименования поставьте флажок. Существующие файлы не перезаписываются. Недопустимые символы заменяются на _."
+
+msgid "When the bars and the mouse pointer get out of the way of the video. Never keeps them on screen."
+msgstr "Когда скрывать панели и указатель мыши при просмотре. Выберите «Никогда», чтобы они оставались на экране."
+
+msgid "Where downloads go (one folder per artist). Add it to the library to see them there."
+msgstr "Папка для загрузок. Для каждого исполнителя создаётся отдельная подпапка. Добавьте папку в медиатеку, чтобы видеть там загрузки."
+
+msgid "Where it shows up"
+msgstr "Где показывать"
+
+msgid "Where recordings of live streams (R) are saved. Empty: your Videos folder."
+msgstr "Куда сохранять записи прямых эфиров (R). Пусто: папка «Видео»."
+
+msgid "Where the log is written."
+msgstr "Путь к файлу журнала."
+
+msgid "Where the sound plays. System default follows your desktop's choice."
+msgstr "Устройство вывода звука. В режиме «Как в системе» используется выбранное в системе устройство."
+
+msgid "Which buttons appear in the bottom bar. Minimal, Default and Power are built in; Custom is your own layout."
+msgstr "Какие кнопки отображаются на нижней панели. Встроенные профили — «Минимальный», «По умолчанию» и «Расширенный»; «Свой» — ваша собственная раскладка."
+
+msgid "Widgets on the Home screen, in order. Customize Home on the Home screen edits the same list."
+msgstr "Виджеты в порядке их размещения на главной. Тот же список открывается по кнопке «Настроить главную»."
+
+msgid "Width"
+msgstr "Ширина"
+
+msgid "Window"
+msgstr "Окно"
+
+msgid "Write a log of the player to a file, for bug reports (mpv log-file)."
+msgstr "Записывать журнал плеера в файл для отчётов об ошибках (параметр mpv log-file)."
+
+msgid "Writing tags {i}/{total}…"
+msgstr "Запись тегов {i}/{total}…"
+
+msgid "Writing tags…"
+msgstr "Запись тегов…"
+
+msgid "Year"
+msgstr "Год"
+
+msgid "You can change this later in Settings → Interface."
+msgstr "Позже это можно изменить в разделе «Настройки → Интерфейс»."
+
+msgid "You can enter multiple links to load. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… Install yt-dlp to play YouTube and other sites."
+msgstr "Можно указать несколько ссылок. Поддерживаются http(s), HLS/DASH, .m3u, rtsp, rtmp, udp и другие форматы. Для воспроизведения с YouTube и других сайтов установите yt-dlp."
+
+msgid "You can enter multiple links to load. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… YouTube and other sites play through yt-dlp."
+msgstr "Можно указать несколько ссылок. Поддерживаются http(s), HLS/DASH, .m3u, rtsp, rtmp, udp и другие форматы. Для воспроизведения с YouTube и других сайтов используется yt-dlp."
+
+msgid "You have v{}."
+msgstr "Установлена версия v{}."
+
+msgid "Your Mixes"
+msgstr "Ваши миксы"
+
+msgid "Your custom layout, sizes and widths go back to the defaults. This cannot be undone."
+msgstr "Расположение элементов, размеры и ширина вернутся к исходным значениям. Это действие нельзя отменить."
+
+msgid "Your library is empty"
+msgstr "Ваша медиатека пуста"
+
+msgid "Your pattern"
+msgstr "Ваш шаблон"
+
+msgid "Your pick"
+msgstr "Ваш выбор"
+
+msgid "Z / X or Alt+Z / X ±0.1 s, Shift ±1 s"
+msgstr "Z / X или Alt+Z / X ±0,1 с, с Shift ±1 с"
+
+msgid "Zoom"
+msgstr "Масштаб"
+
+msgid "album"
+msgstr "альбом"
+
+msgid "ambient"
+msgstr "эмбиент"
+
+msgid "any length"
+msgstr "любая длительность"
+
+msgid "artist"
+msgstr "исполнитель"
+
+msgid "audio"
+msgstr "аудио"
+
+msgid "blues"
+msgstr "блюз"
+
+msgid "cannot create a tag"
+msgstr "не удалось создать тег"
+
+msgid "chillout"
+msgstr "чилаут"
+
+msgid "classical"
+msgstr "классика"
+
+msgid "commercial use OK"
+msgstr "коммерческое использование разрешено"
+
+msgid "connect to the internet"
+msgstr "подключаться к интернету"
+
+msgid "country"
+msgstr "кантри"
+
+msgid "credits"
+msgstr "титры"
+
+msgid "czech"
+msgstr "чешский"
+
+msgid "dB · preamp 12 dB = unity"
+msgstr "дБ · предусиление 12 дБ = исходный уровень"
+
+msgid "dB · preamp 12 dB = unity · auto pre-amp {} dB"
+msgstr "дБ · предусиление 12 дБ = исходный уровень · автопредусиление {} дБ"
+
+msgid "dance"
+msgstr "танцевальная"
+
+msgid "download failed ({})"
+msgstr "не удалось скачать ({})"
+
+msgid "dutch"
+msgstr "нидерландский"
+
+msgid "e.g. http://host:3128. Empty uses no proxy."
+msgstr "например, http://host:3128. Оставьте поле пустым, чтобы не использовать прокси."
+
+msgid "e.g. uk,en"
+msgstr "например, uk,en"
+
+msgid "e.g., Favorite TV Channels"
+msgstr "например, Любимые телеканалы"
+
+msgid "e.g., Favorite Videos"
+msgstr "например, Любимые видео"
+
+msgid "e.g., https://www.example.com/stream.avi"
+msgstr "например, https://www.example.com/stream.avi"
+
+msgid "electronic"
+msgstr "электроника"
+
+msgid "empty download"
+msgstr "загружен пустой файл"
+
+msgid "end"
+msgstr "конец"
+
+msgid "english"
+msgstr "английский"
+
+msgid "folder"
+msgstr "папка"
+
+msgid "folk"
+msgstr "фолк"
+
+msgid "french"
+msgstr "французский"
+
+msgid "full"
+msgstr "во всю ширину"
+
+msgid "genre"
+msgstr "жанр"
+
+msgid "german"
+msgstr "немецкий"
+
+msgid "group"
+msgstr "группа"
+
+msgid "hearing impaired (sound descriptions)"
+msgstr "для слабослышащих (с описанием звуков)"
+
+msgid "hiphop"
+msgstr "хип-хоп"
+
+msgid "in the cache"
+msgstr "в кэше"
+
+msgid "instrumental"
+msgstr "инструментал"
+
+msgid "intro"
+msgstr "заставка"
+
+msgid "italian"
+msgstr "итальянский"
+
+msgid "japanese"
+msgstr "японский"
+
+msgid "jazz"
+msgstr "джаз"
+
+msgid "just now"
+msgstr "только что"
+
+msgid "like {}"
+msgstr "как {}"
+
+msgid "local files"
+msgstr "локальные файлы"
+
+msgid "longer than {}"
+msgstr "дольше {}"
+
+msgid "lounge"
+msgstr "лаунж"
+
+msgid "machine translated"
+msgstr "машинный перевод"
+
+msgid "matches this exact file (hash)"
+msgstr "точное совпадение с файлом по хешу"
+
+msgid "metal"
+msgstr "метал"
+
+msgid "mpv Scripts"
+msgstr "Скрипты mpv"
+
+msgid "mpv cannot unload scripts: restart Vivi to stop it"
+msgstr "mpv не умеет выгружать скрипты: чтобы остановить скрипт, перезапустите Vivi"
+
+msgid "mpv script"
+msgstr "скрипт mpv"
+
+msgid "mpv scripts"
+msgstr "скрипты mpv"
+
+msgid "mpv stats overlay"
+msgstr "статистика mpv поверх видео"
+
+msgid "never"
+msgstr "никогда"
+
+msgid "never played"
+msgstr "ещё не воспроизводилось"
+
+msgid "news"
+msgstr "новости"
+
+msgid "no remixes / edits"
+msgstr "ремиксы и правки запрещены"
+
+msgid "non-commercial use only"
+msgstr "только некоммерческое использование"
+
+msgid "not played for {days} days"
+msgstr "не воспроизводилось {days} дн."
+
+msgid "not renamed: {}"
+msgstr "не переименовано: {}"
+
+msgid "oldies"
+msgstr "ретро"
+
+msgid "pacman package"
+msgstr "пакет pacman"
+
+msgid "plain"
+msgstr "обычный"
+
+msgid "played in the last {days} days"
+msgstr "воспроизведено за последние {days} дн."
+
+msgid "played this month"
+msgstr "воспроизведено в этом месяце"
+
+msgid "played this week"
+msgstr "воспроизведено на этой неделе"
+
+msgid "played {times}+ times"
+msgstr "воспроизведено не менее {times} раз"
+
+msgid "playlist"
+msgstr "плейлист"
+
+msgid "polish"
+msgstr "польский"
+
+msgid "pop"
+msgstr "поп"
+
+msgid "portuguese"
+msgstr "португальский"
+
+msgid "previous {}"
+msgstr "предыдущая {}"
+
+msgid "read and write files outside its own folder"
+msgstr "читать и изменять файлы за пределами своей папки"
+
+msgid "reggae"
+msgstr "регги"
+
+msgid "remixes OK"
+msgstr "ремиксы разрешены"
+
+msgid "remixes must use the same licence"
+msgstr "для ремиксов обязательна та же лицензия"
+
+msgid "request failed (check the client ID)"
+msgstr "запрос не выполнен (проверьте Client ID)"
+
+msgid "rock"
+msgstr "рок"
+
+msgid "run other programs"
+msgstr "запускать другие программы"
+
+msgid "saved next to the video"
+msgstr "сохранено рядом с видео"
+
+msgid "shorter than {}"
+msgstr "короче {}"
+
+msgid "skip, ask or off; overrides the rest. Categories: intro, credits and the ones extensions send (sponsor, selfpromo, outro, filler, …). Sources: chapters, show, or an extension id (sponsorblock). Both: sponsorblock:intro=off."
+msgstr "skip, ask или off имеют приоритет над остальными настройками. Категории — intro, credits и значения из расширений (sponsor, selfpromo, outro, filler и др.). Источники — chapters, show или идентификатор расширения (sponsorblock). Пример для обоих условий — sponsorblock:intro=off."
+
+msgid "songs"
+msgstr "песни"
+
+msgid "spanish"
+msgstr "испанский"
+
+msgid "streams"
+msgstr "потоки"
+
+msgid "synced"
+msgstr "с синхронизацией"
+
+msgid "talk"
+msgstr "разговорное радио"
+
+msgid "tarball"
+msgstr "архив tar"
+
+msgid "the stream did not respond"
+msgstr "поток не отвечает"
+
+msgid "track"
+msgstr "трек"
+
+msgid "trusted uploader"
+msgstr "проверенный автор"
+
+msgid "turkish"
+msgstr "турецкий"
+
+msgid "ukrainian"
+msgstr "украинский"
+
+msgid "unknown"
+msgstr "неизвестно"
+
+msgid "video"
+msgstr "видео"
+
+msgid "videos"
+msgstr "видео"
+
+msgid "vivi icon"
+msgstr "значок Vivi"
+
+msgid "vivi is up to date"
+msgstr "Установлена последняя версия Vivi"
+
+msgid "vivi-mcp is already in {path}."
+msgstr "В {path} уже есть vivi-mcp."
+
+msgid "v{current} is the latest release ({latest})."
+msgstr "Установлена последняя версия v{current} ({latest})."
+
+msgid "when the plugin offers it"
+msgstr "если плагин поддерживает"
+
+msgid "word-synced"
+msgstr "с синхронизацией по словам"
+
+msgid "{channels} · updated {when}"
+msgstr "{channels} · обновлено {when}"
+
+msgid "{done} of {total}"
+msgstr "{done} из {total}"
+
+msgid "{favs} · {recents}"
+msgstr "{favs} · {recents}"
+
+msgid "{field}: {value}"
+msgstr "{field}: {value}"
+
+msgid "{files}: {matches} to review, {skipped} unchanged or not found"
+msgstr "{files}: проверить — {matches}, без изменений или не найдено — {skipped}"
+
+msgid "{h}h {m}m left"
+msgstr "осталось {h} ч {m} мин"
+
+msgid "{items} · {desc}"
+msgstr "{items} · {desc}"
+
+msgid "{items} · {h}h {m}m"
+msgstr "{items} · {h} ч {m} мин"
+
+msgid "{items} · {m}m"
+msgstr "{items} · {m} мин"
+
+msgid "{lang} · {where}"
+msgstr "{lang} · {where}"
+
+msgid "{line} ({when})"
+msgstr "{line} ({when})"
+
+msgid "{m}m {s}s left"
+msgstr "осталось {m} мин {s} с"
+
+msgid "{name} already has vivi-mcp ({path})"
+msgstr "В {name} уже есть vivi-mcp ({path})"
+
+msgid "{name} is deprecated: built into Vivi since {version}."
+msgstr "Плагин {name} устарел: встроен в Vivi с версии {version}."
+
+msgid "{name} needs Vivi {version}"
+msgstr "Для {name} нужен Vivi {version}"
+
+msgid "{name}: {count}. Type to filter, Go to go back."
+msgstr "{name}: {count}. Введите текст для фильтра, «Поиск» — назад."
+
+msgid "{n} Bookmark"
+msgid_plural "{n} Bookmarks"
+msgstr[0] "{n} закладка"
+msgstr[1] "{n} закладки"
+msgstr[2] "{n} закладок"
+
+msgid "{n} Item in Queue"
+msgid_plural "{n} Items in Queue"
+msgstr[0] "{n} элемент в очереди"
+msgstr[1] "{n} элемента в очереди"
+msgstr[2] "{n} элементов в очереди"
+
+msgid "{n} audio file"
+msgid_plural "{n} audio files"
+msgstr[0] "{n} аудиофайл"
+msgstr[1] "{n} аудиофайла"
+msgstr[2] "{n} аудиофайлов"
+
+msgid "{n} bookmark added as chapters"
+msgid_plural "{n} bookmarks added as chapters"
+msgstr[0] "{n} закладка добавлена как глава"
+msgstr[1] "{n} закладки добавлены как главы"
+msgstr[2] "{n} закладок добавлено как главы"
+
+msgid "{n} bookmark cleared"
+msgid_plural "{n} bookmarks cleared"
+msgstr[0] "Очищена {n} закладка"
+msgstr[1] "Очищены {n} закладки"
+msgstr[2] "Очищено {n} закладок"
+
+msgid "{n} candidate"
+msgid_plural "{n} candidates"
+msgstr[0] "{n} вариант"
+msgstr[1] "{n} варианта"
+msgstr[2] "{n} вариантов"
+
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} канал"
+msgstr[1] "{n} канала"
+msgstr[2] "{n} каналов"
+
+msgid "{n} confident match"
+msgid_plural "{n} confident matches"
+msgstr[0] "{n} надёжное совпадение"
+msgstr[1] "{n} надёжных совпадения"
+msgstr[2] "{n} надёжных совпадений"
+
+msgid "{n} country"
+msgid_plural "{n} countries"
+msgstr[0] "{n} страна"
+msgstr[1] "{n} страны"
+msgstr[2] "{n} стран"
+
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} день назад"
+msgstr[1] "{n} дня назад"
+msgstr[2] "{n} дней назад"
+
+msgid "{n} download"
+msgid_plural "{n} downloads"
+msgstr[0] "{n} загрузка"
+msgstr[1] "{n} загрузки"
+msgstr[2] "{n} загрузок"
+
+msgid "{n} download left today"
+msgid_plural "{n} downloads left today"
+msgstr[0] "Сегодня осталась {n} загрузка"
+msgstr[1] "Сегодня остались {n} загрузки"
+msgstr[2] "Сегодня осталось {n} загрузок"
+
+msgid "{n} exact match for this file · searching by name…"
+msgid_plural "{n} exact matches for this file · searching by name…"
+msgstr[0] "{n} точное совпадение для этого файла · поиск по названию…"
+msgstr[1] "{n} точных совпадения для этого файла · поиск по названию…"
+msgstr[2] "{n} точных совпадений для этого файла · поиск по названию…"
+
+msgid "{n} favorite"
+msgid_plural "{n} favorites"
+msgstr[0] "В избранном {n} элемент"
+msgstr[1] "В избранном {n} элемента"
+msgstr[2] "В избранном {n} элементов"
+
+msgid "{n} favorite stream"
+msgid_plural "{n} favorite streams"
+msgstr[0] "{n} избранный поток"
+msgstr[1] "{n} избранных потока"
+msgstr[2] "{n} избранных потоков"
+
+msgid "{n} field"
+msgid_plural "{n} fields"
+msgstr[0] "{n} поле"
+msgstr[1] "{n} поля"
+msgstr[2] "{n} полей"
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} файл"
+msgstr[1] "{n} файла"
+msgstr[2] "{n} файлов"
+
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} элемент"
+msgstr[1] "{n} элемента"
+msgstr[2] "{n} элементов"
+
+msgid "{n} line"
+msgid_plural "{n} lines"
+msgstr[0] "{n} строка"
+msgstr[1] "{n} строки"
+msgstr[2] "{n} строк"
+
+msgid "{n} matches this exact file"
+msgid_plural "{n} match this exact file"
+msgstr[0] "{n} совпадает именно с этим файлом"
+msgstr[1] "{n} совпадают именно с этим файлом"
+msgstr[2] "{n} совпадают именно с этим файлом"
+
+msgid "{n} mpv script found"
+msgid_plural "{n} mpv scripts found"
+msgstr[0] "Найден {n} скрипт mpv"
+msgstr[1] "Найдено {n} скрипта mpv"
+msgstr[2] "Найдено {n} скриптов mpv"
+
+msgid "{n} play forgotten"
+msgid_plural "{n} plays forgotten"
+msgstr[0] "Забыто {n} воспроизведение"
+msgstr[1] "Забыто {n} воспроизведения"
+msgstr[2] "Забыто {n} воспроизведений"
+
+msgid "{n} playlist"
+msgid_plural "{n} playlists"
+msgstr[0] "{n} плейлист"
+msgstr[1] "{n} плейлиста"
+msgstr[2] "{n} плейлистов"
+
+msgid "{n} plugin update available"
+msgid_plural "{n} plugin updates available"
+msgstr[0] "Доступно {n} обновление плагина"
+msgstr[1] "Доступно {n} обновления плагинов"
+msgstr[2] "Доступно {n} обновлений плагинов"
+
+msgid "{n} recent stream"
+msgid_plural "{n} recent streams"
+msgstr[0] "{n} недавний поток"
+msgstr[1] "{n} недавних потока"
+msgstr[2] "{n} недавних потоков"
+
+msgid "{n} result"
+msgid_plural "{n} results · synced first, then closest duration"
+msgstr[0] "{n} результат · сначала синхронизированные, затем ближайшие по длительности"
+msgstr[1] "{n} результата · сначала синхронизированные, затем ближайшие по длительности"
+msgstr[2] "{n} результатов · сначала синхронизированные, затем ближайшие по длительности"
+
+msgid "{n} similar track"
+msgid_plural "{n} similar tracks"
+msgstr[0] "{n} похожий трек"
+msgstr[1] "{n} похожих трека"
+msgstr[2] "{n} похожих треков"
+
+msgid "{n} song"
+msgid_plural "{n} songs"
+msgstr[0] "{n} песня"
+msgstr[1] "{n} песни"
+msgstr[2] "{n} песен"
+
+msgid "{n} station"
+msgid_plural "{n} stations"
+msgstr[0] "{n} станция"
+msgstr[1] "{n} станции"
+msgstr[2] "{n} станций"
+
+msgid "{n} stream"
+msgid_plural "{n} streams"
+msgstr[0] "{n} поток"
+msgstr[1] "{n} потока"
+msgstr[2] "{n} потоков"
+
+msgid "{n} subtitle"
+msgid_plural "{n} subtitles"
+msgstr[0] "{n} субтитр"
+msgstr[1] "{n} субтитра"
+msgstr[2] "{n} субтитров"
+
+msgid "{n} subtitle file added"
+msgid_plural "{n} subtitle files added"
+msgstr[0] "Добавлен {n} файл субтитров"
+msgstr[1] "Добавлено {n} файла субтитров"
+msgstr[2] "Добавлено {n} файлов субтитров"
+
+msgid "{n} subtitle found"
+msgid_plural "{n} subtitles found"
+msgstr[0] "Найден {n} субтитр"
+msgstr[1] "Найдено {n} субтитра"
+msgstr[2] "Найдено {n} субтитров"
+
+msgid "{n} track"
+msgid_plural "{n} tracks"
+msgstr[0] "{n} трек"
+msgstr[1] "{n} трека"
+msgstr[2] "{n} треков"
+
+msgid "{n} video"
+msgid_plural "{n} videos"
+msgstr[0] "{n} видео"
+msgstr[1] "{n} видео"
+msgstr[2] "{n} видео"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} голос"
+msgstr[1] "{n} голоса"
+msgstr[2] "{n} голосов"
+
+msgid "{pct}% · identifying {i}/{total}: {name} · {found} matched, {skipped} skipped"
+msgstr "{pct}% · распознавание {i}/{total}: {name} · совпадений: {found}, пропущено: {skipped}"
+
+msgid "{point}: {label}"
+msgstr "{point}: {label}"
+
+msgid "{selected} of {total} files selected · {changes} changes · ⇄ switches to another source's value · 🔍 enlarges a cover"
+msgstr "Выбрано {selected} из {total} · правок {changes} · ⇄ меняет источник · 🔍 увеличивает обложку"
+
+msgid "{shown} of {total}"
+msgstr "{shown} из {total}"
+
+msgid "{source} · {kind}"
+msgstr "{source} · {kind}"
+
+msgid "{total} · {matched}"
+msgstr "{total} · {matched}"
+
+msgid "{}  ·  click to close"
+msgstr "{} · нажмите для закрытия"
+
+msgid "{} (scroll for more). Double-click plays; Download saves with tags and the licence."
+msgstr "{} (прокрутите ниже). Двойной щелчок запустит трек. «Скачать» сохранит его с тегами и лицензией."
+
+msgid "{} + cover"
+msgstr "{} + обложка"
+
+msgid "{} Settings"
+msgstr "Настройки {}"
+
+msgid "{} asks for permissions: review and allow"
+msgstr "{} запрашивает разрешения: проверьте и разрешите"
+
+msgid "{} available"
+msgstr "Доступно {}"
+
+msgid "{} d ago"
+msgstr "{} дн. назад"
+
+msgid "{} down"
+msgstr "{} вниз"
+
+msgid "{} downloading"
+msgstr "загружается: {}"
+
+msgid "{} exists again"
+msgstr "{} снова доступен"
+
+msgid "{} failed"
+msgstr "ошибок: {}"
+
+msgid "{} fps"
+msgstr "{} fps"
+
+msgid "{} h ago"
+msgstr "{} ч назад"
+
+msgid "{} hex"
+msgstr "{} HEX"
+
+msgid "{} is already running"
+msgstr "{} уже запущен"
+
+msgid "{} is deprecated."
+msgstr "{} устарел."
+
+msgid "{} is not in the plugin catalog"
+msgstr "{} отсутствует в каталоге"
+
+msgid "{} is not running"
+msgstr "{} не запущен"
+
+msgid "{} min"
+msgstr "{} мин"
+
+msgid "{} min ago"
+msgstr "{} мин назад"
+
+msgid "{} more queued"
+msgstr "В очереди ещё {}"
+
+msgid "{} of {}"
+msgstr "{} из {}"
+
+msgid "{} paused"
+msgstr "на паузе: {}"
+
+msgid "{} queued"
+msgstr "в очереди: {}"
+
+msgid "{} renamed"
+msgstr "переименовано: {}"
+
+msgid "{} s"
+msgstr "{} с"
+
+msgid "{} saved"
+msgstr "сохранено: {}"
+
+msgid "{} settings"
+msgstr "Настройки {}"
+
+msgid "{} skipped"
+msgstr "пропущено: {}"
+
+msgid "{} tagged"
+msgstr "с тегами: {}"
+
+msgid "{} undone"
+msgstr "отменено: {}"
+
+msgid "{} up"
+msgstr "{} вверх"
+
+msgid "{} {}"
+msgstr "{} {}"
+
+msgid "{} · Resume ▸"
+msgstr "{} · Продолжить ▸"
+
+msgid "{} — open Audio settings"
+msgstr "{} — открыть настройки звука"
+
+msgid "{}, favorite"
+msgstr "{}, в избранном"
+
+msgid "{}, smart playlist, {}"
+msgstr "{}, умный плейлист, {}"
+
+msgid "{}, {}"
+msgstr "{}, {}"
+
+msgid "{}, {}% played"
+msgstr "{}, воспроизведено {}%"
+
+msgid "{}, {}% played, favorite"
+msgstr "{}, воспроизведено {}%, в избранном"
+
+msgid "{}, {}, downloaded"
+msgstr "{}, {}, скачано"
+
+msgid "{}. Double-click plays; Download saves with tags and the licence."
+msgstr "{}. Двойной щелчок запустит трек. «Скачать» сохранит его с тегами и лицензией."
+
+msgid "{}. Double-click to play."
+msgstr "{}. Дважды щёлкните для запуска."
+
+msgid "{}. Pick one, or use the filters."
+msgstr "{}. Выберите вариант или используйте фильтры."
+
+msgid "{}. Plugins run as mpv scripts with your user's rights; install only ones you trust."
+msgstr "{}. Плагины работают как скрипты mpv с вашими правами. Устанавливайте только проверенные."
+
+msgid "{}. Select one to preview the changes."
+msgstr "{}. Выберите вариант, чтобы увидеть изменения."
+
+msgid "{}/s"
+msgstr "{}/с"
+
+msgid "{}: {}"
+msgstr "{}: {}"
+
+msgid "{}s left"
+msgstr "осталось {} с"
+
+msgid "— Playing —"
+msgstr "— Воспроизведение —"
+
+msgid "— Program guide —"
+msgstr "— Телепрограмма —"
+
+msgid "“{title}” failed: {err}"
+msgstr "«{title}» не удалось: {err}"
+
+msgid "“{}” is already downloaded"
+msgstr "«{}» уже загружено"
+
+msgid "“{}” is empty"
+msgstr "«{}» пуст"
+
+msgid "‹ Back"
+msgstr "‹ Назад"
+
+msgid "↑ ↓ select  ·  Enter run  ·  Esc close  ·  {n} command"
+msgid_plural "↑ ↓ select  ·  Enter run  ·  Esc close  ·  {n} commands"
+msgstr[0] "↑ ↓ выбор  ·  Enter выполнить  ·  Esc закрыть  ·  {n} команда"
+msgstr[1] "↑ ↓ выбор  ·  Enter выполнить  ·  Esc закрыть  ·  {n} команды"
+msgstr[2] "↑ ↓ выбор  ·  Enter выполнить  ·  Esc закрыть  ·  {n} команд"
+
+msgid "− / = ±1 st, 0 reset · tempo unchanged"
+msgstr "− / = ±1 пт, 0 сброс · темп без изменений"
+
+msgid "★ {} added to favorites"
+msgstr "★ В избранное добавлено {}"
+
+msgid "✓ Exact match"
+msgstr "✓ Точное совпадение"
+
+msgctxt "panel"
+msgid "Track"
+msgstr "Дорожка"
+
+msgctxt "subtitle"
+msgid "HI"
+msgstr "HI"
+
+msgctxt "toolbar"
+msgid "Elapsed"
+msgstr "Прошло"
+
+msgctxt "toolbar"
+msgid "Space"
+msgstr "Разделитель"
+
+msgctxt "toolbar"
+msgid "Speed"
+msgstr "Скорость"
+
+msgctxt "toolbar"
+msgid "Total"
+msgstr "Всего"
+
+msgid "Controlled by Karaoke background"
+msgstr "Задаётся фоном караоке"
+
+msgid "More karaoke actions"
+msgstr "Другие действия караоке"
+
+msgid "Paused while Karaoke is open"
+msgstr "Пауза на время караоке"
+
+msgid "Preview · click a line to jump"
+msgstr "Предпросмотр · нажмите на строку для перехода"
+
+#~ msgid "Click a line to jump there   ·   [  ]  offset ±0.1 s   ·   Shift  ±0.5 s   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
+#~ msgstr "Нажмите на строку для перехода   ·   [  ]  сдвиг ±0,1 с   ·   Shift  ±0,5 с   ·   L  Выкл. / Текст / Караоке   ·   Ctrl L  поиск"
+
+#~ msgid "L  Off / Text / Karaoke   ·   Ctrl L  search"
+#~ msgstr "L  Выкл. / Текст / Караоке   ·   Ctrl L  поиск"
