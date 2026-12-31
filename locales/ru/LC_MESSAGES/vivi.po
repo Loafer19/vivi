@@ -6570,7 +6570,7 @@ msgstr "Прошло"
 
 msgctxt "toolbar"
 msgid "Space"
-msgstr "Отступ"
+msgstr "Разделитель"
 
 msgctxt "toolbar"
 msgid "Speed"
