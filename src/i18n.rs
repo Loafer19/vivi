@@ -350,6 +350,18 @@ mod tests {
     use super::*;
 
     #[test]
+    fn brazilian_portuguese_resolves_and_translates() {
+        let idx = resolve_locale("system", Some("pt_BR.UTF-8"));
+        assert_eq!(LANGUAGES[idx].id, "pt-BR");
+        assert_eq!(resolve_locale("pt_BR", None), idx);
+
+        let _guard = TestLocaleGuard::set("pt-BR");
+        assert_eq!(tr("Settings"), "Configurações");
+        assert_eq!(tr_n("{n} video", "{n} videos", 1), "1 vídeo");
+        assert_eq!(tr_n("{n} video", "{n} videos", 2), "2 vídeos");
+    }
+
+    #[test]
     fn resolve_locale_handles_system_variants_and_fallbacks() {
         assert_eq!(LANGUAGES[resolve_locale("en", Some("zh-CN"))].id, "en");
         assert_eq!(LANGUAGES[resolve_locale("zh-CN", None)].id, "zh-CN");
