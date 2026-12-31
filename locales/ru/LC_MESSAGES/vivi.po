@@ -505,7 +505,7 @@ msgid "Auto-sync (plugin)"
 msgstr "Автосинхронизация (плагин)"
 
 msgid "Auto-sync to audio"
-msgstr "Синхронизировать со звуком"
+msgstr "Автосинхронизация со звуком"
 
 msgid "Auto-tag the playing file"
 msgstr "Подобрать теги текущего файла"
@@ -1457,7 +1457,7 @@ msgid "Drag to move {}"
 msgstr "Перетащить {}"
 
 msgid "Drag to re-order {}"
-msgstr "Изменить порядок · {}"
+msgstr "Перетащите, чтобы изменить порядок {}"
 
 msgid "Drop files"
 msgstr "Перетащить файлы"
@@ -1892,7 +1892,7 @@ msgid "Font size"
 msgstr "Размер шрифта"
 
 msgid "For Jamendo (the biggest catalogue; searched together with the Internet Archive once set). Get a free client ID at https://devportal.jamendo.com (sign up → My Apps → Add application). Only the public client ID is needed, never the secret. The Internet Archive needs no key."
-msgstr "Для поиска в Jamendo вместе с Internet Archive получите бесплатный идентификатор клиента на https://devportal.jamendo.com (My Apps → Add application). Нужен только открытый идентификатор. Не вводите секретный ключ. Internet Archive работает без ключа."
+msgstr "Для поиска в Jamendo вместе с Internet Archive получите бесплатный идентификатор клиента на https://devportal.jamendo.com (зарегистрируйтесь → My Apps → Add application). Нужен только открытый идентификатор. Не вводите секретный ключ. Internet Archive работает без ключа."
 
 msgid "Force these settings on ASS subs"
 msgstr "Применить к субтитрам ASS"
@@ -1928,7 +1928,7 @@ msgid "Format"
 msgstr "Формат"
 
 msgid "Format: show name = 0:30-2:00, 21:10-end; other show = …  The show name is the file name without the episode number."
-msgstr "Пример «сериал = 0:30-2:00, 21:10-end». Название сериала берётся из имени файла без номера серии."
+msgstr "Формат: название сериала = 0:30-2:00, 21:10-end; другой сериал = …  Название сериала — это имя файла без номера серии."
 
 msgid "Forward"
 msgstr "Вперёд"
@@ -1979,7 +1979,7 @@ msgid "Frequency"
 msgstr "Частота"
 
 msgid "Frequently Listened Artists"
-msgstr "Часто слушаете"
+msgstr "Часто слушаемые исполнители"
 
 msgid "Frequently Visited Folders"
 msgstr "Частые папки"
@@ -2081,7 +2081,7 @@ msgid "Grid view"
 msgstr "Сетка"
 
 msgid "Group front"
-msgstr "Группа на передний план"
+msgstr "Обложка группы"
 
 msgid "Guide id: {}"
 msgstr "Идентификатор программы: {}"
@@ -2777,7 +2777,7 @@ msgid "MIT License"
 msgstr "Лицензия MIT"
 
 msgid "Machine"
-msgstr "Компьютер"
+msgstr "Машинный перевод"
 
 msgid "Magma"
 msgstr "Магма"
@@ -3824,7 +3824,7 @@ msgid "Posterize"
 msgstr "Постеризация"
 
 msgid "Power"
-msgstr "Питание"
+msgstr "Расширенный"
 
 msgid "Preamp"
 msgstr "Предусиление"
@@ -4268,7 +4268,7 @@ msgid "Reverb"
 msgstr "Реверберация"
 
 msgid "Reverse"
-msgstr "В обратном порядке"
+msgstr "Реверс"
 
 msgid "Reverse scroll direction"
 msgstr "Обратить направление прокрутки"
@@ -4793,7 +4793,7 @@ msgid "Sleep timer: paused"
 msgstr "Таймер сна: пауза"
 
 msgid "Slide"
-msgstr "Сдвиг"
+msgstr "Скольжение"
 
 msgid "Slightly transparent"
 msgstr "Слегка прозрачный"
@@ -5360,7 +5360,7 @@ msgid "Track downloads"
 msgstr "Загрузки треков"
 
 msgid "Tracks"
-msgstr "Треки"
+msgstr "Дорожки"
 
 msgid "Tracks and languages"
 msgstr "Дорожки и языки"
@@ -5375,7 +5375,7 @@ msgid "Trending"
 msgstr "В тренде"
 
 msgid "Trusted"
-msgstr "Доверенные"
+msgstr "Доверенный"
 
 msgid "Try a different search, or browse a category in the sidebar."
 msgstr "Измените запрос или выберите категорию на боковой панели."
