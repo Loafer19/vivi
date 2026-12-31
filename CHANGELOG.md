@@ -2,21 +2,33 @@
 
 ## [Unreleased]
 
-### Added
-- **App-wide plugin shortcuts** (#147): `palette.command` manifest entries can declare a default `shortcut` (e.g. `Alt+T`, `Alt+Shift+T`) that Vivi handles across every view, shows in the command palette and `?` shortcuts overlay, and lets you rebind or clear in **Settings → Controls → Keyboard Shortcuts**.
-- **MCP magnet and `.torrent` support** (#143): `vivi-mcp` `open` and `playlist_add` now document `magnet:` and `.torrent` targets and return a structured `plugin_missing` error when no torrent plugin is installed or enabled.
+## [0.18.0] - 2026-12-31
 
-### Fixed
-- **zbus / zvariant security update**: updated to zbus 5.19.2 and zvariant 5.15.2, fixing RUSTSEC-2026-0740 and RUSTSEC-2026-0741.
-- **App-wide shortcut compatibility**: Vivi announces the `plugin-shortcuts` host feature so plugins can drop their mpv-only key bindings when Vivi handles them.
-- **Mouse cursor auto-hide during playback** (#156): the mouse pointer now hides after the auto-hide delay even when the pointer is stationary after pausing and resuming with the mouse, in both windowed and fullscreen modes. Thanks to @Heus-Sueh.
-- **Manually installed plugins and magnet link hint** (#145): explicitly installing a plugin now enables it immediately even if its manifest sets `default_enabled = false`; pasting a `magnet:` or `.torrent` link into Downloads with no enabled torrent plugin shows a clear hint instead of falling through to yt-dlp.
-- **Remote `http(s)` `.torrent` links in Downloads** (#146): `http(s)` URLs ending in `.torrent` or served as `application/x-bittorrent` now route to the plugin claiming the `torrent` extension instead of yt-dlp.
+Highlights: Vivi now speaks **Russian** (#157); **plugin shortcuts** work across every view (#147); **Close media** stops playback and returns to the library (#148); streams started by plugins now **show video** (#149); the **mouse cursor hides** during playback again (#156).
+
+### Added
+- **Interface language: Russian** (#157): choose *Русский* in **Settings → General → Interface language**; the catalog includes the three Russian plural forms. Thanks to @i5anin for the Russian localization (#157).
+- **App-wide plugin shortcuts** (#147, #158): `palette.command` manifest entries can declare a default `shortcut` (e.g. `Alt+T`, `Alt+Shift+T`) that Vivi handles across every view, shows in the command palette and `?` shortcuts overlay, and lets you rebind or clear in **Settings → Controls → Keyboard Shortcuts**. Vivi announces the `plugin-shortcuts` host feature so plugins can drop their mpv-only key bindings when Vivi handles them. Torrent Streaming 1.0.3 uses this for **Alt+T** (open from clipboard) and **Alt+Shift+T** (show active torrents) (Loafer19/vivi-plugins#11).
+- **Close media** (#148, #149): a **Close media** button in the player header, `Ctrl+W` and a command palette entry stop playback, unload the file and return to the previous library view. Reported by @Heus-Sueh in Loafer19/vivi-plugins#5.
+- **MCP magnet and `.torrent` support** (#143, #158): `vivi-mcp` `open` and `playlist_add` now document `magnet:` and `.torrent` targets (`magnet:?xt=urn:btih:<hex|base32>` and a `.torrent` path or URL) and return a structured `plugin_missing` error when no torrent plugin is installed or enabled. Thanks to @veawho for the suggestions (#143).
 
 ### Changed
-- **No top bar on Home under a native title bar** (#154): with nothing playing, the top bar (the duplicate **Open file** icon and the "Vivi Media Player" title) is hidden, so the library starts right under the window's title bar. The bar stays while media is loaded, including the library opened over playback, and in fullscreen or a frameless window, where it holds **Close**. Suggested by @abtxph01 in #154.
-- **Header buttons moved** (#154): **Settings** left the top bar and now sits at the very bottom of the library icon rail, below **Extensions**; **Fullscreen** left the top bar and stays in the player control bar (a custom bar layout without it gets a Fullscreen button at the bar's end). `F` / `F11` and `Ctrl+,` are unchanged.
-- **Karaoke header**: the lyrics timing offset stepper is now in the full-screen karaoke header, and the pitch stepper moved to the `⋯` menu.
+- **No top bar on Home under a native title bar** (#154, #155): with nothing playing, the top bar (the duplicate **Open file** icon and the "Vivi Media Player" title) is hidden, so the library starts right under the window's title bar. The bar stays while media is loaded, including the library opened over playback, and in fullscreen or a frameless window, where it holds **Close**. Suggested by @abtxph01 in #154.
+- **Header buttons moved** (#154): **Settings** left the top bar and now sits at the very bottom of the library icon rail, below **Extensions**; **Fullscreen** left the top bar and stays in the player control bar (a custom bar layout without it gets a Fullscreen button at the bar's end). `F` / `F11` and `Ctrl+,` are unchanged. Suggested by @abtxph01 in #154.
+- **Karaoke header** (#144): the lyrics timing offset stepper is now in the full-screen karaoke header, and the pitch stepper moved to the `⋯` menu.
+
+### Fixed
+- **Video missing in plugin-started streams** (#149): streams started by a Lua plugin, such as Torrent Streaming, played audio with no picture. Vivi now prepares the mpv OpenGL render context before plugin commands and re-attaches the video track if needed. The video also comes back when the window is shown again after being hidden to the tray (Loafer19/vivi-plugins#8, Loafer19/vivi-plugins#9). Reported by @Heus-Sueh in Loafer19/vivi-plugins#5.
+- **Mouse cursor auto-hide during playback** (#156, #158): the mouse pointer now hides after the auto-hide delay even when the pointer is stationary after pausing and resuming with the mouse, in both windowed and fullscreen modes. Thanks to @Heus-Sueh.
+- **Manually installed plugins and magnet link hint** (#145, #158): explicitly installing a plugin now enables it immediately even if its manifest sets `default_enabled = false`; pasting a `magnet:` or `.torrent` link into Downloads with no enabled torrent plugin shows a clear hint instead of falling through to yt-dlp.
+- **Remote `http(s)` `.torrent` links in Downloads** (#146, #158): `http(s)` URLs ending in `.torrent` or served as `application/x-bittorrent` now route to the plugin claiming the `torrent` extension instead of yt-dlp. Torrent Streaming 1.0.3 downloads and plays these links (Loafer19/vivi-plugins#11).
+- **Home screen before the player on file launch** (#150, #153): launching Vivi with a file, or forwarding one to the running window, showed the idle Home screen before playback. Vivi now goes straight to the player view. If the file cannot be opened, Home is shown. Thanks to @abtxph01.
+- **Window position drifting between launches** (#151, #153): the saved window position was read after the window had been hidden, so the window moved toward the top-left on repeated launches. Vivi now saves the position while the window is still shown and keeps the restored window on a connected monitor. Thanks to @abtxph01.
+- **Duplicate close button** (#152, #153): the top bar no longer shows its own close button under a native title bar. It remains in frameless and fullscreen windows. Thanks to @abtxph01.
+- **Ukrainian translation** (#159): Network Streams hints now name the **Search** button (`Пошук`) instead of "Go", and the Marketplace extension names **Scrobbler** and **Subtitle Auto-Sync** stay in English, as they appear in Extensions.
+
+### Security
+- **`zbus` → 5.19.2 and `zvariant` → 5.15.2**, fixing RUSTSEC-2026-0740 and RUSTSEC-2026-0741.
 
 ## [0.17.0] - 2026-12-28
 
