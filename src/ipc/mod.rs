@@ -638,6 +638,22 @@ const COMMANDS: &[(&str, Handler)] = &[
 ];
 
 #[cfg(unix)]
+/// Return a structured `plugin_missing` error when a `magnet:` or `.torrent` target
+/// is passed to `open` / `playlist_add` with no enabled torrent plugin (#143).
+pub(super) fn check_torrent_target(t: &str) -> crate::error::Result<()> {
+    if crate::downloads::is_torrent_input(t) && !crate::downloads::has_torrent_plugin() {
+        return Err(json!({
+            "error": "plugin_missing",
+            "plugin": "torrent-streaming",
+            "message": "Install or enable Torrent Streaming to open magnet links and .torrent files",
+        })
+        .to_string()
+        .into());
+    }
+    Ok(())
+}
+
+#[cfg(unix)]
 fn ok() -> crate::error::Result<Value> {
     Ok(json!("ok"))
 }
@@ -748,6 +764,7 @@ mod tests {
             label_l10n: Default::default(),
             schemes: Vec::new(),
             extensions: Vec::new(),
+            shortcut: String::new(),
         };
         let v = plugin_commands(&[
             (

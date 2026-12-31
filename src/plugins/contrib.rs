@@ -143,10 +143,16 @@ pub struct Contribution {
     #[serde(default, deserialize_with = "one_or_many")]
     pub schemes: Vec<String>,
     /// `downloads.url`: file extensions this entry handles, lower-case, without the dot
-    /// (`extensions = ["torrent"]`): a local path, or a `file://` URL, ending in one of
-    /// them goes to this plugin. Empty = none.
+    /// (`extensions = ["torrent"]`): a local path, `file://` URL, or `http(s)://` URL
+    /// ending in one of them (or served as `application/x-bittorrent` for `torrent`)
+    /// goes to this plugin. Empty = none.
     #[serde(default, deserialize_with = "one_or_many")]
     pub extensions: Vec<String>,
+    /// `palette.command`: optional default app-wide keyboard shortcut, e.g. `"Alt+T"`
+    /// or `"Alt+Shift+T"` (#147). Requires Alt or Ctrl; users can rebind or clear it in
+    /// Settings → Controls → Keyboard Shortcuts.
+    #[serde(default)]
+    pub shortcut: String,
 }
 
 /// How a plugin's Home widget may be laid out (from its `home.widget` entry).

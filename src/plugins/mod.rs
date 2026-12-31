@@ -898,6 +898,7 @@ pub fn refresh_locale(player: &crate::player::Player) {
 /// Rescan after installing package `id`; whether it is now loaded in mpv.
 pub fn rescan_package(id: &str) -> bool {
     rescan();
+    crate::settings::refresh_shortcuts();
     with(|r| r.loaded.contains(id)).unwrap_or(false)
 }
 
@@ -1460,6 +1461,8 @@ pub struct Contributed {
     pub schemes: Vec<String>,
     /// `downloads.url`: file extensions this entry handles (lower-case, no dot).
     pub extensions: Vec<String>,
+    /// `palette.command`: default app-wide shortcut (e.g. `"Alt+T"`), empty if none (#147).
+    pub shortcut: String,
 }
 
 impl Contributed {
@@ -1696,6 +1699,7 @@ pub fn contributions_all(point: &str) -> Vec<Contributed> {
                         label_l10n,
                         schemes: x.schemes.clone(),
                         extensions: x.extensions.clone(),
+                        shortcut: x.shortcut.clone(),
                     }
                 })
             })
@@ -2018,6 +2022,168 @@ pub fn forget(id: &str) {
     });
 }
 
+/// Config plugin-settings bucket for user overrides of plugin `palette.command` shortcuts (#147).
+pub const SHORTCUTS_ID: &str = "plugin-shortcuts";
+
+/// A parsed app-wide plugin shortcut (requires Alt or Ctrl so plain typing is never stolen).
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct ParsedShortcut {
+    pub key: String,
+    pub shift: bool,
+    pub ctrl: bool,
+    pub alt: bool,
+}
+
+/// Parse a shortcut string such as `"Alt+T"`, `"Alt+Shift+T"`, or `"Ctrl+Alt+D"`.
+/// Returns `None` if empty, missing a key, or lacking both `Alt` and `Ctrl`.
+pub fn parse_shortcut(spec: &str) -> Option<ParsedShortcut> {
+    let mut shift = false;
+    let mut ctrl = false;
+    let mut alt = false;
+    let mut key: Option<String> = None;
+    for raw in spec.split('+') {
+        let part = raw.trim();
+        if part.is_empty() {
+            return None;
+        }
+        match part.to_ascii_lowercase().as_str() {
+            "ctrl" | "control" => ctrl = true,
+            "alt" => alt = true,
+            "shift" => shift = true,
+            k => {
+                if key.is_some() {
+                    return None;
+                }
+                key = Some(k.to_string());
+            }
+        }
+    }
+    let key = key?;
+    if !(alt || ctrl) {
+        return None;
+    }
+    Some(ParsedShortcut {
+        key,
+        shift,
+        ctrl,
+        alt,
+    })
+}
+
+/// Canonical display form of a valid shortcut string (e.g. `"Alt+Shift+T"`), or `""` if invalid.
+pub fn format_shortcut(spec: &str) -> String {
+    let Some(p) = parse_shortcut(spec) else {
+        return String::new();
+    };
+    let mut parts: Vec<String> = Vec::new();
+    if p.ctrl {
+        parts.push("Ctrl".into());
+    }
+    if p.alt {
+        parts.push("Alt".into());
+    }
+    if p.shift {
+        parts.push("Shift".into());
+    }
+    let key_disp = if p.key.chars().count() == 1 {
+        p.key.to_uppercase()
+    } else {
+        let mut c = p.key.chars();
+        match c.next() {
+            Some(first) => format!("{}{}", first.to_uppercase(), c.as_str()),
+            None => String::new(),
+        }
+    };
+    parts.push(key_disp);
+    parts.join("+")
+}
+
+/// Storage key for a plugin command's shortcut override under [`SHORTCUTS_ID`].
+pub fn shortcut_key(plugin_id: &str, command: &str) -> String {
+    format!("{plugin_id}|{command}")
+}
+
+/// Effective shortcut string for `e` given `cfg` (user override if present, else manifest default).
+/// An explicit empty override means the user disabled the shortcut.
+pub fn effective_shortcut_cfg(cfg: &Config, e: &Contributed) -> String {
+    let k = shortcut_key(&e.id, &e.command);
+    if let Some(ov) = cfg
+        .plugins
+        .get(SHORTCUTS_ID)
+        .and_then(|s| s.settings.get(&k))
+    {
+        format_shortcut(ov)
+    } else {
+        format_shortcut(&e.shortcut)
+    }
+}
+
+/// Effective shortcut string for `e` using the active app config.
+pub fn effective_shortcut(e: &Contributed) -> String {
+    with(|r| effective_shortcut_cfg(&r.cfg.config(), e))
+        .unwrap_or_else(|| format_shortcut(&e.shortcut))
+}
+
+/// One enabled plugin command that declares a shortcut (for Settings → Keyboard Shortcuts and `?`).
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct PluginShortcutRow {
+    pub plugin_id: String,
+    pub command: String,
+    pub label: String,
+    pub default_shortcut: String,
+    pub shortcut: String,
+}
+
+/// All enabled `palette.command` entries that declare a default shortcut or have a user override.
+pub fn plugin_shortcuts(cfg: &Config) -> Vec<PluginShortcutRow> {
+    let overrides = cfg.plugins.get(SHORTCUTS_ID).map(|s| &s.settings);
+    contributions(contrib::PALETTE_COMMAND)
+        .into_iter()
+        .filter_map(|e| {
+            let def = format_shortcut(&e.shortcut);
+            let has_ov =
+                overrides.is_some_and(|m| m.contains_key(&shortcut_key(&e.id, &e.command)));
+            if def.is_empty() && !has_ov {
+                return None;
+            }
+            let cur = effective_shortcut_cfg(cfg, &e);
+            Some(PluginShortcutRow {
+                label: e.display_label().into_owned(),
+                plugin_id: e.id,
+                command: e.command,
+                default_shortcut: def,
+                shortcut: cur,
+            })
+        })
+        .collect()
+}
+
+/// Active-config variant of [`plugin_shortcuts`] (for UI surfaces without a `&Config`).
+pub fn plugin_shortcuts_active() -> Vec<PluginShortcutRow> {
+    with(|r| plugin_shortcuts(&r.cfg.config())).unwrap_or_default()
+}
+
+/// Match a pressed key against enabled plugin shortcuts; returns `(plugin_id, command)`.
+pub fn match_shortcut(text: &str, shift: bool, ctrl: bool, alt: bool) -> Option<(String, String)> {
+    if !(alt || ctrl) {
+        return None;
+    }
+    let key = text.trim().to_ascii_lowercase();
+    if key.is_empty() {
+        return None;
+    }
+    let cfg = with(|r| r.cfg.config())?;
+    for e in contributions(contrib::PALETTE_COMMAND) {
+        let sc = effective_shortcut_cfg(&cfg, &e);
+        if let Some(p) = parse_shortcut(&sc) {
+            if p.shift == shift && p.ctrl == ctrl && p.alt == alt && p.key == key {
+                return Some((e.id, e.command));
+            }
+        }
+    }
+    None
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -2056,6 +2222,7 @@ mod tests {
             label_l10n: HashMap::new(),
             schemes: Vec::new(),
             extensions: Vec::new(),
+            shortcut: String::new(),
         };
         LAST_CONTRIBUTED.with(|l| l.borrow_mut().insert("test.point".into(), vec![e.clone()]));
         assert_eq!(contributions_all("test.point"), vec![e]);
@@ -2160,6 +2327,7 @@ mod tests {
             ]),
             schemes: Vec::new(),
             extensions: Vec::new(),
+            shortcut: String::new(),
             label_l10n: HashMap::from([("zh-CN".into(), "切换夜间模式".into())]),
         };
         assert_eq!(e_explicit.name, "Night Mode");
@@ -2317,6 +2485,7 @@ mod tests {
                 label_l10n: HashMap::new(),
                 schemes: Vec::new(),
                 extensions: Vec::new(),
+                shortcut: String::new(),
             })
             .collect();
         order_by(&["c".into(), "a".into()], &mut v);
@@ -2477,5 +2646,56 @@ mod tests {
             let got = got.unwrap_or_else(|| panic!("{id}: no vivi-toast after {key}"));
             assert!(got.starts_with(want), "{id}: {got:?}");
         }
+    }
+
+    #[test]
+    fn plugin_shortcut_parse_format_and_override() {
+        let p = parse_shortcut("alt+t").unwrap();
+        assert_eq!(
+            p,
+            ParsedShortcut {
+                key: "t".into(),
+                shift: false,
+                ctrl: false,
+                alt: true,
+            }
+        );
+        assert_eq!(format_shortcut("alt+shift+t"), "Alt+Shift+T");
+        assert_eq!(format_shortcut("ctrl+alt+d"), "Ctrl+Alt+D");
+        // Plain keys without Alt or Ctrl are rejected so they never hijack typing.
+        assert_eq!(parse_shortcut("t"), None);
+        assert_eq!(parse_shortcut("Shift+T"), None);
+        assert_eq!(parse_shortcut(""), None);
+
+        let e = Contributed {
+            id: "torrent-streaming".into(),
+            name: "Torrent Streaming".into(),
+            icon: "streams".into(),
+            label: "Torrent: stream magnet from clipboard".into(),
+            command: "open-clipboard".into(),
+            origin: Origin::Package,
+            when: Default::default(),
+            home: Default::default(),
+            name_l10n: HashMap::new(),
+            label_l10n: HashMap::new(),
+            schemes: Vec::new(),
+            extensions: Vec::new(),
+            shortcut: "Alt+T".into(),
+        };
+        let mut cfg = Config::default();
+        assert_eq!(effective_shortcut_cfg(&cfg, &e), "Alt+T");
+        cfg.plugins
+            .entry(SHORTCUTS_ID.into())
+            .or_default()
+            .settings
+            .insert(shortcut_key(&e.id, &e.command), "Ctrl+Alt+T".into());
+        assert_eq!(effective_shortcut_cfg(&cfg, &e), "Ctrl+Alt+T");
+        // Explicit empty override unbinds the shortcut.
+        cfg.plugins
+            .get_mut(SHORTCUTS_ID)
+            .unwrap()
+            .settings
+            .insert(shortcut_key(&e.id, &e.command), String::new());
+        assert_eq!(effective_shortcut_cfg(&cfg, &e), "");
     }
 }

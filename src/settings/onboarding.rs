@@ -45,16 +45,30 @@ fn push_onboarding_labels(app: &AppWindow) {
     settings.set_onboarding_actions(strings(rows.iter().map(|r| r.0.as_ref())));
     settings.set_onboarding_keys(strings(rows.iter().map(|r| r.1)));
     settings.set_onboarding_keys2(strings(rows.iter().map(|r| r.2)));
-    // The `?` overlay lists the whole keymap.
-    let all: Vec<_> = crate::keymap::rows().collect();
-    settings.set_shortcut_actions(strings(all.iter().map(|k| i18n::tr_dyn(k.0).into_owned())));
-    settings.set_shortcut_keys(strings(all.iter().map(|k| k.1)));
+    // The `?` overlay lists the whole keymap, followed by enabled plugin shortcuts (#147).
+    let mut actions: Vec<String> = crate::keymap::rows()
+        .map(|k| i18n::tr_dyn(k.0).into_owned())
+        .collect();
+    let mut keys: Vec<String> = crate::keymap::rows().map(|k| k.1.to_string()).collect();
+    for ps in crate::plugins::plugin_shortcuts_active() {
+        if !ps.shortcut.is_empty() {
+            actions.push(ps.label);
+            keys.push(ps.shortcut);
+        }
+    }
+    settings.set_shortcut_actions(strings(actions));
+    settings.set_shortcut_keys(strings(keys));
 }
 
 fn refresh_locale() {
     if let Some(a) = LOCALE_APP.with(|s| s.borrow().as_ref().and_then(|w| w.upgrade())) {
         push_onboarding_labels(&a);
     }
+}
+
+/// Re-populate the `?` shortcuts overlay (called when plugins load or a shortcut is rebound).
+pub(crate) fn refresh_shortcuts() {
+    refresh_locale();
 }
 
 pub(crate) fn onboarding(app: &AppWindow, cfg: &AppState, save: impl Fn() + 'static) {

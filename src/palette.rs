@@ -122,13 +122,14 @@ fn entries() -> Vec<Entry> {
         }
         let loc_label = e.display_label().into_owned();
         let loc_group = e.display_name().into_owned();
+        let hint = plugins::effective_shortcut(&e);
         v.push(Entry {
             id: format!("plug:{}|{}", e.id, e.command),
             label: loc_label,
             group: loc_group,
             en_label: e.label,
             en_group: e.name,
-            hint: String::new(),
+            hint,
         });
     }
     // Sources open from the palette too.

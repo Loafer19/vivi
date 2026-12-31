@@ -54,9 +54,10 @@ pub const LOCALE_KEY: &str = "user-data/vivi/locale";
 /// * `sleep`: `vivi-sleep <spec>` (the shared sleep timer, state in `user-data/vivi/sleep`),
 /// * `menu-when`: `when` / `when_source` / `hidden` on player-menu contributions and
 ///   `vivi-menu <id> [command] show|hide` (#93),
+/// * `plugin-shortcuts`: Vivi registers `shortcut` on `palette.command` app-wide, including user rebindings (#147),
 /// * `locale`: [`LOCALE_KEY`] (`user-data/vivi/locale`) reflects the active BCP-47 locale
 ///   at startup and on live language switches.
-pub const FEATURES: [&str; 12] = [
+pub const FEATURES: [&str; 13] = [
     "dialog",
     "confirm",
     "media-meta",
@@ -69,6 +70,7 @@ pub const FEATURES: [&str; 12] = [
     "sleep",
     "menu-when",
     "locale",
+    "plugin-shortcuts",
 ];
 
 /// [`FEATURES`] as published in [`FEATURES_KEY`].

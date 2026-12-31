@@ -71,6 +71,11 @@ export component AppWindow inherits Window {
     // The pointer moved over the video (src/app/wiring/autohide.rs decides if that wakes
     // hidden controls: any movement, more than a nudge, or near an edge).
     callback pointer-moved(length, length);
+    // Fired whenever the effective cursor-hidden state changes (#156), so Rust updates
+    // winit directly even when the hide timer fires without a pointer event.
+    callback cursor-hidden-changed(bool);
+    // App-wide plugin shortcut (declared via `shortcut` on `palette.command`, #147).
+    callback plugin-shortcut(string, bool, bool, bool) -> bool;
     // A key was pressed; whether it shows hidden controls depends on Settings → Auto-hide.
     callback key-activity(string, bool, bool, bool);
     // text, shift, ctrl, alt; unhandled keys are forwarded to mpv scripts.
@@ -218,6 +223,9 @@ export component AppWindow inherits Window {
         || (AutoHide.keep-panel && (Overlays.panel-open || Overlays.library-open || Overlays.drawer-open || Menus.menu-kind != ""))
         || (AutoHide.keep-hover && root.bar-hover))
         && !(root.ui-hidden && Playback.has-media);
+    // Hide the mouse pointer while the UI is hidden and Auto-hide → Mouse pointer is on (#156).
+    property <bool> hide-cursor: !root.show-ui && AutoHide.cursor;
+    changed hide-cursor => { root.cursor-hidden-changed(self.hide-cursor); }
     // Settings → Interface → Auto-hide (#98): which bars hide, and how they animate. The
     // `-k` values animate from 0 (hidden) to 1 (shown); `-v` is what the bars draw with
     // (the plain 0 / 1 while Animation is Instant, as before).
@@ -254,6 +262,9 @@ export component AppWindow inherits Window {
             root.key-activity(e.text, e.modifiers.shift, e.modifiers.control, e.modifiers.alt);
             if (root.key(e.text, e.modifiers.shift, e.modifiers.control, e.modifiers.alt)) { return accept; }
         }
+        if ((e.modifiers.alt || e.modifiers.control) && root.plugin-shortcut(e.text, e.modifiers.shift, e.modifiers.control, e.modifiers.alt)) {
+            return accept;
+        }
         reject
     }
 
@@ -279,7 +290,7 @@ export component AppWindow inherits Window {
 
     // Whole-window activity tracker (mouse moves reset the auto-hide timer).
     main-ta := TouchArea {
-        mouse-cursor: root.show-ui || !AutoHide.cursor ? MouseCursor.default : MouseCursor.none;
+        mouse-cursor: root.hide-cursor ? MouseCursor.none : MouseCursor.default;
         changed mouse-x => { root.pointer-moved(self.mouse-x, self.mouse-y); }
         changed mouse-y => { root.pointer-moved(self.mouse-x, self.mouse-y); }
         // Buttons and the wheel do what Settings → Controls → Mouse says (mouse.rs); by

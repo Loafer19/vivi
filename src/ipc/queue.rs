@@ -7,6 +7,7 @@ use crate::AppWindow;
 
 pub(super) fn playlist_add(_a: &AppWindow, p: &Player, args: &Value) -> Result<Value, Error> {
     let t = target(args)?;
+    check_torrent_target(&t)?;
     p.enqueue(&t);
     ok()
 }
