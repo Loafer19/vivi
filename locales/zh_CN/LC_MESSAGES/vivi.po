@@ -6506,3 +6506,15 @@ msgstr "打开卡拉 OK 时暂停"
 
 msgid "Preview · click a line to jump"
 msgstr "预览 · 点击行以跳转"
+
+msgid "Install or enable Torrent Streaming to open magnet links"
+msgstr "请安装或启用 Torrent Streaming 以打开磁力链接"
+
+msgid "Install or enable Torrent Streaming to open .torrent links"
+msgstr "请安装或启用 Torrent Streaming 以打开 .torrent 链接"
+
+msgid "Default: {key} (leave blank to disable)"
+msgstr "默认：{key}（留空以禁用）"
+
+msgid "Use a shortcut with Alt or Ctrl, e.g. Alt+T"
+msgstr "请使用包含 Alt 或 Ctrl 的快捷键，例如 Alt+T"

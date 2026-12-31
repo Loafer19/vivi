@@ -291,6 +291,30 @@ pub fn setup(app: &AppWindow, player: &Rc<Player>, cfg: AppState, log: bool) {
                     let msg = plugins::setting_changed(&id, v);
                     a.global::<crate::Settings>()
                         .set_status(msg.unwrap_or_default().into());
+                    onboarding::refresh_shortcuts();
+                    refresh();
+                    return;
+                }
+                if let Some(rest) = id.strip_prefix("shortcut.") {
+                    let trimmed = v.trim();
+                    if !trimmed.is_empty() && plugins::parse_shortcut(trimmed).is_none() {
+                        a.global::<crate::Settings>()
+                            .set_status(i18n::tr("Use a shortcut with Alt or Ctrl, e.g. Alt+T").into());
+                        return;
+                    }
+                    let formatted = if trimmed.is_empty() {
+                        String::new()
+                    } else {
+                        plugins::format_shortcut(trimmed)
+                    };
+                    cfg.send(AppMsg::SetPluginSetting(
+                        plugins::SHORTCUTS_ID.into(),
+                        rest.into(),
+                        formatted,
+                    ));
+                    save();
+                    a.global::<crate::Settings>().set_status("".into());
+                    onboarding::refresh_shortcuts();
                     refresh();
                     return;
                 }

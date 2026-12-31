@@ -860,6 +860,28 @@ fn all_rows_with_search(c: &Config, devices: &[String]) -> Vec<(SettingRow, bool
     for (t, k) in crate::keymap::rows() {
         r.push("", t, "", "key", k.into());
     }
+    let plug_keys = crate::plugins::plugin_shortcuts(c);
+    if !plug_keys.is_empty() {
+        r.cat("Keyboard Shortcuts")
+            .header(i18n::tr_mark("Extensions"));
+        for ps in plug_keys {
+            let info = if ps.default_shortcut.is_empty() {
+                String::new()
+            } else {
+                i18n::tr_fmt(
+                    "Default: {key} (leave blank to disable)",
+                    &[("key", &ps.default_shortcut)],
+                )
+            };
+            r.text(
+                &format!("shortcut.{}|{}", ps.plugin_id, ps.command),
+                &ps.label,
+                &info,
+                &ps.shortcut,
+                &ps.default_shortcut,
+            );
+        }
+    }
 
     let action_keys: Vec<&str> = crate::mouse::ACTIONS.iter().map(|(id, _)| *id).collect();
     let action_labels: Vec<&str> = crate::mouse::ACTIONS

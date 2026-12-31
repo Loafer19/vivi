@@ -6596,3 +6596,15 @@ msgstr "Призупинено, поки відкрито караоке"
 
 msgid "Preview · click a line to jump"
 msgstr "Перегляд · натисніть рядок для переходу"
+
+msgid "Install or enable Torrent Streaming to open magnet links"
+msgstr "Встановіть або увімкніть Torrent Streaming, щоб відкривати magnet-посилання"
+
+msgid "Install or enable Torrent Streaming to open .torrent links"
+msgstr "Встановіть або увімкніть Torrent Streaming, щоб відкривати посилання .torrent"
+
+msgid "Default: {key} (leave blank to disable)"
+msgstr "За замовчуванням: {key} (залиште порожнім, щоб вимкнути)"
+
+msgid "Use a shortcut with Alt or Ctrl, e.g. Alt+T"
+msgstr "Використовуйте комбінацію з Alt або Ctrl, наприклад Alt+T"

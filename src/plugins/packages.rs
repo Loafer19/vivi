@@ -1300,8 +1300,10 @@ pub fn install(id: &str) {
             let msg = match res {
                 Ok(i) => {
                     let mut loaded = super::rescan_package(&i.manifest.id);
-                    // Installed from a suggestion (seek-bar hint): turn it on as well.
-                    if enable && !loaded {
+                    // A plugin the user explicitly installs starts enabled even when its
+                    // manifest sets `default_enabled = false` (#145); updates keep the
+                    // user's existing enabled/disabled toggle.
+                    if (was.is_none() || enable) && !loaded {
                         super::setting_changed(&super::toggle_id(&i.manifest.id), "true");
                         loaded = super::rescan_package(&i.manifest.id);
                     }

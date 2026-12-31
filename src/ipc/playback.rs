@@ -60,6 +60,7 @@ pub(super) fn volume(_a: &AppWindow, p: &Player, args: &Value) -> Result<Value, 
 
 pub(super) fn open_cmd(_a: &AppWindow, p: &Player, args: &Value) -> Result<Value, Error> {
     let t = target(args)?;
+    check_torrent_target(&t)?;
     p.open(&t);
     ok()
 }

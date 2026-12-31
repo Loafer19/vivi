@@ -6,6 +6,7 @@
 //! open panels or a hovered bar keep them shown, and how they animate.
 
 use crate::*;
+use slint::winit_030::WinitWindowAccessor;
 use slint::ComponentHandle;
 use std::cell::{Cell, RefCell};
 use std::rc::Rc;
@@ -175,6 +176,18 @@ pub(crate) fn wire(app: &AppWindow, player: &Rc<Player>) {
             reconsider();
         })
     };
+    {
+        let weak = app.as_weak();
+        app.on_cursor_hidden_changed(move |hidden| {
+            // Slint only pushes `TouchArea.mouse-cursor` to winit on mouse input events,
+            // so when the idle timer hides the UI with a stationary pointer the OS cursor
+            // would stay visible until the next event (#156). Tell winit directly.
+            if let Some(a) = weak.upgrade() {
+                a.window()
+                    .with_winit_window(|w| w.set_cursor_visible(!hidden));
+            }
+        });
+    }
     {
         let wake = wake.clone();
         app.on_activity(move || wake(false));

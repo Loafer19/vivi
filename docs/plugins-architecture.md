@@ -342,7 +342,7 @@ still load. Packages that never send these messages are unaffected.
 
 **Host capabilities.** Vivi sets `user-data/vivi/host-api` to the integer `1`,
 `user-data/vivi/host-features` to a space-separated word list of the host API it
-understands: `dialog confirm media-meta contributions content drawer bars info-dialog indicators sleep menu-when locale`
+understands: `dialog confirm media-meta contributions content drawer bars info-dialog indicators sleep menu-when locale plugin-shortcuts`
 (`src/plugins/host.rs`, `FEATURES`), and `user-data/vivi/locale` to the active BCP-47
 locale tag (for example `"en"` or `"zh-CN"`, updated at startup and on live language
 switches). Older Vivi leaves them unset, so a package checks a word and keeps its old
