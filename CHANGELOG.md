@@ -7,6 +7,8 @@
 - **MCP magnet and `.torrent` support** (#143): `vivi-mcp` `open` and `playlist_add` now document `magnet:` and `.torrent` targets and return a structured `plugin_missing` error when no torrent plugin is installed or enabled.
 
 ### Fixed
+- **zbus / zvariant security update**: updated to zbus 5.19.2 and zvariant 5.15.2, fixing RUSTSEC-2026-0740 and RUSTSEC-2026-0741.
+- **App-wide shortcut compatibility**: Vivi announces the `plugin-shortcuts` host feature so plugins can drop their mpv-only key bindings when Vivi handles them.
 - **Mouse cursor auto-hide during playback** (#156): the mouse pointer now hides after the auto-hide delay even when the pointer is stationary after pausing and resuming with the mouse, in both windowed and fullscreen modes. Thanks to @Heus-Sueh.
 - **Manually installed plugins and magnet link hint** (#145): explicitly installing a plugin now enables it immediately even if its manifest sets `default_enabled = false`; pasting a `magnet:` or `.torrent` link into Downloads with no enabled torrent plugin shows a clear hint instead of falling through to yt-dlp.
 - **Remote `http(s)` `.torrent` links in Downloads** (#146): `http(s)` URLs ending in `.torrent` or served as `application/x-bittorrent` now route to the plugin claiming the `torrent` extension instead of yt-dlp.
