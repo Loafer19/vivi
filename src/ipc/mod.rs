@@ -653,6 +653,7 @@ pub(super) fn check_torrent_target(t: &str) -> crate::error::Result<()> {
     Ok(())
 }
 
+#[cfg(unix)]
 fn ok() -> crate::error::Result<Value> {
     Ok(json!("ok"))
 }
