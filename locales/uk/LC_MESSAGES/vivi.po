@@ -1783,16 +1783,16 @@ msgid "Filter SomaFM channels by name or genre"
 msgstr "Фільтрувати канали SomaFM за назвою чи жанром"
 
 msgid "Filter categories, then channels by name (Go = back to categories)"
-msgstr "Фільтруйте категорії, потім канали за назвою (Go = назад до категорій)"
+msgstr "Фільтруйте категорії, потім канали за назвою («Пошук» = назад до категорій)"
 
 msgid "Filter countries, then channels by name (Go = back to countries)"
-msgstr "Фільтруйте країни, потім канали за назвою (Go = назад до країн)"
+msgstr "Фільтруйте країни, потім канали за назвою («Пошук» = назад до країн)"
 
 msgid "Filter genres, then stations (Go = back to genres)"
-msgstr "Фільтруйте жанри, потім станції (Go = назад до жанрів)"
+msgstr "Фільтруйте жанри, потім станції («Пошук» = назад до жанрів)"
 
 msgid "Filter your playlists, then channels (Go = back). Add one from the M3U source."
-msgstr "Фільтруйте свої плейлисти, потім канали (Go = назад). Додайте плейлист із джерела M3U."
+msgstr "Фільтруйте свої плейлисти, потім канали («Пошук» = назад). Додайте плейлист із джерела M3U."
 
 msgid "Filters"
 msgstr "Фільтри"
@@ -2257,7 +2257,7 @@ msgid "Install"
 msgstr "Встановити"
 
 msgid "Install Subtitle Auto-Sync (Settings → Extensions → Browse) to align subtitles to the audio"
-msgstr "Встановіть «Автосинхронізацію субтитрів» (Налаштування → Розширення → Огляд), щоб вирівняти субтитри з аудіо"
+msgstr "Встановіть Subtitle Auto-Sync (Налаштування → Розширення → Огляд), щоб вирівняти субтитри з аудіо"
 
 msgid "Install type"
 msgstr "Тип встановлення"
@@ -3721,10 +3721,10 @@ msgid "Playback speed down / up"
 msgstr "Зменшити / збільшити швидкість відтворення"
 
 msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is installed but off."
-msgstr "Відтворені треки надсилає розширення «Скроблінг» (Last.fm, ListenBrainz). Воно встановлене, але вимкнене."
+msgstr "Відтворені треки надсилає розширення Scrobbler (Last.fm, ListenBrainz). Воно встановлене, але вимкнене."
 
 msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is not installed: Install opens it in Extensions, where it asks for its permissions first."
-msgstr "Відтворені треки надсилає розширення «Скроблінг» (Last.fm, ListenBrainz). Воно не встановлене: «Встановити» відкриє його в «Розширеннях», де воно спочатку запитає дозволи."
+msgstr "Відтворені треки надсилає розширення Scrobbler (Last.fm, ListenBrainz). Воно не встановлене: «Встановити» відкриє його в «Розширеннях», де воно спочатку запитає дозволи."
 
 msgid "Player"
 msgstr "Плеєр"
@@ -3850,13 +3850,13 @@ msgid "Press ? or Esc to close · also in Settings → Controls → Keyboard Sho
 msgstr "Натисніть ? або Esc, щоб закрити · також у Налаштування → Керування → Гарячі клавіші"
 
 msgid "Press Go for the most popular stations"
-msgstr "Натисніть Go, щоб побачити найпопулярніші станції"
+msgstr "Натисніть «Пошук», щоб побачити найпопулярніші станції"
 
 msgid "Press Go to show favorites"
-msgstr "Натисніть Go, щоб показати обране"
+msgstr "Натисніть «Пошук», щоб показати обране"
 
 msgid "Press Go to show recently played streams"
-msgstr "Натисніть Go, щоб показати нещодавно відтворені стріми"
+msgstr "Натисніть «Пошук», щоб показати нещодавно відтворені стріми"
 
 msgid "Press once at the start of the intro (or credits) and again at its end."
 msgstr "Натисніть один раз на початку заставки (або титрів) і ще раз у кінці."
@@ -5188,7 +5188,7 @@ msgid "Text subtitles only; styled (ASS) subtitles keep their own look."
 msgstr "Лише текстові субтитри; стилізовані субтитри (ASS) зберігають власний вигляд."
 
 msgid "The Scrobbler extension is on: accounts, filters and the offline queue are in its settings."
-msgstr "Розширення «Скроблінг» увімкнено: облікові записи, фільтри й офлайн-черга — в його налаштуваннях."
+msgstr "Розширення Scrobbler увімкнено: облікові записи, фільтри й офлайн-черга — в його налаштуваннях."
 
 msgid "The artist allows streaming only, no download."
 msgstr "Виконавець дозволяє лише стрімінг, без завантаження."
@@ -6139,7 +6139,7 @@ msgid "{name} needs Vivi {version}"
 msgstr "{name} потребує Vivi {version}"
 
 msgid "{name}: {count}. Type to filter, Go to go back."
-msgstr "{name}: {count}. Введіть для фільтра, Go — назад."
+msgstr "{name}: {count}. Введіть для фільтра, «Пошук» — назад."
 
 msgid "{n} Bookmark"
 msgid_plural "{n} Bookmarks"
