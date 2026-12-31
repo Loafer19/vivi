@@ -244,8 +244,8 @@ fn tools() -> Vec<Tool> {
         tool("set_shuffle", "Shuffle", "shuffle", "Shuffle the queue (enabled: true) or restore its order (false).",
             json!({ "enabled": { "type": "boolean" } }), &["enabled"]),
         // Opening things
-        tool("open", "Open", "open", "Play a local file path or a URL now (http(s), YouTube and other yt-dlp sites, .m3u playlists). Replaces the current queue; use playlist_add to keep it.",
-            target("File path or URL"), &["target"]).destructive().repeats(),
+        tool("open", "Open", "open", "Play a local file path or a URL now (http(s), YouTube and other yt-dlp sites, .m3u playlists, magnet:?xt=urn:btih:<hex|base32> links, and .torrent file paths or URLs when a torrent plugin is installed and enabled). Returns a structured plugin_missing error if a magnet or .torrent target is given with no enabled torrent plugin. Replaces the current queue; use playlist_add to keep it.",
+            target("File path, URL, magnet:? link, or .torrent path/URL"), &["target"]).destructive().repeats(),
         tool("open_network_stream", "Open network stream", "open_stream", "Play a network stream URL now (Internet radio, IPTV .m3u8/HLS, DASH, RTMP/RTSP/UDP, Icecast/SHOUTcast), or append it to the queue with queue: true. Use search_streams to find stations and TV channels.",
             json!({ "target": { "type": "string", "minLength": 1, "description": "Stream URL" },
                     "name": { "type": "string", "description": "Display name while it loads (optional)" },
@@ -260,7 +260,7 @@ fn tools() -> Vec<Tool> {
                     "kind": { "type": "string", "enum": ["video", "audio", "folder", "playlist", "stream", "web", "music"] } }), &[]).ro().paged("recent entries"),
         // Queue
         tool("playlist_list", "Queue", "playlist_list", "The play queue: index, path, title, current flag.", none.clone(), &[]).ro().paged("queue entries"),
-        tool("playlist_add", "Add to queue", "playlist_add", "Append a file path or URL to the play queue (starts playing if idle).", target("File path or URL"), &["target"]).repeats(),
+        tool("playlist_add", "Add to queue", "playlist_add", "Append a file path or URL to the play queue (starts playing if idle). Also accepts magnet:?xt=urn:btih:<hex|base32> links and .torrent file paths or URLs when a torrent plugin is installed and enabled; returns a structured plugin_missing error otherwise.", target("File path, URL, magnet:? link, or .torrent path/URL"), &["target"]).repeats(),
         tool("playlist_play", "Play queue entry", "playlist_play", "Play the queue entry at an index (0-based, see playlist_list).",
             json!({ "index": { "type": "integer", "minimum": 0 } }), &["index"]),
         tool("playlist_move", "Move queue entry", "playlist_move", "Move a queue entry to another position (both 0-based).",
@@ -491,6 +491,16 @@ fn text_result(v: &Value) -> String {
 }
 
 fn tool_error(msg: &str) -> Value {
+    if let Ok(v) = serde_json::from_str::<Value>(msg) {
+        if v.is_object() && v.get("error").is_some() {
+            let text = v.get("message").and_then(|m| m.as_str()).unwrap_or(msg);
+            return json!({
+                "content": [{ "type": "text", "text": text }],
+                "structuredContent": v,
+                "isError": true
+            });
+        }
+    }
     json!({ "content": [{ "type": "text", "text": msg }], "isError": true })
 }
 

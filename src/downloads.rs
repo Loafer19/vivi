@@ -783,7 +783,38 @@ pub fn setup(app: &AppWindow, player: &Rc<Player>, cfg: crate::app::state::AppSt
                 .iter()
                 .any(|e| e.id == plugin.as_str() && e.command == cmd.as_str())
             {
+                if let Some(hint) = unhandled_torrent_hint(&urls, &arg) {
+                    if let Some(a) = UI.with(|u| u.borrow().as_ref().and_then(|u| u.app.upgrade()))
+                    {
+                        crate::plugins::toast(&a, hint);
+                    }
+                    return;
+                }
                 if let Some(t) = route_url(&urls, &arg) {
+                    // Remote http(s) URLs without a `.torrent` suffix may still be served
+                    // as `application/x-bittorrent` (#146): probe with HEAD off the UI thread.
+                    if !is_specific(t)
+                        && matches!(uri_scheme(&arg).as_deref(), Some("http" | "https"))
+                    {
+                        if let Some(tor) = torrent_url_owner(&urls) {
+                            let url = arg.trim().to_string();
+                            let tor_id = tor.id.clone();
+                            let tor_cmd = tor.command.clone();
+                            let fb_id = t.id.clone();
+                            let fb_cmd = t.command.clone();
+                            std::thread::spawn(move || {
+                                let is_tor = probe_bittorrent_url(&url);
+                                let _ = slint::invoke_from_event_loop(move || {
+                                    if is_tor {
+                                        crate::plugins::run(&tor_id, &tor_cmd, &args);
+                                    } else {
+                                        crate::plugins::run(&fb_id, &fb_cmd, &args);
+                                    }
+                                });
+                            });
+                            return;
+                        }
+                    }
                     crate::plugins::run(&t.id, &t.command, &args);
                     return;
                 }
@@ -1060,6 +1091,84 @@ fn input_extension(input: &str) -> Option<String> {
     let name = s.rsplit(['/', '\\']).next().unwrap_or(s);
     let (stem, ext) = name.rsplit_once('.')?;
     (!stem.is_empty() && !ext.is_empty()).then(|| ext.to_ascii_lowercase())
+}
+
+/// Whether `input` is a `magnet:` link or a `.torrent` path/URL.
+pub(crate) fn is_torrent_input(input: &str) -> bool {
+    uri_scheme(input).as_deref() == Some("magnet")
+        || input_extension(input).as_deref() == Some("torrent")
+}
+
+/// Whether any enabled `downloads.url` plugin claims `magnet` or `torrent`.
+pub(crate) fn has_torrent_plugin() -> bool {
+    let urls = crate::plugins::contributions(crate::plugins::contrib::DOWNLOADS_URL);
+    urls.iter().any(|e| {
+        e.schemes
+            .iter()
+            .any(|s| s.trim_end_matches(':').eq_ignore_ascii_case("magnet"))
+            || e.extensions
+                .iter()
+                .any(|x| x.trim_start_matches('.').eq_ignore_ascii_case("torrent"))
+    })
+}
+
+/// First enabled `downloads.url` plugin claiming the `torrent` extension.
+fn torrent_url_owner(urls: &[crate::plugins::Contributed]) -> Option<&crate::plugins::Contributed> {
+    urls.iter().find(|e| {
+        e.extensions
+            .iter()
+            .any(|x| x.trim_start_matches('.').eq_ignore_ascii_case("torrent"))
+    })
+}
+
+/// Clear user-facing hint when a `magnet:` or `.torrent` input is pasted with no
+/// enabled plugin claiming it (#145, #146), instead of falling through to yt-dlp.
+fn unhandled_torrent_hint(
+    urls: &[crate::plugins::Contributed],
+    input: &str,
+) -> Option<&'static str> {
+    if uri_scheme(input).as_deref() == Some("magnet") {
+        let claimed = urls.iter().any(|e| {
+            e.schemes
+                .iter()
+                .any(|s| s.trim_end_matches(':').eq_ignore_ascii_case("magnet"))
+        });
+        if !claimed {
+            return Some(i18n::tr(
+                "Install or enable Torrent Streaming to open magnet links",
+            ));
+        }
+    }
+    if input_extension(input).as_deref() == Some("torrent") && torrent_url_owner(urls).is_none() {
+        return Some(i18n::tr(
+            "Install or enable Torrent Streaming to open .torrent links",
+        ));
+    }
+    None
+}
+
+/// Whether HTTP response headers indicate a BitTorrent metainfo file (#146).
+fn is_bittorrent_response(content_type: Option<&str>, content_disposition: Option<&str>) -> bool {
+    if content_type.is_some_and(|ct| ct.to_ascii_lowercase().contains("application/x-bittorrent")) {
+        return true;
+    }
+    content_disposition.is_some_and(|cd| cd.to_ascii_lowercase().contains(".torrent"))
+}
+
+/// Quick HEAD probe (3 s timeout) to detect `application/x-bittorrent` URLs (#146).
+fn probe_bittorrent_url(url: &str) -> bool {
+    let Ok(resp) = crate::plugins::web::agent_with_timeout(3).head(url).call() else {
+        return false;
+    };
+    let ct = resp
+        .headers()
+        .get("content-type")
+        .and_then(|v| v.to_str().ok());
+    let cd = resp
+        .headers()
+        .get("content-disposition")
+        .and_then(|v| v.to_str().ok());
+    is_bittorrent_response(ct, cd)
 }
 
 /// Whether a `downloads.url` entry takes only the schemes / extensions it lists.
@@ -1555,6 +1664,7 @@ mod tests {
             label_l10n: Default::default(),
             schemes: schemes.iter().map(|s| s.to_string()).collect(),
             extensions: extensions.iter().map(|s| s.to_string()).collect(),
+            shortcut: String::new(),
         }
     }
 
@@ -1633,6 +1743,51 @@ mod tests {
             routed(&urls, "/home/user/big.torrent.txt"),
             "offline-downloads"
         );
+        // Remote http(s) .torrent URLs route to the torrent plugin too (#146).
+        assert_eq!(
+            routed(&urls, "https://webtorrent.io/torrents/sintel.torrent"),
+            "torrent-streaming"
+        );
+        assert_eq!(
+            routed(&urls, "https://example.com/a/b.TORRENT?token=1"),
+            "torrent-streaming"
+        );
+    }
+
+    #[test]
+    fn unhandled_magnet_and_torrent_show_hint() {
+        let only_offline = vec![url_entry("offline-downloads", "enqueue", &[], &[])];
+        assert!(unhandled_torrent_hint(&only_offline, MAGNET).is_some());
+        assert!(unhandled_torrent_hint(
+            &only_offline,
+            "https://webtorrent.io/torrents/sintel.torrent"
+        )
+        .is_some());
+        assert_eq!(
+            unhandled_torrent_hint(&only_offline, "https://example.com/video.mp4"),
+            None
+        );
+        let with_torrent = vec![
+            url_entry("offline-downloads", "enqueue", &[], &[]),
+            url_entry("torrent-streaming", "open", &["magnet"], &["torrent"]),
+        ];
+        assert_eq!(unhandled_torrent_hint(&with_torrent, MAGNET), None);
+        assert_eq!(
+            unhandled_torrent_hint(
+                &with_torrent,
+                "https://webtorrent.io/torrents/sintel.torrent"
+            ),
+            None
+        );
+        assert!(is_bittorrent_response(
+            Some("application/x-bittorrent; charset=binary"),
+            None
+        ));
+        assert!(is_bittorrent_response(
+            Some("application/octet-stream"),
+            Some(r#"attachment; filename="sintel.torrent""#)
+        ));
+        assert!(!is_bittorrent_response(Some("video/mp4"), None));
     }
 
     #[test]

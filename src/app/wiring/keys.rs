@@ -10,6 +10,36 @@ pub(crate) fn wire(
     toggle_fs: impl Fn() + 'static,
     open_file: impl Fn() + 'static,
 ) {
+    // App-wide plugin shortcuts (declared via `shortcut` on `palette.command`, #147).
+    // Fires from the root capture FocusScope so Alt+T / Alt+Shift+T etc. work in Library,
+    // Downloads, and every other Vivi view, not only when the mpv surface has focus.
+    app.on_plugin_shortcut(move |text, shift, ctrl, alt| {
+        if !(alt || ctrl) {
+            return false;
+        }
+        let s = text.as_str();
+        // Built-in player shortcuts keep priority.
+        if keymap::lookup(s, shift, ctrl, alt).is_some() {
+            return false;
+        }
+        let latin = LAST_PHYSICAL
+            .with(std::cell::Cell::get)
+            .and_then(|pk| crate::app::keys::physical_key(pk, s, false, false));
+        if let Some(ref l) = latin {
+            if keymap::lookup(l, shift, ctrl, alt).is_some() {
+                return false;
+            }
+        }
+        let hit = crate::plugins::match_shortcut(s, shift, ctrl, alt).or_else(|| {
+            latin
+                .as_deref()
+                .and_then(|l| crate::plugins::match_shortcut(l, shift, ctrl, alt))
+        });
+        if let Some((id, cmd)) = hit {
+            return crate::plugins::run(&id, &cmd, &[]);
+        }
+        false
+    });
     let p = player.clone();
     let weak = app.as_weak();
     app.on_key(move |text, shift, ctrl, alt| {

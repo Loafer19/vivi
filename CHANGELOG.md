@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+### Added
+- **App-wide plugin shortcuts** (#147): `palette.command` manifest entries can declare a default `shortcut` (e.g. `Alt+T`, `Alt+Shift+T`) that Vivi handles across every view, shows in the command palette and `?` shortcuts overlay, and lets you rebind or clear in **Settings → Controls → Keyboard Shortcuts**.
+- **MCP magnet and `.torrent` support** (#143): `vivi-mcp` `open` and `playlist_add` now document `magnet:` and `.torrent` targets and return a structured `plugin_missing` error when no torrent plugin is installed or enabled.
+
+### Fixed
+- **Mouse cursor auto-hide during playback** (#156): the mouse pointer now hides after the auto-hide delay even when the pointer is stationary after pausing and resuming with the mouse, in both windowed and fullscreen modes. Thanks to @Heus-Sueh.
+- **Manually installed plugins and magnet link hint** (#145): explicitly installing a plugin now enables it immediately even if its manifest sets `default_enabled = false`; pasting a `magnet:` or `.torrent` link into Downloads with no enabled torrent plugin shows a clear hint instead of falling through to yt-dlp.
+- **Remote `http(s)` `.torrent` links in Downloads** (#146): `http(s)` URLs ending in `.torrent` or served as `application/x-bittorrent` now route to the plugin claiming the `torrent` extension instead of yt-dlp.
+
 ### Changed
 - **No top bar on Home under a native title bar** (#154): with nothing playing, the top bar (the duplicate **Open file** icon and the "Vivi Media Player" title) is hidden, so the library starts right under the window's title bar. The bar stays while media is loaded, including the library opened over playback, and in fullscreen or a frameless window, where it holds **Close**. Suggested by @abtxph01 in #154.
 - **Header buttons moved** (#154): **Settings** left the top bar and now sits at the very bottom of the library icon rail, below **Extensions**; **Fullscreen** left the top bar and stays in the player control bar (a custom bar layout without it gets a Fullscreen button at the bar's end). `F` / `F11` and `Ctrl+,` are unchanged.
