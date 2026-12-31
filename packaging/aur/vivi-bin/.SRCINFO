@@ -1,6 +1,6 @@
 pkgbase = vivi-bin
 	pkgdesc = Fast, minimal media player built on mpv (Slint UI)
-	pkgver = 0.17.0
+	pkgver = 0.18.0
 	pkgrel = 1
 	url = https://github.com/Loafer19/vivi
 	arch = x86_64
@@ -18,11 +18,11 @@ pkgbase = vivi-bin
 	conflicts = vivi-git
 	options = !debug
 	options = !strip
-	source = io.github.loafer19.vivi.metainfo.xml::https://github.com/Loafer19/vivi/raw/v0.17.0/packaging/flatpak/io.github.loafer19.vivi.metainfo.xml
-	sha256sums = 34b43240ff4d9e9235020445e7ac9d626e88c838664945dc67f0bb8644017549
-	source_x86_64 = https://github.com/Loafer19/vivi/releases/download/v0.17.0/vivi-0.17.0-linux-x64.tar.gz
-	sha256sums_x86_64 = cc36e428fe484381a9e34d67461bd78c91eff3b5018ecaef8df358ffaa195eae
-	source_aarch64 = https://github.com/Loafer19/vivi/releases/download/v0.17.0/vivi-0.17.0-linux-arm64.tar.gz
-	sha256sums_aarch64 = cc78e36120a43ee64692130f119c7d9321bef367301507db588ed25261c62690
+	source = io.github.loafer19.vivi.metainfo.xml::https://github.com/Loafer19/vivi/raw/v0.18.0/packaging/flatpak/io.github.loafer19.vivi.metainfo.xml
+	sha256sums = a52e2decce5171aa8cc2088c09bf22c9154f83ff2a6f619952882b549a289968
+	source_x86_64 = https://github.com/Loafer19/vivi/releases/download/v0.18.0/vivi-0.18.0-linux-x64.tar.gz
+	sha256sums_x86_64 = 24f6b95b3fb62fefed88708d24ddc3f8998e40deaece1f7fedbd503aa7d97a13
+	source_aarch64 = https://github.com/Loafer19/vivi/releases/download/v0.18.0/vivi-0.18.0-linux-arm64.tar.gz
+	sha256sums_aarch64 = 11942f36c1ef196eb6b38eab04d1607d5502e37a85c3bc315787a62ba9319f2b
 
 pkgname = vivi-bin

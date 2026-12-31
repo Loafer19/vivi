@@ -29,27 +29,27 @@
   <url type="vcs-browser">https://github.com/Loafer19/vivi</url>
   <screenshots>
     <screenshot type="default">
-      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Loafer19/vivi/v0.17.0/docs/screenshots/library-home.png</image>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/Loafer19/vivi/v0.18.0/docs/screenshots/library-home.png</image>
       <caption>Home with Continue Watching and widgets</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.17.0/docs/screenshots/player.png</image>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.18.0/docs/screenshots/player.png</image>
       <caption>Video playback with the controls</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.17.0/docs/screenshots/library-music.png</image>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.18.0/docs/screenshots/library-music.png</image>
       <caption>Music library by albums</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.17.0/docs/screenshots/equalizer-presets.png</image>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.18.0/docs/screenshots/equalizer-presets.png</image>
       <caption>Audio equalizer and presets</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.17.0/docs/screenshots/panel-subtitles.png</image>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.18.0/docs/screenshots/panel-subtitles.png</image>
       <caption>Subtitle settings</caption>
     </screenshot>
     <screenshot>
-      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.17.0/docs/screenshots/extensions.png</image>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/Loafer19/vivi/v0.18.0/docs/screenshots/extensions.png</image>
       <caption>Downloadable plugins</caption>
     </screenshot>
   </screenshots>
@@ -73,6 +73,12 @@
     <binary>vivi</binary>
   </provides>
   <releases>
+    <release version="0.18.0" date="2026-12-31">
+      <url type="details">https://github.com/Loafer19/vivi/releases/tag/v0.18.0</url>
+      <description>
+        <p>Adds a Russian interface language, app-wide plugin shortcuts and a Close media button, fixes video for plugin-started streams and mouse cursor auto-hide, and simplifies the top bar.</p>
+      </description>
+    </release>
     <release version="0.17.0" date="2026-12-28">
       <url type="details">https://github.com/Loafer19/vivi/releases/tag/v0.17.0</url>
       <description>
