@@ -895,12 +895,13 @@ mod tests {
         let lang = row("general.language");
         let lang_opts: Vec<String> = lang.options.iter().map(|s| s.to_string()).collect();
         let lang_labels: Vec<String> = lang.labels.iter().map(|s| s.to_string()).collect();
-        assert_eq!(lang_opts, ["system", "en", "uk", "zh-CN"]);
+        assert_eq!(lang_opts, ["system", "en", "ru", "uk", "zh-CN"]);
         assert_eq!(
             lang_labels,
             [
                 crate::i18n::tr("System default"),
                 "English",
+                "Русский",
                 "Українська",
                 "简体中文"
             ]
