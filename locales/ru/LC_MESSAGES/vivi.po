@@ -925,7 +925,7 @@ msgid "Close button"
 msgstr "Кнопка закрытия"
 
 msgid "Close command palette"
-msgstr "Закрыть список команд"
+msgstr "Закрыть панель команд"
 
 msgid "Close drawer"
 msgstr "Закрыть боковую панель"
@@ -1208,7 +1208,7 @@ msgid "Dance"
 msgstr "Танцевальная"
 
 msgid "Dark"
-msgstr "Тёмное"
+msgstr "Тёмная"
 
 msgid "Data sources: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
 msgstr "Источники данных: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
@@ -1423,7 +1423,7 @@ msgstr "Загрузки"
 msgid "Downloads ({n} active)"
 msgid_plural "Downloads ({n} active)"
 msgstr[0] "Загрузки ({n} активная)"
-msgstr[1] "Загрузки ({n} активных)"
+msgstr[1] "Загрузки ({n} активные)"
 msgstr[2] "Загрузки ({n} активных)"
 
 msgid "Downloads from Free Music, Offline Downloads and other extensions show up here."
@@ -2357,7 +2357,7 @@ msgid "Jazz"
 msgstr "Джаз"
 
 msgid "Jump Back In"
-msgstr "Продолжить с места остановки"
+msgstr "Вернуться"
 
 msgid "Jump over intros and credits without asking; an Undo button shows for a few seconds (Alt+Shift+K undoes later too). Segments from extensions follow the extension's own setting."
 msgstr "Пропускать заставки и титры без запроса. Кнопка отмены видна несколько секунд. Для отмены позже нажмите Alt+Shift+K. Для фрагментов от расширений действуют настройки самих расширений."
@@ -4644,9 +4644,9 @@ msgstr "Показать все потоки"
 
 msgid "Show all {n} item"
 msgid_plural "Show all {n} items"
-msgstr[0] "Показать все {n} элемент"
-msgstr[1] "Показать все {n} элемента"
-msgstr[2] "Показать все {n} элементов"
+msgstr[0] "Показать всё ({n} элемент)"
+msgstr[1] "Показать всё ({n} элемента)"
+msgstr[2] "Показать всё ({n} элементов)"
 
 msgid "Show all: {}"
 msgstr "Показать все: {}"
@@ -5072,7 +5072,7 @@ msgid "Suggest seek-bar frame previews"
 msgstr "Предлагать миниатюры кадров при перемотке"
 
 msgid "Swap L/R"
-msgstr "Поменять левый и правый каналы"
+msgstr "Поменять Л/П"
 
 msgid "Sweden"
 msgstr "Швеция"
@@ -5852,7 +5852,7 @@ msgid "e.g., https://www.example.com/stream.avi"
 msgstr "например, https://www.example.com/stream.avi"
 
 msgid "electronic"
-msgstr "электронная"
+msgstr "электроника"
 
 msgid "empty download"
 msgstr "загружен пустой файл"
@@ -5894,7 +5894,7 @@ msgid "in the cache"
 msgstr "в кеше"
 
 msgid "instrumental"
-msgstr "инструментальная"
+msgstr "инструментал"
 
 msgid "intro"
 msgstr "заставка"
@@ -6222,9 +6222,9 @@ msgstr[2] "{n} точных совпадений для этого файла ·
 
 msgid "{n} favorite"
 msgid_plural "{n} favorites"
-msgstr[0] "{n} избранное"
-msgstr[1] "{n} избранных"
-msgstr[2] "{n} избранных"
+msgstr[0] "В избранном {n} элемент"
+msgstr[1] "В избранном {n} элемента"
+msgstr[2] "В избранном {n} элементов"
 
 msgid "{n} favorite stream"
 msgid_plural "{n} favorite streams"
@@ -6562,7 +6562,7 @@ msgstr "Дорожка"
 
 msgctxt "subtitle"
 msgid "HI"
-msgstr "Для слабослышащих"
+msgstr "HI"
 
 msgctxt "toolbar"
 msgid "Elapsed"
