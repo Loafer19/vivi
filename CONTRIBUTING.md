@@ -36,7 +36,7 @@ cargo build
 cargo run --bin vivi
 ```
 
-For a release build, use `cargo build --release`. `ffmpeg` and `yt-dlp` are optional. See [docs/features.md](docs/features.md#build-from-source-arch--omarchy) for debugging variables and [docs/architecture.md](docs/architecture.md) for an overview of the code.
+For a release build, use `cargo build --release`. `ffmpeg` and `yt-dlp` are optional. See [docs/install.md](docs/install.md#build-from-source-arch--omarchy) for debugging variables and [docs/dev/architecture.md](docs/dev/architecture.md) for an overview of the code.
 
 ## Test and lint
 
@@ -72,7 +72,7 @@ To add a language, create `locales/<lang>/LC_MESSAGES/vivi.po` from the generate
 
 - Keep each pull request small and focused on one change, and target `master`. Link the related issue.
 - Add an entry under **[Unreleased]** in [CHANGELOG.md](CHANGELOG.md) for user-visible changes, and update any affected documentation.
-- For UI changes, attach screenshots directly to the pull request. See the [conventions](docs/architecture.md#conventions): for example, no color, radius or font size literals outside `ui/core/theme.slint`.
+- For UI changes, attach screenshots directly to the pull request. See the [conventions](docs/dev/architecture.md#conventions): for example, no color, radius or font size literals outside `ui/core/theme.slint`.
 - If you change Rust dependencies, update `packaging/flatpak/cargo-sources.json` to match `Cargo.lock`: `python3 flatpak-cargo-generator.py Cargo.lock -o packaging/flatpak/cargo-sources.json`.
 - All CI checks must pass before merging.
 
