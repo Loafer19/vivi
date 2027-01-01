@@ -274,7 +274,9 @@ The machine-readable catalog is [plugins/index.json](https://github.com/Loafer19
 
 `vivi-mcp` is a small stdio [MCP](https://modelcontextprotocol.io) server, built alongside
 Vivi, that lets Claude Desktop, Cursor and other agents control a running player (play,
-seek, volume, open files/URLs, queue, library search, subtitles, EQ presets, now playing).
+seek, volume, open files/URLs, queue, library search, subtitles, EQ presets, now playing)
+and start downloads without waiting for them (`download_start`, `download_status`,
+`download_cancel`, `download_list`).
 Turn on *Settings → Controls → Remotes → Allow AI agents and scripts* (*General → Remote control* before 0.15) or run `VIVI_IPC=1 vivi`. *Connect to…* on that page writes `vivi-mcp` into Claude Desktop, Cursor or VS Code when they are found, or add `{"mcpServers": {"vivi": {"command": "vivi-mcp"}}}` by hand. The site has *Add to Cursor* and *Add to VS Code* install links. See [docs/mcp.md](mcp.md).
 
 ## Architecture
