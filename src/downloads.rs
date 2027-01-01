@@ -1883,6 +1883,7 @@ fn job_json(j: &Job) -> Value {
         State::Active => ("running", false),
         State::Paused => ("running", true),
         State::Done => ("done", false),
+        State::Failed if j.error == "Cancelled" => ("cancelled", false),
         State::Failed => ("failed", false),
         State::Cancelled => ("cancelled", false),
     };
@@ -1943,6 +1944,8 @@ fn mcp_phase(a: &Agent, j: Option<&Job>) -> (&'static str, bool) {
             State::Active => ("running", false),
             State::Paused => ("running", true),
             State::Done => ("done", false),
+            // Offline Downloads keeps a cancelled row as failed "Cancelled" so Retry stays.
+            State::Failed if j.error == "Cancelled" => ("cancelled", false),
             State::Failed => ("failed", false),
             State::Cancelled => ("cancelled", false),
         };
