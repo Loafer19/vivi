@@ -447,7 +447,7 @@ msgid "Aspect ratio"
 msgstr "Tỷ lệ khung hình"
 
 msgid "Attack"
-msgstr "Siết"
+msgstr "Tấn công"
 
 msgid "Attribution (Copy credit; also saved in the tags and a .licence.txt):"
 msgstr "Ghi công (Sao chép ghi công; cũng lưu trong thẻ và tệp .licence.txt):"
@@ -2074,10 +2074,10 @@ msgid "Guide id: {}"
 msgstr "Mã lịch phát: {}"
 
 msgid "Guide off"
-msgstr "Tắt lịch phát sóng"
+msgstr "Lịch phát sóng tắt"
 
 msgid "Guide on"
-msgstr "Bật lịch phát sóng"
+msgstr "Lịch phát sóng bật"
 
 msgid "HDR"
 msgstr "HDR"
@@ -4238,7 +4238,7 @@ msgid "Resume {}"
 msgstr "Xem tiếp {}"
 
 msgid "Resume ▸"
-msgstr "Xem tiếp ►"
+msgstr "Xem tiếp ▸"
 
 msgid "Resumed from {}"
 msgstr "Đã xem tiếp từ {}"
@@ -6274,7 +6274,7 @@ msgid "{point}: {label}"
 msgstr "{point}: {label}"
 
 msgid "{selected} of {total} files selected · {changes} changes · ⇄ switches to another source's value · 🔍 enlarges a cover"
-msgstr "{selected}/{total} tệp đã chọn · {changes} thay đổi · ⇅ chuyển sang giá trị của nguồn khác · 🔍 phóng to ảnh bìa"
+msgstr "{selected}/{total} tệp đã chọn · {changes} thay đổi · ⇄ chuyển sang giá trị của nguồn khác · 🔍 phóng to ảnh bìa"
 
 msgid "{shown} of {total}"
 msgstr "{shown} / {total}"
@@ -6385,7 +6385,7 @@ msgid "{} {}"
 msgstr "{} {}"
 
 msgid "{} · Resume ▸"
-msgstr "{} · Xem tiếp ►"
+msgstr "{} · Xem tiếp ▸"
 
 msgid "{} — open Audio settings"
 msgstr "{} — mở cài đặt Âm thanh"
@@ -6477,7 +6477,7 @@ msgstr "Đã phát"
 
 msgctxt "toolbar"
 msgid "Space"
-msgstr "Khoảng cách"
+msgstr "Khoảng trống"
 
 msgctxt "toolbar"
 msgid "Speed"
