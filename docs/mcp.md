@@ -180,6 +180,19 @@ IPTV / radio: `open` also plays URLs, but `open_network_stream` validates the UR
 queue instead of replacing, and shows a station name. A whole `.m3u` playlist URL can be
 passed to `open` (mpv expands it into the queue).
 
+**Downloads**
+
+| Tool | Arguments | What it does |
+|---|---|---|
+| `download_start` | `url`, `target`, `options.title` | Start a download and return immediately with `id` and `state: "queued"`. `url` is an http(s) media URL, a `magnet:?xt=urn:btih:<40 hex or 32 base32>` link, or a `.torrent` path or http(s)/`file://` URL. `target`, when set, is an existing absolute directory (no `..`) forwarded to the plugin after the URL. `options.title` is shown until the plugin reports a title. Routing is the same as Library → Downloads paste-a-link (`downloads.url`): magnet links and `.torrent` files go to the torrent plugin. A magnet or `.torrent` target with no enabled torrent plugin returns a structured `plugin_missing` error (`error`, `plugin` `"torrent-streaming"`, `message`) and does not start. Each Downloads panel row has its own id, kept across restarts |
+| `download_status` | `id` | `state` (`queued`, `running`, `done`, `failed`, `cancelled`), `progress` (percent 0–100, or `null` when the size is unknown), `bytes`, `total_bytes` (`null` when unknown), `speed` (bytes per second), `path` (output file, empty until known), `error` (empty unless failed or cancelled), `plugin`, `title`, `url`, `paused` (true when a running download is paused; `state` stays `running`), `eta` (seconds left, or `null`). `id` is any id from `download_start` or `download_list`. Unknown id is an error |
+| `download_cancel` | `id` | Cancel that download (`id` from `download_start` or `download_list`). Queued and running downloads move to `cancelled` (the plugin is asked to stop). `done`, `failed` or already `cancelled` are returned unchanged. Unknown id is an error. Cancelling twice is safe |
+| `download_list` | `offset`, `limit`, `state` | Every download in the Downloads panel (started with `download_start`, the paste-a-link field or a plugin, including rows kept from earlier runs), newest first. Each item has the `download_status` fields. `state` (`queued`, `running`, `done`, `failed`, `cancelled`) keeps only downloads in that state; a paused download is `running` |
+
+`download_start` does not wait for the file: poll `download_status`. The transfer is done
+by the plugin the URL routes to (Offline Downloads, Torrent Streaming, …), and progress
+comes from the job that plugin reports to the Downloads panel.
+
 ## Resources and notifications
 
 | URI | Content |
@@ -206,7 +219,7 @@ overrides the interval) and sends `notifications/resources/updated` /
 
 - Automated: `cargo test --test mcp` runs the real `vivi-mcp` binary against a fake Vivi
   socket: handshake and stateless requests, every tool listed with annotations, argument
-  validation, pagination, queue tools, plugin tools, screenshots as images, prompts, and
+  validation, pagination, queue tools, download tools, plugin tools, screenshots as images, prompts, and
   change notifications in both eras. `cargo test --bin vivi-mcp` covers the helpers.
 - MCP Inspector against a running Vivi:
   `VIVI_IPC=1 vivi &` then `npx @modelcontextprotocol/inspector target/release/vivi-mcp`.
@@ -231,6 +244,9 @@ overrides the interval) and sends `notifications/resources/updated` /
   `save_queue_as_playlist` writes only into Vivi's playlist folder.
 - Plugin commands are limited to what plugins declare as contributions; plugin settings
   cannot be read or changed.
+- `download_start` only accepts an http(s) URL, a `magnet:?xt=urn:btih:` link, or a
+  `.torrent` path/URL, and routes it through the same plugin as the Downloads panel.
+  `target` must be an existing absolute directory and cannot contain `..`.
 
 ## Limitations
 
@@ -238,5 +254,8 @@ overrides the interval) and sends `notifications/resources/updated` /
 - stdio transport only; no Streamable HTTP (it would need an authenticated local listener).
 - The setting takes effect after a restart; one Vivi instance owns the socket.
 - `search_library` covers the scanned library only (Settings → Library folders).
+- Download ids are stored with the Downloads panel rows in `downloads.json`, so they stay
+  the same after a restart. A row removed from the panel (Remove, Clear finished) loses its id.
+  Downloads still running when Vivi quits are listed as `failed` (interrupted) after the restart.
 - Not exposed: plugin settings, enabling/disabling plugins, Free Music search (use its
   plugin commands), the Network Streams program guide, audio effects other than the EQ.

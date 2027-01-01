@@ -60,6 +60,63 @@ fn reply(st: &mut State, dir: &std::path::Path, cmd: &str, args: &Value) -> Valu
         "playlist_clear" | "repeat" | "shuffle" | "playlist_move" | "playlist_remove" => {
             ok(json!("ok"))
         }
+        "download_start" => {
+            let url = args["url"].as_str().unwrap_or("");
+            if url.starts_with("magnet:") {
+                json!({ "ok": false, "error":
+                    "{\"error\":\"plugin_missing\",\"plugin\":\"torrent-streaming\",\"message\":\"Install or enable Torrent Streaming to open magnet links and .torrent files\"}" })
+            } else {
+                ok(json!({
+                    "id": "dl-1", "url": url, "state": "queued", "progress": null,
+                    "bytes": 0, "total_bytes": null, "speed": 0, "path": "", "error": "",
+                    "plugin": "offline-downloads", "title": "", "paused": false, "eta": null
+                }))
+            }
+        }
+        "download_status" => {
+            let id = args["id"].as_str().unwrap_or("");
+            if id == "dl-2" {
+                // A row kept from an earlier run.
+                ok(json!({
+                    "id": "dl-2", "state": "done", "progress": 100.0, "bytes": 9,
+                    "total_bytes": 9, "speed": 0, "path": "/tmp/old.mp4", "error": "",
+                    "plugin": "offline-downloads", "title": "Old", "url": "",
+                    "paused": false, "eta": null
+                }))
+            } else if id == "dl-1" {
+                ok(json!({
+                    "id": "dl-1", "state": "running", "progress": 40.0, "bytes": 40,
+                    "total_bytes": 100, "speed": 8, "path": "/tmp/a.mp4", "error": "",
+                    "plugin": "offline-downloads", "title": "A", "url": "https://example.com/a.mp4",
+                    "paused": false, "eta": 7
+                }))
+            } else {
+                json!({ "ok": false, "error": format!("unknown download id {id:?}") })
+            }
+        }
+        "download_cancel" => {
+            let id = args["id"].as_str().unwrap_or("");
+            if id == "dl-1" {
+                ok(json!({
+                    "id": id, "state": "cancelled", "error": "Cancelled", "progress": null,
+                    "bytes": 0, "total_bytes": null, "speed": 0, "path": "", "plugin": "",
+                    "title": "", "url": "", "paused": false, "eta": null
+                }))
+            } else {
+                json!({ "ok": false, "error": format!("unknown download id {id:?}") })
+            }
+        }
+        "download_list" => {
+            let all = vec![
+                json!({ "id": "dl-1", "state": "queued", "url": "https://example.com/a.mp4" }),
+                json!({ "id": "dl-2", "state": "done", "url": "" }),
+            ];
+            let items: Vec<Value> = all
+                .into_iter()
+                .filter(|v| args["state"].is_null() || v["state"] == args["state"])
+                .collect();
+            ok(json!(items))
+        }
         c => json!({ "ok": false, "error": format!("unknown command {c:?}") }),
     }
 }
@@ -280,6 +337,10 @@ fn legacy_client_lists_tools_plays_and_reads_status() {
         "list_plugin_commands",
         "run_plugin_command",
         "get_status",
+        "download_start",
+        "download_status",
+        "download_cancel",
+        "download_list",
     ] {
         let t = get(n);
         assert!(t["annotations"]["title"].is_string(), "{n} has no title");
@@ -550,6 +611,111 @@ fn screenshot_returns_the_image() {
         .any(|x| x["type"] == "image" && x["mimeType"] == "image/jpeg"));
     assert!(!tmp.exists(), "temporary screenshot is deleted");
     assert_eq!(r["structuredContent"]["saved"], false);
+}
+
+#[test]
+fn download_tools_validate_forward_and_surface_plugin_missing() {
+    let f = fake("dl");
+    let mut c = Client::start(&f);
+    c.init("2025-11-25");
+    let tools = c.rpc("tools/list", json!({}));
+    let list = tools["result"]["tools"].as_array().unwrap();
+    let get = |n: &str| {
+        list.iter()
+            .find(|t| t["name"] == n)
+            .unwrap_or_else(|| panic!("missing tool {n}"))
+            .clone()
+    };
+    let start = get("download_start");
+    let desc = start["description"].as_str().unwrap();
+    for word in [
+        "queued",
+        "running",
+        "done",
+        "failed",
+        "cancelled",
+        "plugin_missing",
+    ] {
+        assert!(desc.contains(word), "{word} missing from download_start");
+    }
+    assert_eq!(start["inputSchema"]["required"][0], "url");
+    assert_eq!(
+        get("download_status")["outputSchema"]["properties"]["state"]["enum"][0],
+        "queued"
+    );
+    assert_eq!(get("download_status")["annotations"]["readOnlyHint"], true);
+    assert_eq!(get("download_list")["annotations"]["readOnlyHint"], true);
+
+    let bad = c.call("download_start", json!({ "url": "  " }));
+    assert_eq!(bad["isError"], true);
+    assert!(bad["content"][0]["text"]
+        .as_str()
+        .unwrap()
+        .contains("empty"));
+    assert!(f.seen("download_start").is_empty());
+    let bad = c.call(
+        "download_start",
+        json!({ "url": "https://example.com/a.mp4", "nope": 1 }),
+    );
+    assert_eq!(bad["isError"], true);
+    assert!(f.seen("download_start").is_empty());
+
+    let ok = c.call(
+        "download_start",
+        json!({ "url": "https://example.com/a.mp4" }),
+    );
+    assert_eq!(ok["isError"], false);
+    assert_eq!(ok["structuredContent"]["id"], "dl-1");
+    assert_eq!(ok["structuredContent"]["state"], "queued");
+    assert_eq!(
+        f.seen("download_start")[0]["url"],
+        "https://example.com/a.mp4"
+    );
+
+    let st = c.call("download_status", json!({ "id": "dl-1" }));
+    assert_eq!(st["structuredContent"]["state"], "running");
+    assert_eq!(st["structuredContent"]["bytes"], 40);
+    assert_eq!(st["structuredContent"]["path"], "/tmp/a.mp4");
+
+    let missing = c.call("download_status", json!({ "id": "dl-nope" }));
+    assert_eq!(missing["isError"], true);
+    assert!(missing["content"][0]["text"]
+        .as_str()
+        .unwrap()
+        .contains("unknown download id"));
+    let missing = c.call("download_cancel", json!({ "id": "dl-nope" }));
+    assert_eq!(missing["isError"], true);
+
+    let magnet = c.call(
+        "download_start",
+        json!({ "url": "magnet:?xt=urn:btih:dd8255ecdc7ca55fb0bbf81323d87062db1f6d1c" }),
+    );
+    assert_eq!(magnet["isError"], true);
+    assert_eq!(magnet["structuredContent"]["error"], "plugin_missing");
+    assert_eq!(magnet["structuredContent"]["plugin"], "torrent-streaming");
+    assert!(magnet["structuredContent"]["message"]
+        .as_str()
+        .unwrap()
+        .contains("Torrent Streaming"));
+
+    let cancelled = c.call("download_cancel", json!({ "id": "dl-1" }));
+    assert_eq!(cancelled["isError"], false);
+    assert_eq!(cancelled["structuredContent"]["state"], "cancelled");
+    let listed = c.call("download_list", json!({ "offset": 0, "limit": 10 }));
+    assert_eq!(listed["structuredContent"]["items"][0]["id"], "dl-1");
+    assert_eq!(listed["structuredContent"]["items"][0]["state"], "queued");
+    // Every panel row is listed, also one kept from an earlier run.
+    assert_eq!(listed["structuredContent"]["total"], 2);
+    assert_eq!(listed["structuredContent"]["items"][1]["id"], "dl-2");
+    let done = c.call("download_list", json!({ "state": "done" }));
+    assert_eq!(done["structuredContent"]["total"], 1);
+    assert_eq!(done["structuredContent"]["items"][0]["id"], "dl-2");
+    assert_eq!(f.seen("download_list")[1]["state"], "done");
+    let bad = c.call("download_list", json!({ "state": "paused" }));
+    assert_eq!(bad["isError"], true);
+    assert_eq!(f.seen("download_list").len(), 2);
+    let old = c.call("download_status", json!({ "id": "dl-2" }));
+    assert_eq!(old["structuredContent"]["state"], "done");
 }
 
 #[test]

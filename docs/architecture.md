@@ -32,7 +32,7 @@ distribution and the package format are in [plugins-architecture.md](plugins-arc
 | `library.rs`, `libview.rs` | Media library (SQLite cache in WAL mode with `synchronous=NORMAL`, indexes on `kind` and `(artist, album)`; `MediaKind`; scans, thumbnails) and its UI controller (`Nav` sections; finished thumbnails find their rows through a per-model key index). |
 | `menus.rs`, `dialogs.rs`, `overlays.rs`, `mini.rs`, `loading.rs`, `preview.rs` | Menus, small dialogs, Esc handling, miniplayer, stream loading overlay, seekbar preview (shows the Chapter Thumbnails cache, offers the package). |
 | `fx.rs`, `peaks.rs`, `scenes.rs` | Equalizer / filters, seekbar waveform, package thumbnails. |
-| `ipc/`, `mpris.rs`, `desktop.rs`, `about.rs` | Control socket (for `vivi-mcp`): `ipc/mod.rs` socket, connection threads and the `COMMANDS` table, one file per command family (`playback.rs`, `queue.rs`, `bookmarks.rs`, `ui.rs`, `plugins.rs`); MPRIS2, desktop glue, About and update check. |
+| `ipc/`, `mpris.rs`, `desktop.rs`, `about.rs` | Control socket (for `vivi-mcp`): `ipc/mod.rs` socket, connection threads and the `COMMANDS` table, one file per command family (`playback.rs`, `queue.rs`, `bookmarks.rs`, `ui.rs`, `plugins.rs`, `downloads.rs`); MPRIS2, desktop glue, About and update check. |
 | `error.rs` | `Error` (message, I/O, database, JSON) and `error::Result`, replacing `Result<_, String>` step by step (the control-socket commands use it). |
 | `i18n.rs`, `i18n_po.rs` | Runtime locale lookup, template formatting, live language switching, and gettext `.po` parsing shared with `build.rs` and `src/bin/vivi-i18n/`. |
 | `bin/vivi-i18n/` | Developer CLI to extract an on-demand `locales/vivi.pot` template and to update and check the per-locale `.po` catalogs. |

@@ -118,7 +118,7 @@ its point and runs the chosen one.
 | `downloads` | The plugin reports jobs to the shared Downloads panel (see *Downloads* below); declaring it lists the panel under *Where it shows up* | done | none |
 | `downloads.action` | Button in the Downloads panel header (e.g. *Record stream*, *Find free music*) | done | none |
 | `streams.music` | A service tab on the Streams hub's *Music* tab (`src/streams/`): the service switcher lists every enabled plugin with this point (Free Music built in, YouTube Music and other music packages); choosing it runs `command`, which opens the plugin's dialog as the tab's page | done | none |
-| `downloads.url` | The Downloads panel's *paste a link* field (first plugin that declares it, or the first one without `schemes` / `extensions`); `label` is the placeholder. Optional `schemes` (e.g. `schemes = ["magnet"]`) and `extensions` (e.g. `extensions = ["torrent"]`) claim inputs with that URI scheme or file extension; anything else goes to the first plugin without them | done | the URL |
+| `downloads.url` | The Downloads panel's *paste a link* field (first plugin that declares it, or the first one without `schemes` / `extensions`); `label` is the placeholder. Optional `schemes` (e.g. `schemes = ["magnet"]`) and `extensions` (e.g. `extensions = ["torrent"]`) claim inputs with that URI scheme or file extension; anything else goes to the first plugin without them. `vivi-mcp` `download_start` uses this same routing | done | the URL |
 
 Unknown points are ignored with a log line, so a manifest written for a newer Vivi still
 loads. The Extensions window lists each plugin's points under *Where it shows up*.

@@ -21,6 +21,7 @@ use crate::i18n;
 use crate::player::Player;
 use crate::AppWindow;
 use serde::{Deserialize, Serialize};
+use serde_json::{json, Value};
 use slint::{ComponentHandle, Model, ModelRc, VecModel};
 use std::cell::{Cell, RefCell};
 use std::rc::Rc;
@@ -108,6 +109,14 @@ pub struct Job {
     /// Heading of the notification when it finishes (empty = "Download finished"), e.g.
     /// "Export finished" for a clip export.
     pub done_title: String,
+    /// Stable id for `vivi-mcp` (`dl-N`), kept in `downloads.json` across restarts.
+    pub id: String,
+    /// URL passed to `download_start`, so its status still shows it after a restart.
+    #[serde(skip_serializing_if = "String::is_empty")]
+    pub url: String,
+    /// `download_cancel` was accepted while this row is still running.
+    #[serde(skip)]
+    pub cancel_sent: bool,
 }
 
 /// What a plugin reports (fields left `None` keep their value). Numbers may be
@@ -292,6 +301,9 @@ struct Store {
     discarded: std::collections::HashSet<String>,
     /// Toasts to show on the next refresh ("Discarded: …").
     toasts: Vec<String>,
+    /// vivi-mcp `download_start` tasks whose plugin has not reported a job yet. Once the
+    /// job is reported, the task moves onto that row (`Job::id`), which is saved.
+    agents: Vec<Agent>,
 }
 
 thread_local! {
@@ -374,7 +386,7 @@ fn restore(mut v: Vec<Job>) -> Vec<Job> {
 
 /// Create or update a job (the UI follows within half a second).
 pub fn report(plugin: &str, job: &str, r: Report) {
-    ST.with(|s| {
+    let cancel = ST.with(|s| {
         let mut s = s.borrow_mut();
         let k = key(plugin, job);
         if s.discarded.contains(&k) {
@@ -384,7 +396,7 @@ pub fn report(plugin: &str, job: &str, r: Report) {
                 .and_then(State::parse)
                 .is_some_and(State::running);
             if !again {
-                return;
+                return None;
             }
             s.discarded.remove(&k);
         }
@@ -395,6 +407,7 @@ pub fn report(plugin: &str, job: &str, r: Report) {
         {
             Some(i) => i,
             None => {
+                let id = next_id(&s);
                 s.jobs.insert(
                     0,
                     Job {
@@ -402,6 +415,7 @@ pub fn report(plugin: &str, job: &str, r: Report) {
                         job: job.into(),
                         progress: -1.0,
                         added: now(),
+                        id,
                         ..Job::default()
                     },
                 );
@@ -419,7 +433,7 @@ pub fn report(plugin: &str, job: &str, r: Report) {
             s.rate.retain(|(x, _, _)| *x != k);
             s.dirty = true;
             s.save = true;
-            return;
+            return None;
         }
         let (done, state) = (s.jobs[i].done, s.jobs[i].state);
         // Speed from the byte count (over at least a second).
@@ -476,8 +490,14 @@ pub fn report(plugin: &str, job: &str, r: Report) {
             };
             s.news.extend(news);
         }
+        let cancel = try_bind(&mut s, plugin, job);
         s.dirty = true;
+        cancel
     });
+    if let Some((plugin, job)) = cancel {
+        // A task cancelled before the plugin reported a job id: stop it now.
+        dispatch_bound_cancel(&plugin, &job);
+    }
     if ST.with(|st| st.borrow().dirty) {
         arm();
     }
@@ -757,6 +777,8 @@ pub fn setup(app: &AppWindow, player: &Rc<Player>, cfg: crate::app::state::AppSt
     ST.with(|s| {
         let mut s = s.borrow_mut();
         s.jobs = restore(jobs);
+        // Rows saved before ids existed get one now; save them so it stays the same.
+        s.save = assign_ids(&mut s.jobs);
         s.dirty = true;
     });
     g.on_act(|id, action| act(&id, &action));
@@ -1206,6 +1228,890 @@ fn route_url<'a>(
         .or_else(|| urls.first())
 }
 
+/// One vivi-mcp download. The id is ours and is returned immediately; the plugin's own
+/// job id shows up later in [`report`] and is bound onto this task.
+struct Agent {
+    id: String,
+    url: String,
+    /// `options.title`, until the plugin reports a title.
+    title: String,
+    plugin: String,
+    command: String,
+    /// Panel job id once a report from `plugin` is bound here.
+    job: Option<String>,
+    /// Job ids `plugin` already had when it was started, so an older row is not bound.
+    seen: Vec<String>,
+    launched: bool,
+    /// `download_cancel` was asked. Stays set if the plugin has not accepted it yet.
+    cancel: bool,
+    /// The plugin was sent `download-cancel` and accepted it.
+    cancel_sent: bool,
+    failed: bool,
+    error: String,
+}
+
+static AGENT_SEQ: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(1);
+
+// Test stand-in for `plugins::run` of `download-cancel`: the plugin host is not up in
+// unit tests. `None` calls the real plugin.
+#[cfg(test)]
+thread_local! {
+    static CANCEL_OK: Cell<Option<bool>> = const { Cell::new(None) };
+    static CANCEL_CALLS: RefCell<Vec<(String, String)>> = const { RefCell::new(Vec::new()) };
+}
+
+/// Next free `dl-N`: above every id in use, so ids restored from `downloads.json`
+/// are never handed out again.
+fn next_id(s: &Store) -> String {
+    use std::sync::atomic::Ordering::Relaxed;
+    let used = s
+        .jobs
+        .iter()
+        .map(|j| j.id.as_str())
+        .chain(s.agents.iter().map(|a| a.id.as_str()))
+        .filter_map(|id| id.strip_prefix("dl-")?.parse::<u64>().ok())
+        .max();
+    if let Some(max) = used {
+        AGENT_SEQ.fetch_max(max + 1, Relaxed);
+    }
+    format!("dl-{}", AGENT_SEQ.fetch_add(1, Relaxed))
+}
+
+/// Give an id to rows saved without one (or with a duplicate). Returns whether any changed.
+fn assign_ids(jobs: &mut [Job]) -> bool {
+    let mut seen = std::collections::HashSet::new();
+    let mut changed = false;
+    let used = jobs
+        .iter()
+        .filter_map(|j| j.id.strip_prefix("dl-")?.parse::<u64>().ok())
+        .max();
+    if let Some(max) = used {
+        AGENT_SEQ.fetch_max(max + 1, std::sync::atomic::Ordering::Relaxed);
+    }
+    for j in jobs.iter_mut() {
+        if j.id.is_empty() || !seen.insert(j.id.clone()) {
+            j.id = format!(
+                "dl-{}",
+                AGENT_SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed)
+            );
+            seen.insert(j.id.clone());
+            changed = true;
+        }
+    }
+    changed
+}
+
+/// Structured `plugin_missing` object used by `open`, `playlist_add` and `download_start`
+/// when a magnet or `.torrent` target has no enabled torrent plugin (#143, #158).
+pub(crate) fn plugin_missing_error() -> String {
+    json!({
+        "error": "plugin_missing",
+        "plugin": "torrent-streaming",
+        "message": "Install or enable Torrent Streaming to open magnet links and .torrent files",
+    })
+    .to_string()
+}
+
+#[derive(Debug)]
+struct DownloadInput {
+    url: String,
+    target: String,
+    title: String,
+}
+
+/// Where [`route_url`] sends a download, including the HEAD probe the paste-a-link field
+/// uses for an http(s) URL that might be a torrent without a `.torrent` name.
+enum Route {
+    Now {
+        plugin: String,
+        command: String,
+    },
+    Probe {
+        url: String,
+        torrent_plugin: String,
+        torrent_command: String,
+        fallback_plugin: String,
+        fallback_command: String,
+    },
+}
+
+fn plan_route(urls: &[crate::plugins::Contributed], input: &str) -> Option<Route> {
+    let t = route_url(urls, input)?;
+    if !is_specific(t) && matches!(uri_scheme(input).as_deref(), Some("http" | "https")) {
+        if let Some(tor) = torrent_url_owner(urls) {
+            return Some(Route::Probe {
+                url: input.trim().to_string(),
+                torrent_plugin: tor.id.clone(),
+                torrent_command: tor.command.clone(),
+                fallback_plugin: t.id.clone(),
+                fallback_command: t.command.clone(),
+            });
+        }
+    }
+    Some(Route::Now {
+        plugin: t.id.clone(),
+        command: t.command.clone(),
+    })
+}
+
+fn percent_decode(s: &str) -> String {
+    let b = s.as_bytes();
+    let mut out = Vec::with_capacity(b.len());
+    let mut i = 0;
+    while i < b.len() {
+        if b[i] == b'%' && i + 2 < b.len() {
+            if let Ok(v) =
+                u8::from_str_radix(std::str::from_utf8(&b[i + 1..i + 3]).unwrap_or(""), 16)
+            {
+                out.push(v);
+                i += 3;
+                continue;
+            }
+        }
+        out.push(b[i]);
+        i += 1;
+    }
+    String::from_utf8_lossy(&out).into_owned()
+}
+
+/// Local path of a `.torrent` target: the path itself, or the path of a `file://` URL.
+fn local_torrent_path(url: &str) -> String {
+    let t = url.trim().trim_matches(['"', '\'']);
+    if let Some(rest) = t.strip_prefix("file://") {
+        let rest = rest.strip_prefix("localhost").unwrap_or(rest);
+        percent_decode(rest)
+    } else {
+        t.to_string()
+    }
+}
+
+fn valid_btih(url: &str) -> bool {
+    let lower = url.to_ascii_lowercase();
+    let Some((_, rest)) = lower.split_once("xt=urn:btih:") else {
+        return false;
+    };
+    let hash = rest.split(['&', '#']).next().unwrap_or("");
+    let hex = hash.len() == 40 && hash.chars().all(|c| c.is_ascii_hexdigit());
+    let b32 = hash.len() == 32 && hash.chars().all(|c| matches!(c, 'a'..='z' | '2'..='7'));
+    hex || b32
+}
+
+fn valid_http_url(url: &str) -> bool {
+    if url.chars().any(char::is_whitespace) {
+        return false;
+    }
+    if !matches!(uri_scheme(url).as_deref(), Some("http" | "https")) {
+        return false;
+    }
+    let rest = url.trim().split_once(':').map(|(_, r)| r).unwrap_or("");
+    let rest = rest.trim_start_matches('/');
+    let host = rest.split(['/', '?', '#']).next().unwrap_or("");
+    let host = host.rsplit('@').next().unwrap_or(host);
+    !host.is_empty() && !host.contains(' ')
+}
+
+fn validate_url(url: &str) -> Result<(), String> {
+    if url.chars().any(char::is_control) {
+        return Err("invalid \"url\"".into());
+    }
+    if uri_scheme(url).as_deref() == Some("magnet") {
+        if valid_btih(url) {
+            return Ok(());
+        }
+        return Err(
+            "magnet link must be magnet:?xt=urn:btih:<40 hex or 32 base32 characters>".into(),
+        );
+    }
+    if input_extension(url).as_deref() == Some("torrent") {
+        if valid_http_url(url) {
+            return Ok(());
+        }
+        if let Some(s) = uri_scheme(url) {
+            if s != "file" {
+                return Err(
+                    "a .torrent target must be an http(s) URL, a file:// URL, or a local path"
+                        .into(),
+                );
+            }
+        }
+        let path = local_torrent_path(url);
+        if std::path::Path::new(&path)
+            .components()
+            .any(|c| matches!(c, std::path::Component::ParentDir))
+        {
+            return Err("torrent file path must not contain \"..\"".into());
+        }
+        if path.is_empty() || !std::path::Path::new(&path).is_file() {
+            return Err(format!("torrent file not found: {path}"));
+        }
+        return Ok(());
+    }
+    if valid_http_url(url) {
+        return Ok(());
+    }
+    Err(
+        "url must be an http(s) media URL, a magnet:?xt=urn:btih: link, or a .torrent path or URL"
+            .into(),
+    )
+}
+
+fn parse_target(v: &Value) -> Result<String, String> {
+    if v.is_null() {
+        return Ok(String::new());
+    }
+    let t = v.as_str().ok_or("\"target\" must be a string")?.trim();
+    if t.is_empty() {
+        return Ok(String::new());
+    }
+    if t.chars().any(char::is_control) {
+        return Err("invalid \"target\"".into());
+    }
+    let p = std::path::Path::new(t);
+    if !p.is_absolute()
+        || p.components()
+            .any(|c| matches!(c, std::path::Component::ParentDir))
+        || !p.is_dir()
+    {
+        return Err("\"target\" must be an existing absolute directory without \"..\"".into());
+    }
+    Ok(t.to_string())
+}
+
+fn parse_title(v: &Value) -> Result<String, String> {
+    if v.is_null() {
+        return Ok(String::new());
+    }
+    let o = v.as_object().ok_or("\"options\" must be an object")?;
+    for k in o.keys() {
+        if k != "title" {
+            return Err(format!("unknown options field {k:?}; expected \"title\""));
+        }
+    }
+    match o.get("title") {
+        None | Some(Value::Null) => Ok(String::new()),
+        Some(Value::String(s)) => {
+            let s = s.trim();
+            if s.chars().count() > 200 {
+                return Err("options.title must be at most 200 characters".into());
+            }
+            if s.chars().any(|c| c.is_control() && c != '\t') {
+                return Err("invalid options.title".into());
+            }
+            Ok(s.to_string())
+        }
+        Some(_) => Err("options.title must be a string".into()),
+    }
+}
+
+fn parse_download_input(args: &Value) -> Result<DownloadInput, String> {
+    let url = args["url"].as_str().unwrap_or("").trim();
+    if url.is_empty() {
+        return Err(
+            "missing \"url\" (http(s) media URL, magnet:? link, or .torrent path or URL)".into(),
+        );
+    }
+    validate_url(url)?;
+    Ok(DownloadInput {
+        url: url.to_string(),
+        target: parse_target(&args["target"])?,
+        title: parse_title(&args["options"])?,
+    })
+}
+
+fn unknown_download(id: &str) -> String {
+    format!("unknown download id {id:?}")
+}
+
+fn require_id(args: &Value) -> Result<String, String> {
+    let id = args["id"].as_str().unwrap_or("").trim();
+    if id.is_empty() {
+        return Err("missing \"id\"".into());
+    }
+    if id.len() > 64 || id.chars().any(char::is_control) {
+        return Err(unknown_download(id));
+    }
+    Ok(id.to_string())
+}
+
+fn insert_agent(input: &DownloadInput) -> String {
+    let id = ST.with(|s| next_id(&s.borrow()));
+    let agent = Agent {
+        id: id.clone(),
+        url: input.url.clone(),
+        title: input.title.clone(),
+        plugin: String::new(),
+        command: String::new(),
+        job: None,
+        seen: Vec::new(),
+        launched: false,
+        cancel: false,
+        cancel_sent: false,
+        failed: false,
+        error: String::new(),
+    };
+    ST.with(|s| s.borrow_mut().agents.push(agent));
+    id
+}
+
+fn remove_agent(id: &str) {
+    ST.with(|s| s.borrow_mut().agents.retain(|a| a.id != id));
+}
+
+fn fail_agent(id: &str, error: &str) {
+    ST.with(|s| {
+        if let Some(a) = s.borrow_mut().agents.iter_mut().find(|a| a.id == id) {
+            a.failed = true;
+            a.launched = false;
+            a.error = error.to_string();
+        }
+    });
+}
+
+fn agent_open(id: &str) -> bool {
+    ST.with(|s| {
+        s.borrow()
+            .agents
+            .iter()
+            .find(|a| a.id == id)
+            .is_some_and(|a| !a.cancel && !a.failed)
+    })
+}
+
+fn arm_agent(s: &mut Store, id: &str, plugin: &str, command: &str) {
+    let seen: Vec<String> = s
+        .jobs
+        .iter()
+        .filter(|j| j.plugin == plugin)
+        .map(|j| j.job.clone())
+        .collect();
+    if let Some(a) = s.agents.iter_mut().find(|a| a.id == id) {
+        a.plugin = plugin.to_string();
+        a.command = command.to_string();
+        a.seen = seen;
+        a.launched = true;
+    }
+}
+
+fn unlaunch(id: &str) {
+    ST.with(|s| {
+        if let Some(a) = s.borrow_mut().agents.iter_mut().find(|a| a.id == id) {
+            a.launched = false;
+        }
+    });
+}
+
+/// Ask the plugin to stop. Returns whether it accepted the command.
+fn ask_plugin_cancel(plugin: &str, job: &str) -> bool {
+    #[cfg(test)]
+    if let Some(ok) = CANCEL_OK.with(|c| c.take()) {
+        CANCEL_CALLS.with(|c| c.borrow_mut().push((plugin.to_string(), job.to_string())));
+        return ok;
+    }
+    crate::plugins::run(plugin, "download-cancel", &[job.to_string()])
+}
+
+/// `keep` is set once the caller has already handed the id back: a plugin that is off
+/// fails the task in place instead of dropping the id.
+fn launch_now(
+    id: &str,
+    plugin: &str,
+    command: &str,
+    url: &str,
+    target: &str,
+    keep: bool,
+) -> Result<(), String> {
+    if !agent_open(id) {
+        return Ok(());
+    }
+    ST.with(|s| arm_agent(&mut s.borrow_mut(), id, plugin, command));
+    // Cancelled between the check and the arm: do not start, and do not keep the
+    // task "launched" or the next report from this plugin would bind to it.
+    if !agent_open(id) {
+        unlaunch(id);
+        return Ok(());
+    }
+    let mut args = vec![url.to_string()];
+    if !target.is_empty() {
+        args.push(target.to_string());
+    }
+    if crate::plugins::run(plugin, command, &args) {
+        return Ok(());
+    }
+    let msg = format!("the download plugin \"{plugin}\" is turned off");
+    if keep {
+        fail_agent(id, &msg);
+        Ok(())
+    } else {
+        remove_agent(id);
+        Err(msg)
+    }
+}
+
+/// Start a download the way the Downloads panel's paste-a-link field does, and return
+/// its id without waiting for the transfer. Magnet links and `.torrent` files with no
+/// enabled torrent plugin are [`plugin_missing_error`].
+pub(crate) fn mcp_start(args: &Value) -> Result<Value, String> {
+    let input = parse_download_input(args)?;
+    if is_torrent_input(&input.url) && !has_torrent_plugin() {
+        return Err(plugin_missing_error());
+    }
+    let urls = crate::plugins::contributions(crate::plugins::contrib::DOWNLOADS_URL);
+    let Some(route) = plan_route(&urls, &input.url) else {
+        return Err(
+            "no download plugin is enabled (install or enable a plugin that contributes downloads.url)"
+                .into(),
+        );
+    };
+    let id = insert_agent(&input);
+    match route {
+        Route::Now { plugin, command } => {
+            launch_now(&id, &plugin, &command, &input.url, &input.target, false)?;
+        }
+        Route::Probe {
+            url,
+            torrent_plugin,
+            torrent_command,
+            fallback_plugin,
+            fallback_command,
+        } => {
+            let id2 = id.clone();
+            let target = input.target.clone();
+            std::thread::spawn(move || {
+                let is_tor = probe_bittorrent_url(&url);
+                let (plugin, command) = if is_tor {
+                    (torrent_plugin, torrent_command)
+                } else {
+                    (fallback_plugin, fallback_command)
+                };
+                let _ = slint::invoke_from_event_loop(move || {
+                    let _ = launch_now(&id2, &plugin, &command, &url, &target, true);
+                });
+            });
+        }
+    }
+    agent_view(&id)
+}
+
+pub(crate) fn mcp_status(args: &Value) -> Result<Value, String> {
+    let id = require_id(args)?;
+    agent_view(&id)
+}
+
+pub(crate) fn mcp_cancel(args: &Value) -> Result<Value, String> {
+    let id = require_id(args)?;
+    enum Act {
+        Done,
+        Flag,
+        Plugin {
+            plugin: String,
+            job: String,
+            queued: bool,
+        },
+    }
+    let known_task = ST.with(|s| s.borrow().agents.iter().any(|a| a.id == id));
+    if !known_task {
+        return cancel_row(&id);
+    }
+    let act = ST.with(|s| -> Result<Act, String> {
+        let s = s.borrow();
+        let a = s
+            .agents
+            .iter()
+            .find(|a| a.id == id)
+            .ok_or_else(|| unknown_download(&id))?;
+        if a.failed {
+            return Ok(Act::Done);
+        }
+        if let Some(job) = &a.job {
+            let j = s
+                .jobs
+                .iter()
+                .find(|j| j.plugin == a.plugin && j.job == *job);
+            if j.is_some_and(|j| !j.state.running()) || a.cancel_sent {
+                return Ok(Act::Done);
+            }
+            let queued = j.is_some_and(|j| j.state == State::Queued);
+            return Ok(Act::Plugin {
+                plugin: a.plugin.clone(),
+                job: job.clone(),
+                queued,
+            });
+        }
+        if a.cancel {
+            return Ok(Act::Done);
+        }
+        Ok(Act::Flag)
+    })?;
+    match act {
+        Act::Done => {}
+        Act::Flag => ST.with(|s| {
+            if let Some(a) = s.borrow_mut().agents.iter_mut().find(|a| a.id == id) {
+                a.cancel = true;
+            }
+        }),
+        Act::Plugin {
+            plugin,
+            job,
+            queued,
+        } => {
+            if !ask_plugin_cancel(&plugin, &job) {
+                return Err("The extension that made this download is off".into());
+            }
+            ST.with(|s| {
+                let mut s = s.borrow_mut();
+                if let Some(a) = s.agents.iter_mut().find(|a| a.id == id) {
+                    a.cancel = true;
+                    a.cancel_sent = true;
+                }
+                if let Some(j) = s.jobs.iter_mut().find(|j| j.id == id) {
+                    j.cancel_sent = true;
+                }
+            });
+            if queued {
+                report(
+                    &plugin,
+                    &job,
+                    Report {
+                        state: Some("cancelled".into()),
+                        error: Some("Cancelled".into()),
+                        ..Report::default()
+                    },
+                );
+            }
+        }
+    }
+    agent_view(&id)
+}
+
+/// `download_cancel` for a Downloads panel row that no task of this session owns
+/// (started in the UI, by a plugin, or before a restart).
+fn cancel_row(id: &str) -> Result<Value, String> {
+    let row = ST.with(|s| {
+        s.borrow()
+            .jobs
+            .iter()
+            .find(|j| j.id == id)
+            .map(|j| (j.plugin.clone(), j.job.clone(), j.state, j.cancel_sent))
+    });
+    let Some((plugin, job, state, cancel_sent)) = row else {
+        return Err(unknown_download(id));
+    };
+    if state.running() && !cancel_sent {
+        if !ask_plugin_cancel(&plugin, &job) {
+            return Err("The extension that made this download is off".into());
+        }
+        ST.with(|s| {
+            if let Some(j) = s.borrow_mut().jobs.iter_mut().find(|j| j.id == id) {
+                j.cancel_sent = true;
+            }
+        });
+        if state == State::Queued {
+            report(
+                &plugin,
+                &job,
+                Report {
+                    state: Some("cancelled".into()),
+                    error: Some("Cancelled".into()),
+                    ..Report::default()
+                },
+            );
+        }
+    }
+    agent_view(id)
+}
+
+/// Every Downloads panel row, newest first, after the `download_start` tasks whose
+/// plugin has not reported a job yet. Optional `state` keeps one state only.
+pub(crate) fn mcp_list(args: &Value) -> Result<Value, String> {
+    let want = match &args["state"] {
+        Value::Null => None,
+        Value::String(w)
+            if matches!(
+                w.as_str(),
+                "queued" | "running" | "done" | "failed" | "cancelled"
+            ) =>
+        {
+            Some(w.clone())
+        }
+        _ => {
+            return Err("\"state\" must be one of queued, running, done, failed, cancelled".into())
+        }
+    };
+    Ok(ST.with(|s| {
+        let s = s.borrow();
+        let pending = s
+            .agents
+            .iter()
+            .rev()
+            .filter(|a| !s.jobs.iter().any(|j| j.id == a.id))
+            .map(|a| agent_json(a, &s.jobs));
+        let rows = s
+            .jobs
+            .iter()
+            .map(|j| match s.agents.iter().find(|a| a.id == j.id) {
+                Some(a) => agent_json(a, &s.jobs),
+                None => job_json(j),
+            });
+        let items: Vec<Value> = pending
+            .chain(rows)
+            .filter(|v| want.as_ref().is_none_or(|w| v["state"] == w.as_str()))
+            .collect();
+        json!(items)
+    }))
+}
+
+/// Status of the task or panel row with this id.
+fn agent_view(id: &str) -> Result<Value, String> {
+    ST.with(|s| {
+        let s = s.borrow();
+        if let Some(a) = s.agents.iter().find(|a| a.id == id) {
+            return Ok(agent_json(a, &s.jobs));
+        }
+        s.jobs
+            .iter()
+            .find(|j| j.id == id)
+            .map(job_json)
+            .ok_or_else(|| unknown_download(id))
+    })
+}
+
+/// A panel row that no `download_start` task of this session is bound to.
+fn job_json(j: &Job) -> Value {
+    let (state, paused) = match j.state {
+        State::Queued => ("queued", false),
+        State::Active | State::Paused if j.cancel_sent => ("cancelled", false),
+        State::Active => ("running", false),
+        State::Paused => ("running", true),
+        State::Done => ("done", false),
+        State::Failed if j.error == "Cancelled" => ("cancelled", false),
+        State::Failed => ("failed", false),
+        State::Cancelled => ("cancelled", false),
+    };
+    let error = match j.state {
+        State::Failed if j.error.is_empty() => "Download failed".to_string(),
+        State::Failed | State::Cancelled => j.error.clone(),
+        _ if state == "cancelled" => "Cancelled".to_string(),
+        _ => String::new(),
+    };
+    json!({
+        "id": j.id,
+        "url": j.url,
+        "state": state,
+        "progress": percent_of(j),
+        "bytes": j.done,
+        "total_bytes": (j.total > 0).then_some(j.total),
+        "speed": j.speed,
+        "path": j.path,
+        "error": error,
+        "plugin": j.plugin,
+        "title": j.title,
+        "paused": paused,
+        "eta": eta_secs(j),
+    })
+}
+
+fn percent_of(j: &Job) -> Option<f64> {
+    let p = if j.state == State::Done {
+        1.0
+    } else if j.total > 0 {
+        (j.done as f64 / j.total as f64).min(1.0)
+    } else if j.progress >= 0.0 {
+        f64::from(j.progress).clamp(0.0, 1.0)
+    } else {
+        return None;
+    };
+    Some((p * 1000.0).round() / 10.0)
+}
+
+fn eta_secs(j: &Job) -> Option<u64> {
+    if !matches!(j.state, State::Active | State::Paused) {
+        return None;
+    }
+    if j.eta > 0 {
+        return Some(j.eta);
+    }
+    (j.speed > 0 && j.total > j.done).then(|| (j.total - j.done) / j.speed)
+}
+
+fn mcp_phase(a: &Agent, j: Option<&Job>) -> (&'static str, bool) {
+    if a.failed {
+        return ("failed", false);
+    }
+    if let Some(j) = j {
+        return match j.state {
+            State::Queued => ("queued", false),
+            State::Active | State::Paused if a.cancel_sent => ("cancelled", false),
+            State::Active => ("running", false),
+            State::Paused => ("running", true),
+            State::Done => ("done", false),
+            // Offline Downloads keeps a cancelled row as failed "Cancelled" so Retry stays.
+            State::Failed if j.error == "Cancelled" => ("cancelled", false),
+            State::Failed => ("failed", false),
+            State::Cancelled => ("cancelled", false),
+        };
+    }
+    if a.cancel {
+        ("cancelled", false)
+    } else {
+        ("queued", false)
+    }
+}
+
+fn phase_error(a: &Agent, j: Option<&Job>, state: &str) -> String {
+    if let Some(j) = j {
+        return match j.state {
+            State::Failed if j.error.is_empty() => "Download failed".into(),
+            State::Failed | State::Cancelled => j.error.clone(),
+            _ if state == "cancelled" => "Cancelled".into(),
+            _ => String::new(),
+        };
+    }
+    if a.failed {
+        return a.error.clone();
+    }
+    if state == "cancelled" {
+        "Cancelled".into()
+    } else {
+        String::new()
+    }
+}
+
+fn agent_json(a: &Agent, jobs: &[Job]) -> Value {
+    let j = a
+        .job
+        .as_ref()
+        .and_then(|id| jobs.iter().find(|j| j.plugin == a.plugin && j.job == *id));
+    let (state, paused) = mcp_phase(a, j);
+    let title = j
+        .map(|j| j.title.clone())
+        .filter(|t| !t.is_empty())
+        .unwrap_or_else(|| a.title.clone());
+    json!({
+        "id": a.id,
+        "url": a.url,
+        "state": state,
+        "progress": j.and_then(percent_of),
+        "bytes": j.map(|j| j.done).unwrap_or(0),
+        "total_bytes": j.filter(|j| j.total > 0).map(|j| j.total),
+        "speed": j.map(|j| j.speed).unwrap_or(0),
+        "path": j.map(|j| j.path.as_str()).unwrap_or(""),
+        "error": phase_error(a, j, state),
+        "plugin": a.plugin,
+        "title": title,
+        "paused": paused,
+        "eta": j.and_then(eta_secs),
+    })
+}
+
+/// A filename token from `url` appears in the plugin's report (title, path, …).
+fn url_mentioned(url: &str, hay: &str) -> bool {
+    let u = url.trim().to_ascii_lowercase();
+    if u.len() >= 8 && hay.contains(&u) {
+        return true;
+    }
+    let bare = u.split(['?', '#']).next().unwrap_or(&u);
+    let name = bare.rsplit(['/', '\\']).next().unwrap_or(bare);
+    name.len() >= 5
+        && hay
+            .split(|c: char| !c.is_ascii_alphanumeric() && c != '.' && c != '-' && c != '_')
+            .any(|part| part == name)
+}
+
+/// Bind `plugin`'s newly reported `job` to the oldest launched task that does not
+/// already have one. A report that names the task's URL wins over plain queue order.
+/// Returns the pair when that task was already cancelled and the plugin must be told.
+fn try_bind(s: &mut Store, plugin: &str, job: &str) -> Option<(String, String)> {
+    if s.agents
+        .iter()
+        .any(|a| a.plugin == plugin && a.job.as_deref() == Some(job))
+    {
+        return None;
+    }
+    let hay = s
+        .jobs
+        .iter()
+        .find(|j| j.plugin == plugin && j.job == job)
+        .map(|j| format!("{} {} {} {}", j.title, j.path, j.subtitle, j.detail).to_lowercase())
+        .unwrap_or_default();
+    let cands: Vec<usize> = s
+        .agents
+        .iter()
+        .enumerate()
+        .filter(|(_, a)| {
+            a.launched
+                && !a.failed
+                && a.job.is_none()
+                && a.plugin == plugin
+                && !a.seen.iter().any(|id| id == job)
+        })
+        .map(|(i, _)| i)
+        .collect();
+    let pick = cands
+        .iter()
+        .copied()
+        .find(|i| url_mentioned(&s.agents[*i].url, &hay))
+        .or_else(|| cands.first().copied())?;
+    s.agents[pick].job = Some(job.to_string());
+    let a = &s.agents[pick];
+    let (id, url, title) = (a.id.clone(), a.url.clone(), a.title.clone());
+    if let Some(j) = s
+        .jobs
+        .iter_mut()
+        .find(|j| j.plugin == plugin && j.job == job)
+    {
+        j.id = id;
+        j.url = url;
+        if j.title.is_empty() {
+            j.title = title;
+        }
+        s.save = true;
+    }
+    s.agents[pick]
+        .cancel
+        .then(|| (plugin.to_string(), job.to_string()))
+}
+
+fn dispatch_bound_cancel(plugin: &str, job: &str) {
+    let queued = ST.with(|s| {
+        s.borrow()
+            .jobs
+            .iter()
+            .find(|j| j.plugin == plugin && j.job == job)
+            .is_some_and(|j| j.state == State::Queued)
+    });
+    if !ask_plugin_cancel(plugin, job) {
+        return;
+    }
+    ST.with(|s| {
+        let mut s = s.borrow_mut();
+        if let Some(a) = s
+            .agents
+            .iter_mut()
+            .find(|a| a.plugin == plugin && a.job.as_deref() == Some(job))
+        {
+            a.cancel_sent = true;
+        }
+        if let Some(j) = s
+            .jobs
+            .iter_mut()
+            .find(|j| j.plugin == plugin && j.job == job)
+        {
+            j.cancel_sent = true;
+        }
+    });
+    if queued {
+        report(
+            plugin,
+            job,
+            Report {
+                state: Some("cancelled".into()),
+                error: Some("Cancelled".into()),
+                ..Report::default()
+            },
+        );
+    }
+}
+
 /// The notification heading of a finished job: its `done_title`, else "Download finished".
 fn done_heading(done_title: &str) -> std::borrow::Cow<'_, str> {
     match done_title.trim() {
@@ -1217,6 +2123,21 @@ fn done_heading(done_title: &str) -> std::borrow::Cow<'_, str> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use serde_json::json;
+
+    /// Clears session tasks at the start and again on drop, so a later test on this
+    /// thread does not see their panel rows (job ids are not unique across plugins).
+    struct CleanAgents;
+    impl Drop for CleanAgents {
+        fn drop(&mut self) {
+            clear_agents();
+        }
+    }
+
+    fn clean_agents() -> CleanAgents {
+        clear_agents();
+        CleanAgents
+    }
 
     #[test]
     fn summary_counts_states() {
@@ -1837,5 +2758,608 @@ mod tests {
         assert_eq!(m.contributes[0].schemes, ["magnet"]);
         assert_eq!(m.contributes[0].extensions, ["torrent", ".torrent"]);
         assert!(m.contributes[1].schemes.is_empty() && m.contributes[1].extensions.is_empty());
+    }
+
+    fn clear_agents() {
+        ST.with(|s| {
+            let mut s = s.borrow_mut();
+            s.agents.clear();
+            // download_list shows every row, so start from an empty panel.
+            s.jobs.clear();
+        });
+        CANCEL_OK.with(|c| c.set(None));
+        CANCEL_CALLS.with(|c| c.borrow_mut().clear());
+    }
+
+    fn input(url: &str) -> Value {
+        json!({ "url": url })
+    }
+
+    fn start_plain(url: &str) -> String {
+        insert_agent(&DownloadInput {
+            url: url.into(),
+            target: String::new(),
+            title: String::new(),
+        })
+    }
+
+    fn arm(id: &str, plugin: &str) {
+        ST.with(|s| arm_agent(&mut s.borrow_mut(), id, plugin, "enqueue"));
+    }
+
+    #[test]
+    fn download_input_rejects_bad_urls_and_targets() {
+        let _clean = clean_agents();
+        for url in [
+            "",
+            "   ",
+            "ftp://example.com/a.mp4",
+            "https://",
+            "http://",
+            "/tmp/movie.mkv",
+            "javascript:alert(1)",
+            "magnet:?dn=no-hash",
+            "magnet:?xt=urn:btih:abc",
+            "magnet:?xt=urn:btih:zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+        ] {
+            let err = parse_download_input(&input(url)).unwrap_err();
+            assert!(!err.contains("plugin_missing"), "{url}: {err}");
+        }
+        assert!(parse_download_input(&input("/no/such/file.torrent"))
+            .unwrap_err()
+            .contains("not found"));
+        assert!(parse_download_input(&input("/tmp/../etc/evil.torrent"))
+            .unwrap_err()
+            .contains(".."));
+        let err = parse_download_input(&json!({
+            "url": "https://example.com/a.mp4",
+            "target": "relative/dir",
+        }))
+        .unwrap_err();
+        assert!(err.contains("absolute"));
+        let err = parse_download_input(&json!({
+            "url": "https://example.com/a.mp4",
+            "target": "/tmp/no-such-vivi-dir",
+        }))
+        .unwrap_err();
+        assert!(err.contains("absolute"));
+        let err = parse_download_input(&json!({
+            "url": "https://example.com/a.mp4",
+            "options": { "title": "ok", "save": true },
+        }))
+        .unwrap_err();
+        assert!(err.contains("unknown options"));
+        assert!(parse_download_input(&json!({ "url": 3 })).is_err());
+    }
+
+    #[test]
+    fn download_input_accepts_http_magnet_torrent_and_directory() {
+        let _clean = clean_agents();
+        let dir = std::env::temp_dir().join(format!("vivi-dl-in-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let torrent = dir.join("show.torrent");
+        std::fs::write(&torrent, b"d8:announce0:e").unwrap();
+        assert!(parse_download_input(&input("https://example.com/a.mp4")).is_ok());
+        assert!(parse_download_input(&input("https://example.com/a.torrent?token=1")).is_ok());
+        assert!(parse_download_input(&input(MAGNET)).is_ok());
+        let b32 = format!("magnet:?xt=urn:btih:{}", "abcdefghijklmnopqrstuvwxyz234567");
+        assert!(parse_download_input(&input(&b32)).is_ok());
+        assert!(parse_download_input(&input(&torrent.display().to_string())).is_ok());
+        let file_url = format!("file://{}", torrent.display());
+        assert!(parse_download_input(&input(&file_url)).is_ok());
+        let with_dir = parse_download_input(&json!({
+            "url": "https://example.com/a.mp4",
+            "target": dir.display().to_string(),
+            "options": { "title": "  Episode  " },
+        }))
+        .unwrap();
+        assert_eq!(with_dir.title, "Episode");
+        assert_eq!(with_dir.target, dir.display().to_string());
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn torrent_without_plugin_reuses_plugin_missing() {
+        let _clean = clean_agents();
+        if has_torrent_plugin() {
+            return;
+        }
+        let err = mcp_start(&input(MAGNET)).unwrap_err();
+        let v: Value = serde_json::from_str(&err).unwrap();
+        assert_eq!(v["error"], "plugin_missing");
+        assert_eq!(v["plugin"], "torrent-streaming");
+        assert_eq!(
+            v["message"],
+            "Install or enable Torrent Streaming to open magnet links and .torrent files"
+        );
+        assert_eq!(err, plugin_missing_error());
+        let dir = std::env::temp_dir().join(format!("vivi-dl-miss-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let torrent = dir.join("a.torrent");
+        std::fs::write(&torrent, b"d8:announce0:e").unwrap();
+        let err = mcp_start(&input(&torrent.display().to_string())).unwrap_err();
+        assert_eq!(
+            serde_json::from_str::<Value>(&err).unwrap()["error"],
+            "plugin_missing"
+        );
+        // A downloads.url plugin already registered on this thread would route the
+        // http URL instead of reporting that none is enabled.
+        if crate::plugins::contributions(crate::plugins::contrib::DOWNLOADS_URL).is_empty() {
+            let err = mcp_start(&input("https://cdn.example/movie.mp4")).unwrap_err();
+            assert!(!err.contains("plugin_missing"), "{err}");
+            assert!(err.contains("no download plugin"), "{err}");
+            assert!(mcp_list(&Value::Null)
+                .unwrap()
+                .as_array()
+                .unwrap()
+                .is_empty());
+        }
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn download_route_matches_the_paste_field() {
+        let offline = url_entry("offline-downloads", "enqueue", &[], &[]);
+        let torrent = url_entry("torrent-streaming", "open", &["magnet"], &["torrent"]);
+        let urls = vec![offline, torrent];
+        match plan_route(&urls, "https://cdn.example/movie.mp4").unwrap() {
+            Route::Probe {
+                fallback_plugin,
+                torrent_plugin,
+                ..
+            } => {
+                assert_eq!(fallback_plugin, "offline-downloads");
+                assert_eq!(torrent_plugin, "torrent-streaming");
+            }
+            Route::Now { plugin, .. } => panic!("http should be probed, got {plugin}"),
+        }
+        match plan_route(&urls, MAGNET).unwrap() {
+            Route::Now { plugin, command } => {
+                assert_eq!(
+                    (plugin.as_str(), command.as_str()),
+                    ("torrent-streaming", "open")
+                );
+            }
+            Route::Probe { .. } => panic!("magnet is not probed"),
+        }
+        match plan_route(&urls, "https://cdn.example/a.torrent").unwrap() {
+            Route::Now { plugin, .. } => assert_eq!(plugin, "torrent-streaming"),
+            Route::Probe { .. } => panic!(".torrent URL is not probed"),
+        }
+        let only = vec![url_entry("offline-downloads", "enqueue", &[], &[])];
+        match plan_route(&only, "https://cdn.example/movie.mp4").unwrap() {
+            Route::Now { plugin, .. } => assert_eq!(plugin, "offline-downloads"),
+            Route::Probe { .. } => panic!("no torrent plugin, no probe"),
+        }
+        assert!(plan_route(&[], "https://cdn.example/movie.mp4").is_none());
+    }
+
+    #[test]
+    fn agent_status_follows_the_plugin_job() {
+        let _clean = clean_agents();
+        let id = start_plain("https://cdn.example/alpha.mp4");
+        let st = agent_view(&id).unwrap();
+        assert!(id.starts_with("dl-"));
+        assert_eq!(st["state"], "queued");
+        assert!(st["progress"].is_null());
+        assert_eq!(st["bytes"], 0);
+        assert!(st["plugin"].as_str().unwrap().is_empty());
+        arm(&id, "mcp-job");
+        report(
+            "mcp-job",
+            "j-alpha",
+            Report {
+                state: Some("active".into()),
+                title: Some("Alpha".into()),
+                done: Some(25),
+                total: Some(100),
+                speed: Some(10),
+                eta: Some(8),
+                path: Some("/tmp/alpha.mp4".into()),
+                ..Report::default()
+            },
+        );
+        let st = agent_view(&id).unwrap();
+        assert_eq!(st["state"], "running");
+        assert_eq!(st["progress"], 25.0);
+        assert_eq!(st["bytes"], 25);
+        assert_eq!(st["total_bytes"], 100);
+        assert_eq!(st["speed"], 10);
+        assert_eq!(st["eta"], 8);
+        assert_eq!(st["path"], "/tmp/alpha.mp4");
+        assert_eq!(st["title"], "Alpha");
+        assert_eq!(st["error"], "");
+        assert_eq!(st["paused"], false);
+        report(
+            "mcp-job",
+            "j-alpha",
+            Report {
+                state: Some("paused".into()),
+                ..Report::default()
+            },
+        );
+        let st = agent_view(&id).unwrap();
+        assert_eq!(st["state"], "running");
+        assert_eq!(st["paused"], true);
+        report(
+            "mcp-job",
+            "j-alpha",
+            Report {
+                state: Some("failed".into()),
+                error: Some("disk full".into()),
+                ..Report::default()
+            },
+        );
+        let st = agent_view(&id).unwrap();
+        assert_eq!(st["state"], "failed");
+        assert_eq!(st["error"], "disk full");
+        report(
+            "mcp-job",
+            "j-alpha",
+            Report {
+                state: Some("done".into()),
+                ..Report::default()
+            },
+        );
+        let st = agent_view(&id).unwrap();
+        assert_eq!(st["state"], "done");
+        assert_eq!(st["progress"], 100.0);
+        assert_eq!(st["path"], "/tmp/alpha.mp4");
+    }
+
+    #[test]
+    fn agent_binds_the_report_that_names_its_url() {
+        let _clean = clean_agents();
+        let alpha = start_plain("https://cdn.example/alpha.mp4");
+        let beta = start_plain("https://cdn.example/beta.mp4");
+        arm(&alpha, "mcp-bind");
+        arm(&beta, "mcp-bind");
+        // beta is reported first. Queue order would attach it to alpha.
+        report(
+            "mcp-bind",
+            "job-beta",
+            Report {
+                state: Some("active".into()),
+                path: Some("/videos/beta.mp4".into()),
+                done: Some(1),
+                total: Some(4),
+                ..Report::default()
+            },
+        );
+        report(
+            "mcp-bind",
+            "job-alpha",
+            Report {
+                state: Some("active".into()),
+                path: Some("/videos/alpha.mp4".into()),
+                done: Some(3),
+                total: Some(4),
+                ..Report::default()
+            },
+        );
+        let a = agent_view(&alpha).unwrap();
+        let b = agent_view(&beta).unwrap();
+        assert_eq!(a["path"], "/videos/alpha.mp4");
+        assert_eq!(a["bytes"], 3);
+        assert_eq!(b["path"], "/videos/beta.mp4");
+        assert_eq!(b["bytes"], 1);
+        let listed = mcp_list(&Value::Null).unwrap();
+        let ids: Vec<&str> = listed
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|v| v["id"].as_str().unwrap())
+            .collect();
+        // Panel order: alpha was reported (added to the panel) after beta.
+        assert_eq!(ids, [alpha.as_str(), beta.as_str()]);
+    }
+
+    #[test]
+    fn agent_does_not_bind_a_job_that_already_existed() {
+        let _clean = clean_agents();
+        report(
+            "mcp-old",
+            "old",
+            Report {
+                state: Some("active".into()),
+                path: Some("/videos/old.mp4".into()),
+                ..Report::default()
+            },
+        );
+        let id = start_plain("https://cdn.example/fresh.mp4");
+        arm(&id, "mcp-old");
+        report(
+            "mcp-old",
+            "old",
+            Report {
+                done: Some(9),
+                total: Some(10),
+                ..Report::default()
+            },
+        );
+        assert!(agent_view(&id).unwrap()["path"]
+            .as_str()
+            .unwrap()
+            .is_empty());
+        report(
+            "mcp-old",
+            "fresh",
+            Report {
+                state: Some("active".into()),
+                path: Some("/videos/fresh.mp4".into()),
+                ..Report::default()
+            },
+        );
+        assert_eq!(agent_view(&id).unwrap()["path"], "/videos/fresh.mp4");
+    }
+
+    #[test]
+    fn unknown_download_id_is_an_error() {
+        let _clean = clean_agents();
+        let err = mcp_status(&json!({ "id": "dl-missing" })).unwrap_err();
+        assert!(err.contains("unknown download id"), "{err}");
+        let err = mcp_cancel(&json!({ "id": "dl-missing" })).unwrap_err();
+        assert!(err.contains("unknown download id"), "{err}");
+        assert!(mcp_status(&json!({})).unwrap_err().contains("missing"));
+        assert!(mcp_status(&json!({ "id": "" }))
+            .unwrap_err()
+            .contains("missing"));
+        assert!(mcp_cancel(&json!({ "id": "bad\nid" }))
+            .unwrap_err()
+            .contains("unknown download id"));
+    }
+
+    #[test]
+    fn cancel_before_launch_does_not_call_the_plugin() {
+        let _clean = clean_agents();
+        let id = start_plain("https://cdn.example/alpha.mp4");
+        let st = mcp_cancel(&json!({ "id": id })).unwrap();
+        assert_eq!(st["state"], "cancelled");
+        assert_eq!(st["error"], "Cancelled");
+        assert!(CANCEL_CALLS.with(|c| c.borrow().is_empty()));
+        // Cancelling again is the same state and still does not call the plugin.
+        let st = mcp_cancel(&json!({ "id": id })).unwrap();
+        assert_eq!(st["state"], "cancelled");
+        assert!(CANCEL_CALLS.with(|c| c.borrow().is_empty()));
+    }
+
+    #[test]
+    fn cancel_queued_job_tells_the_plugin_and_marks_cancelled() {
+        let _clean = clean_agents();
+        let id = start_plain("https://cdn.example/alpha.mp4");
+        arm(&id, "mcp-cancel");
+        report(
+            "mcp-cancel",
+            "j1",
+            Report {
+                state: Some("queued".into()),
+                title: Some("Alpha".into()),
+                ..Report::default()
+            },
+        );
+        CANCEL_OK.with(|c| c.set(Some(true)));
+        let st = mcp_cancel(&json!({ "id": id })).unwrap();
+        assert_eq!(st["state"], "cancelled");
+        assert_eq!(st["error"], "Cancelled");
+        assert_eq!(
+            CANCEL_CALLS.with(|c| c.borrow().clone()),
+            [("mcp-cancel".into(), "j1".into())]
+        );
+        // The panel row is cancelled too, so a second call does not ask again.
+        let st = mcp_cancel(&json!({ "id": id })).unwrap();
+        assert_eq!(st["state"], "cancelled");
+        assert_eq!(CANCEL_CALLS.with(|c| c.borrow().len()), 1);
+    }
+
+    #[test]
+    fn cancel_of_a_running_job_waits_for_the_plugin() {
+        let _clean = clean_agents();
+        let id = start_plain("https://cdn.example/alpha.mp4");
+        arm(&id, "mcp-run");
+        report(
+            "mcp-run",
+            "j1",
+            Report {
+                state: Some("active".into()),
+                done: Some(5),
+                total: Some(10),
+                ..Report::default()
+            },
+        );
+        let err = mcp_cancel(&json!({ "id": id })).unwrap_err();
+        assert!(err.contains("turned off") || err.contains("off"), "{err}");
+        assert_eq!(agent_view(&id).unwrap()["state"], "running");
+        CANCEL_OK.with(|c| c.set(Some(true)));
+        let st = mcp_cancel(&json!({ "id": id })).unwrap();
+        assert_eq!(st["state"], "cancelled");
+        assert_eq!(st["error"], "Cancelled");
+        // The plugin finishing after the cancel wins: the file is done.
+        report(
+            "mcp-run",
+            "j1",
+            Report {
+                state: Some("done".into()),
+                path: Some("/tmp/alpha.mp4".into()),
+                ..Report::default()
+            },
+        );
+        let st = agent_view(&id).unwrap();
+        assert_eq!(st["state"], "done");
+        assert_eq!(st["path"], "/tmp/alpha.mp4");
+    }
+
+    #[test]
+    fn cancel_before_the_job_id_exists_cancels_the_later_report() {
+        let _clean = clean_agents();
+        let id = start_plain("https://cdn.example/alpha.mp4");
+        arm(&id, "mcp-later");
+        mcp_cancel(&json!({ "id": id })).unwrap();
+        CANCEL_OK.with(|c| c.set(Some(true)));
+        report(
+            "mcp-later",
+            "j-late",
+            Report {
+                state: Some("queued".into()),
+                path: Some("/tmp/alpha.mp4".into()),
+                ..Report::default()
+            },
+        );
+        let st = agent_view(&id).unwrap();
+        assert_eq!(st["state"], "cancelled");
+        assert_eq!(
+            CANCEL_CALLS.with(|c| c.borrow().clone()),
+            [("mcp-later".into(), "j-late".into())]
+        );
+    }
+
+    #[test]
+    fn old_downloads_json_gets_stable_ids_on_load() {
+        let _clean = clean_agents();
+        let mut jobs: Vec<Job> = serde_json::from_str(
+            r#"[{"plugin":"p","job":"a","state":"done"},{"plugin":"p","job":"b","state":"failed","id":"dl-40"},{"plugin":"p","job":"c","state":"done","id":"dl-40"}]"#,
+        )
+        .unwrap();
+        assert!(assign_ids(&mut jobs));
+        let ids: Vec<&str> = jobs.iter().map(|j| j.id.as_str()).collect();
+        assert_eq!(ids[1], "dl-40");
+        assert_ne!(ids[0], ids[1]);
+        assert_ne!(ids[2], "dl-40");
+        assert_ne!(ids[0], ids[2]);
+        for id in &ids {
+            let n: u64 = id.strip_prefix("dl-").unwrap().parse().unwrap();
+            assert!(n > 40 || *id == "dl-40", "{id}");
+        }
+        // Saved and loaded again: nothing changes.
+        let saved = serde_json::to_string(&jobs).unwrap();
+        let mut back: Vec<Job> = serde_json::from_str(&saved).unwrap();
+        assert!(!assign_ids(&mut back));
+        assert_eq!(back, jobs);
+        // A new row or task gets an id above the restored ones.
+        let next = next_id(&Store {
+            jobs: back,
+            ..Store::default()
+        });
+        let n: u64 = next.strip_prefix("dl-").unwrap().parse().unwrap();
+        assert!(n > 40, "{next}");
+    }
+
+    #[test]
+    fn bound_task_keeps_its_id_on_the_saved_row() {
+        let _clean = clean_agents();
+        let id = start_plain("https://cdn.example/keep.mp4");
+        arm(&id, "mcp-keep");
+        report(
+            "mcp-keep",
+            "j1",
+            Report {
+                state: Some("done".into()),
+                path: Some("/tmp/keep.mp4".into()),
+                ..Report::default()
+            },
+        );
+        let saved = ST.with(|s| serde_json::to_string(&s.borrow().jobs).unwrap());
+        assert!(saved.contains(&format!("\"id\":\"{id}\"")), "{saved}");
+        // Restart: the session tasks are gone, the rows come back from the file.
+        ST.with(|s| {
+            let mut s = s.borrow_mut();
+            s.agents.clear();
+            let jobs: Vec<Job> = serde_json::from_str(&saved).unwrap();
+            s.jobs = restore(jobs);
+            assign_ids(&mut s.jobs);
+        });
+        let st = mcp_status(&json!({ "id": id })).unwrap();
+        assert_eq!(st["state"], "done");
+        assert_eq!(st["url"], "https://cdn.example/keep.mp4");
+        assert_eq!(st["path"], "/tmp/keep.mp4");
+        let listed = mcp_list(&Value::Null).unwrap();
+        assert_eq!(listed[0]["id"], id.as_str());
+    }
+
+    #[test]
+    fn list_shows_panel_rows_and_filters_by_state() {
+        let _clean = clean_agents();
+        report(
+            "mcp-ui",
+            "old",
+            Report {
+                state: Some("done".into()),
+                title: Some("Old".into()),
+                ..Report::default()
+            },
+        );
+        report(
+            "mcp-ui",
+            "bad",
+            Report {
+                state: Some("failed".into()),
+                error: Some("disk full".into()),
+                ..Report::default()
+            },
+        );
+        report(
+            "mcp-ui",
+            "paused",
+            Report {
+                state: Some("paused".into()),
+                ..Report::default()
+            },
+        );
+        let pending = start_plain("https://cdn.example/pending.mp4");
+        let listed = mcp_list(&Value::Null).unwrap();
+        let states: Vec<&str> = listed
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|v| v["state"].as_str().unwrap())
+            .collect();
+        assert_eq!(states, ["queued", "running", "failed", "done"]);
+        assert_eq!(listed[0]["id"], pending.as_str());
+        assert_eq!(listed[1]["paused"], true);
+        let failed = mcp_list(&json!({ "state": "failed" })).unwrap();
+        assert_eq!(failed.as_array().unwrap().len(), 1);
+        assert_eq!(failed[0]["error"], "disk full");
+        assert_eq!(failed[0]["title"], "");
+        let running = mcp_list(&json!({ "state": "running" })).unwrap();
+        assert_eq!(running.as_array().unwrap().len(), 1);
+        assert!(mcp_list(&json!({ "state": "paused" })).is_err());
+        // Status and cancel work for a row the UI made.
+        let done_id = listed[3]["id"].as_str().unwrap().to_string();
+        assert_eq!(
+            mcp_status(&json!({ "id": done_id })).unwrap()["title"],
+            "Old"
+        );
+        CANCEL_OK.with(|c| c.set(Some(true)));
+        let st = mcp_cancel(&json!({ "id": done_id })).unwrap();
+        assert_eq!(st["state"], "done");
+        assert!(CANCEL_CALLS.with(|c| c.borrow().is_empty()));
+    }
+
+    #[test]
+    fn cancel_of_a_running_panel_row_asks_its_plugin() {
+        let _clean = clean_agents();
+        report(
+            "mcp-ui",
+            "run",
+            Report {
+                state: Some("active".into()),
+                ..Report::default()
+            },
+        );
+        let id = ST.with(|s| s.borrow().jobs[0].id.clone());
+        assert!(id.starts_with("dl-"));
+        let err = mcp_cancel(&json!({ "id": id })).unwrap_err();
+        assert!(err.contains("off"), "{err}");
+        CANCEL_OK.with(|c| c.set(Some(true)));
+        let st = mcp_cancel(&json!({ "id": id })).unwrap();
+        assert_eq!(st["state"], "cancelled");
+        assert_eq!(
+            CANCEL_CALLS.with(|c| c.borrow().clone()),
+            [("mcp-ui".into(), "run".into())]
+        );
+        // Cancelling again does not ask the plugin twice.
+        mcp_cancel(&json!({ "id": id })).unwrap();
+        assert_eq!(CANCEL_CALLS.with(|c| c.borrow().len()), 1);
     }
 }
