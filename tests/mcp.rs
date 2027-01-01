@@ -75,7 +75,15 @@ fn reply(st: &mut State, dir: &std::path::Path, cmd: &str, args: &Value) -> Valu
         }
         "download_status" => {
             let id = args["id"].as_str().unwrap_or("");
-            if id == "dl-1" {
+            if id == "dl-2" {
+                // A row kept from an earlier run.
+                ok(json!({
+                    "id": "dl-2", "state": "done", "progress": 100.0, "bytes": 9,
+                    "total_bytes": 9, "speed": 0, "path": "/tmp/old.mp4", "error": "",
+                    "plugin": "offline-downloads", "title": "Old", "url": "",
+                    "paused": false, "eta": null
+                }))
+            } else if id == "dl-1" {
                 ok(json!({
                     "id": "dl-1", "state": "running", "progress": 40.0, "bytes": 40,
                     "total_bytes": 100, "speed": 8, "path": "/tmp/a.mp4", "error": "",
@@ -98,9 +106,17 @@ fn reply(st: &mut State, dir: &std::path::Path, cmd: &str, args: &Value) -> Valu
                 json!({ "ok": false, "error": format!("unknown download id {id:?}") })
             }
         }
-        "download_list" => ok(json!([
-            { "id": "dl-1", "state": "queued", "url": "https://example.com/a.mp4" }
-        ])),
+        "download_list" => {
+            let all = vec![
+                json!({ "id": "dl-1", "state": "queued", "url": "https://example.com/a.mp4" }),
+                json!({ "id": "dl-2", "state": "done", "url": "" }),
+            ];
+            let items: Vec<Value> = all
+                .into_iter()
+                .filter(|v| args["state"].is_null() || v["state"] == args["state"])
+                .collect();
+            ok(json!(items))
+        }
         c => json!({ "ok": false, "error": format!("unknown command {c:?}") }),
     }
 }
@@ -686,9 +702,20 @@ fn download_tools_validate_forward_and_surface_plugin_missing() {
     assert_eq!(cancelled["isError"], false);
     assert_eq!(cancelled["structuredContent"]["state"], "cancelled");
     let listed = c.call("download_list", json!({ "offset": 0, "limit": 10 }));
-    assert_eq!(listed["structuredContent"]["total"], 1);
     assert_eq!(listed["structuredContent"]["items"][0]["id"], "dl-1");
     assert_eq!(listed["structuredContent"]["items"][0]["state"], "queued");
+    // Every panel row is listed, also one kept from an earlier run.
+    assert_eq!(listed["structuredContent"]["total"], 2);
+    assert_eq!(listed["structuredContent"]["items"][1]["id"], "dl-2");
+    let done = c.call("download_list", json!({ "state": "done" }));
+    assert_eq!(done["structuredContent"]["total"], 1);
+    assert_eq!(done["structuredContent"]["items"][0]["id"], "dl-2");
+    assert_eq!(f.seen("download_list")[1]["state"], "done");
+    let bad = c.call("download_list", json!({ "state": "paused" }));
+    assert_eq!(bad["isError"], true);
+    assert_eq!(f.seen("download_list").len(), 2);
+    let old = c.call("download_status", json!({ "id": "dl-2" }));
+    assert_eq!(old["structuredContent"]["state"], "done");
 }
 
 #[test]

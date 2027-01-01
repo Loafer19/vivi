@@ -18,5 +18,5 @@ pub(super) fn download_cancel(_a: &AppWindow, _p: &Player, args: &Value) -> Resu
 }
 
 pub(super) fn download_list(_a: &AppWindow, _p: &Player, args: &Value) -> Result<Value, Error> {
-    Ok(crate::downloads::mcp_list(args))
+    crate::downloads::mcp_list(args).map_err(Error::from)
 }

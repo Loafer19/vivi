@@ -109,6 +109,14 @@ pub struct Job {
     /// Heading of the notification when it finishes (empty = "Download finished"), e.g.
     /// "Export finished" for a clip export.
     pub done_title: String,
+    /// Stable id for `vivi-mcp` (`dl-N`), kept in `downloads.json` across restarts.
+    pub id: String,
+    /// URL passed to `download_start`, so its status still shows it after a restart.
+    #[serde(skip_serializing_if = "String::is_empty")]
+    pub url: String,
+    /// `download_cancel` was accepted while this row is still running.
+    #[serde(skip)]
+    pub cancel_sent: bool,
 }
 
 /// What a plugin reports (fields left `None` keep their value). Numbers may be
@@ -293,7 +301,8 @@ struct Store {
     discarded: std::collections::HashSet<String>,
     /// Toasts to show on the next refresh ("Discarded: …").
     toasts: Vec<String>,
-    /// vivi-mcp `download_*` tasks. Session memory only: not written to `downloads.json`.
+    /// vivi-mcp `download_start` tasks whose plugin has not reported a job yet. Once the
+    /// job is reported, the task moves onto that row (`Job::id`), which is saved.
     agents: Vec<Agent>,
 }
 
@@ -398,6 +407,7 @@ pub fn report(plugin: &str, job: &str, r: Report) {
         {
             Some(i) => i,
             None => {
+                let id = next_id(&s);
                 s.jobs.insert(
                     0,
                     Job {
@@ -405,6 +415,7 @@ pub fn report(plugin: &str, job: &str, r: Report) {
                         job: job.into(),
                         progress: -1.0,
                         added: now(),
+                        id,
                         ..Job::default()
                     },
                 );
@@ -766,6 +777,8 @@ pub fn setup(app: &AppWindow, player: &Rc<Player>, cfg: crate::app::state::AppSt
     ST.with(|s| {
         let mut s = s.borrow_mut();
         s.jobs = restore(jobs);
+        // Rows saved before ids existed get one now; save them so it stays the same.
+        s.save = assign_ids(&mut s.jobs);
         s.dirty = true;
     });
     g.on_act(|id, action| act(&id, &action));
@@ -1247,6 +1260,47 @@ thread_local! {
     static CANCEL_CALLS: RefCell<Vec<(String, String)>> = const { RefCell::new(Vec::new()) };
 }
 
+/// Next free `dl-N`: above every id in use, so ids restored from `downloads.json`
+/// are never handed out again.
+fn next_id(s: &Store) -> String {
+    use std::sync::atomic::Ordering::Relaxed;
+    let used = s
+        .jobs
+        .iter()
+        .map(|j| j.id.as_str())
+        .chain(s.agents.iter().map(|a| a.id.as_str()))
+        .filter_map(|id| id.strip_prefix("dl-")?.parse::<u64>().ok())
+        .max();
+    if let Some(max) = used {
+        AGENT_SEQ.fetch_max(max + 1, Relaxed);
+    }
+    format!("dl-{}", AGENT_SEQ.fetch_add(1, Relaxed))
+}
+
+/// Give an id to rows saved without one (or with a duplicate). Returns whether any changed.
+fn assign_ids(jobs: &mut [Job]) -> bool {
+    let mut seen = std::collections::HashSet::new();
+    let mut changed = false;
+    let used = jobs
+        .iter()
+        .filter_map(|j| j.id.strip_prefix("dl-")?.parse::<u64>().ok())
+        .max();
+    if let Some(max) = used {
+        AGENT_SEQ.fetch_max(max + 1, std::sync::atomic::Ordering::Relaxed);
+    }
+    for j in jobs.iter_mut() {
+        if j.id.is_empty() || !seen.insert(j.id.clone()) {
+            j.id = format!(
+                "dl-{}",
+                AGENT_SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed)
+            );
+            seen.insert(j.id.clone());
+            changed = true;
+        }
+    }
+    changed
+}
+
 /// Structured `plugin_missing` object used by `open`, `playlist_add` and `download_start`
 /// when a magnet or `.torrent` target has no enabled torrent plugin (#143, #158).
 pub(crate) fn plugin_missing_error() -> String {
@@ -1480,8 +1534,7 @@ fn require_id(args: &Value) -> Result<String, String> {
 }
 
 fn insert_agent(input: &DownloadInput) -> String {
-    let n = AGENT_SEQ.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
-    let id = format!("dl-{n}");
+    let id = ST.with(|s| next_id(&s.borrow()));
     let agent = Agent {
         id: id.clone(),
         url: input.url.clone(),
@@ -1655,6 +1708,10 @@ pub(crate) fn mcp_cancel(args: &Value) -> Result<Value, String> {
             queued: bool,
         },
     }
+    let known_task = ST.with(|s| s.borrow().agents.iter().any(|a| a.id == id));
+    if !known_task {
+        return cancel_row(&id);
+    }
     let act = ST.with(|s| -> Result<Act, String> {
         let s = s.borrow();
         let a = s
@@ -1701,9 +1758,13 @@ pub(crate) fn mcp_cancel(args: &Value) -> Result<Value, String> {
                 return Err("The extension that made this download is off".into());
             }
             ST.with(|s| {
-                if let Some(a) = s.borrow_mut().agents.iter_mut().find(|a| a.id == id) {
+                let mut s = s.borrow_mut();
+                if let Some(a) = s.agents.iter_mut().find(|a| a.id == id) {
                     a.cancel = true;
                     a.cancel_sent = true;
+                }
+                if let Some(j) = s.jobs.iter_mut().find(|j| j.id == id) {
+                    j.cancel_sent = true;
                 }
             });
             if queued {
@@ -1722,28 +1783,129 @@ pub(crate) fn mcp_cancel(args: &Value) -> Result<Value, String> {
     agent_view(&id)
 }
 
-pub(crate) fn mcp_list(_args: &Value) -> Value {
-    ST.with(|s| {
+/// `download_cancel` for a Downloads panel row that no task of this session owns
+/// (started in the UI, by a plugin, or before a restart).
+fn cancel_row(id: &str) -> Result<Value, String> {
+    let row = ST.with(|s| {
+        s.borrow()
+            .jobs
+            .iter()
+            .find(|j| j.id == id)
+            .map(|j| (j.plugin.clone(), j.job.clone(), j.state, j.cancel_sent))
+    });
+    let Some((plugin, job, state, cancel_sent)) = row else {
+        return Err(unknown_download(id));
+    };
+    if state.running() && !cancel_sent {
+        if !ask_plugin_cancel(&plugin, &job) {
+            return Err("The extension that made this download is off".into());
+        }
+        ST.with(|s| {
+            if let Some(j) = s.borrow_mut().jobs.iter_mut().find(|j| j.id == id) {
+                j.cancel_sent = true;
+            }
+        });
+        if state == State::Queued {
+            report(
+                &plugin,
+                &job,
+                Report {
+                    state: Some("cancelled".into()),
+                    error: Some("Cancelled".into()),
+                    ..Report::default()
+                },
+            );
+        }
+    }
+    agent_view(id)
+}
+
+/// Every Downloads panel row, newest first, after the `download_start` tasks whose
+/// plugin has not reported a job yet. Optional `state` keeps one state only.
+pub(crate) fn mcp_list(args: &Value) -> Result<Value, String> {
+    let want = match &args["state"] {
+        Value::Null => None,
+        Value::String(w)
+            if matches!(
+                w.as_str(),
+                "queued" | "running" | "done" | "failed" | "cancelled"
+            ) =>
+        {
+            Some(w.clone())
+        }
+        _ => {
+            return Err("\"state\" must be one of queued, running, done, failed, cancelled".into())
+        }
+    };
+    Ok(ST.with(|s| {
         let s = s.borrow();
-        let items: Vec<Value> = s
+        let pending = s
             .agents
             .iter()
             .rev()
-            .map(|a| agent_json(a, &s.jobs))
+            .filter(|a| !s.jobs.iter().any(|j| j.id == a.id))
+            .map(|a| agent_json(a, &s.jobs));
+        let rows = s
+            .jobs
+            .iter()
+            .map(|j| match s.agents.iter().find(|a| a.id == j.id) {
+                Some(a) => agent_json(a, &s.jobs),
+                None => job_json(j),
+            });
+        let items: Vec<Value> = pending
+            .chain(rows)
+            .filter(|v| want.as_ref().is_none_or(|w| v["state"] == w.as_str()))
             .collect();
         json!(items)
-    })
+    }))
 }
 
+/// Status of the task or panel row with this id.
 fn agent_view(id: &str) -> Result<Value, String> {
     ST.with(|s| {
         let s = s.borrow();
-        let a = s
-            .agents
+        if let Some(a) = s.agents.iter().find(|a| a.id == id) {
+            return Ok(agent_json(a, &s.jobs));
+        }
+        s.jobs
             .iter()
-            .find(|a| a.id == id)
-            .ok_or_else(|| unknown_download(id))?;
-        Ok(agent_json(a, &s.jobs))
+            .find(|j| j.id == id)
+            .map(job_json)
+            .ok_or_else(|| unknown_download(id))
+    })
+}
+
+/// A panel row that no `download_start` task of this session is bound to.
+fn job_json(j: &Job) -> Value {
+    let (state, paused) = match j.state {
+        State::Queued => ("queued", false),
+        State::Active | State::Paused if j.cancel_sent => ("cancelled", false),
+        State::Active => ("running", false),
+        State::Paused => ("running", true),
+        State::Done => ("done", false),
+        State::Failed => ("failed", false),
+        State::Cancelled => ("cancelled", false),
+    };
+    let error = match j.state {
+        State::Failed if j.error.is_empty() => "Download failed".to_string(),
+        State::Failed | State::Cancelled => j.error.clone(),
+        _ if state == "cancelled" => "Cancelled".to_string(),
+        _ => String::new(),
+    };
+    json!({
+        "id": j.id,
+        "url": j.url,
+        "state": state,
+        "progress": percent_of(j),
+        "bytes": j.done,
+        "total_bytes": (j.total > 0).then_some(j.total),
+        "speed": j.speed,
+        "path": j.path,
+        "error": error,
+        "plugin": j.plugin,
+        "title": j.title,
+        "paused": paused,
+        "eta": eta_secs(j),
     })
 }
 
@@ -1887,6 +2049,20 @@ fn try_bind(s: &mut Store, plugin: &str, job: &str) -> Option<(String, String)> 
         .find(|i| url_mentioned(&s.agents[*i].url, &hay))
         .or_else(|| cands.first().copied())?;
     s.agents[pick].job = Some(job.to_string());
+    let a = &s.agents[pick];
+    let (id, url, title) = (a.id.clone(), a.url.clone(), a.title.clone());
+    if let Some(j) = s
+        .jobs
+        .iter_mut()
+        .find(|j| j.plugin == plugin && j.job == job)
+    {
+        j.id = id;
+        j.url = url;
+        if j.title.is_empty() {
+            j.title = title;
+        }
+        s.save = true;
+    }
     s.agents[pick]
         .cancel
         .then(|| (plugin.to_string(), job.to_string()))
@@ -1904,13 +2080,20 @@ fn dispatch_bound_cancel(plugin: &str, job: &str) {
         return;
     }
     ST.with(|s| {
+        let mut s = s.borrow_mut();
         if let Some(a) = s
-            .borrow_mut()
             .agents
             .iter_mut()
             .find(|a| a.plugin == plugin && a.job.as_deref() == Some(job))
         {
             a.cancel_sent = true;
+        }
+        if let Some(j) = s
+            .jobs
+            .iter_mut()
+            .find(|j| j.plugin == plugin && j.job == job)
+        {
+            j.cancel_sent = true;
         }
     });
     if queued {
@@ -2578,7 +2761,8 @@ mod tests {
         ST.with(|s| {
             let mut s = s.borrow_mut();
             s.agents.clear();
-            s.jobs.retain(|j| !j.plugin.starts_with("mcp-"));
+            // download_list shows every row, so start from an empty panel.
+            s.jobs.clear();
         });
         CANCEL_OK.with(|c| c.set(None));
         CANCEL_CALLS.with(|c| c.borrow_mut().clear());
@@ -2703,7 +2887,11 @@ mod tests {
             let err = mcp_start(&input("https://cdn.example/movie.mp4")).unwrap_err();
             assert!(!err.contains("plugin_missing"), "{err}");
             assert!(err.contains("no download plugin"), "{err}");
-            assert!(mcp_list(&Value::Null).as_array().unwrap().is_empty());
+            assert!(mcp_list(&Value::Null)
+                .unwrap()
+                .as_array()
+                .unwrap()
+                .is_empty());
         }
         let _ = std::fs::remove_dir_all(&dir);
     }
@@ -2854,14 +3042,15 @@ mod tests {
         assert_eq!(a["bytes"], 3);
         assert_eq!(b["path"], "/videos/beta.mp4");
         assert_eq!(b["bytes"], 1);
-        let listed = mcp_list(&Value::Null);
+        let listed = mcp_list(&Value::Null).unwrap();
         let ids: Vec<&str> = listed
             .as_array()
             .unwrap()
             .iter()
             .map(|v| v["id"].as_str().unwrap())
             .collect();
-        assert_eq!(ids, [beta.as_str(), alpha.as_str()]);
+        // Panel order: alpha was reported (added to the panel) after beta.
+        assert_eq!(ids, [alpha.as_str(), beta.as_str()]);
     }
 
     #[test]
@@ -3020,5 +3209,154 @@ mod tests {
             CANCEL_CALLS.with(|c| c.borrow().clone()),
             [("mcp-later".into(), "j-late".into())]
         );
+    }
+
+    #[test]
+    fn old_downloads_json_gets_stable_ids_on_load() {
+        let _clean = clean_agents();
+        let mut jobs: Vec<Job> = serde_json::from_str(
+            r#"[{"plugin":"p","job":"a","state":"done"},{"plugin":"p","job":"b","state":"failed","id":"dl-40"},{"plugin":"p","job":"c","state":"done","id":"dl-40"}]"#,
+        )
+        .unwrap();
+        assert!(assign_ids(&mut jobs));
+        let ids: Vec<&str> = jobs.iter().map(|j| j.id.as_str()).collect();
+        assert_eq!(ids[1], "dl-40");
+        assert_ne!(ids[0], ids[1]);
+        assert_ne!(ids[2], "dl-40");
+        assert_ne!(ids[0], ids[2]);
+        for id in &ids {
+            let n: u64 = id.strip_prefix("dl-").unwrap().parse().unwrap();
+            assert!(n > 40 || *id == "dl-40", "{id}");
+        }
+        // Saved and loaded again: nothing changes.
+        let saved = serde_json::to_string(&jobs).unwrap();
+        let mut back: Vec<Job> = serde_json::from_str(&saved).unwrap();
+        assert!(!assign_ids(&mut back));
+        assert_eq!(back, jobs);
+        // A new row or task gets an id above the restored ones.
+        let next = next_id(&Store {
+            jobs: back,
+            ..Store::default()
+        });
+        let n: u64 = next.strip_prefix("dl-").unwrap().parse().unwrap();
+        assert!(n > 40, "{next}");
+    }
+
+    #[test]
+    fn bound_task_keeps_its_id_on_the_saved_row() {
+        let _clean = clean_agents();
+        let id = start_plain("https://cdn.example/keep.mp4");
+        arm(&id, "mcp-keep");
+        report(
+            "mcp-keep",
+            "j1",
+            Report {
+                state: Some("done".into()),
+                path: Some("/tmp/keep.mp4".into()),
+                ..Report::default()
+            },
+        );
+        let saved = ST.with(|s| serde_json::to_string(&s.borrow().jobs).unwrap());
+        assert!(saved.contains(&format!("\"id\":\"{id}\"")), "{saved}");
+        // Restart: the session tasks are gone, the rows come back from the file.
+        ST.with(|s| {
+            let mut s = s.borrow_mut();
+            s.agents.clear();
+            let jobs: Vec<Job> = serde_json::from_str(&saved).unwrap();
+            s.jobs = restore(jobs);
+            assign_ids(&mut s.jobs);
+        });
+        let st = mcp_status(&json!({ "id": id })).unwrap();
+        assert_eq!(st["state"], "done");
+        assert_eq!(st["url"], "https://cdn.example/keep.mp4");
+        assert_eq!(st["path"], "/tmp/keep.mp4");
+        let listed = mcp_list(&Value::Null).unwrap();
+        assert_eq!(listed[0]["id"], id.as_str());
+    }
+
+    #[test]
+    fn list_shows_panel_rows_and_filters_by_state() {
+        let _clean = clean_agents();
+        report(
+            "mcp-ui",
+            "old",
+            Report {
+                state: Some("done".into()),
+                title: Some("Old".into()),
+                ..Report::default()
+            },
+        );
+        report(
+            "mcp-ui",
+            "bad",
+            Report {
+                state: Some("failed".into()),
+                error: Some("disk full".into()),
+                ..Report::default()
+            },
+        );
+        report(
+            "mcp-ui",
+            "paused",
+            Report {
+                state: Some("paused".into()),
+                ..Report::default()
+            },
+        );
+        let pending = start_plain("https://cdn.example/pending.mp4");
+        let listed = mcp_list(&Value::Null).unwrap();
+        let states: Vec<&str> = listed
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|v| v["state"].as_str().unwrap())
+            .collect();
+        assert_eq!(states, ["queued", "running", "failed", "done"]);
+        assert_eq!(listed[0]["id"], pending.as_str());
+        assert_eq!(listed[1]["paused"], true);
+        let failed = mcp_list(&json!({ "state": "failed" })).unwrap();
+        assert_eq!(failed.as_array().unwrap().len(), 1);
+        assert_eq!(failed[0]["error"], "disk full");
+        assert_eq!(failed[0]["title"], "");
+        let running = mcp_list(&json!({ "state": "running" })).unwrap();
+        assert_eq!(running.as_array().unwrap().len(), 1);
+        assert!(mcp_list(&json!({ "state": "paused" })).is_err());
+        // Status and cancel work for a row the UI made.
+        let done_id = listed[3]["id"].as_str().unwrap().to_string();
+        assert_eq!(
+            mcp_status(&json!({ "id": done_id })).unwrap()["title"],
+            "Old"
+        );
+        CANCEL_OK.with(|c| c.set(Some(true)));
+        let st = mcp_cancel(&json!({ "id": done_id })).unwrap();
+        assert_eq!(st["state"], "done");
+        assert!(CANCEL_CALLS.with(|c| c.borrow().is_empty()));
+    }
+
+    #[test]
+    fn cancel_of_a_running_panel_row_asks_its_plugin() {
+        let _clean = clean_agents();
+        report(
+            "mcp-ui",
+            "run",
+            Report {
+                state: Some("active".into()),
+                ..Report::default()
+            },
+        );
+        let id = ST.with(|s| s.borrow().jobs[0].id.clone());
+        assert!(id.starts_with("dl-"));
+        let err = mcp_cancel(&json!({ "id": id })).unwrap_err();
+        assert!(err.contains("off"), "{err}");
+        CANCEL_OK.with(|c| c.set(Some(true)));
+        let st = mcp_cancel(&json!({ "id": id })).unwrap();
+        assert_eq!(st["state"], "cancelled");
+        assert_eq!(
+            CANCEL_CALLS.with(|c| c.borrow().clone()),
+            [("mcp-ui".into(), "run".into())]
+        );
+        // Cancelling again does not ask the plugin twice.
+        mcp_cancel(&json!({ "id": id })).unwrap();
+        assert_eq!(CANCEL_CALLS.with(|c| c.borrow().len()), 1);
     }
 }
