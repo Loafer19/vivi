@@ -3,7 +3,10 @@
 ## [Unreleased]
 
 ### Added
-- **Interface language: Brazilian Portuguese**: choose *Português (Brasil)* in **Settings → General → Interface language**; *System* picks it up on `pt_BR` locales.
+- **Interface language: Brazilian Portuguese**: choose *Português (Brasil)* in **Settings → General → Interface language**; *System* picks it up on `pt_BR` locales (#161). Thanks to @tassiovirginio for the Brazilian Portuguese localization (#161).
+
+### Security
+- Updated `zbus` to `5.19.3` (RUSTSEC-2026-0752, a possible deadlock in 5.19.2).
 
 ## [0.18.0] - 2026-12-31
 
