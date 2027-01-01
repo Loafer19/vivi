@@ -507,10 +507,10 @@ msgid "Auto-sync to audio"
 msgstr "Tự đồng bộ theo âm thanh"
 
 msgid "Auto-tag the playing file"
-msgstr "Gắn thẻ tự động tệp đang phát"
+msgstr "Tự động gắn thẻ cho tệp đang phát"
 
 msgid "Auto-tag this file…"
-msgstr "Gắn thẻ tự động tệp này…"
+msgstr "Tự động gắn thẻ cho tệp này…"
 
 msgid "Auto-tagger"
 msgstr "Gắn thẻ tự động"
@@ -525,7 +525,7 @@ msgid "Auto-tagger: could not clear the cache: {}"
 msgstr "Gắn thẻ tự động: không xóa được bộ nhớ đệm: {}"
 
 msgid "Auto-tagger: forgot the cached results of {}"
-msgstr "Gắn thẻ tự động: đã quên kết quả đệm của {}"
+msgstr "Gắn thẻ tự động: đã xóa kết quả lưu trong bộ nhớ đệm của {}"
 
 msgid "Auto-tagger: identifying untagged songs needs an AcoustID key (Extensions → Auto-tagger)"
 msgstr "Gắn thẻ tự động: nhận diện bài chưa có thẻ cần khóa AcoustID (Tiện ích mở rộng → Gắn thẻ tự động)"
@@ -678,13 +678,13 @@ msgid "Buffer: {} s"
 msgstr "Bộ đệm: {} giây"
 
 msgid "Buffering"
-msgstr "Đang đệm"
+msgstr "Đang tải bộ đệm"
 
 msgid "Buffering. {}"
-msgstr "Đang đệm. {}"
+msgstr "Đang tải bộ đệm. {}"
 
 msgid "Buffering…"
-msgstr "Đang đệm…"
+msgstr "Đang tải bộ đệm…"
 
 msgid "Build date"
 msgstr "Ngày dựng"
@@ -931,7 +931,7 @@ msgid "Close command palette"
 msgstr "Đóng bảng lệnh"
 
 msgid "Close drawer"
-msgstr "Đóng ngăn kéo"
+msgstr "Đóng ngăn bên"
 
 msgid "Close enlarged cover"
 msgstr "Đóng ảnh bìa phóng to"
@@ -1093,7 +1093,7 @@ msgid "Could not reach OpenSubtitles; check the internet connection"
 msgstr "Không liên hệ được OpenSubtitles; hãy kiểm tra kết nối internet"
 
 msgid "Could not roll back: {}"
-msgstr "Không hoàn phiên bản được: {}"
+msgstr "Không hoàn nguyên phiên bản được: {}"
 
 msgid "Could not save lyrics: {}"
 msgstr "Không lưu được lời: {}"
@@ -1887,29 +1887,29 @@ msgid "Force these settings on ASS subs"
 msgstr "Ép các cài đặt này lên phụ đề ASS"
 
 msgid "Forget"
-msgstr "Quên"
+msgstr "Xóa"
 
 msgid "Forget cached results"
-msgstr "Quên kết quả đã đệm"
+msgstr "Xóa kết quả đã lưu trong bộ nhớ đệm"
 
 msgid "Forget the list on the start screen."
-msgstr "Quên danh sách trên màn hình bắt đầu."
+msgstr "Xóa danh sách trên màn hình bắt đầu."
 
 msgid "Forget this show"
-msgstr "Quên chương trình này"
+msgstr "Xóa ghi nhớ cho chương trình này"
 
 msgid "Forget where you left off in every file."
-msgstr "Quên chỗ đã dừng trong mọi tệp."
+msgstr "Xóa chỗ đã dừng trong mọi tệp."
 
 msgid "Forget which files you played and how often. Smart playlists start over (asks first)."
-msgstr "Quên bạn đã phát tệp nào và bao nhiêu lần. Danh sách phát thông minh bắt đầu lại (hỏi trước)."
+msgstr "Xóa thông tin về tệp bạn đã phát và số lần phát. Danh sách phát thông minh bắt đầu lại (hỏi trước)."
 
 msgid "Forget {n} play?"
 msgid_plural "Forget {n} plays?"
-msgstr[0] "Quên {n} lượt phát?"
+msgstr[0] "Xóa {n} lượt phát khỏi lịch sử?"
 
 msgid "Forgot ranges and automatic skipping for “{}”"
-msgstr "Đã quên khoảng và việc tự bỏ qua của “{}”"
+msgstr "Đã xóa các khoảng và việc tự bỏ qua đã lưu của “{}”"
 
 msgid "Format"
 msgstr "Định dạng"
@@ -1933,13 +1933,13 @@ msgid "Frame previews on the seek bar come from the Chapter Thumbnails extension
 msgstr "Ảnh xem trước khung hình trên thanh tua đến từ tiện ích Ảnh thu nhỏ chương. Không có nó, lần đầu rê chuột lên thanh tua của video sẽ đề nghị cài (một lần mỗi phiên)."
 
 msgid "Frame previews — enable Chapter Thumbnails"
-msgstr "Ảnh xem trước khung — bật Ảnh thu nhỏ chương"
+msgstr "Ảnh xem trước khung hình — bật Ảnh thu nhỏ chương"
 
 msgid "Frame previews — install Chapter Thumbnails"
-msgstr "Ảnh xem trước khung — cài Ảnh thu nhỏ chương"
+msgstr "Ảnh xem trước khung hình — cài Ảnh thu nhỏ chương"
 
 msgid "Frame rate: {} fps"
-msgstr "Tốc độ khung: {} fps"
+msgstr "Tốc độ khung hình: {} fps"
 
 msgid "Framing"
 msgstr "Khung hình"
@@ -2233,10 +2233,10 @@ msgid "In the player"
 msgstr "Trong trình phát"
 
 msgid "Include file"
-msgstr "Gồm tệp"
+msgstr "Bao gồm tệp"
 
 msgid "Include hidden files"
-msgstr "Gồm tệp ẩn"
+msgstr "Bao gồm tệp ẩn"
 
 msgid "Info"
 msgstr "Thông tin"
@@ -2293,7 +2293,7 @@ msgid "Interface language"
 msgstr "Ngôn ngữ giao diện"
 
 msgid "Internet radio (radio-browser.info, SomaFM), iptv-org TV by country and category, your own M3U/IPTV playlists that refresh themselves, favorites, Search all (TV + radio), group and category chips, channel logos as a list or a grid, an XMLTV program guide (now / next) and stream info."
-msgstr "Radio internet (radio-browser.info, SomaFM), TV iptv-org theo quốc gia và danh mục, danh sách phát M3U/IPTV của bạn tự làm mới, yêu thích, Tìm tất cả (TV + radio), chip nhóm và danh mục, logo kênh dạng danh sách hoặc lưới, lịch phát sóng XMLTV (đang phát / tiếp theo) và thông tin luồng."
+msgstr "Radio internet (radio-browser.info, SomaFM), TV iptv-org theo quốc gia và danh mục, danh sách phát M3U/IPTV của bạn tự làm mới, yêu thích, Tìm tất cả (TV + radio), các nút lọc theo nhóm và danh mục, logo kênh dạng danh sách hoặc lưới, lịch phát sóng XMLTV (đang phát / tiếp theo) và thông tin luồng."
 
 msgid "Interrupted when Vivi closed"
 msgstr "Bị ngắt khi Vivi đóng"
@@ -2458,7 +2458,7 @@ msgid "Korean"
 msgstr "Tiếng Hàn"
 
 msgid "L cycles Off, Text and Karaoke"
-msgstr "L xoay vòng Tắt, Văn bản và Karaoke"
+msgstr "Nhấn L để chuyển lần lượt giữa Tắt, Văn bản và Karaoke"
 
 msgid "LED"
 msgstr "LED"
@@ -2470,7 +2470,7 @@ msgid "LRCLIB (cached)"
 msgstr "LRCLIB (đã đệm)"
 
 msgid "LRCLIB plain"
-msgstr "LRCLIB lời thường"
+msgstr "LRCLIB lời không đồng bộ"
 
 msgid "LRCLIB synced"
 msgstr "LRCLIB đã đồng bộ"
@@ -2548,7 +2548,7 @@ msgid "Light"
 msgstr "Sáng"
 
 msgid "Light (non-reference frames)"
-msgstr "Nhẹ (khung không tham chiếu)"
+msgstr "Nhẹ (khung hình không tham chiếu)"
 
 msgid "Line {n}: “{url}” is not a stream URL (http, https, rtsp, rtmp, udp, srt…)."
 msgstr "Dòng {n}: “{url}” không phải URL luồng (http, https, rtsp, rtmp, udp, srt…)."
@@ -2764,7 +2764,7 @@ msgid "MIT License"
 msgstr "Giấy phép MIT"
 
 msgid "Machine"
-msgstr "Máy"
+msgstr "Dịch máy"
 
 msgid "Magma"
 msgstr "Magma"
@@ -2812,7 +2812,7 @@ msgid "Medium"
 msgstr "Vừa"
 
 msgid "Medium (B-frames)"
-msgstr "Vừa (khung B)"
+msgstr "Vừa (khung hình B)"
 
 msgid "Menu"
 msgstr "Menu"
@@ -3082,7 +3082,7 @@ msgid "No folders yet"
 msgstr "Chưa có thư mục"
 
 msgid "No keys"
-msgstr "Không có khóa"
+msgstr "Không phím nào"
 
 msgid "No lyrics"
 msgstr "Không có lời"
@@ -3130,7 +3130,7 @@ msgid "No playlists yet. Load an M3U URL in the M3U / IPTV source, then Add to M
 msgstr "Chưa có danh sách phát. Tải một URL M3U trong nguồn M3U / IPTV, rồi Thêm vào Danh sách của tôi."
 
 msgid "No plugin offers a drawer panel: turn one on in Extensions"
-msgstr "Không plugin nào có ngăn kéo: bật một plugin trong Tiện ích mở rộng"
+msgstr "Không plugin nào có ngăn bên: bật một plugin trong Tiện ích mở rộng"
 
 msgid "No presets yet. Save one from the side panel → Subtitles."
 msgstr "Chưa có mẫu. Lưu một mẫu từ bảng bên → Phụ đề."
@@ -3283,7 +3283,7 @@ msgid "Off (decode on the processor)"
 msgstr "Tắt (giải mã trên bộ xử lý)"
 
 msgid "Off hides lyrics, Text is the overlay on the player, Karaoke is the full-screen view. L cycles the three."
-msgstr "Tắt ẩn lời, Văn bản là lớp phủ trên trình phát, Karaoke là khung toàn màn hình. L xoay vòng cả ba."
+msgstr "Tắt ẩn lời, Văn bản là lớp phủ trên trình phát, Karaoke là khung toàn màn hình. Nhấn L để chuyển lần lượt giữa cả ba."
 
 msgid "Off hides the controls of a paused video too."
 msgstr "Tắt cũng ẩn điều khiển của video đang tạm dừng."
@@ -3322,7 +3322,7 @@ msgid "One Skip button for intros, credits and the segments extensions such as S
 msgstr "Một nút Bỏ qua cho phần mở đầu, phần cuối và các đoạn mà tiện ích như SponsorBlock tìm thấy: từ tên chương, khoảng theo chương trình của bạn hoặc từ tiện ích. Bỏ qua, hỏi hoặc tắt theo từng danh mục, Hoàn tác sau khi tự bỏ qua, Alt+K / Alt+Shift+K."
 
 msgid "One frame back / forward (paused; 1 s while playing)"
-msgstr "Lùi / tiến một khung (khi tạm dừng; 1 giây khi đang phát)"
+msgstr "Lùi / tiến một khung hình (khi tạm dừng; 1 giây khi đang phát)"
 
 msgid "Online video"
 msgstr "Video trực tuyến"
@@ -3373,7 +3373,7 @@ msgid "Open Vivi at the size and place it had when it was closed."
 msgstr "Mở Vivi đúng kích thước và vị trí lúc đóng."
 
 msgid "Open Vivi at the size it had when it was closed. Wayland compositors choose where windows open."
-msgstr "Mở Vivi đúng kích thước lúc đóng. Bộ tổng hợp Wayland chọn chỗ cửa sổ mở."
+msgstr "Mở Vivi đúng kích thước lúc đóng. Trình tổng hợp cửa sổ (compositor) Wayland quyết định vị trí mở cửa sổ."
 
 msgid "Open a file first"
 msgstr "Hãy mở một tệp trước"
@@ -3382,7 +3382,7 @@ msgid "Open a file, or add folders in Settings → Library (Ctrl+,). Drop files 
 msgstr "Mở một tệp, hoặc thêm thư mục trong Cài đặt → Thư viện (Ctrl+,). Thả tệp vào bất cứ đâu để phát."
 
 msgid "Open a local control socket for vivi-mcp (MCP server for AI agents). Off: agents and scripts are refused at once."
-msgstr "Mở ổ cắm điều khiển cục bộ cho vivi-mcp (máy chủ MCP cho tác nhân AI). Tắt: tác nhân và tập lệnh bị từ chối ngay."
+msgstr "Mở socket điều khiển cục bộ cho vivi-mcp (máy chủ MCP cho tác nhân AI). Tắt: tác nhân và tập lệnh bị từ chối ngay."
 
 msgid "Open a local file or click the folder bar to choose a folder."
 msgstr "Mở một tệp cục bộ hoặc nhấp thanh thư mục để chọn thư mục."
@@ -3650,16 +3650,16 @@ msgid "Plain"
 msgstr "Thường"
 
 msgid "Plain lyrics"
-msgstr "Lời thường"
+msgstr "Lời không đồng bộ"
 
 msgid "Plain lyrics have no timing to shift"
-msgstr "Lời thường không có thời gian để dịch"
+msgstr "Lời không đồng bộ không có thời gian để dịch"
 
 msgid "Plain thin"
 msgstr "Mảnh thường"
 
 msgid "Plain, {count}: {first}"
-msgstr "Thường, {count}: {first}"
+msgstr "Không đồng bộ, {count}: {first}"
 
 msgid "Play"
 msgstr "Phát"
@@ -4067,13 +4067,13 @@ msgid "Remote Control is on: pair a phone, change the port or the PIN in its set
 msgstr "Điều khiển từ xa đang bật: ghép điện thoại, đổi cổng hoặc PIN trong cài đặt của nó."
 
 msgid "Remote control: agent socket and phone remote are on"
-msgstr "Điều khiển từ xa: ổ cắm tác nhân và điều khiển điện thoại đang bật"
+msgstr "Điều khiển từ xa: socket tác nhân và điều khiển điện thoại đang bật"
 
 msgid "Remote control: the agent socket (vivi-mcp) is on"
-msgstr "Điều khiển từ xa: ổ cắm tác nhân (vivi-mcp) đang bật"
+msgstr "Điều khiển từ xa: socket tác nhân (vivi-mcp) đang bật"
 
 msgid "Remote control: the agent socket is on; the phone remote is turned off and stops after restart"
-msgstr "Điều khiển từ xa: ổ cắm tác nhân đang bật; điều khiển điện thoại đã tắt và dừng sau khi khởi động lại"
+msgstr "Điều khiển từ xa: socket tác nhân đang bật; điều khiển điện thoại đã tắt và dừng sau khi khởi động lại"
 
 msgid "Remote control: the phone remote is on"
 msgstr "Điều khiển từ xa: điều khiển điện thoại đang bật"
@@ -4229,7 +4229,7 @@ msgid "Results, grid"
 msgstr "Kết quả, lưới"
 
 msgid "Resume"
-msgstr "Xem tiếp"
+msgstr "Tiếp tục"
 
 msgid "Resume positions cleared"
 msgstr "Đã xóa vị trí xem tiếp"
@@ -4253,7 +4253,7 @@ msgid "Reverb"
 msgstr "Vang"
 
 msgid "Reverse"
-msgstr "Đảo"
+msgstr "Phát ngược"
 
 msgid "Reverse scroll direction"
 msgstr "Đảo hướng cuộn"
@@ -4283,10 +4283,10 @@ msgid "Rock"
 msgstr "Rock"
 
 msgid "Roll back"
-msgstr "Hoàn phiên bản"
+msgstr "Hoàn nguyên phiên bản"
 
 msgid "Rolled back to {}. Restart Vivi to use it"
-msgstr "Đã hoàn về {}. Khởi động lại Vivi để dùng"
+msgstr "Đã hoàn phiên bản về {}. Khởi động lại Vivi để dùng"
 
 msgid "Romania"
 msgstr "Romania"
@@ -4547,7 +4547,7 @@ msgid "Select a subtitle first"
 msgstr "Hãy chọn một phụ đề trước"
 
 msgid "Select a track first"
-msgstr "Hãy chọn một rãnh trước"
+msgstr "Hãy chọn một bài trước"
 
 msgid "Select at least one subtitle file"
 msgstr "Chọn ít nhất một tệp phụ đề"
@@ -4974,7 +4974,7 @@ msgid "Streams: {}"
 msgstr "Luồng: {}"
 
 msgid "Strong (all but keyframes)"
-msgstr "Mạnh (mọi khung trừ khung khóa)"
+msgstr "Mạnh (mọi khung hình trừ khung hình khóa)"
 
 msgid "Style"
 msgstr "Kiểu"
@@ -5031,7 +5031,7 @@ msgid "Subtitle offset ±0.1 s (Shift: 1 s), per file"
 msgstr "Độ lệch phụ đề ±0,1 giây (Shift: 1 giây), theo tệp"
 
 msgid "Subtitle pick forgotten for this file"
-msgstr "Đã quên lựa chọn phụ đề cho tệp này"
+msgstr "Đã xóa lựa chọn phụ đề đã lưu cho tệp này"
 
 msgid "Subtitles"
 msgstr "Phụ đề"
@@ -5050,7 +5050,7 @@ msgid "Suggest file names"
 msgstr "Gợi ý tên tệp"
 
 msgid "Suggest seek-bar frame previews"
-msgstr "Gợi ý ảnh xem trước khung trên thanh tua"
+msgstr "Gợi ý ảnh xem trước khung hình trên thanh tua"
 
 msgid "Swap L/R"
 msgstr "Đổi trái/phải"
@@ -5092,7 +5092,7 @@ msgid "System proxy"
 msgstr "Proxy hệ thống"
 
 msgid "System, Light, Dark or OLED (pure black) interface colors. System follows the desktop color scheme when it can be detected, and Light when it cannot (for example a bare session with no portal)."
-msgstr "Màu giao diện Hệ thống, Sáng, Tối hoặc OLED (đen tuyệt đối). Hệ thống theo bảng màu của máy khi nhận ra được, và Sáng khi không nhận ra (ví dụ phiên trống không có cổng)."
+msgstr "Màu giao diện Hệ thống, Sáng, Tối hoặc OLED (đen tuyệt đối). Hệ thống theo bảng màu của máy khi nhận ra được, và Sáng khi không nhận ra (ví dụ phiên trống không có portal)."
 
 msgid "TV"
 msgstr "TV"
@@ -5509,7 +5509,7 @@ msgid "Use lyrics"
 msgstr "Dùng lời"
 
 msgid "Use plain text"
-msgstr "Dùng chữ thường"
+msgstr "Dùng lời không đồng bộ"
 
 msgid "User agent"
 msgstr "User agent"
@@ -5629,7 +5629,7 @@ msgid "Waveform (audio)"
 msgstr "Dạng sóng (âm thanh)"
 
 msgid "Wayland does not let apps keep themselves on top: use your compositor's pin or always-on-top rule instead. Works on X11, Windows and macOS."
-msgstr "Wayland không cho ứng dụng tự nằm trên cùng: hãy dùng ghim hoặc quy tắc luôn nổi của bộ tổng hợp. Có tác dụng trên X11, Windows và macOS."
+msgstr "Wayland không cho ứng dụng tự nằm trên cùng: hãy dùng ghim hoặc quy tắc luôn nổi của trình tổng hợp cửa sổ (compositor). Có tác dụng trên X11, Windows và macOS."
 
 msgid "Web"
 msgstr "Web"
@@ -5740,7 +5740,7 @@ msgid "You have v{}."
 msgstr "Bạn đang dùng v{}."
 
 msgid "Your Mixes"
-msgstr "Bản phối của bạn"
+msgstr "Mix của bạn"
 
 msgid "Your custom layout, sizes and widths go back to the defaults. This cannot be undone."
 msgstr "Bố cục, kích thước và chiều ngang tùy chỉnh của bạn trở về mặc định. Không hoàn tác được."
@@ -5956,7 +5956,7 @@ msgid "pacman package"
 msgstr "gói pacman"
 
 msgid "plain"
-msgstr "thường"
+msgstr "không đồng bộ"
 
 msgid "played in the last {days} days"
 msgstr "đã phát trong {days} ngày gần đây"
@@ -6209,7 +6209,7 @@ msgstr[0] "tìm thấy {n} tập lệnh mpv"
 
 msgid "{n} play forgotten"
 msgid_plural "{n} plays forgotten"
-msgstr[0] "đã quên {n} lượt phát"
+msgstr[0] "đã xóa {n} lượt phát khỏi lịch sử"
 
 msgid "{n} playlist"
 msgid_plural "{n} playlists"
