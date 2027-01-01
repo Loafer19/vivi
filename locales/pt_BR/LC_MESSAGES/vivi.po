@@ -1,0 +1,6556 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: vivi\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Vivi-Autonym: Português (Brasil)\n"
+
+msgid " · could not save next to the video ({})"
+msgstr " · não foi possível salvar ao lado do vídeo ({})"
+
+msgid " · saved as {}"
+msgstr " · salvo como {}"
+
+msgid "(optional)"
+msgstr "(opcional)"
+
+msgid "- / =  pitch ±1 st   ·   0  reset   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
+msgstr "- / =  tom ±1 st   ·   0  redefinir   ·   L  Desligado / Texto / Karaokê   ·   Ctrl L  buscar"
+
+msgid ".lrc file"
+msgstr "Arquivo .lrc"
+
+msgid "0 picks the number automatically."
+msgstr "0 escolhe o número automaticamente."
+
+msgid "1.0 is the normal size."
+msgstr "1,0 é o tamanho normal."
+
+msgid "100 is the bottom edge of the picture; lower values move subtitles up."
+msgstr "100 é a borda inferior da imagem; valores menores sobem as legendas."
+
+msgid "15 min"
+msgstr "15 min"
+
+msgid "1:1 Original"
+msgstr "1:1 Original"
+
+msgid "24 hours"
+msgstr "24 horas"
+
+msgid "30 min"
+msgstr "30 min"
+
+msgid "3–6 min"
+msgstr "3–6 min"
+
+msgid "6 hours"
+msgstr "6 horas"
+
+msgid "60 min"
+msgstr "60 min"
+
+msgid "7 days"
+msgstr "7 dias"
+
+msgid "80s"
+msgstr "Anos 80"
+
+msgid "90s"
+msgstr "Anos 90"
+
+msgid "A = {}, set B"
+msgstr "A = {}, defina B"
+
+msgid "A double-click also counts as two clicks."
+msgstr "Um duplo clique também conta como dois cliques."
+
+msgid "A fast, minimal media player built on mpv. Plays nearly anything, remembers your place, and stays out of your way."
+msgstr "Um player de mídia rápido e minimalista baseado no mpv. Reproduz quase tudo, lembra onde você parou e não atrapalha."
+
+msgid "A few keys worth knowing"
+msgstr "Alguns atalhos que vale conhecer"
+
+msgid "A playlist called “{}” already exists."
+msgstr "Já existe uma playlist chamada “{}”."
+
+msgid "A-B Loop"
+msgstr "Repetição A-B"
+
+msgid "A-B loop cleared"
+msgstr "Repetição A-B removida"
+
+msgid "A-B loop: clear"
+msgstr "Repetição A-B: limpar"
+
+msgid "A-B loop: nudge the last set point by one frame"
+msgstr "Repetição A-B: ajustar em um quadro o último ponto definido"
+
+msgid "A-B loop: set A / set B / clear"
+msgstr "Repetição A-B: definir A / definir B / limpar"
+
+msgid "A-B loop: set A here"
+msgstr "Repetição A-B: definir A aqui"
+
+msgid "A-B loop: set B here"
+msgstr "Repetição A-B: definir B aqui"
+
+msgid "A-B loop: {}"
+msgstr "Repetição A-B: {}"
+
+msgid "AI agents and scripts"
+msgstr "Agentes de IA e scripts"
+
+msgid "About"
+msgstr "Sobre"
+
+msgid "About vivi"
+msgstr "Sobre o vivi"
+
+msgid "Accent color"
+msgstr "Cor de destaque"
+
+msgid "Accent colour {}"
+msgstr "Cor de destaque {}"
+
+msgid "AcoustID API key"
+msgstr "Chave de API do AcoustID"
+
+msgid "AcoustID match from the plugin: looking up MusicBrainz…"
+msgstr "Correspondência do AcoustID pelo plugin: consultando o MusicBrainz…"
+
+msgid "AcoustID: no match for the fingerprint"
+msgstr "AcoustID: nenhuma correspondência para a impressão digital"
+
+msgid "Actions"
+msgstr "Ações"
+
+msgid "Add"
+msgstr "Adicionar"
+
+msgid "Add Audio Tracks"
+msgstr "Adicionar faixas de áudio"
+
+msgid "Add Audio Track…"
+msgstr "Adicionar faixa de áudio…"
+
+msgid "Add File"
+msgstr "Adicionar arquivo"
+
+msgid "Add Folder"
+msgstr "Adicionar pasta"
+
+msgid "Add Subtitle File…"
+msgstr "Adicionar arquivo de legenda…"
+
+msgid "Add Subtitle Tracks"
+msgstr "Adicionar faixas de legenda"
+
+msgid "Add Subtitles"
+msgstr "Adicionar legendas"
+
+msgid "Add a folder to the library"
+msgstr "Adicionar uma pasta à biblioteca"
+
+msgid "Add a vivi-mcp entry to {path} (a .bak backup is kept)."
+msgstr "Adicionar uma entrada do vivi-mcp a {path} (um backup .bak é mantido)."
+
+msgid "Add audio track"
+msgstr "Adicionar faixa de áudio"
+
+msgid "Add audio tracks"
+msgstr "Adicionar faixas de áudio"
+
+msgid "Add bookmark"
+msgstr "Adicionar marcador"
+
+msgid "Add bookmark (Ctrl+B)"
+msgstr "Adicionar marcador (Ctrl+B)"
+
+msgid "Add files"
+msgstr "Adicionar arquivos"
+
+msgid "Add files or drop them on the window."
+msgstr "Adicione arquivos ou solte-os na janela."
+
+msgid "Add files to the playlist"
+msgstr "Adicionar arquivos à playlist"
+
+msgid "Add files to the queue"
+msgstr "Adicionar arquivos à fila"
+
+msgid "Add file…"
+msgstr "Adicionar arquivo…"
+
+msgid "Add folder"
+msgstr "Adicionar pasta"
+
+msgid "Add folders"
+msgstr "Adicionar pastas"
+
+msgid "Add folders in Settings → Library, or open a file to start this collection."
+msgstr "Adicione pastas em Configurações → Biblioteca ou abra um arquivo para começar esta coleção."
+
+msgid "Add folder…"
+msgstr "Adicionar pasta…"
+
+msgid "Add library folder"
+msgstr "Adicionar pasta à biblioteca"
+
+msgid "Add recent stream {}"
+msgstr "Adicionar transmissão recente {}"
+
+msgid "Add subtitle file"
+msgstr "Adicionar arquivo de legenda"
+
+msgid "Add subtitle tracks"
+msgstr "Adicionar faixas de legenda"
+
+msgid "Add subtitles"
+msgstr "Adicionar legendas"
+
+msgid "Add the folders that hold your videos and music. Vivi scans them, including sub-folders."
+msgstr "Adicione as pastas onde estão seus vídeos e músicas. O Vivi as examina, incluindo as subpastas."
+
+msgid "Add to My playlists"
+msgstr "Adicionar a Minhas playlists"
+
+msgid "Add to Playlist"
+msgstr "Adicionar à playlist"
+
+msgid "Add to Queue"
+msgstr "Adicionar à fila"
+
+msgid "Add to favorites"
+msgstr "Adicionar aos favoritos"
+
+msgid "Add to queue"
+msgstr "Adicionar à fila"
+
+msgid "Add to queue: {}"
+msgstr "Adicionar à fila: {}"
+
+msgid "Add {}"
+msgstr "Adicionar {}"
+
+msgid "Added to My playlists. It refreshes itself; see the My playlists source."
+msgstr "Adicionado a Minhas playlists. Ela se atualiza sozinha; veja a fonte Minhas playlists."
+
+msgid "Added to the ReplayGain value."
+msgstr "Somado ao valor do ReplayGain."
+
+msgid "Added to “{}”"
+msgstr "Adicionado a “{}”"
+
+msgid "Added {artist} — {title} to the queue"
+msgstr "{artist} — {title} adicionada à fila"
+
+msgid "Added {artist} — {title} to the queue (downloaded copy)"
+msgstr "{artist} — {title} adicionada à fila (cópia baixada)"
+
+msgid "Added {n} item to the queue"
+msgid_plural "Added {n} items to the queue"
+msgstr[0] "{n} item adicionado à fila"
+msgstr[1] "{n} itens adicionados à fila"
+
+msgid "Added {} to the queue"
+msgstr "{} adicionado à fila"
+
+msgid "Added “{}” to the queue"
+msgstr "“{}” adicionado à fila"
+
+msgid "Adds LRCLIB lyrics to the review: MP3 gets SYLT + USLT, FLAC/Ogg/Opus a LYRICS comment, M4A ©lyr (LRC text)."
+msgstr "Adiciona letras do LRCLIB à revisão: MP3 recebe SYLT + USLT, FLAC/Ogg/Opus um comentário LYRICS, M4A ©lyr (texto LRC)."
+
+msgid "Adjustments"
+msgstr "Ajustes"
+
+msgid "Advanced Options"
+msgstr "Opções avançadas"
+
+msgid "After N items"
+msgstr "Após N itens"
+
+msgid "After a delay"
+msgstr "Após um intervalo"
+
+msgid "After you skip an intro or credits by hand, the button offers to skip them automatically for that show from now on."
+msgstr "Depois que você pular uma abertura ou os créditos manualmente, o botão oferece pulá-los automaticamente nessa série dali em diante."
+
+msgid "Album"
+msgstr "Álbum"
+
+msgid "Album A-Z"
+msgstr "Álbum A-Z"
+
+msgid "Album Z-A"
+msgstr "Álbum Z-A"
+
+msgid "Album art"
+msgstr "Capa do álbum"
+
+msgid "Album art: the visuals take up to five main colors of the playing song's cover (a gradient from bass to treble), made readable on the theme; a cover with one clear color gives that color, and covers without one (black and white, grey) keep the theme accent. Frequency: a hue per frequency, warm bass to cool treble."
+msgstr "Capa do álbum: os visuais usam até cinco cores principais da capa da música em reprodução (um gradiente dos graves aos agudos), ajustadas para boa leitura no tema; uma capa com uma única cor nítida usa essa cor, e capas sem cor (preto e branco, cinza) mantêm o destaque do tema. Frequência: um matiz por frequência, dos graves quentes aos agudos frios."
+
+msgid "Album artist"
+msgstr "Artista do álbum"
+
+msgid "Album: {}"
+msgstr "Álbum: {}"
+
+msgid "Albums"
+msgstr "Álbuns"
+
+msgid "All"
+msgstr "Todos"
+
+msgid "All / Marketplace"
+msgstr "Todos / Loja"
+
+msgid "All files"
+msgstr "Todos os arquivos"
+
+msgid "All shortcuts: press ? at any time."
+msgstr "Todos os atalhos: pressione ? a qualquer momento."
+
+msgid "All sources"
+msgstr "Todas as fontes"
+
+msgid "Allow & install"
+msgstr "Permitir e instalar"
+
+msgid "Allow AI agents and scripts"
+msgstr "Permitir agentes de IA e scripts"
+
+msgid "Already bookmarked at {}"
+msgstr "Já há um marcador em {}"
+
+msgid "Already in My playlists"
+msgstr "Já está em Minhas playlists"
+
+msgid "Already in the download queue"
+msgstr "Já está na fila de downloads"
+
+msgid "Also add files whose names start with a dot."
+msgstr "Adicionar também arquivos cujo nome começa com ponto."
+
+msgid "Also store lyrics found on LRCLIB with the song: a .lrc file next to it (never replaces one) or embedded in its tags (a tag backup is kept, Auto-tagger → Restore)."
+msgstr "Guardar também junto da música as letras encontradas no LRCLIB: um arquivo .lrc ao lado dela (nunca substitui um existente) ou incorporadas nas tags (um backup das tags é mantido, Auto-tagger → Restaurar)."
+
+msgid "Alternatives: {}"
+msgstr "Alternativas: {}"
+
+msgid "Always"
+msgstr "Sempre"
+
+msgid "Always (fastest, lowest quality)"
+msgstr "Sempre (mais rápido, menor qualidade)"
+
+msgid "Always skip the {} of this show"
+msgstr "Sempre pular {} nesta série"
+
+msgid "Ambient"
+msgstr "Ambiente"
+
+msgid "Animation"
+msgstr "Animação"
+
+msgid "Another plugin is being installed"
+msgstr "Outro plugin está sendo instalado"
+
+msgid "Any bitrate"
+msgstr "Qualquer bitrate"
+
+msgid "Any country"
+msgstr "Qualquer país"
+
+msgid "Any genre"
+msgstr "Qualquer gênero"
+
+msgid "Any group"
+msgstr "Qualquer grupo"
+
+msgid "Any key"
+msgstr "Qualquer tecla"
+
+msgid "Any key shows the controls for the whole delay. Seek and volume keys can show them for about a second and a half instead, and other keys not at all."
+msgstr "Qualquer tecla mostra os controles pelo tempo total. As teclas de avanço e volume podem mostrá-los por cerca de um segundo e meio, e as demais não mostram."
+
+msgid "Any language"
+msgstr "Qualquer idioma"
+
+msgid "Any length"
+msgstr "Qualquer duração"
+
+msgid "Any licence"
+msgstr "Qualquer licença"
+
+msgid "Any mood"
+msgstr "Qualquer clima"
+
+msgid "Any mouse movement"
+msgstr "Qualquer movimento do mouse"
+
+msgid "App"
+msgstr "Aplicativo"
+
+msgid "AppImage"
+msgstr "AppImage"
+
+msgid "Appearance"
+msgstr "Aparência"
+
+msgid "Apply all"
+msgstr "Aplicar tudo"
+
+msgid "Apply field"
+msgstr "Aplicar campo"
+
+msgid "Apply selected"
+msgstr "Aplicar selecionados"
+
+msgid "Arabic"
+msgstr "Árabe"
+
+msgid "Artist"
+msgstr "Artista"
+
+msgid "Artist (optional)"
+msgstr "Artista (opcional)"
+
+msgid "Artist A-Z"
+msgstr "Artista A-Z"
+
+msgid "Artist Z-A"
+msgstr "Artista Z-A"
+
+msgid "Artist: {}"
+msgstr "Artista: {}"
+
+msgid "Artists"
+msgstr "Artistas"
+
+msgid "Ask GitHub for a newer Vivi release when Vivi starts. Nothing else is sent. Settings → About can also check now."
+msgstr "Perguntar ao GitHub se há uma versão mais nova do Vivi quando ele iniciar. Nada mais é enviado. Configurações → Sobre também pode verificar agora."
+
+msgid "Asking more sources and fetching cover art…"
+msgstr "Consultando mais fontes e buscando a capa…"
+
+msgid "Aspect Ratio"
+msgstr "Proporção de tela"
+
+msgid "Aspect ratio"
+msgstr "Proporção de tela"
+
+msgid "Attack"
+msgstr "Ataque"
+
+msgid "Attribution (Copy credit; also saved in the tags and a .licence.txt):"
+msgstr "Atribuição (Copiar créditos; também salva nas tags e em um .licence.txt):"
+
+msgid "Attribution copied to the clipboard"
+msgstr "Atribuição copiada para a área de transferência"
+
+msgid "Audio"
+msgstr "Áudio"
+
+msgid "Audio Delay"
+msgstr "Atraso do áudio"
+
+msgid "Audio Settings…"
+msgstr "Configurações de áudio…"
+
+msgid "Audio Visualizer"
+msgstr "Visualizador de áudio"
+
+msgid "Audio menu"
+msgstr "Menu de áudio"
+
+msgid "Audio only"
+msgstr "Somente áudio"
+
+msgid "Audio visualizer"
+msgstr "Visualizador de áudio"
+
+msgid "Audio visualizer, {}"
+msgstr "Visualizador de áudio, {}"
+
+msgid "Audio: {}"
+msgstr "Áudio: {}"
+
+msgid "Australia"
+msgstr "Austrália"
+
+msgid "Austria"
+msgstr "Áustria"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Auto pre-amp / prevent clipping"
+msgstr "Pré-amplificação automática / evitar distorção"
+
+msgid "Auto-hide"
+msgstr "Ocultar automaticamente"
+
+msgid "Auto-load exact matches"
+msgstr "Carregar correspondências exatas automaticamente"
+
+msgid "Auto-sync (plugin)"
+msgstr "Sincronização automática (plugin)"
+
+msgid "Auto-sync to audio"
+msgstr "Sincronizar automaticamente com o áudio"
+
+msgid "Auto-tag the playing file"
+msgstr "Etiquetar automaticamente o arquivo em reprodução"
+
+msgid "Auto-tag this file…"
+msgstr "Etiquetar este arquivo automaticamente…"
+
+msgid "Auto-tagger"
+msgstr "Auto-tagger"
+
+msgid "Auto-tagger · Done"
+msgstr "Auto-tagger · Concluído"
+
+msgid "Auto-tagger · Review changes"
+msgstr "Auto-tagger · Revisar alterações"
+
+msgid "Auto-tagger: could not clear the cache: {}"
+msgstr "Auto-tagger: não foi possível limpar o cache: {}"
+
+msgid "Auto-tagger: forgot the cached results of {}"
+msgstr "Auto-tagger: resultados em cache de {} esquecidos"
+
+msgid "Auto-tagger: identifying untagged songs needs an AcoustID key (Extensions → Auto-tagger)"
+msgstr "Auto-tagger: identificar músicas sem tags exige uma chave do AcoustID (Extensões → Auto-tagger)"
+
+msgid "Auto-tagger: the identified file is gone"
+msgstr "Auto-tagger: o arquivo identificado não existe mais"
+
+msgid "Auto-tagger: {tagged} tagged, {failed} failed"
+msgstr "Auto-tagger: {tagged} etiquetados, {failed} com falha"
+
+msgid "Auto-tagger: {} tagged"
+msgstr "Auto-tagger: {} etiquetados"
+
+msgid "Auto-tag…"
+msgstr "Etiquetar automaticamente…"
+
+msgid "Automatic"
+msgstr "Automático"
+
+msgid "Automatic (any method)"
+msgstr "Automático (qualquer método)"
+
+msgid "Automatic (safe)"
+msgstr "Automático (seguro)"
+
+msgid "Available items"
+msgstr "Itens disponíveis"
+
+msgid "Available plugins"
+msgstr "Plugins disponíveis"
+
+msgid "B = {}, set A"
+msgstr "B = {}, defina A"
+
+msgid "BOTTOM BAR  (left → right)"
+msgstr "BARRA INFERIOR  (esquerda → direita)"
+
+msgid "BUILD"
+msgstr "COMPILAÇÃO"
+
+msgid "Back"
+msgstr "Voltar"
+
+msgid "Back 10 s"
+msgstr "Voltar 10 s"
+
+msgid "Back 10s"
+msgstr "Voltar 10s"
+
+msgid "Back button (4)"
+msgstr "Botão voltar (4)"
+
+msgid "Back to the player"
+msgstr "Voltar ao player"
+
+msgid "Back to {}"
+msgstr "Voltar para {}"
+
+msgid "Background"
+msgstr "Fundo"
+
+msgid "Backups kept in ~/.local/share/vivi/tag-backups · Undo restores tags, covers and names"
+msgstr "Backups guardados em ~/.local/share/vivi/tag-backups · Desfazer restaura tags, capas e nomes"
+
+msgid "Backward 10s"
+msgstr "Retroceder 10s"
+
+msgid "Banding Removal Radius"
+msgstr "Raio de remoção de banding"
+
+msgid "Bar"
+msgstr "Barra"
+
+msgid "Bar density"
+msgstr "Densidade das barras"
+
+msgid "Bars"
+msgstr "Barras"
+
+msgid "Bass"
+msgstr "Graves"
+
+msgid "Behind the lyrics: None, blurred breathing Cover art, or any music visualizer mode dimmed under the text."
+msgstr "Atrás das letras: Nenhum, Capa desfocada que “respira”, ou qualquer modo do visualizador de música escurecido sob o texto."
+
+msgid "Belgium"
+msgstr "Bélgica"
+
+msgid "Best available"
+msgstr "Melhor disponível"
+
+msgid "Best match"
+msgstr "Melhor correspondência"
+
+msgid "Between tracks"
+msgstr "Entre faixas"
+
+msgid "Bg"
+msgstr "Fundo"
+
+msgid "Bitrate: {} kbps"
+msgstr "Bitrate: {} kbps"
+
+msgid "Bold"
+msgstr "Negrito"
+
+msgid "Bookmark"
+msgstr "Marcador"
+
+msgid "Bookmark at {}"
+msgstr "Marcador em {}"
+
+msgid "Bookmark name"
+msgstr "Nome do marcador"
+
+msgid "Bookmark note"
+msgstr "Nota do marcador"
+
+msgid "Bookmarked {}"
+msgstr "Marcador salvo em {}"
+
+msgid "Bookmarks"
+msgstr "Marcadores"
+
+msgid "Border around the letters."
+msgstr "Contorno em volta das letras."
+
+msgid "Bottom"
+msgstr "Embaixo"
+
+msgid "Brazil"
+msgstr "Brasil"
+
+msgid "Brightens or darkens the mid-tones."
+msgstr "Clareia ou escurece os tons médios."
+
+msgid "Brightness"
+msgstr "Brilho"
+
+msgid "Browse"
+msgstr "Explorar"
+
+msgid "Browser view"
+msgstr "Visualização do navegador"
+
+msgid "Browse…"
+msgstr "Procurar…"
+
+msgid "Buffer: {} s"
+msgstr "Buffer: {} s"
+
+msgid "Buffering"
+msgstr "Carregando"
+
+msgid "Buffering. {}"
+msgstr "Carregando. {}"
+
+msgid "Buffering…"
+msgstr "Carregando…"
+
+msgid "Build date"
+msgstr "Data de compilação"
+
+msgid "Built-in"
+msgstr "Integrado"
+
+msgid "Built-in (tags, cover, licence)"
+msgstr "Integrado (tags, capa, licença)"
+
+msgid "Built-in saves tags, cover, licence and attribution. Offline Downloads (plugin) adds the file to its queue instead, without tags."
+msgstr "O integrado salva tags, capa, licença e atribuição. O Offline Downloads (plugin) apenas adiciona o arquivo à fila dele, sem tags."
+
+msgid "Buttons on the video"
+msgstr "Botões sobre o vídeo"
+
+msgid "CC0 / public domain"
+msgstr "CC0 / domínio público"
+
+msgid "CREDITS"
+msgstr "CRÉDITOS"
+
+msgid "Cache"
+msgstr "Cache"
+
+msgid "Can {}"
+msgstr "Pode {}"
+
+msgid "Canada"
+msgstr "Canadá"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgid "Cancelled · {}"
+msgstr "Cancelado · {}"
+
+msgid "Cancelled “{}”"
+msgstr "“{}” cancelado"
+
+msgid "Cartoon"
+msgstr "Desenho animado"
+
+msgid "Catalog updated: {n} plugin, everything is up to date"
+msgid_plural "Catalog updated: {n} plugins, everything is up to date"
+msgstr[0] "Catálogo atualizado: {n} plugin, tudo em dia"
+msgstr[1] "Catálogo atualizado: {n} plugins, tudo em dia"
+
+msgid "Catalog: {url}. Last checked {when}."
+msgstr "Catálogo: {url}. Última verificação: {when}."
+
+msgid "Changed"
+msgstr "Alterado"
+
+msgid "Changelog"
+msgstr "Registro de alterações"
+
+msgid "Changes undone"
+msgstr "Alterações desfeitas"
+
+msgid "Channel name; the filters pick a country or category"
+msgstr "Nome do canal; os filtros escolhem um país ou categoria"
+
+msgid "Channel or station name, e.g. news, jazz, bbc"
+msgstr "Nome do canal ou estação, ex.: news, jazz, bbc"
+
+msgid "Chapter {}: {}"
+msgstr "Capítulo {}: {}"
+
+msgid "Chapters"
+msgstr "Capítulos"
+
+msgid "Chapters named Intro, Opening, OP, Credits, Ending or ED. Markers like “End of intro” and post-credits scenes are not skipped."
+msgstr "Capítulos chamados Intro, Opening, OP, Credits, Ending ou ED. Marcadores como “End of intro” e cenas pós-créditos não são pulados."
+
+msgid "Chapters saved to {}"
+msgstr "Capítulos salvos em {}"
+
+msgid "Character set of text subtitles; Detect automatically suits most files. Change it when letters show up garbled."
+msgstr "Codificação de caracteres das legendas em texto; Detectar automaticamente serve para a maioria dos arquivos. Mude quando as letras aparecerem corrompidas."
+
+msgid "Check automatically on startup"
+msgstr "Verificar automaticamente ao iniciar"
+
+msgid "Check for plugin updates daily"
+msgstr "Verificar atualizações de plugins diariamente"
+
+msgid "Check for updates"
+msgstr "Verificar atualizações"
+
+msgid "Check for updates automatically"
+msgstr "Verificar atualizações automaticamente"
+
+msgid "Check now"
+msgstr "Verificar agora"
+
+msgid "Checking for plugin updates…"
+msgstr "Verificando atualizações de plugins…"
+
+msgid "Checking for updates…"
+msgstr "Verificando atualizações…"
+
+msgid "Checking…"
+msgstr "Verificando…"
+
+msgid "Chinese"
+msgstr "Chinês"
+
+msgid "Chinese (GB18030)"
+msgstr "Chinês (GB18030)"
+
+msgid "Choose a folder…"
+msgstr "Escolher uma pasta…"
+
+msgid "Choose an audio file or a folder"
+msgstr "Escolha um arquivo de áudio ou uma pasta"
+
+msgid "Choose cover image"
+msgstr "Escolher imagem de capa"
+
+msgid "Choose download folder"
+msgstr "Escolher pasta de downloads"
+
+msgid "Choose file…"
+msgstr "Escolher arquivo…"
+
+msgid "Choose folder"
+msgstr "Escolher pasta"
+
+msgid "Choose folder: {}"
+msgstr "Escolher pasta: {}"
+
+msgid "Choose, order and remove bottom-bar buttons."
+msgstr "Escolha, ordene e remova botões da barra inferior."
+
+msgid "Choose…"
+msgstr "Escolher…"
+
+msgid "Cividis"
+msgstr "Cividis"
+
+msgid "Classic"
+msgstr "Clássico"
+
+msgid "Classic (full width on top)"
+msgstr "Clássico (largura total no topo)"
+
+msgid "Classical"
+msgstr "Clássica"
+
+msgid "Claude Desktop, Cursor and VS Code were not found. Add vivi-mcp by hand from viviplayer.app/ai-agents.html, or with the Add to Cursor / Add to VS Code buttons there."
+msgstr "Claude Desktop, Cursor e VS Code não foram encontrados. Adicione o vivi-mcp manualmente a partir de viviplayer.app/ai-agents.html ou com os botões Add to Cursor / Add to VS Code de lá."
+
+msgid "Clear"
+msgstr "Limpar"
+
+msgid "Clear A-B range"
+msgstr "Limpar trecho A-B"
+
+msgid "Clear Progress"
+msgstr "Limpar progresso"
+
+msgid "Clear Queue"
+msgstr "Limpar fila"
+
+msgid "Clear Recent"
+msgstr "Limpar recentes"
+
+msgid "Clear URL history"
+msgstr "Limpar histórico de URLs"
+
+msgid "Clear bookmarks"
+msgstr "Limpar marcadores"
+
+msgid "Clear cache"
+msgstr "Limpar cache"
+
+msgid "Clear finished"
+msgstr "Limpar concluídos"
+
+msgid "Clear history"
+msgstr "Limpar histórico"
+
+msgid "Clear image cache"
+msgstr "Limpar cache de imagens"
+
+msgid "Clear play history"
+msgstr "Limpar histórico de reprodução"
+
+msgid "Clear queue"
+msgstr "Limpar fila"
+
+msgid "Clear recent files"
+msgstr "Limpar arquivos recentes"
+
+msgid "Clear recent streams"
+msgstr "Limpar transmissões recentes"
+
+msgid "Clear resume positions"
+msgstr "Limpar posições de retomada"
+
+msgid "Clear search"
+msgstr "Limpar busca"
+
+msgid "Clears its marked ranges and automatic skipping."
+msgstr "Limpa os trechos marcados e o pulo automático."
+
+msgid "Click a line to jump   ·   [  ]  offset ±0.1 s   ·   - / =  pitch ±1 st   ·   0  reset   ·   L  mode   ·   Ctrl L  search"
+msgstr "Clique em uma linha para ir até ela   ·   [  ]  deslocamento ±0,1 s   ·   - / =  tom ±1 st   ·   0  redefinir   ·   L  modo   ·   Ctrl L  buscar"
+
+msgid "Click a line to re-sync   ·   [  ]  fine-tune ±0.1 s   ·   Shift  ±0.5 s   ·   L  Off / Text / Karaoke"
+msgstr "Clique em uma linha para ressincronizar   ·   [  ]  ajuste fino ±0,1 s   ·   Shift  ±0,5 s   ·   L  Desligado / Texto / Karaokê"
+
+msgid "Click a line to sync"
+msgstr "Clique em uma linha para sincronizar"
+
+msgid "Click or Enter on the line being sung to sync   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
+msgstr "Clique ou tecle Enter na linha que está sendo cantada para sincronizar   ·   L  Desligado / Texto / Karaokê   ·   Ctrl L  buscar"
+
+msgid "Click the line being sung to sync the lyrics first"
+msgstr "Primeiro clique na linha que está sendo cantada para sincronizar a letra"
+
+msgid "Clock synchronisation"
+msgstr "Sincronização de relógio"
+
+msgid "Close"
+msgstr "Fechar"
+
+msgid "Close media"
+msgstr "Fechar mídia"
+
+msgid "Close media (Ctrl+W)"
+msgstr "Fechar mídia (Ctrl+W)"
+
+msgid "Close Equalizer"
+msgstr "Fechar equalizador"
+
+msgid "Close button"
+msgstr "Botão fechar"
+
+msgid "Close command palette"
+msgstr "Fechar paleta de comandos"
+
+msgid "Close drawer"
+msgstr "Fechar gaveta"
+
+msgid "Close enlarged cover"
+msgstr "Fechar capa ampliada"
+
+msgid "Close extensions"
+msgstr "Fechar extensões"
+
+msgid "Close karaoke"
+msgstr "Fechar karaokê"
+
+msgid "Close panel"
+msgstr "Fechar painel"
+
+msgid "Close settings"
+msgstr "Fechar configurações"
+
+msgid "Close the top dialog or panel, then leave miniplayer / fullscreen"
+msgstr "Fechar o diálogo ou painel da frente e depois sair do miniplayer / tela cheia"
+
+msgid "Club"
+msgstr "Balada"
+
+msgid "Codec"
+msgstr "Codec"
+
+msgid "Collapse Settings"
+msgstr "Recolher configurações"
+
+msgid "Color"
+msgstr "Cor"
+
+msgid "Color Extraction"
+msgstr "Extração de cores"
+
+msgid "Color Threshold"
+msgstr "Limite de cor"
+
+msgid "Colors"
+msgstr "Cores"
+
+msgid "Colors & effects"
+msgstr "Cores e efeitos"
+
+msgid "Comedy"
+msgstr "Comédia"
+
+msgid "Coming soon"
+msgstr "Em breve"
+
+msgid "Comma-separated codes, e.g. en,uk (also picked in the dialog)."
+msgstr "Códigos separados por vírgula, ex.: en,uk (também escolhidos no diálogo)."
+
+msgid "Command palette"
+msgstr "Paleta de comandos"
+
+msgid "Command palette (Ctrl+K)"
+msgstr "Paleta de comandos (Ctrl+K)"
+
+msgid "Comment"
+msgstr "Comentário"
+
+msgid "Commercial use OK"
+msgstr "Uso comercial permitido"
+
+msgid "Commit"
+msgstr "Commit"
+
+msgid "Compact"
+msgstr "Compacto"
+
+msgid "Compact inline"
+msgstr "Compacto em linha"
+
+msgid "Compressor"
+msgstr "Compressor"
+
+msgid "Cone"
+msgstr "Cone"
+
+msgid "Connect"
+msgstr "Conectar"
+
+msgid "Connect to…"
+msgstr "Conectar a…"
+
+msgid "Connected"
+msgstr "Conectado"
+
+msgid "Connected {name} to {path}"
+msgstr "{name} conectado a {path}"
+
+msgid "Contacts api.github.com once per launch. Off by default."
+msgstr "Acessa api.github.com uma vez a cada início. Desativado por padrão."
+
+msgid "Context menu"
+msgstr "Menu de contexto"
+
+msgid "Continue Watching"
+msgstr "Continuar assistindo"
+
+msgid "Continue every file where you left off."
+msgstr "Continuar cada arquivo de onde você parou."
+
+msgid "Continue watching"
+msgstr "Continuar assistindo"
+
+msgid "Contrast"
+msgstr "Contraste"
+
+msgid "Control"
+msgstr "Controle"
+
+msgid "Control Vivi from a phone or tablet browser on the same network (QR pairing, PIN). Installs the Remote Control extension."
+msgstr "Controle o Vivi pelo navegador de um celular ou tablet na mesma rede (pareamento por QR, PIN). Instala a extensão Remote Control."
+
+msgid "Control Vivi from a phone or tablet browser on the same network (QR pairing, PIN). The Remote Control extension is installed but off."
+msgstr "Controle o Vivi pelo navegador de um celular ou tablet na mesma rede (pareamento por QR, PIN). A extensão Remote Control está instalada, mas desativada."
+
+msgid "Control bar (Customize Player)"
+msgstr "Barra de controle (Personalizar player)"
+
+msgid "Controls"
+msgstr "Controles"
+
+msgid "Copied ✓"
+msgstr "Copiado ✓"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Copy credit"
+msgstr "Copiar créditos"
+
+msgid "Copy system info"
+msgstr "Copiar informações do sistema"
+
+msgid "Copyright"
+msgstr "Direitos autorais"
+
+msgid "Could not check for updates"
+msgstr "Não foi possível verificar atualizações"
+
+msgid "Could not connect: {}"
+msgstr "Não foi possível conectar: {}"
+
+msgid "Could not embed lyrics: {}"
+msgstr "Não foi possível incorporar a letra: {}"
+
+msgid "Could not install {name}: {error}"
+msgstr "Não foi possível instalar {name}: {error}"
+
+msgid "Could not load the plugin catalog: {}"
+msgstr "Não foi possível carregar o catálogo de plugins: {}"
+
+msgid "Could not open {name}: {why}"
+msgstr "Não foi possível abrir {name}: {why}"
+
+msgid "Could not reach OpenSubtitles; check the internet connection"
+msgstr "Não foi possível acessar o OpenSubtitles; verifique a conexão com a internet"
+
+msgid "Could not roll back: {}"
+msgstr "Não foi possível reverter: {}"
+
+msgid "Could not save lyrics: {}"
+msgstr "Não foi possível salvar a letra: {}"
+
+msgid "Could not save the playlist: {}"
+msgstr "Não foi possível salvar a playlist: {}"
+
+msgid "Could not save: {}"
+msgstr "Não foi possível salvar: {}"
+
+msgid "Could not uninstall {name}: {error}"
+msgstr "Não foi possível desinstalar {name}: {error}"
+
+msgid "Could not uninstall: {}"
+msgstr "Não foi possível desinstalar: {}"
+
+msgid "Count the songs and videos you play, on this computer only. Smart playlists such as Top this week and Most played are built from it."
+msgstr "Contar as músicas e os vídeos que você reproduz, apenas neste computador. Playlists inteligentes como Top da semana e Mais tocados são montadas a partir disso."
+
+msgid "Counting the current one"
+msgstr "Contando o atual"
+
+msgid "Country"
+msgstr "País"
+
+msgid "Country or code, e.g. Ukraine or UA"
+msgstr "País ou código, ex.: Brazil ou BR"
+
+msgid "Cover"
+msgstr "Capa"
+
+msgid "Cover art"
+msgstr "Capa"
+
+msgid "Cover image"
+msgstr "Imagem de capa"
+
+msgid "Cover:  embedded"
+msgstr "Capa:  incorporada"
+
+msgid "Cover:  front cover from the Cover Art Archive, if there is one"
+msgstr "Capa:  capa frontal do Cover Art Archive, se houver"
+
+msgid "Cover:  replaced"
+msgstr "Capa:  substituída"
+
+msgid "Create playlist"
+msgstr "Criar playlist"
+
+msgid "Credit the artist"
+msgstr "Dar crédito ao artista"
+
+msgid "Crop"
+msgstr "Recortar"
+
+msgid "Crossfade (s)"
+msgstr "Crossfade (s)"
+
+msgid "Crossfeed"
+msgstr "Crossfeed"
+
+msgid "Culture"
+msgstr "Cultura"
+
+msgid "Current"
+msgstr "Atual"
+
+msgid "Current\n{}"
+msgstr "Atual\n{}"
+
+msgid "Current · {}"
+msgstr "Atual · {}"
+
+msgid "Custom"
+msgstr "Personalizado"
+
+msgid "Customize"
+msgstr "Personalizar"
+
+msgid "Customize Home"
+msgstr "Personalizar Início"
+
+msgid "Customize Player"
+msgstr "Personalizar player"
+
+msgid "Customize on Home"
+msgstr "Personalizar no Início"
+
+msgid "Customize player"
+msgstr "Personalizar player"
+
+msgid "Customize…"
+msgstr "Personalizar…"
+
+msgid "Cyrillic (Windows-1251)"
+msgstr "Cirílico (Windows-1251)"
+
+msgid "Czechia"
+msgstr "Tchéquia"
+
+msgid "Damp"
+msgstr "Amortecimento"
+
+msgid "Dance"
+msgstr "Dance"
+
+msgid "Dark"
+msgstr "Escuro"
+
+msgid "Data sources: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
+msgstr "Fontes de dados: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Decode video on the graphics card. Automatic (safe) uses it where it is known to work; Off decodes on the processor."
+msgstr "Decodificar o vídeo na placa de vídeo. Automático (seguro) usa onde sabidamente funciona; Desativado decodifica no processador."
+
+msgid "Decoding"
+msgstr "Decodificação"
+
+msgid "Decoding threads"
+msgstr "Threads de decodificação"
+
+msgid "Deezer / iTunes / Last.fm / Discogs / lyrics {i}/{total}…"
+msgstr "Deezer / iTunes / Last.fm / Discogs / letras {i}/{total}…"
+
+msgid "Default"
+msgstr "Padrão"
+
+msgid "Default aspect"
+msgstr "Proporção padrão"
+
+msgid "Default audio delay (s)"
+msgstr "Atraso de áudio padrão (s)"
+
+msgid "Default playback speed"
+msgstr "Velocidade de reprodução padrão"
+
+msgid "Deinterlacing"
+msgstr "Desentrelaçamento"
+
+msgid "Delay"
+msgstr "Atraso"
+
+msgid "Delay / Echo"
+msgstr "Atraso / Eco"
+
+msgid "Delay Time"
+msgstr "Tempo de atraso"
+
+msgid "Delete"
+msgstr "Excluir"
+
+msgid "Delete Bookmark"
+msgstr "Excluir marcador"
+
+msgid "Delete Playlist"
+msgstr "Excluir playlist"
+
+msgid "Delete Smart Playlist"
+msgstr "Excluir playlist inteligente"
+
+msgid "Delete cached lyrics, including songs remembered as not found and your manual picks."
+msgstr "Excluir letras em cache, incluindo músicas lembradas como não encontradas e suas escolhas manuais."
+
+msgid "Delete every saved bookmark and its saved frame (asks first)."
+msgstr "Excluir todos os marcadores salvos e seus quadros salvos (pede confirmação)."
+
+msgid "Delete playlist"
+msgstr "Excluir playlist"
+
+msgid "Delete playlist {}"
+msgstr "Excluir playlist {}"
+
+msgid "Delete {n} bookmark?"
+msgid_plural "Delete {n} bookmarks?"
+msgstr[0] "Excluir {n} marcador?"
+msgstr[1] "Excluir {n} marcadores?"
+
+msgid "Delete {}"
+msgstr "Excluir {}"
+
+msgid "Deleted “{}”"
+msgstr "“{}” excluído"
+
+msgid "Denmark"
+msgstr "Dinamarca"
+
+msgid "Deprecated — {}"
+msgstr "Obsoleto — {}"
+
+msgid "Deprecated: {}"
+msgstr "Obsoleto: {}"
+
+msgid "Design inspired by Juxtopposed's VLC redesign."
+msgstr "Design inspirado no redesign do VLC feito por Juxtopposed."
+
+msgid "Desktop notifications"
+msgstr "Notificações da área de trabalho"
+
+msgid "Desktop notifications from extensions"
+msgstr "Notificações da área de trabalho das extensões"
+
+msgid "Detect automatically"
+msgstr "Detectar automaticamente"
+
+msgid "Detect from chapter names"
+msgstr "Detectar pelos nomes dos capítulos"
+
+msgid "Diagnostics"
+msgstr "Diagnóstico"
+
+msgid "Dialog"
+msgstr "Diálogo"
+
+msgid "Direct3D 11 (Windows)"
+msgstr "Direct3D 11 (Windows)"
+
+msgid "Disabled"
+msgstr "Desativado"
+
+msgid "Discard (stop and delete what was saved)"
+msgstr "Descartar (parar e excluir o que foi salvo)"
+
+msgid "Discarded"
+msgstr "Descartado"
+
+msgid "Discarded: {}"
+msgstr "Descartado: {}"
+
+msgid "Discogs token"
+msgstr "Token do Discogs"
+
+msgid "Discover free music"
+msgstr "Descobrir música livre"
+
+msgid "Dismiss"
+msgstr "Dispensar"
+
+msgid "Dismiss menu"
+msgstr "Fechar menu"
+
+msgid "Dismiss {}"
+msgstr "Dispensar {}"
+
+msgid "Dismiss: {}"
+msgstr "Dispensar: {}"
+
+msgid "Display"
+msgstr "Exibição"
+
+msgid "Documentary"
+msgstr "Documentário"
+
+msgid "Don't save"
+msgstr "Não salvar"
+
+msgid "Don't show again"
+msgstr "Não mostrar novamente"
+
+msgid "Don't synchronise"
+msgstr "Não sincronizar"
+
+msgid "Done"
+msgstr "Concluído"
+
+msgid "Done · {}"
+msgstr "Concluído · {}"
+
+msgid "Dots"
+msgstr "Pontos"
+
+msgid "Download"
+msgstr "Baixar"
+
+msgid "Download failed"
+msgstr "Falha no download"
+
+msgid "Download finished"
+msgstr "Download concluído"
+
+msgid "Download folder"
+msgstr "Pasta de downloads"
+
+msgid "Download for offline"
+msgstr "Baixar para ouvir offline"
+
+msgid "Download the front cover from the Cover Art Archive."
+msgstr "Baixar a capa frontal do Cover Art Archive."
+
+msgid "Download the plugin catalog at most once a day when Vivi starts. Nothing else is sent."
+msgstr "Baixar o catálogo de plugins no máximo uma vez por dia quando o Vivi iniciar. Nada mais é enviado."
+
+msgid "Download with"
+msgstr "Baixar com"
+
+msgid "Download {}"
+msgstr "Baixar {}"
+
+msgid "Downloaded"
+msgstr "Baixado"
+
+msgid "Downloaded lyrics"
+msgstr "Letra baixada"
+
+msgid "Downloading {name} {version}…"
+msgstr "Baixando {name} {version}…"
+
+msgid "Downloading “{title}” {pct}%"
+msgstr "Baixando “{title}” {pct}%"
+
+msgid "Downloading…"
+msgstr "Baixando…"
+
+msgid "Downloads"
+msgstr "Downloads"
+
+msgid "Downloads ({n} active)"
+msgid_plural "Downloads ({n} active)"
+msgstr[0] "Downloads ({n} ativo)"
+msgstr[1] "Downloads ({n} ativos)"
+
+msgid "Downloads from Free Music, Offline Downloads and other extensions show up here."
+msgstr "Os downloads de Música Livre, Offline Downloads e outras extensões aparecem aqui."
+
+msgid "Downloads panel"
+msgstr "Painel de downloads"
+
+msgid "Downloads panel button"
+msgstr "Botão do painel de downloads"
+
+msgid "Downloads panel: paste a link"
+msgstr "Painel de downloads: cole um link"
+
+msgid "Downloads to {}"
+msgstr "Downloads em {}"
+
+msgid "Downloads: {}"
+msgstr "Downloads: {}"
+
+msgid "Drag files into the box or click here to select files."
+msgstr "Arraste arquivos para a caixa ou clique aqui para selecionar."
+
+msgid "Drag sideways or use the move buttons"
+msgstr "Arraste para os lados ou use os botões de mover"
+
+msgid "Drag the handle or use the arrows. The switch hides a widget."
+msgstr "Arraste pela alça ou use as setas. A chave oculta um widget."
+
+msgid "Drag to move {}"
+msgstr "Arraste para mover {}"
+
+msgid "Drag to re-order {}"
+msgstr "Arraste para reordenar {}"
+
+msgid "Drop files"
+msgstr "Solte os arquivos"
+
+msgid "Drop frames when the system can't keep up"
+msgstr "Descartar quadros quando o sistema não der conta"
+
+msgid "Drop shadow under the text."
+msgstr "Sombra projetada sob o texto."
+
+msgid "Dry"
+msgstr "Seco"
+
+msgid "Dry Mix"
+msgstr "Mixagem seca"
+
+msgid "Dutch"
+msgstr "Holandês"
+
+msgid "Each file's AcoustID answer is remembered (by path, size and modification time, at most 300 files) so identifying it again, playing it again or tagging its folder needs no new fingerprint. Clear it to look every file up again."
+msgstr "A resposta do AcoustID para cada arquivo é lembrada (por caminho, tamanho e data de modificação, no máximo 300 arquivos), então identificá-lo de novo, reproduzi-lo de novo ou etiquetar a pasta dele não exige nova impressão digital. Limpe para consultar todos os arquivos novamente."
+
+msgid "Each plugin has a tab in the Extensions window (Ctrl+E) with its actions and settings."
+msgstr "Cada plugin tem uma aba na janela Extensões (Ctrl+E) com suas ações e configurações."
+
+msgid "Edit Audio Tracks"
+msgstr "Editar faixas de áudio"
+
+msgid "Edit Subtitle Tracks"
+msgstr "Editar faixas de legenda"
+
+msgid "Education"
+msgstr "Educação"
+
+msgid "Effects"
+msgstr "Efeitos"
+
+msgid "Eight visualizer modes for music and radio (anything without video), drawn from what mpv plays, so the equalizer shows: Spectrometer, Scope, Spectrum (Bars, LED, Mountain, Dots), Envelope, Radial (Rays, Cover), Particles, Pitch and VU Meter. Pick a mode with the dropdown or V (Shift+V goes back); Spectrum and Radial have a style picker. Colors follow the theme accent, the song's album art or the frequency."
+msgstr "Oito modos de visualizador para música e rádio (tudo que não tem vídeo), desenhados a partir do que o mpv reproduz, então o equalizador aparece: Spectrometer, Scope, Spectrum (Barras, LED, Montanha, Pontos), Envelope, Radial (Raios, Capa), Particles, Pitch e VU Meter. Escolha o modo no menu ou com V (Shift+V volta); Spectrum e Radial têm seletor de estilo. As cores seguem o destaque do tema, a capa do álbum da música ou a frequência."
+
+msgid "Elapsed time"
+msgstr "Tempo decorrido"
+
+msgid "Electronic"
+msgstr "Eletrônica"
+
+msgid "Embed"
+msgstr "Incorporar"
+
+msgid "Embed cover art"
+msgstr "Incorporar capa"
+
+msgid "Embed in tags"
+msgstr "Incorporar nas tags"
+
+msgid "Embed in the file's tags"
+msgstr "Incorporar nas tags do arquivo"
+
+msgid "Embed synced lyrics"
+msgstr "Incorporar letra sincronizada"
+
+msgid "Embedded tags"
+msgstr "Tags incorporadas"
+
+msgid "Empty"
+msgstr "Vazio"
+
+msgid "Enable"
+msgstr "Ativar"
+
+msgid "Enable audio"
+msgstr "Ativar áudio"
+
+msgid "Enable subtitles"
+msgstr "Ativar legendas"
+
+msgid "Enable video"
+msgstr "Ativar vídeo"
+
+msgid "Enable {}"
+msgstr "Ativar {}"
+
+msgid "Enabled Chapter Thumbnails"
+msgstr "Miniaturas de capítulos ativadas"
+
+msgid "Enabled Remote Control"
+msgstr "Remote Control ativado"
+
+msgid "Enabled Scrobbler"
+msgstr "Scrobbler ativado"
+
+msgid "End of chapter"
+msgstr "Fim do capítulo"
+
+msgid "End of file"
+msgstr "Fim do arquivo"
+
+msgid "Energetic"
+msgstr "Animada"
+
+msgid "English"
+msgstr "Inglês"
+
+msgid "Enlarge cover"
+msgstr "Ampliar capa"
+
+msgid "Enter a title."
+msgstr "Digite um título."
+
+msgid "Enter an artist and a title."
+msgstr "Digite um artista e um título."
+
+msgid "Enter at least one link."
+msgstr "Digite ao menos um link."
+
+msgid "Entertainment"
+msgstr "Entretenimento"
+
+msgid "Envelope"
+msgstr "Envelope"
+
+msgid "Epic"
+msgstr "Épica"
+
+msgid "Equalizer"
+msgstr "Equalizador"
+
+msgid "Equalizer band {}"
+msgstr "Banda {} do equalizador"
+
+msgid "Equalizer off"
+msgstr "Equalizador desativado"
+
+msgid "Equalizer on / off"
+msgstr "Ligar / desligar equalizador"
+
+msgid "Equalizer on: {}"
+msgstr "Equalizador ligado: {}"
+
+msgid "Equalizer preset"
+msgstr "Predefinição do equalizador"
+
+msgid "Equalizer: {}"
+msgstr "Equalizador: {}"
+
+msgid "Error: {}"
+msgstr "Erro: {}"
+
+msgid "Errors only"
+msgstr "Somente erros"
+
+msgid "Estonia"
+msgstr "Estônia"
+
+msgid "Even out the volume between tracks with the ReplayGain tags in the files: per track, or per album so an album keeps its own dynamics. Album uses the track value where a file has no album value."
+msgstr "Igualar o volume entre faixas com as tags ReplayGain dos arquivos: por faixa, ou por álbum para que o álbum mantenha sua própria dinâmica. Álbum usa o valor da faixa quando o arquivo não tem valor de álbum."
+
+msgid "Every bookmark is already a chapter"
+msgstr "Todos os marcadores já são capítulos"
+
+msgid "Every element is movable: drag a tile (or use ‹ ›) to re-order the bottom bar (left → right) and × to remove an item. Click an item below to add it; buttons from your extensions come after the built-in items. The bar under this dialog is a live preview."
+msgstr "Todos os elementos podem ser movidos: arraste um bloco (ou use ‹ ›) para reordenar a barra inferior (esquerda → direita) e × para remover um item. Clique em um item abaixo para adicioná-lo; os botões das suas extensões vêm depois dos itens integrados. A barra sob este diálogo é uma prévia ao vivo."
+
+msgid "Every item is already in the player."
+msgstr "Todos os itens já estão no player."
+
+msgid "Every saved bookmark of every file and its saved frame is deleted. This cannot be undone."
+msgstr "Todos os marcadores salvos de todos os arquivos, com seus quadros salvos, serão excluídos. Isso não pode ser desfeito."
+
+msgid "Every subtitle file in the folder"
+msgstr "Todos os arquivos de legenda da pasta"
+
+msgid "Everything"
+msgstr "Tudo"
+
+msgid "Exact-match subtitles loaded: {lang}{note}"
+msgstr "Legendas de correspondência exata carregadas: {lang}{note}"
+
+msgid "Exact-match subtitles loaded{}"
+msgstr "Legendas de correspondência exata carregadas{}"
+
+msgid "Exit fullscreen (F)"
+msgstr "Sair da tela cheia (F)"
+
+msgid "Expand Settings"
+msgstr "Expandir configurações"
+
+msgid "Export Playlist"
+msgstr "Exportar playlist"
+
+msgid "Export equalizer presets"
+msgstr "Exportar predefinições do equalizador"
+
+msgid "Export playlist"
+msgstr "Exportar playlist"
+
+msgid "Export presets (JSON)…"
+msgstr "Exportar predefinições (JSON)…"
+
+msgid "Exported to {}"
+msgstr "Exportado para {}"
+
+msgid "Extensions"
+msgstr "Extensões"
+
+msgid "Extensions (Ctrl+E)"
+msgstr "Extensões (Ctrl+E)"
+
+msgid "Extensions window"
+msgstr "Janela de extensões"
+
+msgid "Extensions: All / Marketplace"
+msgstr "Extensões: Todas / Loja"
+
+msgid "Extensions…"
+msgstr "Extensões…"
+
+msgid "FFmpeg metadata"
+msgstr "Metadados do FFmpeg"
+
+msgid "Fade"
+msgstr "Fade"
+
+msgid "Fade Out"
+msgstr "Fade de saída"
+
+msgid "Fade out before pausing"
+msgstr "Reduzir o volume antes de pausar"
+
+msgid "Fade the ending track out and the next one in, half of this time each (a short dip, not an overlap). Music only; skipped between tracks of the same album while gapless playback is on."
+msgstr "Fazer o fade de saída da faixa que termina e o de entrada da próxima, metade deste tempo cada (uma breve queda, sem sobreposição). Apenas música; é ignorado entre faixas do mesmo álbum com a reprodução sem intervalos ativada."
+
+msgid "Failed"
+msgstr "Falhou"
+
+msgid "Failed to load: {}"
+msgstr "Falha ao carregar: {}"
+
+msgid "Failed · {}"
+msgstr "Falhou · {}"
+
+msgid "Fast"
+msgstr "Rápido"
+
+msgid "Fast, lightweight media player built on libmpv and Slint."
+msgstr "Player de mídia rápido e leve, construído com libmpv e Slint."
+
+msgid "Faster decoding of H.264 video on slow systems, at some cost in picture quality."
+msgstr "Decodificação mais rápida de vídeo H.264 em sistemas lentos, com alguma perda de qualidade de imagem."
+
+msgid "Favorite"
+msgstr "Favoritar"
+
+msgid "Favorites"
+msgstr "Favoritos"
+
+msgid "Feature"
+msgstr "Recurso"
+
+msgid "Featured"
+msgstr "Destaques"
+
+msgid "Features"
+msgstr "Recursos"
+
+msgid "Feedback Gain"
+msgstr "Ganho de realimentação"
+
+msgid "Fetching covers {i}/{total}…"
+msgstr "Buscando capas {i}/{total}…"
+
+msgid "Fetching preview…"
+msgstr "Buscando prévia…"
+
+msgid "Fewer"
+msgstr "Menos"
+
+msgid "Field"
+msgstr "Campo"
+
+msgid "Fields: {artist} {title} {album} {albumartist} {year} {date} {track} {genre}."
+msgstr "Campos: {artist} {title} {album} {albumartist} {year} {date} {track} {genre}."
+
+msgid "File"
+msgstr "Arquivo"
+
+msgid "File name"
+msgstr "Nome do arquivo"
+
+msgid "File name pattern"
+msgstr "Padrão de nome de arquivo"
+
+msgid "File or folder to tag"
+msgstr "Arquivo ou pasta para etiquetar"
+
+msgid "File: {}"
+msgstr "Arquivo: {}"
+
+msgid "Files"
+msgstr "Arquivos"
+
+msgid "Files without tags (dB)"
+msgstr "Arquivos sem tags (dB)"
+
+msgid "Fill"
+msgstr "Preencher"
+
+msgid "Fill 50%"
+msgstr "Preencher 50%"
+
+msgid "Fill album, track, date and add a 1000 px cover from Deezer (no account needed)."
+msgstr "Preencher álbum, faixa e data e adicionar uma capa de 1000 px do Deezer (sem precisar de conta)."
+
+msgid "Fill album, track, date, genre and add a 1400 px cover from the iTunes Search API (no account needed)."
+msgstr "Preencher álbum, faixa, data e gênero e adicionar uma capa de 1400 px da API de busca do iTunes (sem precisar de conta)."
+
+msgid "Filled in by that offer. Format: show name = intro, credits; other show = intro"
+msgstr "Preenchido por essa oferta. Formato: nome da série = intro, credits; outra série = intro"
+
+msgid "Film Grain Variance"
+msgstr "Variância da granulação de filme"
+
+msgid "Filter SomaFM channels by name or genre"
+msgstr "Filtrar canais da SomaFM por nome ou gênero"
+
+msgid "Filter categories, then channels by name (Go = back to categories)"
+msgstr "Filtre as categorias e depois os canais por nome (Buscar = voltar às categorias)"
+
+msgid "Filter countries, then channels by name (Go = back to countries)"
+msgstr "Filtre os países e depois os canais por nome (Buscar = voltar aos países)"
+
+msgid "Filter genres, then stations (Go = back to genres)"
+msgstr "Filtre os gêneros e depois as estações (Buscar = voltar aos gêneros)"
+
+msgid "Filter your playlists, then channels (Go = back). Add one from the M3U source."
+msgstr "Filtre suas playlists e depois os canais (Buscar = voltar). Adicione uma pela fonte M3U."
+
+msgid "Filters"
+msgstr "Filtros"
+
+msgid "Find Lyrics"
+msgstr "Buscar letra"
+
+msgid "Find free music"
+msgstr "Buscar música livre"
+
+msgid "Find lyrics"
+msgstr "Buscar letra"
+
+msgid "Find lyrics…"
+msgstr "Buscar letra…"
+
+msgid "Find online…"
+msgstr "Buscar online…"
+
+msgid "Find subtitles on OpenSubtitles in the Add Subtitles dialog: by file hash first, then by name, episode (S01E05), year or IMDb id, with a text preview. The pick is remembered per file, and exact matches can load by themselves when a video opens without subtitles."
+msgstr "Buscar legendas no OpenSubtitles no diálogo Adicionar legendas: primeiro pelo hash do arquivo, depois por nome, episódio (S01E05), ano ou ID do IMDb, com prévia do texto. A escolha é lembrada por arquivo, e correspondências exatas podem carregar sozinhas quando um vídeo abre sem legendas."
+
+msgid "Find the track in Free Music again to download it"
+msgstr "Encontre a faixa novamente em Música Livre para baixá-la"
+
+msgid "Finds confident matches for every audio file; you review before writing."
+msgstr "Encontra correspondências confiáveis para todos os arquivos de áudio; você revisa antes de gravar."
+
+msgid "Fingerprint: AcoustID plugin (fpcalc)"
+msgstr "Impressão digital: plugin AcoustID (fpcalc)"
+
+msgid "Fingerprinted by the AcoustID plugin"
+msgstr "Impressão digital feita pelo plugin AcoustID"
+
+msgid "Fingerprinting and looking up AcoustID…"
+msgstr "Gerando impressão digital e consultando o AcoustID…"
+
+msgid "Finland"
+msgstr "Finlândia"
+
+msgid "First video only"
+msgstr "Somente o primeiro vídeo"
+
+msgid "Fixed actions"
+msgstr "Ações fixas"
+
+msgid "Flat"
+msgstr "Plano"
+
+msgid "Flat bar"
+msgstr "Barra plana"
+
+msgid "Flatpak"
+msgstr "Flatpak"
+
+msgid "Flexible space"
+msgstr "Espaço flexível"
+
+msgid "Flip"
+msgstr "Inverter"
+
+msgid "Folder"
+msgstr "Pasta"
+
+msgid "Folder for Tag library folder; empty = first library folder."
+msgstr "Pasta para Etiquetar pasta da biblioteca; vazio = primeira pasta da biblioteca."
+
+msgid "Folder for snapshots of the video."
+msgstr "Pasta para capturas de tela do vídeo."
+
+msgid "Folder with subtitles"
+msgstr "Pasta com legendas"
+
+msgid "Folders are set in Settings → Library."
+msgstr "As pastas são definidas em Configurações → Biblioteca."
+
+msgid "Folk"
+msgstr "Folk"
+
+msgid "Follow the audio"
+msgstr "Seguir o áudio"
+
+msgid "Follow the display, adjust the audio"
+msgstr "Seguir a tela, ajustar o áudio"
+
+msgid "Follow the display, drop frames"
+msgstr "Seguir a tela, descartar quadros"
+
+msgid "Font"
+msgstr "Fonte"
+
+msgid "Font family name, e.g. Noto Sans."
+msgstr "Nome da família de fontes, ex.: Noto Sans."
+
+msgid "Font size"
+msgstr "Tamanho da fonte"
+
+msgid "For Jamendo (the biggest catalogue; searched together with the Internet Archive once set). Get a free client ID at https://devportal.jamendo.com (sign up → My Apps → Add application). Only the public client ID is needed, never the secret. The Internet Archive needs no key."
+msgstr "Para o Jamendo (o maior catálogo; depois de configurado, é pesquisado junto com o Internet Archive). Obtenha um client ID grátis em https://devportal.jamendo.com (cadastre-se → My Apps → Add application). Só é preciso o client ID público, nunca o secret. O Internet Archive não precisa de chave."
+
+msgid "Force these settings on ASS subs"
+msgstr "Forçar estas configurações em legendas ASS"
+
+msgid "Forget"
+msgstr "Esquecer"
+
+msgid "Forget cached results"
+msgstr "Esquecer resultados em cache"
+
+msgid "Forget the list on the start screen."
+msgstr "Esquecer a lista da tela inicial."
+
+msgid "Forget this show"
+msgstr "Esquecer esta série"
+
+msgid "Forget where you left off in every file."
+msgstr "Esquecer onde você parou em todos os arquivos."
+
+msgid "Forget which files you played and how often. Smart playlists start over (asks first)."
+msgstr "Esquecer quais arquivos você reproduziu e com que frequência. As playlists inteligentes recomeçam (pede confirmação)."
+
+msgid "Forget {n} play?"
+msgid_plural "Forget {n} plays?"
+msgstr[0] "Esquecer {n} reprodução?"
+msgstr[1] "Esquecer {n} reproduções?"
+
+msgid "Forgot ranges and automatic skipping for “{}”"
+msgstr "Trechos e pulo automático de “{}” esquecidos"
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "Format: show name = 0:30-2:00, 21:10-end; other show = …  The show name is the file name without the episode number."
+msgstr "Formato: nome da série = 0:30-2:00, 21:10-end; outra série = …  O nome da série é o nome do arquivo sem o número do episódio."
+
+msgid "Forward"
+msgstr "Avançar"
+
+msgid "Forward 10 s"
+msgstr "Avançar 10 s"
+
+msgid "Forward 10s"
+msgstr "Avançar 10s"
+
+msgid "Forward button (5)"
+msgstr "Botão avançar (5)"
+
+msgid "Frame previews on the seek bar come from the Chapter Thumbnails extension. Without it, the first hover over the seek bar of a video offers to install it (once per session)."
+msgstr "As prévias de quadros na barra de progresso vêm da extensão Miniaturas de capítulos. Sem ela, ao passar o mouse pela primeira vez sobre a barra de um vídeo, o Vivi oferece instalá-la (uma vez por sessão)."
+
+msgid "Frame previews — enable Chapter Thumbnails"
+msgstr "Prévias de quadros — ative Miniaturas de capítulos"
+
+msgid "Frame previews — install Chapter Thumbnails"
+msgstr "Prévias de quadros — instale Miniaturas de capítulos"
+
+msgid "Frame rate: {} fps"
+msgstr "Taxa de quadros: {} fps"
+
+msgid "Framing"
+msgstr "Enquadramento"
+
+msgid "France"
+msgstr "França"
+
+msgid "Free Music"
+msgstr "Música Livre"
+
+msgid "Free Music  ›  {}"
+msgstr "Música Livre  ›  {}"
+
+msgid "Free Music download folder"
+msgstr "Pasta de downloads da Música Livre"
+
+msgid "Free Music downloads go to {}"
+msgstr "Os downloads da Música Livre vão para {}"
+
+msgid "French"
+msgstr "Francês"
+
+msgid "Frequency"
+msgstr "Frequência"
+
+msgid "Frequently Listened Artists"
+msgstr "Artistas mais ouvidos"
+
+msgid "Frequently Visited Folders"
+msgstr "Pastas mais visitadas"
+
+msgid "Frequently Visited Playlists"
+msgstr "Playlists mais visitadas"
+
+msgid "From"
+msgstr "De"
+
+msgid "From Computer"
+msgstr "Do computador"
+
+msgid "From OpenSubtitles"
+msgstr "Do OpenSubtitles"
+
+msgid "From computer…"
+msgstr "Do computador…"
+
+msgid "Full"
+msgstr "Completo"
+
+msgid "Full bass"
+msgstr "Graves no máximo"
+
+msgid "Full bass & treble"
+msgstr "Graves e agudos no máximo"
+
+msgid "Full player (P)"
+msgstr "Player completo (P)"
+
+msgid "Full treble"
+msgstr "Agudos no máximo"
+
+msgid "Fullscreen"
+msgstr "Tela cheia"
+
+msgid "Fullscreen (F)"
+msgstr "Tela cheia (F)"
+
+msgid "Fullscreen (default, Settings → Controls → Mouse)"
+msgstr "Tela cheia (padrão, Configurações → Controles → Mouse)"
+
+msgid "Fwd 10s"
+msgstr "Avançar 10s"
+
+msgid "Gain for files that have no ReplayGain tags."
+msgstr "Ganho para arquivos sem tags ReplayGain."
+
+msgid "Gamma"
+msgstr "Gama"
+
+msgid "Gapless playback"
+msgstr "Reprodução sem intervalos"
+
+msgid "General"
+msgstr "Geral"
+
+msgid "Genre"
+msgstr "Gênero"
+
+msgid "Genre tag, e.g. folk, rock, news"
+msgstr "Tag de gênero, ex.: folk, rock, news"
+
+msgid "Genres"
+msgstr "Gêneros"
+
+msgid "Geometry"
+msgstr "Geometria"
+
+msgid "German"
+msgstr "Alemão"
+
+msgid "Germany"
+msgstr "Alemanha"
+
+msgid "Get started"
+msgstr "Começar"
+
+msgid "GitHub answered HTTP {}."
+msgstr "O GitHub respondeu HTTP {}."
+
+msgid "Go to Source"
+msgstr "Ir para a fonte"
+
+msgid "Gradient"
+msgstr "Gradiente"
+
+msgid "Greece"
+msgstr "Grécia"
+
+msgid "Grid"
+msgstr "Grade"
+
+msgid "Grid View"
+msgstr "Visualização em grade"
+
+msgid "Grid view"
+msgstr "Visualização em grade"
+
+msgid "Group front"
+msgstr "Capa do grupo"
+
+msgid "Guide id: {}"
+msgstr "ID do guia: {}"
+
+msgid "Guide off"
+msgstr "Guia desativado"
+
+msgid "Guide on"
+msgstr "Guia ativado"
+
+msgid "HDR"
+msgstr "HDR"
+
+msgid "HTTP proxy"
+msgstr "Proxy HTTP"
+
+msgid "Happy"
+msgstr "Alegre"
+
+msgid "Hardware Decoding"
+msgstr "Decodificação por hardware"
+
+msgid "Hardware-accelerated decoding"
+msgstr "Decodificação acelerada por hardware"
+
+msgid "Headphones"
+msgstr "Fones de ouvido"
+
+msgid "Heat"
+msgstr "Heat"
+
+msgid "Hidden. Turn it on to show it here."
+msgstr "Oculto. Ative para mostrar aqui."
+
+msgid "Hide / show the interface"
+msgstr "Ocultar / mostrar a interface"
+
+msgid "Hide UI"
+msgstr "Ocultar interface"
+
+msgid "Hide controls"
+msgstr "Ocultar controles"
+
+msgid "Hide items"
+msgstr "Ocultar itens"
+
+msgid "Hide preset"
+msgstr "Ocultar predefinição"
+
+msgid "Hide the bottom bar"
+msgstr "Ocultar a barra inferior"
+
+msgid "Hide the mouse pointer"
+msgstr "Ocultar o ponteiro do mouse"
+
+msgid "Hide the top bar"
+msgstr "Ocultar a barra superior"
+
+msgid "Hide window"
+msgstr "Ocultar janela"
+
+msgid "Hide {}"
+msgstr "Ocultar {}"
+
+msgid "High"
+msgstr "Alto"
+
+msgid "Highlight color for sliders, toggles and selection."
+msgstr "Cor de realce de controles deslizantes, chaves e seleção."
+
+msgid "Hints"
+msgstr "Dicas"
+
+msgid "Hip-hop"
+msgstr "Hip-hop"
+
+msgid "History"
+msgstr "Histórico"
+
+msgid "Home"
+msgstr "Início"
+
+msgid "Homepage"
+msgstr "Página inicial"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "How Vivi introduces itself to web servers. Empty uses mpv's default."
+msgstr "Como o Vivi se apresenta aos servidores web. Vazio usa o padrão do mpv."
+
+msgid "How far the volume goes. Above 100% makes quiet files louder but may distort."
+msgstr "Até onde o volume vai. Acima de 100% deixa arquivos baixos mais altos, mas pode distorcer."
+
+msgid "How fast the Spectrometer scrolls."
+msgstr "Velocidade de rolagem do Spectrometer."
+
+msgid "How many bars or dots the Spectrum styles draw across the window."
+msgstr "Quantas barras ou pontos os estilos do Spectrum desenham na janela."
+
+msgid "How much of a stream is loaded ahead: Low 32 MiB, Normal 150 MiB, High 512 MiB."
+msgstr "Quanto da transmissão é carregado adiantado: Baixo 32 MiB, Normal 150 MiB, Alto 512 MiB."
+
+msgid "How much of the video shows through the player's top and bottom bars, the library, the side panel and plugin drawers. Solid hides the video behind them."
+msgstr "Quanto do vídeo aparece através das barras superior e inferior do player, da biblioteca, do painel lateral e das gavetas de plugins. Sólido esconde o vídeo atrás deles."
+
+msgid "How much the log records."
+msgstr "Quanto o log registra."
+
+msgid "How often saved M3U playlist URLs are downloaded again. A broken link keeps the last good copy."
+msgstr "Com que frequência as URLs de playlists M3U salvas são baixadas de novo. Um link quebrado mantém a última cópia válida."
+
+msgid "How strong the colors are; -100 is black and white."
+msgstr "Intensidade das cores; -100 é preto e branco."
+
+msgid "How strongly the visuals react to the level: Low for loud masters, High for quiet recordings."
+msgstr "Com que intensidade os visuais reagem ao volume: Baixo para masterizações altas, Alto para gravações baixas."
+
+msgid "How the bars hide and come back."
+msgstr "Como as barras se escondem e voltam."
+
+msgid "Hue"
+msgstr "Matiz"
+
+msgid "Icon + percent"
+msgstr "Ícone + porcentagem"
+
+msgid "Icons on the player's top and bottom bars: two-tone with an accent detail, or single-tone. Other icons stay two-tone; small icons are always single-tone."
+msgstr "Ícones das barras superior e inferior do player: dois tons com um detalhe de destaque, ou um só tom. Os demais ícones continuam em dois tons; ícones pequenos são sempre de um tom."
+
+msgid "Identified: {title} ({score}%)"
+msgstr "Identificada: {title} ({score}%)"
+
+msgid "Identifies songs by their audio (AcoustID fingerprint) or tags, looks them up on MusicBrainz, Deezer, iTunes, Last.fm and Discogs and writes tags, hi-res covers and optional LRCLIB synced lyrics after a preview that shows each field's source. Originals are backed up."
+msgstr "Identifica músicas pelo áudio (impressão digital do AcoustID) ou pelas tags, consulta MusicBrainz, Deezer, iTunes, Last.fm e Discogs e grava tags, capas em alta resolução e, opcionalmente, letras sincronizadas do LRCLIB, após uma prévia que mostra a origem de cada campo. Os originais têm backup."
+
+msgid "Identify"
+msgstr "Identificar"
+
+msgid "Identify untagged songs while playing"
+msgstr "Identificar músicas sem tags durante a reprodução"
+
+msgid "Image"
+msgstr "Imagem"
+
+msgid "Image cache cleared"
+msgstr "Cache de imagens limpo"
+
+msgid "Images"
+msgstr "Imagens"
+
+msgid "Import a playlist"
+msgstr "Importar uma playlist"
+
+msgid "Import equalizer presets"
+msgstr "Importar predefinições do equalizador"
+
+msgid "Import presets (JSON)…"
+msgstr "Importar predefinições (JSON)…"
+
+msgid "In the player"
+msgstr "No player"
+
+msgid "Include file"
+msgstr "Incluir arquivo"
+
+msgid "Include hidden files"
+msgstr "Incluir arquivos ocultos"
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Install"
+msgstr "Instalar"
+
+msgid "Install Subtitle Auto-Sync (Settings → Extensions → Browse) to align subtitles to the audio"
+msgstr "Instale o Subtitle Auto-Sync (Configurações → Extensões → Explorar) para alinhar as legendas ao áudio"
+
+msgid "Install type"
+msgstr "Tipo de instalação"
+
+msgid "Install, update, enable and disable plugins"
+msgstr "Instalar, atualizar, ativar e desativar plugins"
+
+msgid "Installed"
+msgstr "Instalado"
+
+msgid "Installed plugins or the downloadable catalog."
+msgstr "Plugins instalados ou o catálogo para download."
+
+msgid "Installed {name} {version}"
+msgstr "{name} {version} instalado"
+
+msgid "Installed {name} {version} (enable it to load)"
+msgstr "{name} {version} instalado (ative para carregar)"
+
+msgid "Installed {}"
+msgstr "{} instalado"
+
+msgid "Installed {} · update available"
+msgstr "{} instalado · atualização disponível"
+
+msgid "Installed: v{version} ({install})"
+msgstr "Instalado: v{version} ({install})"
+
+msgid "Instant"
+msgstr "Instantâneo"
+
+msgid "Instrumental track: LRCLIB lists no lyrics for it."
+msgstr "Faixa instrumental: o LRCLIB não lista letra para ela."
+
+msgid "Instrumental · LRCLIB"
+msgstr "Instrumental · LRCLIB"
+
+msgid "Interface"
+msgstr "Interface"
+
+msgid "Interface hidden · press {} to show it again"
+msgstr "Interface oculta · pressione {} para mostrá-la de novo"
+
+msgid "Interface language"
+msgstr "Idioma da interface"
+
+msgid "Internet radio (radio-browser.info, SomaFM), iptv-org TV by country and category, your own M3U/IPTV playlists that refresh themselves, favorites, Search all (TV + radio), group and category chips, channel logos as a list or a grid, an XMLTV program guide (now / next) and stream info."
+msgstr "Rádio pela internet (radio-browser.info, SomaFM), TV do iptv-org por país e categoria, suas próprias playlists M3U/IPTV que se atualizam sozinhas, favoritos, busca em tudo (TV + rádio), filtros por grupo e categoria, logos dos canais em lista ou grade, guia de programação XMLTV (agora / a seguir) e informações da transmissão."
+
+msgid "Interrupted when Vivi closed"
+msgstr "Interrompido quando o Vivi foi fechado"
+
+msgid "Italian"
+msgstr "Italiano"
+
+msgid "Italy"
+msgstr "Itália"
+
+msgid "Items"
+msgstr "Itens"
+
+msgid "Its settings and downloaded data are removed."
+msgstr "As configurações e os dados baixados dele serão removidos."
+
+msgid "Its settings and downloaded data stay, ready if you install it again."
+msgstr "As configurações e os dados baixados dele permanecem, prontos caso você o instale de novo."
+
+msgid "JSON"
+msgstr "JSON"
+
+msgid "Jamendo client ID"
+msgstr "Client ID do Jamendo"
+
+msgid "Jamendo is off (no client ID in the settings)."
+msgstr "O Jamendo está desativado (sem client ID nas configurações)."
+
+msgid "Jamendo needs a client ID (free at devportal.jamendo.com → Settings → Extensions → Free Music). Showing the Internet Archive only."
+msgstr "O Jamendo precisa de um client ID (grátis em devportal.jamendo.com → Configurações → Extensões → Música Livre). Mostrando apenas o Internet Archive."
+
+msgid "Jamendo tracks stream here; download them on jamendo.com (Open on Jamendo). Jamendo's API terms do not allow in-app downloads."
+msgstr "As faixas do Jamendo são transmitidas aqui; baixe-as em jamendo.com (Abrir no Jamendo). Os termos da API do Jamendo não permitem downloads dentro do app."
+
+msgid "Jamendo: failed"
+msgstr "Jamendo: falhou"
+
+msgid "Japan"
+msgstr "Japão"
+
+msgid "Japanese"
+msgstr "Japonês"
+
+msgid "Japanese (Shift JIS)"
+msgstr "Japonês (Shift JIS)"
+
+msgid "Jazz"
+msgstr "Jazz"
+
+msgid "Jump Back In"
+msgstr "Retomar de onde parou"
+
+msgid "Jump over intros and credits without asking; an Undo button shows for a few seconds (Alt+Shift+K undoes later too). Segments from extensions follow the extension's own setting."
+msgstr "Pular aberturas e créditos sem perguntar; um botão Desfazer aparece por alguns segundos (Alt+Shift+K também desfaz depois). Trechos vindos de extensões seguem a configuração da própria extensão."
+
+msgid "Jump to this line: "
+msgstr "Ir para esta linha: "
+
+msgid "Jump to this line: instrumental"
+msgstr "Ir para esta linha: instrumental"
+
+msgid "Jump to this line: {}"
+msgstr "Ir para esta linha: {}"
+
+msgid "Jump to {}, {}"
+msgstr "Ir para {}, {}"
+
+msgid "Karaoke"
+msgstr "Karaokê"
+
+msgid "Karaoke Background"
+msgstr "Fundo do karaokê"
+
+msgid "Karaoke Style"
+msgstr "Estilo do karaokê"
+
+msgid "Karaoke background"
+msgstr "Fundo do karaokê"
+
+msgid "Karaoke background: {}"
+msgstr "Fundo do karaokê: {}"
+
+msgid "Karaoke lyrics view"
+msgstr "Visualização de letra em karaokê"
+
+msgid "Karaoke style: {}"
+msgstr "Estilo do karaokê: {}"
+
+msgid "Karaoke text style"
+msgstr "Estilo do texto do karaokê"
+
+msgid "Karaoke: Next background"
+msgstr "Karaokê: próximo fundo"
+
+msgid "Karaoke: Next text style"
+msgstr "Karaokê: próximo estilo de texto"
+
+msgid "Karaoke: {}"
+msgstr "Karaokê: {}"
+
+msgid "Karaoke: {}, {}"
+msgstr "Karaokê: {}, {}"
+
+msgid "Keep a play history"
+msgstr "Manter histórico de reprodução"
+
+msgid "Keep a read-ahead cache. Automatic uses it for network streams only."
+msgstr "Manter um cache de leitura antecipada. Automático o usa apenas em transmissões de rede."
+
+msgid "Keep current"
+msgstr "Manter o atual"
+
+msgid "Keep downloaded lyrics"
+msgstr "Manter letras baixadas"
+
+msgid "Keep downloaded subtitles as <video>.<lang>.srt beside the file (else in the cache)."
+msgstr "Manter as legendas baixadas como <video>.<lang>.srt ao lado do arquivo (senão, no cache)."
+
+msgid "Keep its data"
+msgstr "Manter os dados"
+
+msgid "Keep pitch shift across tracks"
+msgstr "Manter a mudança de tom entre faixas"
+
+msgid "Keep shown for audio only"
+msgstr "Manter visível apenas em áudio"
+
+msgid "Keep shown while a panel or menu is open"
+msgstr "Manter visível enquanto um painel ou menu estiver aberto"
+
+msgid "Keep shown while paused"
+msgstr "Manter visível enquanto pausado"
+
+msgid "Keep shown while the pointer is over a bar"
+msgstr "Manter visível enquanto o ponteiro estiver sobre uma barra"
+
+msgid "Keep the current semitone pitch shift when opening the next track instead of resetting to 0 st."
+msgstr "Manter a mudança de tom atual, em semitons, ao abrir a próxima faixa em vez de voltar a 0 st."
+
+msgid "Keep the screen on while a video plays."
+msgstr "Manter a tela ligada enquanto um vídeo é reproduzido."
+
+msgid "Keep window above other windows"
+msgstr "Manter a janela acima das outras"
+
+msgid "Keeps the picture in time with the sound on slow systems."
+msgstr "Mantém a imagem em sincronia com o som em sistemas lentos."
+
+msgid "Keyboard Shortcuts"
+msgstr "Atalhos de teclado"
+
+msgid "Keyboard shortcuts"
+msgstr "Atalhos de teclado"
+
+msgid "Kids"
+msgstr "Infantil"
+
+msgid "Knee Radius"
+msgstr "Raio do joelho"
+
+msgid "Korean"
+msgstr "Coreano"
+
+msgid "L cycles Off, Text and Karaoke"
+msgstr "L alterna entre Desligado, Texto e Karaokê"
+
+msgid "LED"
+msgstr "LED"
+
+msgid "LED peak caps"
+msgstr "Indicadores de pico em LED"
+
+msgid "LRCLIB (cached)"
+msgstr "LRCLIB (em cache)"
+
+msgid "LRCLIB plain"
+msgstr "LRCLIB simples"
+
+msgid "LRCLIB synced"
+msgstr "LRCLIB sincronizada"
+
+msgid "Land on the exact frame instead of the nearest keyframe. Slower on some files."
+msgstr "Parar no quadro exato em vez do keyframe mais próximo. Mais lento em alguns arquivos."
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Language codes in order of preference, separated by commas, e.g. uk,en."
+msgstr "Códigos de idioma em ordem de preferência, separados por vírgulas, ex.: uk,en."
+
+msgid "Language of menus and dialogs."
+msgstr "Idioma dos menus e diálogos."
+
+msgid "Language: {lang}  ·  {downloads}"
+msgstr "Idioma: {lang}  ·  {downloads}"
+
+msgid "Languages"
+msgstr "Idiomas"
+
+msgid "Large"
+msgstr "Grande"
+
+msgid "Large hall"
+msgstr "Salão grande"
+
+msgid "Largest First"
+msgstr "Maiores primeiro"
+
+msgid "Last.fm API key"
+msgstr "Chave de API do Last.fm"
+
+msgid "Latvia"
+msgstr "Letônia"
+
+msgid "Left"
+msgstr "Esquerda"
+
+msgid "Left click"
+msgstr "Clique esquerdo"
+
+msgid "Left double-click"
+msgstr "Duplo clique esquerdo"
+
+msgid "Length"
+msgstr "Duração"
+
+msgid "Library"
+msgstr "Biblioteca"
+
+msgid "Library folder"
+msgstr "Pasta da biblioteca"
+
+msgid "Library folder: {}"
+msgstr "Pasta da biblioteca: {}"
+
+msgid "Library folders"
+msgstr "Pastas da biblioteca"
+
+msgid "Licence"
+msgstr "Licença"
+
+msgid "Licence unknown: check the source page before reusing."
+msgstr "Licença desconhecida: verifique a página de origem antes de reutilizar."
+
+msgid "Licence: {}"
+msgstr "Licença: {}"
+
+msgid "License"
+msgstr "Licença"
+
+msgid "Light"
+msgstr "Claro"
+
+msgid "Light (non-reference frames)"
+msgstr "Leve (quadros não referenciados)"
+
+msgid "Line {n}: “{url}” is not a stream URL (http, https, rtsp, rtmp, udp, srt…)."
+msgstr "Linha {n}: “{url}” não é uma URL de transmissão (http, https, rtsp, rtmp, udp, srt…)."
+
+msgid "Link crop sides"
+msgstr "Vincular lados do recorte"
+
+msgid "Link to download"
+msgstr "Link para baixar"
+
+msgid "List"
+msgstr "Lista"
+
+msgid "List View"
+msgstr "Visualização em lista"
+
+msgid "List this plugin under Sources in the sidebar and on Home."
+msgstr "Listar este plugin em Fontes, na barra lateral, e no Início."
+
+msgid "List view"
+msgstr "Visualização em lista"
+
+msgid "Listen Again"
+msgstr "Ouvir de novo"
+
+msgid "Lithuania"
+msgstr "Lituânia"
+
+msgid "Live"
+msgstr "Ao vivo"
+
+msgid "Live stream · click the line being sung to sync"
+msgstr "Transmissão ao vivo · clique na linha que está sendo cantada para sincronizar"
+
+msgid "Lo-fi"
+msgstr "Lo-fi"
+
+msgid "Load"
+msgstr "Carregar"
+
+msgid "Load add-ons on startup"
+msgstr "Carregar complementos ao iniciar"
+
+msgid "Load enabled mpv scripts and downloaded plugins when Vivi starts."
+msgstr "Carregar os scripts do mpv ativados e os plugins baixados quando o Vivi iniciar."
+
+msgid "Load exact matches automatically"
+msgstr "Carregar correspondências exatas automaticamente"
+
+msgid "Load exact matches automatically when a video opens without subtitles"
+msgstr "Carregar automaticamente correspondências exatas quando um vídeo abrir sem legendas"
+
+msgid "Load from Computer…"
+msgstr "Carregar do computador…"
+
+msgid "Load more"
+msgstr "Carregar mais"
+
+msgid "Load playlist {}"
+msgstr "Carregar playlist {}"
+
+msgid "Load subtitle files (.srt, .ass, …) found next to the video."
+msgstr "Carregar arquivos de legenda (.srt, .ass, …) encontrados ao lado do vídeo."
+
+msgid "Load subtitle files automatically"
+msgstr "Carregar arquivos de legenda automaticamente"
+
+msgid "Load {}"
+msgstr "Carregar {}"
+
+msgid "Loaded"
+msgstr "Carregado"
+
+msgid "Loaded {}"
+msgstr "{} carregado"
+
+msgid "Loading countries…"
+msgstr "Carregando países…"
+
+msgid "Loading playlist…"
+msgstr "Carregando playlist…"
+
+msgid "Loading subtitles"
+msgstr "Carregando legendas"
+
+msgid "Loading the catalog…"
+msgstr "Carregando o catálogo…"
+
+msgid "Loading {}…"
+msgstr "Carregando {}…"
+
+msgid "Loading…"
+msgstr "Carregando…"
+
+msgid "Location"
+msgstr "Local"
+
+msgid "Log details"
+msgstr "Detalhamento do log"
+
+msgid "Log file"
+msgstr "Arquivo de log"
+
+msgid "Logged-in users get more downloads per day."
+msgstr "Usuários conectados têm mais downloads por dia."
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Long skip"
+msgstr "Salto longo"
+
+msgid "Long skip backward"
+msgstr "Salto longo para trás"
+
+msgid "Long skip forward"
+msgstr "Salto longo para frente"
+
+msgid "Longest"
+msgstr "Mais longas"
+
+msgid "Look of the current mode"
+msgstr "Aparência do modo atual"
+
+msgid "Looking for lyrics…"
+msgstr "Procurando letra…"
+
+msgid "Loop File"
+msgstr "Repetir arquivo"
+
+msgid "Loop end"
+msgstr "Fim da repetição"
+
+msgid "Loop end 0.5 s later"
+msgstr "Fim da repetição 0,5 s depois"
+
+msgid "Loop point {point}: {time}"
+msgstr "Ponto de repetição {point}: {time}"
+
+msgid "Loop point {point}: {time} (set {next} next)"
+msgstr "Ponto de repetição {point}: {time} (agora defina {next})"
+
+msgid "Loop start"
+msgstr "Início da repetição"
+
+msgid "Loop start 0.5 s earlier"
+msgstr "Início da repetição 0,5 s antes"
+
+msgid "Loop {a} → {b} ({point} set)"
+msgstr "Repetição {a} → {b} ({point} definido)"
+
+msgid "Looping {a} → {b}"
+msgstr "Repetindo {a} → {b}"
+
+msgid "Loudness normalization is on"
+msgstr "A normalização de volume está ativada"
+
+msgid "Low"
+msgstr "Baixo"
+
+msgid "Lower the gain where ReplayGain would push the peaks of a track past full scale."
+msgstr "Reduzir o ganho onde o ReplayGain levaria os picos de uma faixa além do fundo de escala."
+
+msgid "Lowers the volume before pausing"
+msgstr "Reduz o volume antes de pausar"
+
+msgid "Lyrics"
+msgstr "Letra"
+
+msgid "Lyrics cache cleared"
+msgstr "Cache de letras limpo"
+
+msgid "Lyrics display"
+msgstr "Exibição da letra"
+
+msgid "Lyrics display: Off / Text / Karaoke"
+msgstr "Exibição da letra: Desligado / Texto / Karaokê"
+
+msgid "Lyrics embedded in the file's tags"
+msgstr "Letra incorporada nas tags do arquivo"
+
+msgid "Lyrics offset +0.1 s"
+msgstr "Deslocamento da letra +0,1 s"
+
+msgid "Lyrics offset +{} s"
+msgstr "Deslocamento da letra +{} s"
+
+msgid "Lyrics offset {}"
+msgstr "Deslocamento da letra {}"
+
+msgid "Lyrics offset {} (double-click to reset)"
+msgstr "Deslocamento da letra {} (duplo clique para redefinir)"
+
+msgid "Lyrics offset {} s"
+msgstr "Deslocamento da letra {} s"
+
+msgid "Lyrics offset −0.1 s"
+msgstr "Deslocamento da letra −0,1 s"
+
+msgid "Lyrics saved for this track"
+msgstr "Letra salva para esta faixa"
+
+msgid "Lyrics timing offset ±0.1 s (Shift: 0.5 s)"
+msgstr "Ajuste de tempo da letra ±0,1 s (Shift: 0,5 s)"
+
+msgid "Lyrics: {}"
+msgstr "Letra: {}"
+
+msgid "M3U / IPTV playlist"
+msgstr "Playlist M3U / IPTV"
+
+msgid "MIT License"
+msgstr "Licença MIT"
+
+msgid "Machine"
+msgstr "Máquina"
+
+msgid "Magma"
+msgstr "Magma"
+
+msgid "Make quiet and loud passages more even while playing (dynamic range compression)."
+msgstr "Nivelar trechos baixos e altos durante a reprodução (compressão de faixa dinâmica)."
+
+msgid "Make video thumbnails and album covers with ffmpeg (if installed), cached in ~/.cache/vivi/thumbs."
+msgstr "Gerar miniaturas de vídeo e capas de álbum com o ffmpeg (se instalado), em cache em ~/.cache/vivi/thumbs."
+
+msgid "Makeup Gain"
+msgstr "Ganho de compensação"
+
+msgid "Manage"
+msgstr "Gerenciar"
+
+msgid "Manual lyrics removed"
+msgstr "Letra manual removida"
+
+msgid "Mark"
+msgstr "Marcar"
+
+msgid "Mark as Unwatched"
+msgstr "Marcar como não assistido"
+
+msgid "Mark as Watched"
+msgstr "Marcar como assistido"
+
+msgid "Mark intro / credits here"
+msgstr "Marcar abertura / créditos aqui"
+
+msgid "Mark range for this show"
+msgstr "Marcar trecho para esta série"
+
+msgid "Maximum volume"
+msgstr "Volume máximo"
+
+msgid "Media"
+msgstr "Mídia"
+
+msgid "Media files"
+msgstr "Arquivos de mídia"
+
+msgid "Medium"
+msgstr "Médio"
+
+msgid "Medium (B-frames)"
+msgstr "Média (quadros B)"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Metadata and artwork"
+msgstr "Metadados e arte"
+
+msgid "Metal"
+msgstr "Metal"
+
+msgid "Middle click"
+msgstr "Clique do meio"
+
+msgid "Mini player"
+msgstr "Miniplayer"
+
+msgid "Minimal"
+msgstr "Minimalista"
+
+msgid "Minimize to tray"
+msgstr "Minimizar para a bandeja"
+
+msgid "Minimize to tray keeps music and radio playing with an icon in the system tray (click it to bring Vivi back). Without a system tray, closing quits."
+msgstr "Minimizar para a bandeja mantém a música e o rádio tocando com um ícone na bandeja do sistema (clique nele para trazer o Vivi de volta). Sem bandeja do sistema, fechar encerra o app."
+
+msgid "Miniplayer"
+msgstr "Miniplayer"
+
+msgid "Miniplayer (P)"
+msgstr "Miniplayer (P)"
+
+msgid "Miniplayer on / off"
+msgstr "Ligar / desligar miniplayer"
+
+msgid "Minutes"
+msgstr "Minutos"
+
+msgid "Moldova"
+msgstr "Moldávia"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "More"
+msgstr "Mais"
+
+msgid "More Settings"
+msgstr "Mais configurações"
+
+msgid "More information"
+msgstr "Mais informações"
+
+msgid "More options (several URLs, playlist name)"
+msgstr "Mais opções (várias URLs, nome da playlist)"
+
+msgid "More options: {}"
+msgstr "Mais opções: {}"
+
+msgid "Most played"
+msgstr "Mais tocados"
+
+msgid "Most played right now"
+msgstr "Mais tocadas agora"
+
+msgid "Most voted stations"
+msgstr "Estações mais votadas"
+
+msgid "Mountain"
+msgstr "Montanha"
+
+msgid "Mouse"
+msgstr "Mouse"
+
+msgid "Mouse movement, ignoring small bumps"
+msgstr "Movimento do mouse, ignorando pequenos solavancos"
+
+msgid "Mouse near the top or bottom edge"
+msgstr "Mouse perto da borda superior ou inferior"
+
+msgid "Move down"
+msgstr "Mover para baixo"
+
+msgid "Move left"
+msgstr "Mover para a esquerda"
+
+msgid "Move right"
+msgstr "Mover para a direita"
+
+msgid "Move up"
+msgstr "Mover para cima"
+
+msgid "Move {} down"
+msgstr "Mover {} para baixo"
+
+msgid "Move {} up"
+msgstr "Mover {} para cima"
+
+msgid "Movies"
+msgstr "Filmes"
+
+msgid "Music"
+msgstr "Música"
+
+msgid "Music Visualizer"
+msgstr "Visualizador de música"
+
+msgid "Music and radio (no video)"
+msgstr "Música e rádio (sem vídeo)"
+
+msgid "Music and radio without a video track."
+msgstr "Música e rádio sem faixa de vídeo."
+
+msgid "Music: SomaFM"
+msgstr "Música: SomaFM"
+
+msgid "Music: genres"
+msgstr "Música: gêneros"
+
+msgid "MusicBrainz recording"
+msgstr "Gravação no MusicBrainz"
+
+msgid "MusicBrainz release"
+msgstr "Lançamento no MusicBrainz"
+
+msgid "MusicBrainz search"
+msgstr "Busca no MusicBrainz"
+
+msgid "Mute"
+msgstr "Silenciar"
+
+msgid "Mute {}"
+msgstr "Silenciar {}"
+
+msgid "My playlists"
+msgstr "Minhas playlists"
+
+msgid "NOW PLAYING"
+msgstr "TOCANDO AGORA"
+
+msgid "NVDEC (NVIDIA)"
+msgstr "NVDEC (NVIDIA)"
+
+msgid "Names containing the video's name"
+msgstr "Nomes que contêm o nome do vídeo"
+
+msgid "Needs Vivi {} or newer"
+msgstr "Requer o Vivi {} ou mais recente"
+
+msgid "Negate Colors"
+msgstr "Inverter cores"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Netherlands"
+msgstr "Países Baixos"
+
+msgid "Network"
+msgstr "Rede"
+
+msgid "Network Streams"
+msgstr "Transmissões de rede"
+
+msgid "Network URL"
+msgstr "URL de rede"
+
+msgid "Network streams: lyrics are looked up when the stream title changes. The song's start is unknown, so they start as a list; with synced lyrics, click the line being sung to sync them."
+msgstr "Transmissões de rede: a letra é buscada quando o título da transmissão muda. O início da música é desconhecido, então ela começa como lista; com letra sincronizada, clique na linha que está sendo cantada para sincronizar."
+
+msgid "Never"
+msgstr "Nunca"
+
+msgid "Never played"
+msgstr "Nunca reproduzidos"
+
+msgid "New"
+msgstr "Novo"
+
+msgid "New Playlist"
+msgstr "Nova playlist"
+
+msgid "New Playlist…"
+msgstr "Nova playlist…"
+
+msgid "New Preset"
+msgstr "Nova predefinição"
+
+msgid "New playlist"
+msgstr "Nova playlist"
+
+msgid "Newest"
+msgstr "Mais recentes"
+
+msgid "Newest First"
+msgstr "Mais recentes primeiro"
+
+msgid "News"
+msgstr "Notícias"
+
+msgid "Next"
+msgstr "Próximo"
+
+msgid "Next / previous in queue"
+msgstr "Próximo / anterior na fila"
+
+msgid "Next / previous visualizer mode (music and radio)"
+msgstr "Próximo / anterior modo do visualizador (música e rádio)"
+
+msgid "Next Item"
+msgstr "Próximo item"
+
+msgid "Next equalizer preset (turns it on)"
+msgstr "Próxima predefinição do equalizador (liga o equalizador)"
+
+msgid "Next in queue"
+msgstr "Próximo na fila"
+
+msgid "Next visualizer mode"
+msgstr "Próximo modo do visualizador"
+
+msgid "Night"
+msgstr "Noite"
+
+msgid "No A-B loop point to move (Alt+A sets A)"
+msgstr "Nenhum ponto de repetição A-B para mover (Alt+A define A)"
+
+msgid "No OpenGL driver: software rendering, video may be slow"
+msgstr "Sem driver OpenGL: renderização por software, o vídeo pode ficar lento"
+
+msgid "No OpenGL driver: video output is off, audio still plays"
+msgstr "Sem driver OpenGL: a saída de vídeo está desligada, o áudio continua tocando"
+
+msgid "No audio tracks"
+msgstr "Nenhuma faixa de áudio"
+
+msgid "No bookmarks to clear"
+msgstr "Nenhum marcador para limpar"
+
+msgid "No bookmarks yet"
+msgstr "Ainda não há marcadores"
+
+msgid "No candidates"
+msgstr "Nenhum candidato"
+
+msgid "No chapters"
+msgstr "Sem capítulos"
+
+msgid "No cover"
+msgstr "Sem capa"
+
+msgid "No downloaded plugins yet. Open Browse to install some."
+msgstr "Nenhum plugin baixado ainda. Abra Explorar para instalar alguns."
+
+msgid "No downloads yet"
+msgstr "Nenhum download ainda"
+
+msgid "No fade"
+msgstr "Sem fade"
+
+msgid "No favorite streams yet"
+msgstr "Nenhuma transmissão favorita ainda"
+
+msgid "No favorites yet"
+msgstr "Nenhum favorito ainda"
+
+msgid "No folders yet"
+msgstr "Nenhuma pasta ainda"
+
+msgid "No keys"
+msgstr "Sem chaves"
+
+msgid "No lyrics"
+msgstr "Sem letra"
+
+msgid "No lyrics for this track yet."
+msgstr "Ainda não há letra para esta faixa."
+
+msgid "No lyrics found"
+msgstr "Letra não encontrada"
+
+msgid "No lyrics found. Try another spelling, or only the title."
+msgstr "Letra não encontrada. Tente outra grafia, ou apenas o título."
+
+msgid "No lyrics to embed"
+msgstr "Sem letra para incorporar"
+
+msgid "No lyrics to save"
+msgstr "Sem letra para salvar"
+
+msgid "No lyrics to shift for this track"
+msgstr "Sem letra para deslocar nesta faixa"
+
+msgid "No match found on MusicBrainz"
+msgstr "Nenhuma correspondência encontrada no MusicBrainz"
+
+msgid "No matching commands."
+msgstr "Nenhum comando corresponde."
+
+msgid "No matching files"
+msgstr "Nenhum arquivo corresponde"
+
+msgid "No matching settings"
+msgstr "Nenhuma configuração corresponde"
+
+msgid "No music services"
+msgstr "Nenhum serviço de música"
+
+msgid "No network stream is playing. Pick a radio station or TV channel in Library → Streams."
+msgstr "Nenhuma transmissão de rede em reprodução. Escolha uma estação de rádio ou canal de TV em Biblioteca → Transmissões."
+
+msgid "No playlists yet"
+msgstr "Nenhuma playlist ainda"
+
+msgid "No playlists yet. Load an M3U URL in the M3U / IPTV source, then Add to My playlists."
+msgstr "Nenhuma playlist ainda. Carregue uma URL M3U na fonte M3U / IPTV e depois use Adicionar a Minhas playlists."
+
+msgid "No plugin offers a drawer panel: turn one on in Extensions"
+msgstr "Nenhum plugin oferece um painel na gaveta: ative um em Extensões"
+
+msgid "No presets yet. Save one from the side panel → Subtitles."
+msgstr "Nenhuma predefinição ainda. Salve uma pelo painel lateral → Legendas."
+
+msgid "No recent streams"
+msgstr "Nenhuma transmissão recente"
+
+msgid "No recent streams yet"
+msgstr "Nenhuma transmissão recente ainda"
+
+msgid "No releases published yet."
+msgstr "Nenhuma versão publicada ainda."
+
+msgid "No rights reserved: use it for anything."
+msgstr "Sem direitos reservados: use para qualquer finalidade."
+
+msgid "No saved playlists"
+msgstr "Nenhuma playlist salva"
+
+msgid "No scripts yet. Put mpv .lua or .js scripts in {} and press Rescan."
+msgstr "Nenhum script ainda. Coloque scripts .lua ou .js do mpv em {} e pressione Reexaminar."
+
+msgid "No settings"
+msgstr "Sem configurações"
+
+msgid "No special permissions"
+msgstr "Nenhuma permissão especial"
+
+msgid "No subtitle file"
+msgstr "Nenhum arquivo de legenda"
+
+msgid "No subtitle files in this folder."
+msgstr "Nenhum arquivo de legenda nesta pasta."
+
+msgid "No subtitle tracks"
+msgstr "Nenhuma faixa de legenda"
+
+msgid "No subtitles found. Try another query, an IMDb id (tt…) or more languages."
+msgstr "Nenhuma legenda encontrada. Tente outra busca, um ID do IMDb (tt…) ou mais idiomas."
+
+msgid "No such file"
+msgstr "Arquivo inexistente"
+
+msgid "No tag backup for this file"
+msgstr "Nenhum backup de tags para este arquivo"
+
+msgid "No videos in this folder."
+msgstr "Nenhum vídeo nesta pasta."
+
+msgid "None"
+msgstr "Nenhum"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Normal speed"
+msgstr "Velocidade normal"
+
+msgid "Normalize loudness"
+msgstr "Normalizar volume"
+
+msgid "Norway"
+msgstr "Noruega"
+
+msgid "Not available for {} yet"
+msgstr "Ainda não disponível para {}"
+
+msgid "Not loaded: \"Load add-ons on startup\" is off"
+msgstr "Não carregado: \"Carregar complementos ao iniciar\" está desativado"
+
+msgid "Not loaded: disabled"
+msgstr "Não carregado: desativado"
+
+msgid "Not played for a month"
+msgstr "Não reproduzidos há um mês"
+
+msgid "Not set"
+msgstr "Não definido"
+
+msgid "Note (optional)"
+msgstr "Nota (opcional)"
+
+msgid "Notes: {}"
+msgstr "Notas: {}"
+
+msgid "Nothing"
+msgstr "Nada"
+
+msgid "Nothing found"
+msgstr "Nada encontrado"
+
+msgid "Nothing found. Try other words, another genre or fewer filters."
+msgstr "Nada encontrado. Tente outras palavras, outro gênero ou menos filtros."
+
+msgid "Nothing here yet"
+msgstr "Nada aqui ainda"
+
+msgid "Nothing here yet. It fills in as you use Vivi."
+msgstr "Nada aqui ainda. Vai se preenchendo conforme você usa o Vivi."
+
+msgid "Nothing in the library matches “{}”. Try another search, or add more folders."
+msgstr "Nada na biblioteca corresponde a “{}”. Tente outra busca ou adicione mais pastas."
+
+msgid "Nothing is playing"
+msgstr "Nada em reprodução"
+
+msgid "Nothing matches yet"
+msgstr "Nada corresponde ainda"
+
+msgid "Nothing on Home"
+msgstr "Nada no Início"
+
+msgid "Nothing playing"
+msgstr "Nada tocando"
+
+msgid "Nothing selected to change"
+msgstr "Nada selecionado para alterar"
+
+msgid "Nothing to change: tags already match"
+msgstr "Nada a alterar: as tags já correspondem"
+
+msgid "Nothing to skip here"
+msgstr "Nada para pular aqui"
+
+msgid "Nothing to undo"
+msgstr "Nada para desfazer"
+
+msgid "Nothing was written"
+msgstr "Nada foi gravado"
+
+msgid "Nothing yet"
+msgstr "Nada ainda"
+
+msgid "Now playing: {}"
+msgstr "Tocando agora: {}"
+
+msgid "Now playing: {}, {}"
+msgstr "Tocando agora: {}, {}"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "OLED"
+msgstr "OLED"
+
+msgid "Off"
+msgstr "Desligado"
+
+msgid "Off (decode on the processor)"
+msgstr "Desligado (decodificar no processador)"
+
+msgid "Off hides lyrics, Text is the overlay on the player, Karaoke is the full-screen view. L cycles the three."
+msgstr "Desligado oculta a letra, Texto é a sobreposição no player, Karaokê é a visualização em tela cheia. L alterna entre os três."
+
+msgid "Off hides the controls of a paused video too."
+msgstr "Desligado também oculta os controles de um vídeo pausado."
+
+msgid "Off plays only the sound of video files."
+msgstr "Desligado reproduz apenas o som dos arquivos de vídeo."
+
+msgid "Off plays video without sound."
+msgstr "Desligado reproduz o vídeo sem som."
+
+msgid "Off, repeat the current file, or repeat the whole queue."
+msgstr "Desligado, repetir o arquivo atual ou repetir a fila inteira."
+
+msgid "Off: files open paused, ready to play."
+msgstr "Desligado: os arquivos abrem pausados, prontos para reproduzir."
+
+msgid "Offer to always skip for a show"
+msgstr "Oferecer pular sempre em uma série"
+
+msgid "Offline Downloads is not enabled; using the built-in downloader."
+msgstr "O Offline Downloads não está ativado; usando o downloader integrado."
+
+msgid "Offline Downloads queue"
+msgstr "Fila do Offline Downloads"
+
+msgid "Offset"
+msgstr "Deslocamento"
+
+msgid "Oldest First"
+msgstr "Mais antigos primeiro"
+
+msgid "One"
+msgstr "Um"
+
+msgid "One Skip button for intros, credits and the segments extensions such as SponsorBlock find: from chapter names, your per-show ranges or the extension. Skip, ask or off per category, Undo after automatic skips, Alt+K / Alt+Shift+K."
+msgstr "Um único botão Pular para aberturas, créditos e os trechos que extensões como o SponsorBlock encontram: pelos nomes dos capítulos, seus trechos por série ou a extensão. Pular, perguntar ou desligar por categoria, Desfazer após pulos automáticos, Alt+K / Alt+Shift+K."
+
+msgid "One frame back / forward (paused; 1 s while playing)"
+msgstr "Um quadro para trás / frente (pausado; 1 s durante a reprodução)"
+
+msgid "Online video"
+msgstr "Vídeo online"
+
+msgid "Only in fullscreen"
+msgstr "Somente em tela cheia"
+
+msgid "Opacity of the text color."
+msgstr "Opacidade da cor do texto."
+
+msgid "Open"
+msgstr "Abrir"
+
+msgid "Open Advanced Settings"
+msgstr "Abrir configurações avançadas"
+
+msgid "Open Equalizer"
+msgstr "Abrir equalizador"
+
+msgid "Open Extensions"
+msgstr "Abrir extensões"
+
+msgid "Open File(s)"
+msgstr "Abrir arquivo(s)"
+
+msgid "Open Folder"
+msgstr "Abrir pasta"
+
+msgid "Open Media"
+msgstr "Abrir mídia"
+
+msgid "Open Music"
+msgstr "Abrir música"
+
+msgid "Open Network Stream"
+msgstr "Abrir transmissão de rede"
+
+msgid "Open Recent"
+msgstr "Abrir recentes"
+
+msgid "Open Source"
+msgstr "Abrir fonte"
+
+msgid "Open Stream / URL…"
+msgstr "Abrir transmissão / URL…"
+
+msgid "Open Vivi at the size and place it had when it was closed."
+msgstr "Abrir o Vivi no tamanho e na posição que tinha quando foi fechado."
+
+msgid "Open Vivi at the size it had when it was closed. Wayland compositors choose where windows open."
+msgstr "Abrir o Vivi no tamanho que tinha quando foi fechado. Compositores Wayland escolhem onde as janelas abrem."
+
+msgid "Open a file first"
+msgstr "Abra um arquivo primeiro"
+
+msgid "Open a file, or add folders in Settings → Library (Ctrl+,). Drop files anywhere to play."
+msgstr "Abra um arquivo ou adicione pastas em Configurações → Biblioteca (Ctrl+,). Solte arquivos em qualquer lugar para reproduzir."
+
+msgid "Open a local control socket for vivi-mcp (MCP server for AI agents). Off: agents and scripts are refused at once."
+msgstr "Abrir um socket de controle local para o vivi-mcp (servidor MCP para agentes de IA). Desligado: agentes e scripts são recusados de imediato."
+
+msgid "Open a local file or click the folder bar to choose a folder."
+msgstr "Abra um arquivo local ou clique na barra de pasta para escolher uma pasta."
+
+msgid "Open catalog"
+msgstr "Abrir catálogo"
+
+msgid "Open file"
+msgstr "Abrir arquivo"
+
+msgid "Open files or add them to the queue"
+msgstr "Abrir arquivos ou adicioná-los à fila"
+
+msgid "Open folder"
+msgstr "Abrir pasta"
+
+msgid "Open it first, then favorite a stream"
+msgstr "Abra primeiro e depois favorite uma transmissão"
+
+msgid "Open media"
+msgstr "Abrir mídia"
+
+msgid "Open on Internet Archive"
+msgstr "Abrir no Internet Archive"
+
+msgid "Open on Jamendo"
+msgstr "Abrir no Jamendo"
+
+msgid "Open release page"
+msgstr "Abrir página da versão"
+
+msgid "Open stream"
+msgstr "Abrir transmissão"
+
+msgid "Open {}"
+msgstr "Abrir {}"
+
+msgid "Open {} ({})"
+msgstr "Abrir {} ({})"
+
+msgid "OpenSubtitles API key"
+msgstr "Chave de API do OpenSubtitles"
+
+msgid "OpenSubtitles Pick"
+msgstr "Escolha do OpenSubtitles"
+
+msgid "OpenSubtitles did not answer in time; try again"
+msgstr "O OpenSubtitles não respondeu a tempo; tente novamente"
+
+msgid "OpenSubtitles error {}"
+msgstr "Erro do OpenSubtitles {}"
+
+msgid "OpenSubtitles needs an API key. Get a free one at opensubtitles.com/consumers and enter it in Settings → Extensions → Subtitle Search."
+msgstr "O OpenSubtitles precisa de uma chave de API. Obtenha uma grátis em opensubtitles.com/consumers e informe em Configurações → Extensões → Subtitle Search."
+
+msgid "OpenSubtitles rejected the API key or login"
+msgstr "O OpenSubtitles rejeitou a chave de API ou o login"
+
+msgid "OpenSubtitles sent an empty subtitle file"
+msgstr "O OpenSubtitles enviou um arquivo de legenda vazio"
+
+msgid "OpenSubtitles: answer too large"
+msgstr "OpenSubtitles: resposta grande demais"
+
+msgid "OpenSubtitles: daily download limit reached"
+msgstr "OpenSubtitles: limite diário de downloads atingido"
+
+msgid "OpenSubtitles: login failed"
+msgstr "OpenSubtitles: falha no login"
+
+msgid "OpenSubtitles: network error"
+msgstr "OpenSubtitles: erro de rede"
+
+msgid "OpenSubtitles: too many requests, try again later"
+msgstr "OpenSubtitles: muitas requisições, tente novamente mais tarde"
+
+msgid "OpenSubtitles: unexpected redirect"
+msgstr "OpenSubtitles: redirecionamento inesperado"
+
+msgid "OpenSubtitles: unreadable answer"
+msgstr "OpenSubtitles: resposta ilegível"
+
+msgid "OpenSubtitles: {} (check the API key and login)"
+msgstr "OpenSubtitles: {} (verifique a chave de API e o login)"
+
+msgid "Opening. {}"
+msgstr "Abrindo. {}"
+
+msgid "Opening…"
+msgstr "Abrindo…"
+
+msgid "Opens a prefilled GitHub issue"
+msgstr "Abre uma issue do GitHub já preenchida"
+
+msgid "Opens submenu"
+msgstr "Abre o submenu"
+
+msgid "Opens the preview dialog for the current file."
+msgstr "Abre o diálogo de prévia do arquivo atual."
+
+msgid "Opens the search and browse dialog."
+msgstr "Abre o diálogo de busca e exploração."
+
+msgid "Optional XMLTV guide URL(s) (.xml or .xml.gz) for channels with a tvg-id, in addition to the playlist's own url-tvg. Only the next 12 hours are kept."
+msgstr "URL(s) opcionais de guia XMLTV (.xml ou .xml.gz) para canais com tvg-id, além do url-tvg da própria playlist. Apenas as próximas 12 horas são mantidas."
+
+msgid "Optional. Genre from Last.fm's top tags; create a free key at last.fm/api/account/create."
+msgstr "Opcional. Gênero a partir das principais tags do Last.fm; crie uma chave grátis em last.fm/api/account/create."
+
+msgid "Optional. Register a free application at acoustid.org/new-application for audio fingerprint matching; without it songs are matched by tags or file name."
+msgstr "Opcional. Registre um aplicativo grátis em acoustid.org/new-application para correspondência por impressão digital de áudio; sem isso, as músicas são identificadas pelas tags ou pelo nome do arquivo."
+
+msgid "Optional. Year, genre/style and cover from Discogs; personal access token from discogs.com/settings/developers."
+msgstr "Opcional. Ano, gênero/estilo e capa do Discogs; token de acesso pessoal em discogs.com/settings/developers."
+
+msgid "Order"
+msgstr "Ordem"
+
+msgid "Original tags restored"
+msgstr "Tags originais restauradas"
+
+msgid "Other codes…"
+msgstr "Outros códigos…"
+
+msgid "Other colors can be set as #RRGGBB in config.toml."
+msgstr "Outras cores podem ser definidas como #RRGGBB no config.toml."
+
+msgid "Outline Color"
+msgstr "Cor do contorno"
+
+msgid "Outline color"
+msgstr "Cor do contorno"
+
+msgid "Outline thickness"
+msgstr "Espessura do contorno"
+
+msgid "Output"
+msgstr "Saída"
+
+msgid "Output Device"
+msgstr "Dispositivo de saída"
+
+msgid "Output device"
+msgstr "Dispositivo de saída"
+
+msgid "Over 6 min"
+msgstr "Mais de 6 min"
+
+msgid "Over the video, together with the bars."
+msgstr "Sobre o vídeo, junto com as barras."
+
+msgid "Override Embedded Style"
+msgstr "Substituir o estilo incorporado"
+
+msgid "PNG keeps every pixel; JPG and WebP files are smaller."
+msgstr "PNG mantém todos os pixels; arquivos JPG e WebP são menores."
+
+msgid "Pan & scan to fill"
+msgstr "Pan & scan para preencher"
+
+msgid "Panel transparency"
+msgstr "Transparência dos painéis"
+
+msgid "Particles"
+msgstr "Particles"
+
+msgid "Party"
+msgstr "Festa"
+
+msgid "Passthrough"
+msgstr "Passthrough"
+
+msgid "Password (optional)"
+msgstr "Senha (opcional)"
+
+msgid "Paste a URL or search"
+msgstr "Cole uma URL ou busque"
+
+msgid "Paste a link to download"
+msgstr "Cole um link para baixar"
+
+msgid "Paste a playlist URL or path (.m3u / .m3u8), or Choose file…"
+msgstr "Cole a URL ou o caminho de uma playlist (.m3u / .m3u8), ou Escolher arquivo…"
+
+msgid "Paste a stream or video URL, or type to search"
+msgstr "Cole a URL de uma transmissão ou vídeo, ou digite para buscar"
+
+msgid "Pause"
+msgstr "Pausar"
+
+msgid "Paused"
+msgstr "Pausado"
+
+msgid "Paused · {done} of {total}"
+msgstr "Pausado · {done} de {total}"
+
+msgid "Pausing after {n} file (this one included)"
+msgid_plural "Pausing after {n} files (this one included)"
+msgstr[0] "Pausando após {n} arquivo (incluindo este)"
+msgstr[1] "Pausando após {n} arquivos (incluindo este)"
+
+msgid "Pausing at the end of this chapter"
+msgstr "Pausando no fim deste capítulo"
+
+msgid "Pausing at the end of this file"
+msgstr "Pausando no fim deste arquivo"
+
+msgid "Pausing in {}"
+msgstr "Pausando em {}"
+
+msgid "Per category or source"
+msgstr "Por categoria ou fonte"
+
+msgid "Per-show presets"
+msgstr "Predefinições por série"
+
+msgid "Per-show ranges"
+msgstr "Trechos por série"
+
+msgid "Percent"
+msgstr "Porcentagem"
+
+msgid "Performance"
+msgstr "Desempenho"
+
+msgid "Phone or tablet"
+msgstr "Celular ou tablet"
+
+msgid "Phone remote control"
+msgstr "Controle remoto pelo celular"
+
+msgid "Pick the download folder with a dialog."
+msgstr "Escolher a pasta de downloads por um diálogo."
+
+msgid "Pick up scripts added since Vivi started."
+msgstr "Carregar scripts adicionados desde que o Vivi iniciou."
+
+msgid "Picture"
+msgstr "Imagem"
+
+msgid "Pitch"
+msgstr "Tom"
+
+msgid "Pitch +1 semitone"
+msgstr "Tom +1 semitom"
+
+msgid "Pitch +1 semitone (tempo unchanged)"
+msgstr "Tom +1 semitom (andamento inalterado)"
+
+msgid "Pitch Shift"
+msgstr "Mudança de tom"
+
+msgid "Pitch {} (double-click to reset)"
+msgstr "Tom {} (duplo clique para redefinir)"
+
+msgid "Pitch −1 semitone"
+msgstr "Tom −1 semitom"
+
+msgid "Pitch −1 semitone (tempo unchanged)"
+msgstr "Tom −1 semitom (andamento inalterado)"
+
+msgid "Pitch: {}"
+msgstr "Tom: {}"
+
+msgid "Plain"
+msgstr "Simples"
+
+msgid "Plain lyrics"
+msgstr "Letra sem sincronia"
+
+msgid "Plain lyrics have no timing to shift"
+msgstr "Letra sem sincronia não tem tempos para deslocar"
+
+msgid "Plain thin"
+msgstr "Simples fino"
+
+msgid "Plain, {count}: {first}"
+msgstr "Sem sincronia, {count}: {first}"
+
+msgid "Play"
+msgstr "Reproduzir"
+
+msgid "Play / pause"
+msgstr "Reproduzir / pausar"
+
+msgid "Play / pause (default, Settings → Controls → Mouse)"
+msgstr "Reproduzir / pausar (padrão, Configurações → Controles → Mouse)"
+
+msgid "Play a local file first"
+msgstr "Reproduza um arquivo local primeiro"
+
+msgid "Play backwards (mpv play-direction)"
+msgstr "Reproduzir de trás para frente (play-direction do mpv)"
+
+msgid "Play controls"
+msgstr "Controles de reprodução"
+
+msgid "Play from Here"
+msgstr "Reproduzir a partir daqui"
+
+msgid "Play music tracks back to back without a gap. Video and streams are not affected."
+msgstr "Reproduzir faixas de música em sequência, sem intervalo. Vídeos e transmissões não são afetados."
+
+msgid "Play now"
+msgstr "Reproduzir agora"
+
+msgid "Play {}"
+msgstr "Reproduzir {}"
+
+msgid "Playback"
+msgstr "Reprodução"
+
+msgid "Playback by libmpv (mpv.io) · Interface by Slint (slint.dev)"
+msgstr "Reprodução por libmpv (mpv.io) · Interface por Slint (slint.dev)"
+
+msgid "Playback controls"
+msgstr "Controles de reprodução"
+
+msgid "Playback speed"
+msgstr "Velocidade de reprodução"
+
+msgid "Playback speed down / up"
+msgstr "Diminuir / aumentar velocidade"
+
+msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is installed but off."
+msgstr "As faixas reproduzidas são enviadas pela extensão Scrobbler (Last.fm, ListenBrainz). Ela está instalada, mas desativada."
+
+msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is not installed: Install opens it in Extensions, where it asks for its permissions first."
+msgstr "As faixas reproduzidas são enviadas pela extensão Scrobbler (Last.fm, ListenBrainz). Ela não está instalada: Instalar a abre em Extensões, onde antes ela pede as permissões."
+
+msgid "Player"
+msgstr "Player"
+
+msgid "Player bar icons"
+msgstr "Ícones da barra do player"
+
+msgid "Player side drawer"
+msgstr "Gaveta lateral do player"
+
+msgid "Playing at {}"
+msgstr "Reproduzindo em {}"
+
+msgid "Playing {artist} — {title}"
+msgstr "Reproduzindo {artist} — {title}"
+
+msgid "Playing {artist} — {title} (downloaded copy)"
+msgstr "Reproduzindo {artist} — {title} (cópia baixada)"
+
+msgid "Playing {}"
+msgstr "Reproduzindo {}"
+
+msgid "Playlist"
+msgstr "Playlist"
+
+msgid "Playlist Details"
+msgstr "Detalhes da playlist"
+
+msgid "Playlist Name"
+msgstr "Nome da playlist"
+
+msgid "Playlist name"
+msgstr "Nome da playlist"
+
+msgid "Playlist path or URL (.m3u / .m3u8), Choose file…, or a TV channel name"
+msgstr "Caminho ou URL da playlist (.m3u / .m3u8), Escolher arquivo… ou o nome de um canal de TV"
+
+msgid "Playlist thumbnail"
+msgstr "Miniatura da playlist"
+
+msgid "Playlists"
+msgstr "Playlists"
+
+msgid "Plugin"
+msgstr "Plugin"
+
+msgid "Plugin catalog"
+msgstr "Catálogo de plugins"
+
+msgid "Plugin catalog on the web"
+msgstr "Catálogo de plugins na web"
+
+msgid "Plugin updates available: {} (Settings → Extensions)"
+msgstr "Atualizações de plugins disponíveis: {} (Configurações → Extensões)"
+
+msgid "Plugins"
+msgstr "Plugins"
+
+msgid "Plugins that can notify (for example when a download finishes) show a system notification. Off: the message shows in the player instead."
+msgstr "Plugins que podem notificar (por exemplo, quando um download termina) mostram uma notificação do sistema. Desligado: a mensagem aparece no player."
+
+msgid "Poland"
+msgstr "Polônia"
+
+msgid "Polish"
+msgstr "Polonês"
+
+msgid "Pop"
+msgstr "Pop"
+
+msgid "Pop-up slider"
+msgstr "Controle deslizante suspenso"
+
+msgid "Popular"
+msgstr "Populares"
+
+msgid "Popup"
+msgstr "Janela suspensa"
+
+msgid "Portugal"
+msgstr "Portugal"
+
+msgid "Portuguese (BR)"
+msgstr "Português (BR)"
+
+msgid "Position"
+msgstr "Posição"
+
+msgid "Position in Sources"
+msgstr "Posição em Fontes"
+
+msgid "Position on Home"
+msgstr "Posição no Início"
+
+msgid "Posterize"
+msgstr "Posterizar"
+
+msgid "Power"
+msgstr "Avançado"
+
+msgid "Preamp"
+msgstr "Pré-amplificação"
+
+msgid "Preamp (dB)"
+msgstr "Pré-amplificação (dB)"
+
+msgid "Preferred audio language"
+msgstr "Idioma de áudio preferido"
+
+msgid "Preferred language"
+msgstr "Idioma preferido"
+
+msgid "Preferred video quality"
+msgstr "Qualidade de vídeo preferida"
+
+msgid "Preset name"
+msgstr "Nome da predefinição"
+
+msgid "Preset saved for “{}”"
+msgstr "Predefinição salva para “{}”"
+
+msgid "Press ? or Esc to close · also in Settings → Controls → Keyboard Shortcuts"
+msgstr "Pressione ? ou Esc para fechar · também em Configurações → Controles → Atalhos de teclado"
+
+msgid "Press Go for the most popular stations"
+msgstr "Pressione Buscar para ver as estações mais populares"
+
+msgid "Press Go to show favorites"
+msgstr "Pressione Buscar para mostrar os favoritos"
+
+msgid "Press Go to show recently played streams"
+msgstr "Pressione Buscar para mostrar as transmissões reproduzidas recentemente"
+
+msgid "Press once at the start of the intro (or credits) and again at its end."
+msgstr "Pressione uma vez no início da abertura (ou dos créditos) e outra no fim."
+
+msgid "Prevent clipping"
+msgstr "Evitar distorção"
+
+msgid "Preview only"
+msgstr "Somente prévia"
+
+msgid "Preview ready{}"
+msgstr "Prévia pronta{}"
+
+msgid "Preview text (uses one download)"
+msgstr "Ver prévia do texto (usa um download)"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Previous Item"
+msgstr "Item anterior"
+
+msgid "Previous in queue"
+msgstr "Anterior na fila"
+
+msgid "Previous tags, cover and name restored"
+msgstr "Tags, capa e nome anteriores restaurados"
+
+msgid "Previous tags, covers and file names restored"
+msgstr "Tags, capas e nomes de arquivo anteriores restaurados"
+
+msgid "Previous visualizer mode"
+msgstr "Modo anterior do visualizador"
+
+msgid "Privacy"
+msgstr "Privacidade"
+
+msgid "Profile"
+msgstr "Perfil"
+
+msgid "Profile: {}"
+msgstr "Perfil: {}"
+
+msgid "Program guide (XMLTV)"
+msgstr "Guia de programação (XMLTV)"
+
+msgid "Progress bar"
+msgstr "Barra de progresso"
+
+msgid "Progress bar: {}"
+msgstr "Barra de progresso: {}"
+
+msgid "Properties & Metadata"
+msgstr "Propriedades e metadados"
+
+msgid "Properties: {}"
+msgstr "Propriedades: {}"
+
+msgid "Proposed"
+msgstr "Proposto"
+
+msgid "Proxy"
+msgstr "Proxy"
+
+msgid "Public Domain Mark"
+msgstr "Marca de domínio público"
+
+msgid "Public domain"
+msgstr "Domínio público"
+
+msgid "Puts back the tags of the playing file from before the first auto-tag."
+msgstr "Restaura as tags que o arquivo em reprodução tinha antes da primeira etiquetagem automática."
+
+msgid "QR code"
+msgstr "Código QR"
+
+msgid "Quality picked for online videos (links and streams played with yt-dlp)."
+msgstr "Qualidade escolhida para vídeos online (links e transmissões reproduzidos com o yt-dlp)."
+
+msgid "Queue"
+msgstr "Fila"
+
+msgid "Queue is empty"
+msgstr "A fila está vazia"
+
+msgid "Queue {}"
+msgstr "Adicionar {} à fila"
+
+msgid "Queued"
+msgstr "Na fila"
+
+msgid "Queued {}"
+msgstr "{} na fila"
+
+msgid "Queued {}."
+msgstr "{} na fila."
+
+msgid "Quit"
+msgstr "Sair"
+
+msgid "Quit Vivi"
+msgstr "Sair do Vivi"
+
+msgid "RELEASE NOTES"
+msgstr "NOTAS DA VERSÃO"
+
+msgid "RMS / Peak"
+msgstr "RMS / Pico"
+
+msgid "Radial"
+msgstr "Radial"
+
+msgid "Radio"
+msgstr "Rádio"
+
+msgid "Radio & TV"
+msgstr "Rádio e TV"
+
+msgid "Radio lyrics"
+msgstr "Letras de rádio"
+
+msgid "Radio: by country"
+msgstr "Rádio: por país"
+
+msgid "Radio: by genre"
+msgstr "Rádio: por gênero"
+
+msgid "Radio: search"
+msgstr "Rádio: busca"
+
+msgid "Radio: top voted"
+msgstr "Rádio: mais votadas"
+
+msgid "Range starts at {}; mark again at its end"
+msgstr "O trecho começa em {}; marque de novo no fim"
+
+msgid "Rating: {rating} / 10 ({votes})"
+msgstr "Nota: {rating} / 10 ({votes})"
+
+msgid "Ratio"
+msgstr "Razão"
+
+msgid "Rays"
+msgstr "Raios"
+
+msgid "Read ahead (s)"
+msgstr "Leitura antecipada (s)"
+
+msgid "Recent"
+msgstr "Recentes"
+
+msgid "Recent files cleared"
+msgstr "Arquivos recentes limpos"
+
+msgid "Recent streams"
+msgstr "Transmissões recentes"
+
+msgid "Recently Added"
+msgstr "Adicionados recentemente"
+
+msgid "Recently Played"
+msgstr "Reproduzidos recentemente"
+
+msgid "Recently played"
+msgstr "Reproduzidos recentemente"
+
+msgid "Recommended"
+msgstr "Recomendado"
+
+msgid "Record"
+msgstr "Gravar"
+
+msgid "Recording"
+msgstr "Gravando"
+
+msgid "Recording stopped · saved to {}"
+msgstr "Gravação encerrada · salva em {}"
+
+msgid "Recording to {path} · press {key} to stop"
+msgstr "Gravando em {path} · pressione {key} para parar"
+
+msgid "Refresh"
+msgstr "Atualizar"
+
+msgid "Refresh my playlists"
+msgstr "Atualizar minhas playlists"
+
+msgid "Refreshed. {}."
+msgstr "Atualizado. {}."
+
+msgid "Refreshing your playlists…"
+msgstr "Atualizando suas playlists…"
+
+msgid "Refreshing…"
+msgstr "Atualizando…"
+
+msgid "Refuse HTTPS streams whose certificate the system does not trust."
+msgstr "Recusar transmissões HTTPS cujo certificado o sistema não reconheça como confiável."
+
+msgid "Reggae"
+msgstr "Reggae"
+
+msgid "Relaxing"
+msgstr "Relaxante"
+
+msgid "Release"
+msgstr "Lançamento"
+
+msgid "Release: {}"
+msgstr "Lançamento: {}"
+
+msgid "Remember the playback position"
+msgstr "Lembrar a posição de reprodução"
+
+msgid "Remember window size and position"
+msgstr "Lembrar tamanho e posição da janela"
+
+msgid "Remix allowed"
+msgstr "Remix permitido"
+
+msgid "Remote Control is on: pair a phone, change the port or the PIN in its settings."
+msgstr "O Remote Control está ligado: pareie um celular, mude a porta ou o PIN nas configurações dele."
+
+msgid "Remote control: agent socket and phone remote are on"
+msgstr "Controle remoto: socket de agentes e controle pelo celular ligados"
+
+msgid "Remote control: the agent socket (vivi-mcp) is on"
+msgstr "Controle remoto: o socket de agentes (vivi-mcp) está ligado"
+
+msgid "Remote control: the agent socket is on; the phone remote is turned off and stops after restart"
+msgstr "Controle remoto: o socket de agentes está ligado; o controle pelo celular foi desligado e para após reiniciar"
+
+msgid "Remote control: the phone remote is on"
+msgstr "Controle remoto: o controle pelo celular está ligado"
+
+msgid "Remote control: the phone remote is turned off and stops after restart"
+msgstr "Controle remoto: o controle pelo celular foi desligado e para após reiniciar"
+
+msgid "Remotes"
+msgstr "Controles remotos"
+
+msgid "Remove"
+msgstr "Remover"
+
+msgid "Remove from Favorites"
+msgstr "Remover dos favoritos"
+
+msgid "Remove from Recent"
+msgstr "Remover dos recentes"
+
+msgid "Remove from Recent: {}"
+msgstr "Remover dos recentes: {}"
+
+msgid "Remove from bar"
+msgstr "Remover da barra"
+
+msgid "Remove from favorites"
+msgstr "Remover dos favoritos"
+
+msgid "Remove from list"
+msgstr "Remover da lista"
+
+msgid "Remove from queue"
+msgstr "Remover da fila"
+
+msgid "Remove from the library"
+msgstr "Remover da biblioteca"
+
+msgid "Remove selected"
+msgstr "Remover selecionados"
+
+msgid "Remove the comb-like lines of interlaced video (TV recordings, DVDs). Automatic only does it for interlaced video."
+msgstr "Remover as linhas serrilhadas de vídeo entrelaçado (gravações de TV, DVDs). Automático só faz isso em vídeo entrelaçado."
+
+msgid "Remove {}"
+msgstr "Remover {}"
+
+msgid "Removed playlist {}"
+msgstr "Playlist {} removida"
+
+msgid "Removed {}"
+msgstr "{} removido"
+
+msgid "Removed {} from favorites"
+msgstr "{} removido dos favoritos"
+
+msgid "Rename"
+msgstr "Renomear"
+
+msgid "Rename {}"
+msgstr "Renomear {}"
+
+msgid "Rendering"
+msgstr "Renderização"
+
+msgid "Reorder {}"
+msgstr "Reordenar {}"
+
+msgid "Repeat"
+msgstr "Repetir"
+
+msgid "Repeat Queue"
+msgstr "Repetir fila"
+
+msgid "Replace"
+msgstr "Substituir"
+
+msgid "Replace cover"
+msgstr "Substituir capa"
+
+msgid "Replay"
+msgstr "Reproduzir de novo"
+
+msgid "ReplayGain"
+msgstr "ReplayGain"
+
+msgid "ReplayGain ({}) and loudness normalization are on"
+msgstr "ReplayGain ({}) e normalização de volume estão ativados"
+
+msgid "ReplayGain ({}) is on"
+msgstr "ReplayGain ({}) está ativado"
+
+msgid "Report a bug"
+msgstr "Relatar um bug"
+
+msgid "Required. Create a free consumer key at opensubtitles.com/consumers."
+msgstr "Obrigatório. Crie uma chave de consumidor grátis em opensubtitles.com/consumers."
+
+msgid "Rescan"
+msgstr "Reexaminar"
+
+msgid "Rescan scripts"
+msgstr "Reexaminar scripts"
+
+msgid "Reset"
+msgstr "Redefinir"
+
+msgid "Reset Home Widgets"
+msgstr "Redefinir widgets do Início"
+
+msgid "Reset Home widgets to the defaults?"
+msgstr "Redefinir os widgets do Início para o padrão?"
+
+msgid "Reset offset"
+msgstr "Redefinir deslocamento"
+
+msgid "Reset pick"
+msgstr "Redefinir escolha"
+
+msgid "Reset picture"
+msgstr "Redefinir imagem"
+
+msgid "Reset pitch to 0 st"
+msgstr "Redefinir tom para 0 st"
+
+msgid "Reset playback speed (1×)"
+msgstr "Redefinir velocidade de reprodução (1×)"
+
+msgid "Reset to default"
+msgstr "Restaurar padrão"
+
+msgid "Reset {} to default"
+msgstr "Restaurar {} para o padrão"
+
+msgid "Resize window to fit video"
+msgstr "Ajustar a janela ao vídeo"
+
+msgid "Restarts the timer"
+msgstr "Reinicia o temporizador"
+
+msgid "Restore"
+msgstr "Restaurar"
+
+msgid "Restore original tags"
+msgstr "Restaurar tags originais"
+
+msgid "Results"
+msgstr "Resultados"
+
+msgid "Results for “{}”"
+msgstr "Resultados para “{}”"
+
+msgid "Results, grid"
+msgstr "Resultados, grade"
+
+msgid "Resume"
+msgstr "Retomar"
+
+msgid "Resume positions cleared"
+msgstr "Posições de retomada limpas"
+
+msgid "Resume {}"
+msgstr "Retomar {}"
+
+msgid "Resume ▸"
+msgstr "Retomar ▸"
+
+msgid "Resumed from {}"
+msgstr "Retomado de {}"
+
+msgid "Resync"
+msgstr "Ressincronizar"
+
+msgid "Retry"
+msgstr "Tentar novamente"
+
+msgid "Reverb"
+msgstr "Reverberação"
+
+msgid "Reverse"
+msgstr "Reverso"
+
+msgid "Reverse scroll direction"
+msgstr "Inverter direção da rolagem"
+
+msgid "Review all files…"
+msgstr "Revisar todos os arquivos…"
+
+msgid "Review changes…"
+msgstr "Revisar alterações…"
+
+msgid "Review tags"
+msgstr "Revisar tags"
+
+msgid "Right"
+msgstr "Direita"
+
+msgid "Right-click"
+msgstr "Clique direito"
+
+msgid "Right-click on a library item"
+msgstr "Clique direito em um item da biblioteca"
+
+msgid "Right-click on the player"
+msgstr "Clique direito no player"
+
+msgid "Rock"
+msgstr "Rock"
+
+msgid "Roll back"
+msgstr "Reverter"
+
+msgid "Rolled back to {}. Restart Vivi to use it"
+msgstr "Revertido para {}. Reinicie o Vivi para usar"
+
+msgid "Romania"
+msgstr "Romênia"
+
+msgid "Romantic"
+msgstr "Romântica"
+
+msgid "Rotate"
+msgstr "Girar"
+
+msgid "Rotate 90°"
+msgstr "Girar 90°"
+
+msgid "Run"
+msgstr "Executar"
+
+msgid "Russian"
+msgstr "Russo"
+
+msgid "S is ⅓ of the row, M is ⅔, L is full width."
+msgstr "S ocupa ⅓ da linha, M ocupa ⅔, L a largura inteira."
+
+msgid "Sad"
+msgstr "Triste"
+
+msgid "Same name as the video"
+msgstr "Mesmo nome do vídeo"
+
+msgid "Saturation"
+msgstr "Saturação"
+
+msgid "Save"
+msgstr "Salvar"
+
+msgid "Save .lrc"
+msgstr "Salvar .lrc"
+
+msgid "Save .lrc next to the song"
+msgstr "Salvar .lrc junto da música"
+
+msgid "Save a log"
+msgstr "Salvar um log"
+
+msgid "Save as .lrc"
+msgstr "Salvar como .lrc"
+
+msgid "Save as Playlist"
+msgstr "Salvar como playlist"
+
+msgid "Save bookmarks as chapters"
+msgstr "Salvar marcadores como capítulos"
+
+msgid "Save chapters…"
+msgstr "Salvar capítulos…"
+
+msgid "Save next to the video"
+msgstr "Salvar ao lado do vídeo"
+
+msgid "Save preset for this show"
+msgstr "Salvar predefinição para esta série"
+
+msgid "Save queue as playlist"
+msgstr "Salvar fila como playlist"
+
+msgid "Save recordings to"
+msgstr "Salvar gravações em"
+
+msgid "Save snapshots to"
+msgstr "Salvar capturas em"
+
+msgid "Save the current queue as a playlist to see it here."
+msgstr "Salve a fila atual como playlist para vê-la aqui."
+
+msgid "Save the queue from the side panel, or create a playlist to see it here."
+msgstr "Salve a fila pelo painel lateral, ou crie uma playlist para vê-la aqui."
+
+msgid "Saved per file"
+msgstr "Salvo por arquivo"
+
+msgid "Saved per track · [ ] ±0.1 s, Shift ±0.5 s"
+msgstr "Salvo por faixa · [ ] ±0,1 s, Shift ±0,5 s"
+
+msgid "Saved the queue as a playlist"
+msgstr "Fila salva como playlist"
+
+msgid "Saved to {}"
+msgstr "Salvo em {}"
+
+msgid "Saved {start}–{end} for “{show}”"
+msgstr "{start}–{end} salvo para “{show}”"
+
+msgid "Saved {}"
+msgstr "{} salvo"
+
+msgid "Saved “{}”"
+msgstr "“{}” salvo"
+
+msgid "Saved “{}” to Playlists"
+msgstr "“{}” salva em Playlists"
+
+msgid "Saves delays, subtitle size/position and track languages for “{}”. Applied automatically to other episodes."
+msgstr "Salva atrasos, tamanho/posição da legenda e idiomas das faixas para “{}”. Aplicado automaticamente aos outros episódios."
+
+msgid "Scanned for video and music, sub-folders included. Vivi also rescans on start."
+msgstr "Examinada em busca de vídeo e música, incluindo subpastas. O Vivi também reexamina ao iniciar."
+
+msgid "Scanning folder…"
+msgstr "Examinando pasta…"
+
+msgid "Scanning…"
+msgstr "Examinando…"
+
+msgid "Scope"
+msgstr "Scope"
+
+msgid "Scripts folder"
+msgstr "Pasta de scripts"
+
+msgid "Scrobbling"
+msgstr "Scrobbling"
+
+msgid "Scroll wheel"
+msgstr "Roda de rolagem"
+
+msgid "Scrolling down raises the volume or speed and seeks forward."
+msgstr "Rolar para baixo aumenta o volume ou a velocidade e avança."
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Search (Ctrl+F)"
+msgstr "Buscar (Ctrl+F)"
+
+msgid "Search all (TV + radio)"
+msgstr "Buscar em tudo (TV + rádio)"
+
+msgid "Search and browse Creative Commons and public-domain music from Jamendo, the Internet Archive and the Free Music Archive: genres, moods, licence filters, album and artist pages, play similar, the licence on every track and on the now-playing card, and Internet Archive downloads with tags, cover and licence attribution that play from disk once saved (Jamendo tracks link to jamendo.com for downloading)."
+msgstr "Busque e explore músicas Creative Commons e em domínio público do Jamendo, do Internet Archive e do Free Music Archive: gêneros, climas, filtros de licença, páginas de álbum e artista, tocar similares, a licença em cada faixa e no cartão “tocando agora”, e downloads do Internet Archive com tags, capa e atribuição de licença que tocam do disco depois de salvos (faixas do Jamendo têm link para download em jamendo.com)."
+
+msgid "Search failed: {}"
+msgstr "A busca falhou: {}"
+
+msgid "Search library"
+msgstr "Buscar na biblioteca"
+
+msgid "Search lyrics online (LRCLIB)"
+msgstr "Buscar letras online (LRCLIB)"
+
+msgid "Search lyrics…"
+msgstr "Buscar letra…"
+
+msgid "Search online…"
+msgstr "Buscar online…"
+
+msgid "Search settings"
+msgstr "Buscar nas configurações"
+
+msgid "Search songs, artists, albums, genres…"
+msgstr "Buscar músicas, artistas, álbuns, gêneros…"
+
+msgid "Search subtitles online"
+msgstr "Buscar legendas online"
+
+msgid "Search the library"
+msgstr "Buscar na biblioteca"
+
+msgid "Searching"
+msgstr "Buscando"
+
+msgid "Searching LRCLIB…"
+msgstr "Buscando no LRCLIB…"
+
+msgid "Searching MusicBrainz…"
+msgstr "Buscando no MusicBrainz…"
+
+msgid "Searching OpenSubtitles by file hash…"
+msgstr "Buscando no OpenSubtitles pelo hash do arquivo…"
+
+msgid "Searching OpenSubtitles…"
+msgstr "Buscando no OpenSubtitles…"
+
+msgid "Searching TV and radio…"
+msgstr "Buscando TV e rádio…"
+
+msgid "Searching iptv-org channels…"
+msgstr "Buscando canais do iptv-org…"
+
+msgid "Searching radio-browser.info…"
+msgstr "Buscando no radio-browser.info…"
+
+msgid "Searching {a} and {b}…"
+msgstr "Buscando em {a} e {b}…"
+
+msgid "Searching {}…"
+msgstr "Buscando {}…"
+
+msgid "Search…"
+msgstr "Buscar…"
+
+msgid "Seconds of a stream to load ahead."
+msgstr "Segundos da transmissão a carregar adiantado."
+
+msgid "Security"
+msgstr "Segurança"
+
+msgid "Seek"
+msgstr "Avançar/voltar"
+
+msgid "Seek (Shift: long skip)"
+msgstr "Avançar/voltar (Shift: salto longo)"
+
+msgid "Seek and volume keys, briefly"
+msgstr "Teclas de avanço e volume, brevemente"
+
+msgid "Seek back (Shift: long skip)"
+msgstr "Voltar (Shift: salto longo)"
+
+msgid "Seek forward (Shift: long skip)"
+msgstr "Avançar (Shift: salto longo)"
+
+msgid "Seek precisely"
+msgstr "Avanço preciso"
+
+msgid "Seek step for Shift + ← and →."
+msgstr "Passo do salto para Shift + ← e →."
+
+msgid "Seek step for ← and →."
+msgstr "Passo do salto para ← e →."
+
+msgid "Seekbar"
+msgstr "Barra de progresso"
+
+msgid "Seeking"
+msgstr "Avançando"
+
+msgid "Seeking & Steps"
+msgstr "Avanço e passos"
+
+msgid "Select Files"
+msgstr "Selecionar arquivos"
+
+msgid "Select a match first"
+msgstr "Selecione uma correspondência primeiro"
+
+msgid "Select a result to preview its lyrics."
+msgstr "Selecione um resultado para ver a prévia da letra."
+
+msgid "Select a result to see its details. Exact matches were made for this very file and need no syncing."
+msgstr "Selecione um resultado para ver os detalhes. Correspondências exatas foram feitas para este mesmo arquivo e não precisam de sincronização."
+
+msgid "Select a result to see the details."
+msgstr "Selecione um resultado para ver os detalhes."
+
+msgid "Select a stream first"
+msgstr "Selecione uma transmissão primeiro"
+
+msgid "Select a subtitle first"
+msgstr "Selecione uma legenda primeiro"
+
+msgid "Select a track first"
+msgstr "Selecione uma faixa primeiro"
+
+msgid "Select at least one subtitle file"
+msgstr "Selecione ao menos um arquivo de legenda"
+
+msgid "Select your preferred theme and color."
+msgstr "Escolha o tema e a cor de sua preferência."
+
+msgid "Sends artist, title, album and duration to lrclib.net (radio: the stream title). Results are cached; songs not found are asked again after a week."
+msgstr "Envia artista, título, álbum e duração para o lrclib.net (rádio: o título da transmissão). Os resultados ficam em cache; músicas não encontradas são consultadas de novo após uma semana."
+
+msgid "Sensitivity"
+msgstr "Sensibilidade"
+
+msgid "Sent “{}” to Offline Downloads (credit: Copy credit)"
+msgstr "“{}” enviado ao Offline Downloads (créditos: Copiar créditos)"
+
+msgid "Sepia Intensity"
+msgstr "Intensidade do sépia"
+
+msgid "Series"
+msgstr "Série"
+
+msgid "Set A / B"
+msgstr "Definir A / B"
+
+msgid "Settings"
+msgstr "Configurações"
+
+msgid "Settings (Ctrl+,)"
+msgstr "Configurações (Ctrl+,)"
+
+msgid "Settings category"
+msgstr "Categoria de configurações"
+
+msgid "Settings…"
+msgstr "Configurações…"
+
+msgid "Shadow"
+msgstr "Sombra"
+
+msgid "Sharpen Sigma"
+msgstr "Sigma de nitidez"
+
+msgid "Shift the sound of every file by this much; per-show presets can override it."
+msgstr "Deslocar o som de todos os arquivos por este valor; predefinições por série podem substituí-lo."
+
+msgid "Shifts all colors around the color wheel."
+msgstr "Desloca todas as cores no círculo cromático."
+
+msgid "Short skip"
+msgstr "Salto curto"
+
+msgid "Short skip backward"
+msgstr "Salto curto para trás"
+
+msgid "Short skip forward"
+msgstr "Salto curto para frente"
+
+msgid "Shortest"
+msgstr "Mais curtas"
+
+msgid "Show"
+msgstr "Mostrar"
+
+msgid "Show Preset"
+msgstr "Mostrar predefinição"
+
+msgid "Show Queue"
+msgstr "Mostrar fila"
+
+msgid "Show Statistics"
+msgstr "Mostrar estatísticas"
+
+msgid "Show UI"
+msgstr "Mostrar interface"
+
+msgid "Show all streams"
+msgstr "Mostrar todas as transmissões"
+
+msgid "Show all {n} item"
+msgid_plural "Show all {n} items"
+msgstr[0] "Mostrar {n} item"
+msgstr[1] "Mostrar todos os {n} itens"
+
+msgid "Show all: {}"
+msgstr "Mostrar tudo: {}"
+
+msgid "Show in File Explorer"
+msgstr "Mostrar no Explorador de Arquivos"
+
+msgid "Show in Sources"
+msgstr "Mostrar em Fontes"
+
+msgid "Show in folder"
+msgstr "Mostrar na pasta"
+
+msgid "Show on Home"
+msgstr "Mostrar no Início"
+
+msgid "Show preset"
+msgstr "Mostrar predefinição"
+
+msgid "Show stations as a list or as a grid of logos. The buttons in the browser's header switch it too."
+msgstr "Mostrar as estações em lista ou em grade de logos. Os botões no cabeçalho do navegador também alternam."
+
+msgid "Show subtitles when a file has them."
+msgstr "Mostrar legendas quando o arquivo tiver."
+
+msgid "Show the first-run introduction again."
+msgstr "Mostrar a introdução inicial novamente."
+
+msgid "Show the picture in this shape. Automatic uses the video's own."
+msgstr "Exibir a imagem neste formato. Automático usa o do próprio vídeo."
+
+msgid "Show this plugin's widgets on the Home screen."
+msgstr "Mostrar os widgets deste plugin na tela Início."
+
+msgid "Show window"
+msgstr "Mostrar janela"
+
+msgid "Show with the keyboard"
+msgstr "Mostrar com o teclado"
+
+msgid "Show with the mouse"
+msgstr "Mostrar com o mouse"
+
+msgid "Show {}"
+msgstr "Mostrar {}"
+
+msgid "Shows skipped automatically"
+msgstr "Séries puladas automaticamente"
+
+msgid "Shows the now-playing title, codec, bitrate and buffer of the current stream."
+msgstr "Mostra o título em reprodução, codec, bitrate e buffer da transmissão atual."
+
+msgid "Shuffle"
+msgstr "Aleatório"
+
+msgid "Shuffle Queue"
+msgstr "Embaralhar fila"
+
+msgid "Side drawer"
+msgstr "Gaveta lateral"
+
+msgid "Side drawer: {}"
+msgstr "Gaveta lateral: {}"
+
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+msgid "Sidebar → Sources"
+msgstr "Barra lateral → Fontes"
+
+msgid "Similar"
+msgstr "Similares"
+
+msgid "Similar to This Track"
+msgstr "Similares a esta faixa"
+
+msgid "Similar to {}"
+msgstr "Similares a {}"
+
+msgid "Similarity"
+msgstr "Similaridade"
+
+msgid "Single-tone"
+msgstr "Um tom"
+
+msgid "Size"
+msgstr "Tamanho"
+
+msgid "Size of {}"
+msgstr "Tamanho de {}"
+
+msgid "Ska"
+msgstr "Ska"
+
+msgid "Skip"
+msgstr "Pular"
+
+msgid "Skip Intro & Credits"
+msgstr "Pular abertura e créditos"
+
+msgid "Skip automatically"
+msgstr "Pular automaticamente"
+
+msgid "Skip intro, credits or segment (the Skip button)"
+msgstr "Pular abertura, créditos ou trecho (o botão Pular)"
+
+msgid "Skip segment"
+msgstr "Pular trecho"
+
+msgid "Skip the H.264 loop filter"
+msgstr "Pular o filtro de loop do H.264"
+
+msgid "Skip undone: playing the {}"
+msgstr "Pulo desfeito: reproduzindo {}"
+
+msgid "Skip {}"
+msgstr "Pular {}"
+
+msgid "Skipped"
+msgstr "Pulado"
+
+msgid "Skipped {}"
+msgstr "{} pulado"
+
+msgid "Skipped {} · Undo"
+msgstr "{} pulado · Desfazer"
+
+msgid "Sleep Timer"
+msgstr "Timer para dormir"
+
+msgid "Sleep after items"
+msgstr "Dormir após itens"
+
+msgid "Sleep minutes"
+msgstr "Minutos para dormir"
+
+msgid "Sleep timer"
+msgstr "Timer para dormir"
+
+msgid "Sleep timer — {}"
+msgstr "Timer para dormir — {}"
+
+msgid "Sleep timer: paused"
+msgstr "Timer para dormir: pausado"
+
+msgid "Slide"
+msgstr "Deslizar"
+
+msgid "Slightly transparent"
+msgstr "Levemente transparente"
+
+msgid "Slovakia"
+msgstr "Eslováquia"
+
+msgid "Slow"
+msgstr "Lento"
+
+msgid "Small"
+msgstr "Pequeno"
+
+msgid "Smart"
+msgstr "Inteligente"
+
+msgid "Smart playlists fill themselves from what you play. Play a few songs and come back."
+msgstr "Playlists inteligentes se preenchem com o que você reproduz. Toque algumas músicas e volte."
+
+msgid "Smooth playback"
+msgstr "Reprodução suave"
+
+msgid "Snapshot"
+msgstr "Captura de tela"
+
+msgid "Snapshot saved"
+msgstr "Captura salva"
+
+msgid "Snapshots"
+msgstr "Capturas de tela"
+
+msgid "Soft"
+msgstr "Suave"
+
+msgid "Soft rock"
+msgstr "Soft rock"
+
+msgid "Solid"
+msgstr "Sólido"
+
+msgid "Song title"
+msgstr "Título da música"
+
+msgid "Songs"
+msgstr "Músicas"
+
+msgid "Sort"
+msgstr "Ordenar"
+
+msgid "Sort by name"
+msgstr "Ordenar por nome"
+
+msgid "Soundtrack"
+msgstr "Trilha sonora"
+
+msgid "Source"
+msgstr "Fonte"
+
+msgid "Source code"
+msgstr "Código-fonte"
+
+msgid "Source: {}"
+msgstr "Fonte: {}"
+
+msgid "Sources"
+msgstr "Fontes"
+
+msgid "Sources: {} · lyrics embedding off"
+msgstr "Fontes: {} · incorporação de letras desligada"
+
+msgid "Sources: {} · lyrics: LRCLIB"
+msgstr "Fontes: {} · letras: LRCLIB"
+
+msgid "Spain"
+msgstr "Espanha"
+
+msgid "Spanish"
+msgstr "Espanhol"
+
+msgid "Spectrometer"
+msgstr "Spectrometer"
+
+msgid "Spectrum"
+msgstr "Spectrum"
+
+msgid "Spectrum, Bars style: the falling peak caps as glowing LED blocks instead of thin lines."
+msgstr "Spectrum, estilo Barras: os picos que caem viram blocos LED brilhantes em vez de linhas finas."
+
+msgid "Speed"
+msgstr "Velocidade"
+
+msgid "Speed & Chapters…"
+msgstr "Velocidade e capítulos…"
+
+msgid "Speed change for < and >, the side panel's speed slider, and the scroll wheel when it is set to Speed (Mouse)."
+msgstr "Variação de velocidade para < e >, o controle deslizante de velocidade do painel lateral e a roda do mouse quando configurada para Velocidade (Mouse)."
+
+msgid "Speed of every file when it opens."
+msgstr "Velocidade de todo arquivo ao abrir."
+
+msgid "Speed step"
+msgstr "Passo de velocidade"
+
+msgid "Speed {}×"
+msgstr "Velocidade {}×"
+
+msgid "Sports"
+msgstr "Esportes"
+
+msgid "Stage"
+msgstr "Stage"
+
+msgid "Stage centres the current line and scrolls smoothly; Classic shows two lines with word or line fill; Neon pulses with the music."
+msgstr "Stage centraliza a linha atual e rola suavemente; Clássico mostra duas linhas com preenchimento por palavra ou linha; Neon pulsa com a música."
+
+msgid "Star a stream (★ on its card or in the now-playing card) to keep it here."
+msgstr "Marque uma transmissão com estrela (★ no cartão dela ou no cartão “tocando agora”) para mantê-la aqui."
+
+msgid "Start / stop recording"
+msgstr "Iniciar / parar gravação"
+
+msgid "Start over"
+msgstr "Começar do início"
+
+msgid "Start playing as soon as a file opens"
+msgstr "Começar a reproduzir assim que um arquivo abrir"
+
+msgid "Starting values for every video. 0 leaves the picture as it is."
+msgstr "Valores iniciais para todos os vídeos. 0 deixa a imagem como está."
+
+msgid "Startup"
+msgstr "Inicialização"
+
+msgid "Startup volume"
+msgstr "Volume inicial"
+
+msgid "Station name, e.g. jazz fm"
+msgstr "Nome da estação, ex.: jazz fm"
+
+msgid "Station name; the filters narrow it down"
+msgstr "Nome da estação; os filtros refinam a busca"
+
+msgid "Station: {}"
+msgstr "Estação: {}"
+
+msgid "Stay in front of other windows. The miniplayer always does."
+msgstr "Ficar à frente das outras janelas. O miniplayer sempre fica."
+
+msgid "Stereo"
+msgstr "Estéreo"
+
+msgid "Stereo Mode"
+msgstr "Modo estéreo"
+
+msgid "Stop"
+msgstr "Parar"
+
+msgid "Stop Recording"
+msgstr "Parar gravação"
+
+msgid "Stop and close the miniplayer"
+msgstr "Parar e fechar o miniplayer"
+
+msgid "Stop recording"
+msgstr "Parar gravação"
+
+msgid "Stop the screensaver during playback"
+msgstr "Impedir o protetor de tela durante a reprodução"
+
+msgid "Stream"
+msgstr "Transmissão"
+
+msgid "Stream URL or search"
+msgstr "URL da transmissão ou busca"
+
+msgid "Stream info"
+msgstr "Informações da transmissão"
+
+msgid "Streams"
+msgstr "Transmissões"
+
+msgid "Streams hub → Music"
+msgstr "Central de transmissões → Música"
+
+msgid "Streams you play show here: radio, TV, links you paste and music services."
+msgstr "As transmissões que você reproduz aparecem aqui: rádio, TV, links colados e serviços de música."
+
+msgid "Streams: Music → {}"
+msgstr "Transmissões: Música → {}"
+
+msgid "Streams: open a URL"
+msgstr "Transmissões: abrir uma URL"
+
+msgid "Streams: {}"
+msgstr "Transmissões: {}"
+
+msgid "Strong (all but keyframes)"
+msgstr "Forte (tudo menos keyframes)"
+
+msgid "Style"
+msgstr "Estilo"
+
+msgid "Submit played tracks to Last.fm / ListenBrainz"
+msgstr "Enviar faixas reproduzidas para Last.fm / ListenBrainz"
+
+msgid "Subtitle"
+msgstr "Legenda"
+
+msgid "Subtitle Search"
+msgstr "Subtitle Search"
+
+msgid "Subtitle Settings…"
+msgstr "Configurações de legenda…"
+
+msgid "Subtitle Timeline on Seekbar"
+msgstr "Linha do tempo das legendas na barra de progresso"
+
+msgid "Subtitle and audio adjustments saved for a show from the side panel → Subtitles."
+msgstr "Ajustes de legenda e áudio salvos para uma série pelo painel lateral → Legendas."
+
+msgid "Subtitle delay +{} s"
+msgstr "Atraso da legenda +{} s"
+
+msgid "Subtitle delay {sub_delay} s · audio delay {audio_delay} s · subtitle size {sub_scale} · subtitle position {sub_pos} · subtitle language {sub_lang} · audio language {audio_lang}"
+msgstr "Atraso da legenda {sub_delay} s · atraso do áudio {audio_delay} s · tamanho da legenda {sub_scale} · posição da legenda {sub_pos} · idioma da legenda {sub_lang} · idioma do áudio {audio_lang}"
+
+msgid "Subtitle delay {} (double-click to reset)"
+msgstr "Atraso da legenda {} (duplo clique para redefinir)"
+
+msgid "Subtitle delay {} s"
+msgstr "Atraso da legenda {} s"
+
+msgid "Subtitle download failed (HTTP {})"
+msgstr "Falha no download da legenda (HTTP {})"
+
+msgid "Subtitle font"
+msgstr "Fonte da legenda"
+
+msgid "Subtitle offset reset"
+msgstr "Deslocamento da legenda redefinido"
+
+msgid "Subtitle offset {}"
+msgstr "Deslocamento da legenda {}"
+
+msgid "Subtitle offset {} · saved for this file"
+msgstr "Deslocamento da legenda {} · salvo para este arquivo"
+
+msgid "Subtitle offset ±0.1 s (Alt+Shift: 1 s), per file"
+msgstr "Deslocamento da legenda ±0,1 s (Alt+Shift: 1 s), por arquivo"
+
+msgid "Subtitle offset ±0.1 s (Shift: 1 s), per file"
+msgstr "Deslocamento da legenda ±0,1 s (Shift: 1 s), por arquivo"
+
+msgid "Subtitle pick forgotten for this file"
+msgstr "Escolha de legenda esquecida para este arquivo"
+
+msgid "Subtitles"
+msgstr "Legendas"
+
+msgid "Subtitles assigned to {n} video"
+msgid_plural "Subtitles assigned to {n} videos"
+msgstr[0] "Legendas atribuídas a {n} vídeo"
+msgstr[1] "Legendas atribuídas a {n} vídeos"
+
+msgid "Subtitles loaded{}"
+msgstr "Legendas carregadas{}"
+
+msgid "Subtitles menu"
+msgstr "Menu de legendas"
+
+msgid "Suggest file names"
+msgstr "Sugerir nomes de arquivo"
+
+msgid "Suggest seek-bar frame previews"
+msgstr "Sugerir prévias de quadros na barra de progresso"
+
+msgid "Swap L/R"
+msgstr "Trocar E/D"
+
+msgid "Sweden"
+msgstr "Suécia"
+
+msgid "Switzerland"
+msgstr "Suíça"
+
+msgid "Sync"
+msgstr "Sincronizar"
+
+msgid "Sync lyrics to this line: "
+msgstr "Sincronizar a letra com esta linha: "
+
+msgid "Synced"
+msgstr "Sincronizada"
+
+msgid "Synced lyrics as a karaoke overlay, a full-screen karaoke view with word highlight or a side-drawer list, from your pick, a .lrc file, the file's tags or LRCLIB; click a line to jump there, per-track timing offset, save as .lrc or embed, radio lyrics by stream title, instrumental tracks recognised."
+msgstr "Letras sincronizadas como sobreposição de karaokê, uma visualização de karaokê em tela cheia com destaque por palavra ou uma lista na gaveta lateral, a partir da sua escolha, de um arquivo .lrc, das tags do arquivo ou do LRCLIB; clique em uma linha para ir até ela, ajuste de tempo por faixa, salvar como .lrc ou incorporar, letras de rádio pelo título da transmissão e reconhecimento de faixas instrumentais."
+
+msgid "Synced, {count}: {first}"
+msgstr "Sincronizada, {count}: {first}"
+
+msgid "Synchronization"
+msgstr "Sincronização"
+
+msgid "Syncing “{}”…"
+msgstr "Sincronizando “{}”…"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "System default"
+msgstr "Padrão do sistema"
+
+msgid "System proxy"
+msgstr "Proxy do sistema"
+
+msgid "System, Light, Dark or OLED (pure black) interface colors. System follows the desktop color scheme when it can be detected, and Light when it cannot (for example a bare session with no portal)."
+msgstr "Cores da interface: Sistema, Claro, Escuro ou OLED (preto puro). Sistema segue o esquema de cores da área de trabalho quando é possível detectá-lo, e Claro quando não é (por exemplo, uma sessão sem portal)."
+
+msgid "TV"
+msgstr "TV"
+
+msgid "TV channels"
+msgstr "Canais de TV"
+
+msgid "TV channels named “{}” from iptv-org. Paste a URL or use Choose file… to import a playlist."
+msgstr "Canais de TV chamados “{}” do iptv-org. Cole uma URL ou use Escolher arquivo… para importar uma playlist."
+
+msgid "TV: by category"
+msgstr "TV: por categoria"
+
+msgid "TV: by country"
+msgstr "TV: por país"
+
+msgid "Tag file…"
+msgstr "Etiquetar arquivo…"
+
+msgid "Tag folder…"
+msgstr "Etiquetar pasta…"
+
+msgid "Tag library folder"
+msgstr "Etiquetar pasta da biblioteca"
+
+msgid "Tag the playing file"
+msgstr "Etiquetar o arquivo em reprodução"
+
+msgid "Tagged"
+msgstr "Etiquetado"
+
+msgid "Tagged + renamed"
+msgstr "Etiquetado + renomeado"
+
+msgid "Tags / group"
+msgstr "Tags / grupo"
+
+msgid "Tags already match."
+msgstr "As tags já correspondem."
+
+msgid "Tags not written: {}"
+msgstr "Tags não gravadas: {}"
+
+msgid "Tags: {}"
+msgstr "Tags: {}"
+
+msgid "Take Snapshot"
+msgstr "Capturar tela"
+
+msgid "Target"
+msgstr "Alvo"
+
+msgid "Techno"
+msgstr "Techno"
+
+msgid "Text"
+msgstr "Texto"
+
+msgid "Text Color"
+msgstr "Cor do texto"
+
+msgid "Text color"
+msgstr "Cor do texto"
+
+msgid "Text encoding"
+msgstr "Codificação do texto"
+
+msgid "Text opacity"
+msgstr "Opacidade do texto"
+
+msgid "Text size"
+msgstr "Tamanho do texto"
+
+msgid "Text subtitles only; styled (ASS) subtitles keep their own look."
+msgstr "Apenas legendas em texto; legendas estilizadas (ASS) mantêm a própria aparência."
+
+msgid "The Scrobbler extension is on: accounts, filters and the offline queue are in its settings."
+msgstr "A extensão Scrobbler está ligada: contas, filtros e a fila offline ficam nas configurações dela."
+
+msgid "The artist allows streaming only, no download."
+msgstr "O artista permite apenas streaming, sem download."
+
+msgid "The artist does not allow downloads of this track (preview only)"
+msgstr "O artista não permite baixar esta faixa (somente prévia)"
+
+msgid "The bar with the title, Open, Library and Settings. Pointing at the top edge still shows it."
+msgstr "A barra com o título, Abrir, Biblioteca e Configurações. Apontar para a borda superior ainda a mostra."
+
+msgid "The bars stay while you read the seek bar or a button's tooltip."
+msgstr "As barras permanecem enquanto você consulta a barra de progresso ou a dica de um botão."
+
+msgid "The catalog has not been downloaded yet. Press Check now."
+msgstr "O catálogo ainda não foi baixado. Pressione Verificar agora."
+
+msgid "The end must be after the start"
+msgstr "O fim deve ser depois do início"
+
+msgid "The extension that made this download is off"
+msgstr "A extensão que fez este download está desativada"
+
+msgid "The extension that made this playlist is off"
+msgstr "A extensão que criou esta playlist está desativada"
+
+msgid "The file is gone"
+msgstr "O arquivo não existe mais"
+
+msgid "The play history is empty"
+msgstr "O histórico de reprodução está vazio"
+
+msgid "The playlist will be saved and displayed with this title and thumbnail."
+msgstr "A playlist será salva e exibida com este título e miniatura."
+
+msgid "The playlist will be saved and displayed with this title."
+msgstr "A playlist será salva e exibida com este título."
+
+msgid "The seek bar and the playback buttons."
+msgstr "A barra de progresso e os botões de reprodução."
+
+msgid "The side buttons of mice that have them."
+msgstr "Os botões laterais dos mouses que os têm."
+
+msgid "The side panel, the library, a plugin drawer or a menu."
+msgstr "O painel lateral, a biblioteca, uma gaveta de plugin ou um menu."
+
+msgid "The sleep timer (side panel → Playback) lowers the volume over this many seconds, then pauses and restores it. Off pauses at once."
+msgstr "O timer para dormir (painel lateral → Reprodução) reduz o volume ao longo destes segundos, pausa e o restaura. Desligado pausa de imediato."
+
+msgid "The visualizer shows while music or radio (no video) plays"
+msgstr "O visualizador aparece enquanto há música ou rádio (sem vídeo) tocando"
+
+msgid "The {kind} of “{show}” will be skipped automatically (Settings → Skip Intro & Credits)"
+msgstr "{kind} de “{show}” será pulado automaticamente (Configurações → Pular abertura e créditos)"
+
+msgid "The {name} plugin is deprecated: built into Vivi {version}"
+msgstr "O plugin {name} está obsoleto: já vem integrado no Vivi {version}"
+
+msgid "The {} plugin is deprecated"
+msgstr "O plugin {} está obsoleto"
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Theme accent"
+msgstr "Destaque do tema"
+
+msgid "These files will be added to the playlist."
+msgstr "Estes arquivos serão adicionados à playlist."
+
+msgid "They are saved with the file and shown on the seek bar. Press + or Ctrl+B."
+msgstr "Eles são salvos junto com o arquivo e aparecem na barra de progresso. Pressione + ou Ctrl+B."
+
+msgid "Thick"
+msgstr "Grosso"
+
+msgid "Thin"
+msgstr "Fino"
+
+msgid "This file has no bookmarks"
+msgstr "Este arquivo não tem marcadores"
+
+msgid "This file has no chapter markers."
+msgstr "Este arquivo não tem marcas de capítulo."
+
+msgid "This plugin has nothing to configure."
+msgstr "Este plugin não tem nada para configurar."
+
+msgid "This plugin is not running yet: restart Vivi"
+msgstr "Este plugin ainda não está em execução: reinicie o Vivi"
+
+msgid "Threshold"
+msgstr "Limite"
+
+msgid "Thumbnails"
+msgstr "Miniaturas"
+
+msgid "Thumbnails, covers and station logos in ~/.cache/vivi use {used} MB (at most {max} MB; oldest go first). They are made again when needed."
+msgstr "Miniaturas, capas e logos de estações em ~/.cache/vivi usam {used} MB (no máximo {max} MB; os mais antigos saem primeiro). São recriados quando necessário."
+
+msgid "Time without mouse movement before the controls hide."
+msgstr "Tempo sem movimento do mouse antes de os controles se esconderem."
+
+msgid "Timing Offset"
+msgstr "Ajuste de tempo"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "Title A-Z"
+msgstr "Título A-Z"
+
+msgid "Title Z-A"
+msgstr "Título Z-A"
+
+msgid "Title, episode, or IMDb id (tt0133093)"
+msgstr "Título, episódio ou ID do IMDb (tt0133093)"
+
+msgid "To This File"
+msgstr "Para este arquivo"
+
+msgid "To This Folder"
+msgstr "Para esta pasta"
+
+msgid "Tone mapping"
+msgstr "Mapeamento de tons"
+
+msgid "Tone-map to SDR"
+msgstr "Converter para SDR (tone mapping)"
+
+msgid "Toolbar"
+msgstr "Barra de ferramentas"
+
+msgid "Toolbar profile"
+msgstr "Perfil da barra de ferramentas"
+
+msgid "Top"
+msgstr "Topo"
+
+msgid "Top this week"
+msgstr "Top da semana"
+
+msgid "Top this week, Most played and the other smart playlists start over. Your files and playlists are not touched."
+msgstr "Top da semana, Mais tocados e as outras playlists inteligentes recomeçam. Seus arquivos e playlists não são alterados."
+
+msgid "Top voted"
+msgstr "Mais votadas"
+
+msgid "Total length"
+msgstr "Duração total"
+
+msgid "Total size"
+msgstr "Tamanho total"
+
+msgid "Total time"
+msgstr "Tempo total"
+
+msgid "Track"
+msgstr "Faixa"
+
+msgid "Track Number Ascending"
+msgstr "Número da faixa crescente"
+
+msgid "Track Number Descending"
+msgstr "Número da faixa decrescente"
+
+msgid "Track downloads"
+msgstr "Downloads de faixas"
+
+msgid "Tracks"
+msgstr "Faixas"
+
+msgid "Tracks and languages"
+msgstr "Faixas e idiomas"
+
+msgid "Transparent"
+msgstr "Transparente"
+
+msgid "Tray menu"
+msgstr "Menu da bandeja"
+
+msgid "Trending"
+msgstr "Em alta"
+
+msgid "Trusted"
+msgstr "Confiável"
+
+msgid "Try a different search, or browse a category in the sidebar."
+msgstr "Tente outra busca ou navegue por uma categoria na barra lateral."
+
+msgid "Try a different search."
+msgstr "Tente outra busca."
+
+msgid "Turbo"
+msgstr "Turbo"
+
+msgid "Turkey"
+msgstr "Turquia"
+
+msgid "Turkish"
+msgstr "Turco"
+
+msgid "Turn it on with the switch above to use it."
+msgstr "Ative com a chave acima para usar."
+
+msgid "Turn on Free Music or install YouTube Music in Extensions (Ctrl+E)."
+msgstr "Ative a Música Livre ou instale o YouTube Music em Extensões (Ctrl+E)."
+
+msgid "Turn on some widgets, or play something so they can fill in."
+msgstr "Ative alguns widgets ou reproduza algo para que eles se preencham."
+
+msgid "Turn on the Auto-tagger plugin to review AcoustID matches"
+msgstr "Ative o plugin Auto-tagger para revisar correspondências do AcoustID"
+
+msgid "Two-tone"
+msgstr "Dois tons"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Type a command or plugin action"
+msgstr "Digite um comando ou ação de plugin"
+
+msgid "Type something first"
+msgstr "Digite algo primeiro"
+
+msgid "URI Ascending"
+msgstr "URI crescente"
+
+msgid "URI Descending"
+msgstr "URI decrescente"
+
+msgid "URL history"
+msgstr "Histórico de URLs"
+
+msgid "Ukraine"
+msgstr "Ucrânia"
+
+msgid "Ukrainian"
+msgstr "Ucraniano"
+
+msgid "Ukrainian (KOI8-U)"
+msgstr "Ucraniano (KOI8-U)"
+
+msgid "Unchanged"
+msgstr "Inalterado"
+
+msgid "Under 3 min"
+msgstr "Menos de 3 min"
+
+msgid "Undo"
+msgstr "Desfazer"
+
+msgid "Undo all"
+msgstr "Desfazer tudo"
+
+msgid "Undo failed: {}"
+msgstr "Falha ao desfazer: {}"
+
+msgid "Undo last skip"
+msgstr "Desfazer último pulo"
+
+msgid "Undo the last skip or mute"
+msgstr "Desfazer o último pulo ou silenciamento"
+
+msgid "Undone"
+msgstr "Desfeito"
+
+msgid "Unfavorite"
+msgstr "Remover dos favoritos"
+
+msgid "Unicode (UTF-8)"
+msgstr "Unicode (UTF-8)"
+
+msgid "Uninstall"
+msgstr "Desinstalar"
+
+msgid "Uninstall {}?"
+msgstr "Desinstalar {}?"
+
+msgid "Uninstalled {}. If it is running, it stops when Vivi restarts"
+msgstr "{} desinstalado. Se estiver em execução, ele para quando o Vivi reiniciar"
+
+msgid "Uninstalled. A running script stops when Vivi restarts"
+msgstr "Desinstalado. Um script em execução para quando o Vivi reiniciar"
+
+msgid "Uninstall…"
+msgstr "Desinstalar…"
+
+msgid "United Kingdom"
+msgstr "Reino Unido"
+
+msgid "United States"
+msgstr "Estados Unidos"
+
+msgid "Unknown licence"
+msgstr "Licença desconhecida"
+
+msgid "Unmute {}"
+msgstr "Reativar som de {}"
+
+msgid "Unmuted: the segment plays with sound"
+msgstr "Som reativado: o trecho toca com áudio"
+
+msgid "Unticked in the review"
+msgstr "Desmarcado na revisão"
+
+msgid "Unwatched First"
+msgstr "Não assistidos primeiro"
+
+msgid "Update"
+msgstr "Atualizar"
+
+msgid "Updated {name} to {version}. Restart Vivi to use the new version"
+msgstr "{name} atualizado para {version}. Reinicie o Vivi para usar a nova versão"
+
+msgid "Updates"
+msgstr "Atualizações"
+
+msgid "Updates available: {}"
+msgstr "Atualizações disponíveis: {}"
+
+msgid "Uploaded by {user} on {date}"
+msgstr "Enviado por {user} em {date}"
+
+msgid "Uploaded by {}"
+msgstr "Enviado por {}"
+
+msgid "Uploaded on {}"
+msgstr "Enviado em {}"
+
+msgid "Use as chapters"
+msgstr "Usar como capítulos"
+
+msgid "Use lyrics"
+msgstr "Usar letra"
+
+msgid "Use plain text"
+msgstr "Usar texto simples"
+
+msgid "User agent"
+msgstr "User agent"
+
+msgid "Username (optional)"
+msgstr "Nome de usuário (opcional)"
+
+msgid "VA-API (Linux)"
+msgstr "VA-API (Linux)"
+
+msgid "VU Meter"
+msgstr "VU Meter"
+
+msgid "Verify certificates against the system trust store"
+msgstr "Verificar certificados com o repositório de certificados do sistema"
+
+msgid "Version"
+msgstr "Versão"
+
+msgid "Version {}"
+msgstr "Versão {}"
+
+msgid "Version {} available"
+msgstr "Versão {} disponível"
+
+msgid "Vertical"
+msgstr "Vertical"
+
+msgid "Vertical position"
+msgstr "Posição vertical"
+
+msgid "Video"
+msgstr "Vídeo"
+
+msgid "Video Adjustments…"
+msgstr "Ajustes de vídeo…"
+
+msgid "Video menu"
+msgstr "Menu de vídeo"
+
+msgid "Video: {}"
+msgstr "Vídeo: {}"
+
+msgid "VideoToolbox (macOS)"
+msgstr "VideoToolbox (macOS)"
+
+msgid "Videos"
+msgstr "Vídeos"
+
+msgid "View"
+msgstr "Exibir"
+
+msgid "Viridis"
+msgstr "Viridis"
+
+msgid "Visualizer"
+msgstr "Visualizador"
+
+msgid "Visualizer style"
+msgstr "Estilo do visualizador"
+
+msgid "Vivi Media Player"
+msgstr "Vivi Media Player"
+
+msgid "Vocal"
+msgstr "Vocal"
+
+msgid "Volume"
+msgstr "Volume"
+
+msgid "Volume Boost"
+msgstr "Reforço de volume"
+
+msgid "Volume and speed"
+msgstr "Volume e velocidade"
+
+msgid "Volume change for ↑ and ↓."
+msgstr "Variação de volume para ↑ e ↓."
+
+msgid "Volume control: {}"
+msgstr "Controle de volume: {}"
+
+msgid "Volume down"
+msgstr "Diminuir volume"
+
+msgid "Volume leveling"
+msgstr "Nivelamento de volume"
+
+msgid "Volume step"
+msgstr "Passo de volume"
+
+msgid "Volume up"
+msgstr "Aumentar volume"
+
+msgid "Volume when Vivi starts."
+msgstr "Volume ao iniciar o Vivi."
+
+msgid "Vulkan"
+msgstr "Vulkan"
+
+msgid "Warnings"
+msgstr "Avisos"
+
+msgid "Watched"
+msgstr "Assistido"
+
+msgid "Watched First"
+msgstr "Assistidos primeiro"
+
+msgid "Waterfall speed"
+msgstr "Velocidade da cascata"
+
+msgid "Waveform"
+msgstr "Forma de onda"
+
+msgid "Waveform (audio)"
+msgstr "Forma de onda (áudio)"
+
+msgid "Wayland does not let apps keep themselves on top: use your compositor's pin or always-on-top rule instead. Works on X11, Windows and macOS."
+msgstr "O Wayland não permite que apps fiquem por cima por conta própria: use a regra de fixar ou manter no topo do seu compositor. Funciona em X11, Windows e macOS."
+
+msgid "Web"
+msgstr "Web"
+
+msgid "Web video"
+msgstr "Vídeo da web"
+
+msgid "Website"
+msgstr "Site"
+
+msgid "Welcome to Vivi!"
+msgstr "Boas-vindas ao Vivi!"
+
+msgid "Welcome to vivi"
+msgstr "Boas-vindas ao vivi"
+
+msgid "Welcome tour"
+msgstr "Tour de boas-vindas"
+
+msgid "Western (ISO-8859-1)"
+msgstr "Ocidental (ISO-8859-1)"
+
+msgid "Western (Windows-1252)"
+msgstr "Ocidental (Windows-1252)"
+
+msgid "Wet"
+msgstr "Com efeito"
+
+msgid "What brings hidden controls back. Ignoring small bumps helps with a shaky desk or touchpad."
+msgstr "O que traz de volta os controles ocultos. Ignorar pequenos solavancos ajuda em mesas instáveis ou touchpads."
+
+msgid "What keeps the video in time: the sound, or the display's refresh rate."
+msgstr "O que mantém o vídeo no tempo: o som ou a taxa de atualização da tela."
+
+msgid "What turning the wheel over the video does: volume by the volume step, speed by the speed step, seeking by the short skip (Seeking & Steps)."
+msgstr "O que girar a roda sobre o vídeo faz: volume pelo passo de volume, velocidade pelo passo de velocidade, avanço pelo salto curto (Avanço e passos)."
+
+msgid "What's new"
+msgstr "Novidades"
+
+msgid "What's new: {}"
+msgstr "Novidades: {}"
+
+msgid "When a local song without title / artist tags starts, identify it in the background by its audio fingerprint (AcoustID). When the match is at least 70% sure, the player, the now-playing card, MPRIS and extensions show its title, artist and album; the file is not changed until you review and apply the tags."
+msgstr "Quando uma música local sem tags de título / artista começa, identificá-la em segundo plano pela impressão digital de áudio (AcoustID). Quando a correspondência tiver pelo menos 70% de certeza, o player, o cartão “tocando agora”, o MPRIS e as extensões mostram título, artista e álbum; o arquivo não é alterado até você revisar e aplicar as tags."
+
+msgid "When a local video opens without subtitles in your languages, load the most downloaded subtitle made for that exact file (hash match). Uses one download per new file."
+msgstr "Quando um vídeo local abrir sem legendas nos seus idiomas, carregar a legenda mais baixada feita para exatamente esse arquivo (correspondência por hash). Usa um download por arquivo novo."
+
+msgid "When a video starts, size the window to the video (at most 90 % of the screen). Not while full screen or maximized, and not for windows your window manager tiles."
+msgstr "Quando um vídeo começar, ajustar a janela ao tamanho dele (no máximo 90% da tela). Não se aplica em tela cheia ou maximizada, nem a janelas em mosaico do seu gerenciador de janelas."
+
+msgid "When the audio fingerprint identifies a song, the review offers a new file name (unticked: renaming is opt-in). Never overwrites a file; characters not allowed in file names become _."
+msgstr "Quando a impressão digital de áudio identifica uma música, a revisão oferece um novo nome de arquivo (desmarcado: renomear é opcional). Nunca sobrescreve um arquivo; caracteres não permitidos em nomes viram _."
+
+msgid "When the bars and the mouse pointer get out of the way of the video. Never keeps them on screen."
+msgstr "Quando as barras e o ponteiro do mouse saem da frente do vídeo. Nunca os mantém sempre na tela."
+
+msgid "Where downloads go (one folder per artist). Add it to the library to see them there."
+msgstr "Para onde vão os downloads (uma pasta por artista). Adicione-a à biblioteca para vê-los lá."
+
+msgid "Where it shows up"
+msgstr "Onde aparece"
+
+msgid "Where recordings of live streams (R) are saved. Empty: your Videos folder."
+msgstr "Onde as gravações de transmissões ao vivo (R) são salvas. Vazio: sua pasta de Vídeos."
+
+msgid "Where the log is written."
+msgstr "Onde o log é gravado."
+
+msgid "Where the sound plays. System default follows your desktop's choice."
+msgstr "Onde o som é reproduzido. Padrão do sistema segue a escolha da sua área de trabalho."
+
+msgid "Which buttons appear in the bottom bar. Minimal, Default and Power are built in; Custom is your own layout."
+msgstr "Quais botões aparecem na barra inferior. Minimalista, Padrão e Avançado vêm prontos; Personalizado é o seu próprio layout."
+
+msgid "Widgets on the Home screen, in order. Customize Home on the Home screen edits the same list."
+msgstr "Widgets da tela Início, em ordem. Personalizar Início, na tela Início, edita a mesma lista."
+
+msgid "Width"
+msgstr "Largura"
+
+msgid "Window"
+msgstr "Janela"
+
+msgid "Write a log of the player to a file, for bug reports (mpv log-file)."
+msgstr "Gravar um log do player em um arquivo, para relatórios de bugs (log-file do mpv)."
+
+msgid "Writing tags {i}/{total}…"
+msgstr "Gravando tags {i}/{total}…"
+
+msgid "Writing tags…"
+msgstr "Gravando tags…"
+
+msgid "Year"
+msgstr "Ano"
+
+msgid "You can change this later in Settings → Interface."
+msgstr "Você pode mudar isso depois em Configurações → Interface."
+
+msgid "You can enter multiple links to load. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… Install yt-dlp to play YouTube and other sites."
+msgstr "Você pode informar vários links para carregar. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… Instale o yt-dlp para reproduzir o YouTube e outros sites."
+
+msgid "You can enter multiple links to load. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… YouTube and other sites play through yt-dlp."
+msgstr "Você pode informar vários links para carregar. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… YouTube e outros sites são reproduzidos pelo yt-dlp."
+
+msgid "You have v{}."
+msgstr "Você tem a v{}."
+
+msgid "Your Mixes"
+msgstr "Suas mixagens"
+
+msgid "Your custom layout, sizes and widths go back to the defaults. This cannot be undone."
+msgstr "Seu layout, tamanhos e larguras personalizados voltam ao padrão. Isso não pode ser desfeito."
+
+msgid "Your library is empty"
+msgstr "Sua biblioteca está vazia"
+
+msgid "Your pattern"
+msgstr "Seu padrão"
+
+msgid "Your pick"
+msgstr "Sua escolha"
+
+msgid "Z / X or Alt+Z / X ±0.1 s, Shift ±1 s"
+msgstr "Z / X ou Alt+Z / X ±0,1 s, Shift ±1 s"
+
+msgid "Zoom"
+msgstr "Zoom"
+
+msgid "album"
+msgstr "álbum"
+
+msgid "ambient"
+msgstr "ambiente"
+
+msgid "any length"
+msgstr "qualquer duração"
+
+msgid "artist"
+msgstr "artista"
+
+msgid "audio"
+msgstr "áudio"
+
+msgid "blues"
+msgstr "blues"
+
+msgid "cannot create a tag"
+msgstr "não foi possível criar uma tag"
+
+msgid "chillout"
+msgstr "chillout"
+
+msgid "classical"
+msgstr "clássica"
+
+msgid "commercial use OK"
+msgstr "uso comercial permitido"
+
+msgid "connect to the internet"
+msgstr "conectar à internet"
+
+msgid "country"
+msgstr "country"
+
+msgid "credits"
+msgstr "créditos"
+
+msgid "czech"
+msgstr "tcheco"
+
+msgid "dB · preamp 12 dB = unity"
+msgstr "dB · pré-amp 12 dB = unidade"
+
+msgid "dB · preamp 12 dB = unity · auto pre-amp {} dB"
+msgstr "dB · pré-amp 12 dB = unidade · pré-amp automático {} dB"
+
+msgid "dance"
+msgstr "dance"
+
+msgid "download failed ({})"
+msgstr "falha no download ({})"
+
+msgid "dutch"
+msgstr "holandês"
+
+msgid "e.g. http://host:3128. Empty uses no proxy."
+msgstr "ex.: http://host:3128. Vazio não usa proxy."
+
+msgid "e.g. uk,en"
+msgstr "ex.: uk,en"
+
+msgid "e.g., Favorite TV Channels"
+msgstr "ex.: Canais de TV favoritos"
+
+msgid "e.g., Favorite Videos"
+msgstr "ex.: Vídeos favoritos"
+
+msgid "e.g., https://www.example.com/stream.avi"
+msgstr "ex.: https://www.example.com/stream.avi"
+
+msgid "electronic"
+msgstr "eletrônica"
+
+msgid "empty download"
+msgstr "download vazio"
+
+msgid "end"
+msgstr "fim"
+
+msgid "english"
+msgstr "inglês"
+
+msgid "folder"
+msgstr "pasta"
+
+msgid "folk"
+msgstr "folk"
+
+msgid "french"
+msgstr "francês"
+
+msgid "full"
+msgstr "completo"
+
+msgid "genre"
+msgstr "gênero"
+
+msgid "german"
+msgstr "alemão"
+
+msgid "group"
+msgstr "grupo"
+
+msgid "hearing impaired (sound descriptions)"
+msgstr "para deficientes auditivos (descrições de sons)"
+
+msgid "hiphop"
+msgstr "hiphop"
+
+msgid "in the cache"
+msgstr "no cache"
+
+msgid "instrumental"
+msgstr "instrumental"
+
+msgid "intro"
+msgstr "abertura"
+
+msgid "italian"
+msgstr "italiano"
+
+msgid "japanese"
+msgstr "japonês"
+
+msgid "jazz"
+msgstr "jazz"
+
+msgid "just now"
+msgstr "agora mesmo"
+
+msgid "like {}"
+msgstr "como {}"
+
+msgid "local files"
+msgstr "arquivos locais"
+
+msgid "longer than {}"
+msgstr "mais de {}"
+
+msgid "lounge"
+msgstr "lounge"
+
+msgid "machine translated"
+msgstr "tradução automática"
+
+msgid "matches this exact file (hash)"
+msgstr "corresponde exatamente a este arquivo (hash)"
+
+msgid "metal"
+msgstr "metal"
+
+msgid "mpv Scripts"
+msgstr "Scripts do mpv"
+
+msgid "mpv cannot unload scripts: restart Vivi to stop it"
+msgstr "o mpv não consegue descarregar scripts: reinicie o Vivi para pará-lo"
+
+msgid "mpv script"
+msgstr "script do mpv"
+
+msgid "mpv scripts"
+msgstr "scripts do mpv"
+
+msgid "mpv stats overlay"
+msgstr "sobreposição de estatísticas do mpv"
+
+msgid "never"
+msgstr "nunca"
+
+msgid "never played"
+msgstr "nunca reproduzidos"
+
+msgid "news"
+msgstr "notícias"
+
+msgid "no remixes / edits"
+msgstr "sem remixes / edições"
+
+msgid "non-commercial use only"
+msgstr "somente uso não comercial"
+
+msgid "not played for {days} days"
+msgstr "não reproduzidos há {days} dias"
+
+msgid "not renamed: {}"
+msgstr "não renomeado: {}"
+
+msgid "oldies"
+msgstr "antigas"
+
+msgid "pacman package"
+msgstr "pacote pacman"
+
+msgid "plain"
+msgstr "simples"
+
+msgid "played in the last {days} days"
+msgstr "reproduzidos nos últimos {days} dias"
+
+msgid "played this month"
+msgstr "reproduzidos neste mês"
+
+msgid "played this week"
+msgstr "reproduzidos nesta semana"
+
+msgid "played {times}+ times"
+msgstr "reproduzidos {times}+ vezes"
+
+msgid "playlist"
+msgstr "playlist"
+
+msgid "polish"
+msgstr "polonês"
+
+msgid "pop"
+msgstr "pop"
+
+msgid "portuguese"
+msgstr "português"
+
+msgid "previous {}"
+msgstr "{} anterior"
+
+msgid "read and write files outside its own folder"
+msgstr "ler e gravar arquivos fora da própria pasta"
+
+msgid "reggae"
+msgstr "reggae"
+
+msgid "remixes OK"
+msgstr "remixes permitidos"
+
+msgid "remixes must use the same licence"
+msgstr "remixes devem usar a mesma licença"
+
+msgid "request failed (check the client ID)"
+msgstr "falha na requisição (verifique o client ID)"
+
+msgid "rock"
+msgstr "rock"
+
+msgid "run other programs"
+msgstr "executar outros programas"
+
+msgid "saved next to the video"
+msgstr "salvo ao lado do vídeo"
+
+msgid "shorter than {}"
+msgstr "menos de {}"
+
+msgid "skip, ask or off; overrides the rest. Categories: intro, credits and the ones extensions send (sponsor, selfpromo, outro, filler, …). Sources: chapters, show, or an extension id (sponsorblock). Both: sponsorblock:intro=off."
+msgstr "skip, ask ou off; substitui o restante. Categorias: intro, credits e as que as extensões enviam (sponsor, selfpromo, outro, filler, …). Fontes: chapters, show ou o id de uma extensão (sponsorblock). Ambos: sponsorblock:intro=off."
+
+msgid "songs"
+msgstr "músicas"
+
+msgid "spanish"
+msgstr "espanhol"
+
+msgid "streams"
+msgstr "transmissões"
+
+msgid "synced"
+msgstr "sincronizada"
+
+msgid "talk"
+msgstr "fala"
+
+msgid "tarball"
+msgstr "tarball"
+
+msgid "the stream did not respond"
+msgstr "a transmissão não respondeu"
+
+msgid "track"
+msgstr "faixa"
+
+msgid "trusted uploader"
+msgstr "usuário confiável"
+
+msgid "turkish"
+msgstr "turco"
+
+msgid "ukrainian"
+msgstr "ucraniano"
+
+msgid "unknown"
+msgstr "desconhecido"
+
+msgid "video"
+msgstr "vídeo"
+
+msgid "videos"
+msgstr "vídeos"
+
+msgid "vivi icon"
+msgstr "ícone do vivi"
+
+msgid "vivi is up to date"
+msgstr "o vivi está atualizado"
+
+msgid "vivi-mcp is already in {path}."
+msgstr "o vivi-mcp já está em {path}."
+
+msgid "v{current} is the latest release ({latest})."
+msgstr "v{current} é a versão mais recente ({latest})."
+
+msgid "when the plugin offers it"
+msgstr "quando o plugin oferecer"
+
+msgid "word-synced"
+msgstr "sincronizada por palavra"
+
+msgid "{channels} · updated {when}"
+msgstr "{channels} · atualizado {when}"
+
+msgid "{done} of {total}"
+msgstr "{done} de {total}"
+
+msgid "{favs} · {recents}"
+msgstr "{favs} · {recents}"
+
+msgid "{field}: {value}"
+msgstr "{field}: {value}"
+
+msgid "{files}: {matches} to review, {skipped} unchanged or not found"
+msgstr "{files}: {matches} para revisar, {skipped} inalterados ou não encontrados"
+
+msgid "{h}h {m}m left"
+msgstr "{h}h {m}min restantes"
+
+msgid "{items} · {desc}"
+msgstr "{items} · {desc}"
+
+msgid "{items} · {h}h {m}m"
+msgstr "{items} · {h}h {m}min"
+
+msgid "{items} · {m}m"
+msgstr "{items} · {m}min"
+
+msgid "{lang} · {where}"
+msgstr "{lang} · {where}"
+
+msgid "{line} ({when})"
+msgstr "{line} ({when})"
+
+msgid "{m}m {s}s left"
+msgstr "{m}min {s}s restantes"
+
+msgid "{name} already has vivi-mcp ({path})"
+msgstr "{name} já tem o vivi-mcp ({path})"
+
+msgid "{name} is deprecated: built into Vivi since {version}."
+msgstr "{name} está obsoleto: já vem integrado no Vivi desde a versão {version}."
+
+msgid "{name} needs Vivi {version}"
+msgstr "{name} requer o Vivi {version}"
+
+msgid "{name}: {count}. Type to filter, Go to go back."
+msgstr "{name}: {count}. Digite para filtrar, Buscar para voltar."
+
+msgid "{n} Bookmark"
+msgid_plural "{n} Bookmarks"
+msgstr[0] "{n} marcador"
+msgstr[1] "{n} marcadores"
+
+msgid "{n} Item in Queue"
+msgid_plural "{n} Items in Queue"
+msgstr[0] "{n} item na fila"
+msgstr[1] "{n} itens na fila"
+
+msgid "{n} audio file"
+msgid_plural "{n} audio files"
+msgstr[0] "{n} arquivo de áudio"
+msgstr[1] "{n} arquivos de áudio"
+
+msgid "{n} bookmark added as chapters"
+msgid_plural "{n} bookmarks added as chapters"
+msgstr[0] "{n} marcador adicionado como capítulo"
+msgstr[1] "{n} marcadores adicionados como capítulos"
+
+msgid "{n} bookmark cleared"
+msgid_plural "{n} bookmarks cleared"
+msgstr[0] "{n} marcador removido"
+msgstr[1] "{n} marcadores removidos"
+
+msgid "{n} candidate"
+msgid_plural "{n} candidates"
+msgstr[0] "{n} candidato"
+msgstr[1] "{n} candidatos"
+
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} canal"
+msgstr[1] "{n} canais"
+
+msgid "{n} confident match"
+msgid_plural "{n} confident matches"
+msgstr[0] "{n} correspondência confiável"
+msgstr[1] "{n} correspondências confiáveis"
+
+msgid "{n} country"
+msgid_plural "{n} countries"
+msgstr[0] "{n} país"
+msgstr[1] "{n} países"
+
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "há {n} dia"
+msgstr[1] "há {n} dias"
+
+msgid "{n} download"
+msgid_plural "{n} downloads"
+msgstr[0] "{n} download"
+msgstr[1] "{n} downloads"
+
+msgid "{n} download left today"
+msgid_plural "{n} downloads left today"
+msgstr[0] "{n} download restante hoje"
+msgstr[1] "{n} downloads restantes hoje"
+
+msgid "{n} exact match for this file · searching by name…"
+msgid_plural "{n} exact matches for this file · searching by name…"
+msgstr[0] "{n} correspondência exata para este arquivo · buscando pelo nome…"
+msgstr[1] "{n} correspondências exatas para este arquivo · buscando pelo nome…"
+
+msgid "{n} favorite"
+msgid_plural "{n} favorites"
+msgstr[0] "{n} favorito"
+msgstr[1] "{n} favoritos"
+
+msgid "{n} favorite stream"
+msgid_plural "{n} favorite streams"
+msgstr[0] "{n} transmissão favorita"
+msgstr[1] "{n} transmissões favoritas"
+
+msgid "{n} field"
+msgid_plural "{n} fields"
+msgstr[0] "{n} campo"
+msgstr[1] "{n} campos"
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} arquivo"
+msgstr[1] "{n} arquivos"
+
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} item"
+msgstr[1] "{n} itens"
+
+msgid "{n} line"
+msgid_plural "{n} lines"
+msgstr[0] "{n} linha"
+msgstr[1] "{n} linhas"
+
+msgid "{n} matches this exact file"
+msgid_plural "{n} match this exact file"
+msgstr[0] "{n} corresponde exatamente a este arquivo"
+msgstr[1] "{n} correspondem exatamente a este arquivo"
+
+msgid "{n} mpv script found"
+msgid_plural "{n} mpv scripts found"
+msgstr[0] "{n} script do mpv encontrado"
+msgstr[1] "{n} scripts do mpv encontrados"
+
+msgid "{n} play forgotten"
+msgid_plural "{n} plays forgotten"
+msgstr[0] "{n} reprodução esquecida"
+msgstr[1] "{n} reproduções esquecidas"
+
+msgid "{n} playlist"
+msgid_plural "{n} playlists"
+msgstr[0] "{n} playlist"
+msgstr[1] "{n} playlists"
+
+msgid "{n} plugin update available"
+msgid_plural "{n} plugin updates available"
+msgstr[0] "{n} atualização de plugin disponível"
+msgstr[1] "{n} atualizações de plugins disponíveis"
+
+msgid "{n} recent stream"
+msgid_plural "{n} recent streams"
+msgstr[0] "{n} transmissão recente"
+msgstr[1] "{n} transmissões recentes"
+
+msgid "{n} result"
+msgid_plural "{n} results · synced first, then closest duration"
+msgstr[0] "{n} resultado"
+msgstr[1] "{n} resultados · sincronizados primeiro, depois a duração mais próxima"
+
+msgid "{n} similar track"
+msgid_plural "{n} similar tracks"
+msgstr[0] "{n} faixa similar"
+msgstr[1] "{n} faixas similares"
+
+msgid "{n} song"
+msgid_plural "{n} songs"
+msgstr[0] "{n} música"
+msgstr[1] "{n} músicas"
+
+msgid "{n} station"
+msgid_plural "{n} stations"
+msgstr[0] "{n} estação"
+msgstr[1] "{n} estações"
+
+msgid "{n} stream"
+msgid_plural "{n} streams"
+msgstr[0] "{n} transmissão"
+msgstr[1] "{n} transmissões"
+
+msgid "{n} subtitle"
+msgid_plural "{n} subtitles"
+msgstr[0] "{n} legenda"
+msgstr[1] "{n} legendas"
+
+msgid "{n} subtitle file added"
+msgid_plural "{n} subtitle files added"
+msgstr[0] "{n} arquivo de legenda adicionado"
+msgstr[1] "{n} arquivos de legenda adicionados"
+
+msgid "{n} subtitle found"
+msgid_plural "{n} subtitles found"
+msgstr[0] "{n} legenda encontrada"
+msgstr[1] "{n} legendas encontradas"
+
+msgid "{n} track"
+msgid_plural "{n} tracks"
+msgstr[0] "{n} faixa"
+msgstr[1] "{n} faixas"
+
+msgid "{n} video"
+msgid_plural "{n} videos"
+msgstr[0] "{n} vídeo"
+msgstr[1] "{n} vídeos"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} voto"
+msgstr[1] "{n} votos"
+
+msgid "{pct}% · identifying {i}/{total}: {name} · {found} matched, {skipped} skipped"
+msgstr "{pct}% · identificando {i}/{total}: {name} · {found} encontrados, {skipped} ignorados"
+
+msgid "{point}: {label}"
+msgstr "{point}: {label}"
+
+msgid "{selected} of {total} files selected · {changes} changes · ⇄ switches to another source's value · 🔍 enlarges a cover"
+msgstr "{selected} de {total} arquivos selecionados · {changes} alterações · ⇄ troca para o valor de outra fonte · 🔍 amplia uma capa"
+
+msgid "{shown} of {total}"
+msgstr "{shown} de {total}"
+
+msgid "{source} · {kind}"
+msgstr "{source} · {kind}"
+
+msgid "{total} · {matched}"
+msgstr "{total} · {matched}"
+
+msgid "{}  ·  click to close"
+msgstr "{}  ·  clique para fechar"
+
+msgid "{} (scroll for more). Double-click plays; Download saves with tags and the licence."
+msgstr "{} (role para ver mais). Duplo clique reproduz; Baixar salva com tags e a licença."
+
+msgid "{} + cover"
+msgstr "{} + capa"
+
+msgid "{} Settings"
+msgstr "Configurações de {}"
+
+msgid "{} asks for permissions: review and allow"
+msgstr "{} pede permissões: revise e permita"
+
+msgid "{} available"
+msgstr "{} disponíveis"
+
+msgid "{} d ago"
+msgstr "há {} d"
+
+msgid "{} down"
+msgstr "{} abaixo"
+
+msgid "{} downloading"
+msgstr "{} baixando"
+
+msgid "{} exists again"
+msgstr "{} existe novamente"
+
+msgid "{} failed"
+msgstr "{} com falha"
+
+msgid "{} fps"
+msgstr "{} fps"
+
+msgid "{} h ago"
+msgstr "há {} h"
+
+msgid "{} hex"
+msgstr "{} hex"
+
+msgid "{} is already running"
+msgstr "{} já está em execução"
+
+msgid "{} is deprecated."
+msgstr "{} está obsoleto."
+
+msgid "{} is not in the plugin catalog"
+msgstr "{} não está no catálogo de plugins"
+
+msgid "{} is not running"
+msgstr "{} não está em execução"
+
+msgid "{} min"
+msgstr "{} min"
+
+msgid "{} min ago"
+msgstr "há {} min"
+
+msgid "{} more queued"
+msgstr "mais {} na fila"
+
+msgid "{} of {}"
+msgstr "{} de {}"
+
+msgid "{} paused"
+msgstr "{} pausado"
+
+msgid "{} queued"
+msgstr "{} na fila"
+
+msgid "{} renamed"
+msgstr "{} renomeados"
+
+msgid "{} s"
+msgstr "{} s"
+
+msgid "{} saved"
+msgstr "{} salvos"
+
+msgid "{} settings"
+msgstr "Configurações de {}"
+
+msgid "{} skipped"
+msgstr "{} pulados"
+
+msgid "{} tagged"
+msgstr "{} etiquetados"
+
+msgid "{} undone"
+msgstr "{} desfeitos"
+
+msgid "{} up"
+msgstr "{} acima"
+
+msgid "{} {}"
+msgstr "{} {}"
+
+msgid "{} · Resume ▸"
+msgstr "{} · Retomar ▸"
+
+msgid "{} — open Audio settings"
+msgstr "{} — abrir configurações de áudio"
+
+msgid "{}, favorite"
+msgstr "{}, favorito"
+
+msgid "{}, smart playlist, {}"
+msgstr "{}, playlist inteligente, {}"
+
+msgid "{}, {}"
+msgstr "{}, {}"
+
+msgid "{}, {}% played"
+msgstr "{}, {}% reproduzido"
+
+msgid "{}, {}% played, favorite"
+msgstr "{}, {}% reproduzido, favorito"
+
+msgid "{}, {}, downloaded"
+msgstr "{}, {}, baixado"
+
+msgid "{}. Double-click plays; Download saves with tags and the licence."
+msgstr "{}. Duplo clique reproduz; Baixar salva com tags e a licença."
+
+msgid "{}. Double-click to play."
+msgstr "{}. Duplo clique para reproduzir."
+
+msgid "{}. Pick one, or use the filters."
+msgstr "{}. Escolha um ou use os filtros."
+
+msgid "{}. Plugins run as mpv scripts with your user's rights; install only ones you trust."
+msgstr "{}. Plugins são executados como scripts do mpv com os direitos do seu usuário; instale apenas os de confiança."
+
+msgid "{}. Select one to preview the changes."
+msgstr "{}. Selecione um para ver a prévia das alterações."
+
+msgid "{}/s"
+msgstr "{}/s"
+
+msgid "{}: {}"
+msgstr "{}: {}"
+
+msgid "{}s left"
+msgstr "{}s restantes"
+
+msgid "— Playing —"
+msgstr "— Reproduzindo —"
+
+msgid "— Program guide —"
+msgstr "— Guia de programação —"
+
+msgid "“{title}” failed: {err}"
+msgstr "“{title}” falhou: {err}"
+
+msgid "“{}” is already downloaded"
+msgstr "“{}” já foi baixado"
+
+msgid "“{}” is empty"
+msgstr "“{}” está vazio"
+
+msgid "‹ Back"
+msgstr "‹ Voltar"
+
+msgid "↑ ↓ select  ·  Enter run  ·  Esc close  ·  {n} command"
+msgid_plural "↑ ↓ select  ·  Enter run  ·  Esc close  ·  {n} commands"
+msgstr[0] "↑ ↓ selecionar  ·  Enter executar  ·  Esc fechar  ·  {n} comando"
+msgstr[1] "↑ ↓ selecionar  ·  Enter executar  ·  Esc fechar  ·  {n} comandos"
+
+msgid "− / = ±1 st, 0 reset · tempo unchanged"
+msgstr "− / = ±1 st, 0 redefine · andamento inalterado"
+
+msgid "★ {} added to favorites"
+msgstr "★ {} adicionado aos favoritos"
+
+msgid "✓ Exact match"
+msgstr "✓ Correspondência exata"
+
+msgctxt "panel"
+msgid "Track"
+msgstr "Faixa"
+
+msgctxt "subtitle"
+msgid "HI"
+msgstr "SDH"
+
+msgctxt "toolbar"
+msgid "Elapsed"
+msgstr "Decorrido"
+
+msgctxt "toolbar"
+msgid "Space"
+msgstr "Espaço"
+
+msgctxt "toolbar"
+msgid "Speed"
+msgstr "Velocidade"
+
+msgctxt "toolbar"
+msgid "Total"
+msgstr "Total"
+
+msgid "Controlled by Karaoke background"
+msgstr "Controlado pelo fundo do karaokê"
+
+msgid "More karaoke actions"
+msgstr "Mais ações do karaokê"
+
+msgid "Paused while Karaoke is open"
+msgstr "Pausado enquanto o karaokê está aberto"
+
+msgid "Preview · click a line to jump"
+msgstr "Prévia · clique em uma linha para ir até ela"
+
+msgid "Install or enable Torrent Streaming to open magnet links"
+msgstr "Instale ou ative o Torrent Streaming para abrir links magnet"
+
+msgid "Install or enable Torrent Streaming to open .torrent links"
+msgstr "Instale ou ative o Torrent Streaming para abrir links .torrent"
+
+msgid "Default: {key} (leave blank to disable)"
+msgstr "Padrão: {key} (deixe em branco para desativar)"
+
+msgid "Use a shortcut with Alt or Ctrl, e.g. Alt+T"
+msgstr "Use um atalho com Alt ou Ctrl, ex.: Alt+T"

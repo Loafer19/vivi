@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Added
+- **Interface language: Brazilian Portuguese**: choose *Português (Brasil)* in **Settings → General → Interface language**; *System* picks it up on `pt_BR` locales.
+
 ## [0.18.0] - 2026-12-31
 
 Highlights: Vivi now speaks **Russian** (#157); **plugin shortcuts** work across every view (#147); **Close media** stops playback and returns to the library (#148); streams started by plugins now **show video** (#149); the **mouse cursor hides** during playback again (#156).
