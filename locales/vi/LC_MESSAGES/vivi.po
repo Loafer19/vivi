@@ -279,7 +279,7 @@ msgid "After a delay"
 msgstr "Sau một khoảng chờ"
 
 msgid "After you skip an intro or credits by hand, the button offers to skip them automatically for that show from now on."
-msgstr "Sau khi bạn tự bỏ qua intro hoặc credit, nút sẽ đề nghị tự bỏ qua chúng cho chương trình đó từ nay về sau."
+msgstr "Sau khi bạn tự bỏ qua phần mở đầu hoặc phần cuối, nút sẽ đề nghị tự bỏ qua chúng cho chương trình đó từ nay về sau."
 
 msgid "Album"
 msgstr "Album"
@@ -760,7 +760,7 @@ msgid "Chapters"
 msgstr "Chương"
 
 msgid "Chapters named Intro, Opening, OP, Credits, Ending or ED. Markers like “End of intro” and post-credits scenes are not skipped."
-msgstr "Các chương tên Intro, Opening, OP, Credits, Ending hoặc ED. Mốc như “End of intro” và cảnh sau credit thì không bị bỏ qua."
+msgstr "Các chương tên Intro, Opening, OP, Credits, Ending hoặc ED. Mốc như “End of intro” và cảnh sau phần cuối thì không bị bỏ qua."
 
 msgid "Chapters saved to {}"
 msgstr "Đã lưu chương vào {}"
@@ -2347,7 +2347,7 @@ msgid "Jump Back In"
 msgstr "Xem tiếp chỗ cũ"
 
 msgid "Jump over intros and credits without asking; an Undo button shows for a few seconds (Alt+Shift+K undoes later too). Segments from extensions follow the extension's own setting."
-msgstr "Nhảy qua intro và credit mà không hỏi; nút Hoàn tác hiện vài giây (Alt+Shift+K cũng hoàn tác sau đó). Đoạn từ tiện ích mở rộng theo cài đặt riêng của tiện ích đó."
+msgstr "Nhảy qua phần mở đầu và phần cuối mà không hỏi; nút Hoàn tác hiện vài giây (Alt+Shift+K cũng hoàn tác sau đó). Đoạn từ tiện ích mở rộng theo cài đặt riêng của tiện ích đó."
 
 msgid "Jump to this line: "
 msgstr "Nhảy tới dòng này: "
@@ -2794,7 +2794,7 @@ msgid "Mark as Watched"
 msgstr "Đánh dấu đã xem"
 
 msgid "Mark intro / credits here"
-msgstr "Đánh dấu intro / credit tại đây"
+msgstr "Đánh dấu phần mở đầu / phần cuối tại đây"
 
 msgid "Mark range for this show"
 msgstr "Đánh dấu khoảng cho chương trình này"
@@ -3319,7 +3319,7 @@ msgid "One"
 msgstr "Một"
 
 msgid "One Skip button for intros, credits and the segments extensions such as SponsorBlock find: from chapter names, your per-show ranges or the extension. Skip, ask or off per category, Undo after automatic skips, Alt+K / Alt+Shift+K."
-msgstr "Một nút Bỏ qua cho intro, credit và các đoạn mà tiện ích như SponsorBlock tìm thấy: từ tên chương, khoảng theo chương trình của bạn hoặc từ tiện ích. Bỏ qua, hỏi hoặc tắt theo từng danh mục, Hoàn tác sau khi tự bỏ qua, Alt+K / Alt+Shift+K."
+msgstr "Một nút Bỏ qua cho phần mở đầu, phần cuối và các đoạn mà tiện ích như SponsorBlock tìm thấy: từ tên chương, khoảng theo chương trình của bạn hoặc từ tiện ích. Bỏ qua, hỏi hoặc tắt theo từng danh mục, Hoàn tác sau khi tự bỏ qua, Alt+K / Alt+Shift+K."
 
 msgid "One frame back / forward (paused; 1 s while playing)"
 msgstr "Lùi / tiến một khung (khi tạm dừng; 1 giây khi đang phát)"
@@ -3845,7 +3845,7 @@ msgid "Press Go to show recently played streams"
 msgstr "Nhấn Tìm kiếm để hiện các luồng vừa phát"
 
 msgid "Press once at the start of the intro (or credits) and again at its end."
-msgstr "Nhấn một lần ở đầu intro (hoặc credit) và một lần nữa ở cuối."
+msgstr "Nhấn một lần ở đầu phần mở đầu (hoặc phần cuối) và một lần nữa ở cuối đoạn."
 
 msgid "Prevent clipping"
 msgstr "Chống vỡ tiếng"
@@ -4728,13 +4728,13 @@ msgid "Skip"
 msgstr "Bỏ qua"
 
 msgid "Skip Intro & Credits"
-msgstr "Bỏ qua intro và credit"
+msgstr "Bỏ qua phần mở đầu và phần cuối"
 
 msgid "Skip automatically"
 msgstr "Tự bỏ qua"
 
 msgid "Skip intro, credits or segment (the Skip button)"
-msgstr "Bỏ qua intro, credit hoặc đoạn (nút Bỏ qua)"
+msgstr "Bỏ qua phần mở đầu, phần cuối hoặc đoạn (nút Bỏ qua)"
 
 msgid "Skip segment"
 msgstr "Bỏ qua đoạn"
@@ -5224,7 +5224,7 @@ msgid "The visualizer shows while music or radio (no video) plays"
 msgstr "Hiệu ứng nhạc hiện khi nhạc hoặc radio (không video) đang phát"
 
 msgid "The {kind} of “{show}” will be skipped automatically (Settings → Skip Intro & Credits)"
-msgstr "{kind} của “{show}” sẽ được tự bỏ qua (Cài đặt → Bỏ qua intro và credit)"
+msgstr "{kind} của “{show}” sẽ được tự bỏ qua (Cài đặt → Bỏ qua phần mở đầu và phần cuối)"
 
 msgid "The {name} plugin is deprecated: built into Vivi {version}"
 msgstr "Plugin {name} đã lỗi thời: đã được tích hợp vào Vivi {version}"
@@ -5794,10 +5794,10 @@ msgid "connect to the internet"
 msgstr "kết nối internet"
 
 msgid "country"
-msgstr "đồng quê"
+msgstr "nhạc country"
 
 msgid "credits"
-msgstr "credit"
+msgstr "phần cuối"
 
 msgid "czech"
 msgstr "tiếng séc"
@@ -5878,7 +5878,7 @@ msgid "instrumental"
 msgstr "không lời"
 
 msgid "intro"
-msgstr "intro"
+msgstr "phần mở đầu"
 
 msgid "italian"
 msgstr "tiếng ý"
