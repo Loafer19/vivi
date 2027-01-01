@@ -1,7 +1,7 @@
 //! Downloadable plugin packages.
 //!
 //! A package is a zip with a `manifest.toml` at its root and an mpv Lua/JavaScript entry
-//! script (see `docs/plugins-architecture.md`). The catalog is `plugins/index.json` of
+//! script (see `docs/dev/plugins-architecture.md`). The catalog is `plugins/index.json` of
 //! <https://github.com/Loafer19/vivi-plugins>,
 //! served by the plugin marketplace at [`INDEX_URL`] (GitHub Pages copy of that repository at
 //! [`FALLBACK_INDEX_URL`]); package entries carry the download URL (a
@@ -511,7 +511,7 @@ pub struct PkgManifest {
     pub contributes: Option<Vec<super::contrib::Contribution>>,
     /// `secret` settings reach the package through a private file instead of mpv's
     /// `script-opts`, which mpv writes to its log (Vivi 0.13+; see
-    /// docs/plugins-architecture.md, "Secret settings").
+    /// docs/dev/plugins-architecture.md, "Secret settings").
     #[serde(default)]
     pub secrets_file: bool,
     /// Optional per-locale UI text overlays (`[l10n.<locale>]`).

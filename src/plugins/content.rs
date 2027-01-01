@@ -11,7 +11,7 @@
 //! Rows carry an optional `bar` (0–1) drawn as a native bar (no block characters), a
 //! `heading` row starts a section. The host keeps the latest content per package and
 //! surface for the session; Home shows the first [`HOME_ROWS`] rows, the drawer up to
-//! [`MAX_ROWS`]. See docs/plugins-architecture.md ("Host API for packages").
+//! [`MAX_ROWS`]. See docs/dev/plugins-architecture.md ("Host API for packages").
 
 use serde::Deserialize;
 use std::cell::RefCell;
