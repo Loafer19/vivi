@@ -62,6 +62,7 @@
                 ./LICENSE
                 ./src
                 ./ui
+                ./locales
                 ./assets
                 ./packaging/vivi.desktop
                 ./packaging/vivi.svg
