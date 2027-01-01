@@ -25,7 +25,7 @@ const META_VERSION: &str = "io.modelcontextprotocol/protocolVersion";
 const META_SUB: &str = "io.modelcontextprotocol/subscriptionId";
 /// Largest screenshot returned inline as image content.
 const MAX_IMAGE: u64 = 4 * 1024 * 1024;
-const INSTRUCTIONS: &str = "Controls the Vivi media player. Use get_status to see what is playing (subscribe to vivi://status for changes). Find media with search_library or list_recent, then open or playlist_add with a returned path. For radio and TV use search_streams, then open_network_stream with a returned URL. Plugins add their own commands: list_plugin_commands / run_plugin_command (they are also listed as plugin_* tools). open replaces the queue; ask the user before clearing or removing queue entries.";
+const INSTRUCTIONS: &str = "Controls the Vivi media player. Use get_status to see what is playing (subscribe to vivi://status for changes). Find media with search_library or list_recent, then open or playlist_add with a returned path. For radio and TV use search_streams, then open_network_stream with a returned URL. To save media to disk, download_start returns a download id immediately (http(s), magnet:?xt=urn:btih:, or a .torrent path or URL); poll download_status and stop it with download_cancel. A magnet or .torrent target with no torrent plugin returns plugin_missing. Plugins add their own commands: list_plugin_commands / run_plugin_command (they are also listed as plugin_* tools). open replaces the queue; ask the user before clearing or removing queue entries.";
 
 fn supported() -> Vec<&'static str> {
     std::iter::once(MODERN)
@@ -196,6 +196,30 @@ impl Tool {
     }
 }
 
+fn download_schema() -> Value {
+    let s = |d: &str| json!({ "type": "string", "description": d });
+    json!({
+        "type": "object",
+        "required": ["id", "url", "state", "progress", "bytes", "total_bytes", "speed", "path", "error", "plugin", "title", "paused", "eta"],
+        "properties": {
+            "id": s("Download id from download_start"),
+            "url": s("The url that was started"),
+            "state": { "type": "string", "enum": ["queued", "running", "done", "failed", "cancelled"],
+                "description": "queued: accepted, not transferring yet; running: transferring or paused (see paused); done: file is at path; failed: see error; cancelled: stopped" },
+            "progress": { "type": ["number", "null"], "description": "Percent complete, 0-100, or null when the size is unknown" },
+            "bytes": { "type": "integer", "description": "Bytes downloaded" },
+            "total_bytes": { "type": ["integer", "null"], "description": "Total bytes, or null when unknown" },
+            "speed": { "type": "integer", "description": "Bytes per second, 0 when not transferring" },
+            "path": s("Output file path, empty until the plugin reports one"),
+            "error": s("Empty unless state is failed or cancelled"),
+            "plugin": s("Plugin id the URL was routed to, empty until routing finishes"),
+            "title": s("Title from options or the plugin"),
+            "paused": { "type": "boolean", "description": "True when a running download is paused; state stays running" },
+            "eta": { "type": ["integer", "null"], "description": "Seconds left, or null when unknown" },
+        }
+    })
+}
+
 fn status_schema() -> Value {
     let s = |d: &str| json!({ "type": "string", "description": d });
     let n = |d: &str| json!({ "type": "number", "description": d });
@@ -331,6 +355,19 @@ fn tools() -> Vec<Tool> {
         tool("set_visualizer", "Music visualizer", "visualizer", "Music visualizer mode for music and radio without video (Music Visualizer plugin): give mode as a name (Disabled, Spectrometer, Scope, Spectrum, Envelope, Radial, Particles, Pitch, VU Meter; old names Cover, Mountain, Classic, Dots and Waveform still work), next or prev; optional style for Spectrum (Bars, LED, Mountain, Dots) or Radial (Rays, Cover). Without mode or style it only reports. Returns the mode, style, the lists and whether it is showing now. The choice is remembered.",
             json!({ "mode": { "type": "string", "minLength": 1 }, "style": { "type": "string", "minLength": 1 } }), &[]),
         // Screenshot
+        tool("download_start", "Start download", "download_start", "Start a download and return immediately (the call does not wait for the file). url: an http(s) media URL, a magnet:?xt=urn:btih:<40 hex or 32 base32> link, or a .torrent file path or http(s)/file URL. Optional target: an existing absolute directory (no \"..\"), forwarded to the plugin after the url. Optional options.title: display title until the plugin reports one. Routing is the Downloads panel paste-a-link field (downloads.url): magnet links and .torrent files go to the torrent plugin. Returns the download_status object with state \"queued\" and a new id. States: queued (accepted, not transferring yet), running (transferring; paused is true when the plugin paused it), done (file is at path), failed (see error), cancelled (stopped). Ids last until Vivi exits. A magnet or .torrent target with no enabled torrent plugin returns a structured plugin_missing error (error, plugin \"torrent-streaming\", message) and does not start a download. Unknown options fields, a bad url, and a missing torrent file are errors.",
+            json!({
+                "url": { "type": "string", "minLength": 1, "description": "http(s) media URL, magnet:?xt=urn:btih:<hex|base32> link, or .torrent path or URL" },
+                "target": { "type": "string", "description": "Existing absolute directory to pass to the plugin (optional; no ..)" },
+                "options": { "type": "object", "description": "Optional. title (string, at most 200 characters) is shown until the plugin reports one. Other keys are rejected.",
+                    "properties": { "title": { "type": "string", "maxLength": 200 } }, "additionalProperties": false }
+            }), &["url"]).repeats().web().out(download_schema()),
+        tool("download_status", "Download status", "download_status", "Status of one download from download_start. Returns state (queued, running, done, failed, cancelled), progress (percent 0-100, or null when the size is unknown), bytes (downloaded), total_bytes (null when unknown), speed (bytes per second, 0 when idle), path (output file, empty until known), error (empty unless failed or cancelled), plugin (empty until routing finishes), title, url, paused (true when a running download is paused; state stays running), eta (seconds left, or null). Unknown id is an error. Ids last until Vivi exits.",
+            json!({ "id": { "type": "string", "minLength": 1, "description": "Download id from download_start" } }), &["id"]).ro().out(download_schema()),
+        tool("download_cancel", "Cancel download", "download_cancel", "Cancel a download from download_start. A queued or running download moves to cancelled (the plugin is asked to stop; a queued row is marked cancelled immediately). done, failed or already cancelled downloads are returned unchanged. Unknown id is an error. Cancelling twice is safe.",
+            json!({ "id": { "type": "string", "minLength": 1, "description": "Download id from download_start" } }), &["id"]).out(download_schema()),
+        tool("download_list", "List downloads", "download_list", "Downloads started with download_start in this Vivi session, newest first. Each item has the download_status fields: id, url, state (queued, running, done, failed, cancelled), progress, bytes, total_bytes, speed, path, error, plugin, title, paused, eta. Ids last until Vivi exits.",
+            none.clone(), &[]).ro().paged("downloads"),
         tool("screenshot", "Screenshot", "screenshot", "Capture the current video frame. Returns the image (so you can see it) and the saved file path. save: false returns the image without keeping a file. Default folder: Settings → Video → screenshot folder. Errors on audio-only items.",
             json!({ "mode": { "type": "string", "enum": ["subtitles", "video", "window"], "description": "subtitles (default): video + subtitles; video: video only; window: as shown" },
                     "path": { "type": "string", "description": "Absolute output file (.png / .jpg / .webp); optional; must not exist unless overwrite" },
