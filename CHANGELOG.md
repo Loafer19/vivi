@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Added
+- **Interface language: Vietnamese**: choose *Tiếng Việt* in **Settings → General → Interface language**; *System* picks it up on `vi` locales (#162).
 - **Interface language: Brazilian Portuguese**: choose *Português (Brasil)* in **Settings → General → Interface language**; *System* picks it up on `pt_BR` locales (#161). Thanks to @tassiovirginio for the Brazilian Portuguese localization (#161).
 
 ### Security

@@ -1,0 +1,6512 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: vivi\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Vivi-Autonym: Tiếng Việt\n"
+
+
+msgid " · could not save next to the video ({})"
+msgstr " · không lưu được cạnh video ({})"
+
+msgid " · saved as {}"
+msgstr " · đã lưu thành {}"
+
+msgid "(optional)"
+msgstr "(không bắt buộc)"
+
+msgid "- / =  pitch ±1 st   ·   0  reset   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
+msgstr "- / =  cao độ ±1 st   ·   0  đặt lại   ·   L  Tắt / Văn bản / Karaoke   ·   Ctrl L  tìm kiếm"
+
+msgid ".lrc file"
+msgstr "Tệp .lrc"
+
+msgid "0 picks the number automatically."
+msgstr "0 sẽ tự chọn số."
+
+msgid "1.0 is the normal size."
+msgstr "1.0 là kích thước bình thường."
+
+msgid "100 is the bottom edge of the picture; lower values move subtitles up."
+msgstr "100 là mép dưới của hình; giá trị nhỏ hơn đẩy phụ đề lên trên."
+
+msgid "15 min"
+msgstr "15 phút"
+
+msgid "1:1 Original"
+msgstr "1:1 Gốc"
+
+msgid "24 hours"
+msgstr "24 giờ"
+
+msgid "30 min"
+msgstr "30 phút"
+
+msgid "3–6 min"
+msgstr "3–6 phút"
+
+msgid "6 hours"
+msgstr "6 giờ"
+
+msgid "60 min"
+msgstr "60 phút"
+
+msgid "7 days"
+msgstr "7 ngày"
+
+msgid "80s"
+msgstr "Thập niên 80"
+
+msgid "90s"
+msgstr "Thập niên 90"
+
+msgid "A = {}, set B"
+msgstr "A = {}, đặt B"
+
+msgid "A double-click also counts as two clicks."
+msgstr "Một cú nháy đúp cũng được tính là hai lần nhấp."
+
+msgid "A fast, minimal media player built on mpv. Plays nearly anything, remembers your place, and stays out of your way."
+msgstr "Trình phát đa phương tiện nhanh, gọn, xây trên mpv. Phát gần như mọi thứ, nhớ chỗ bạn dừng và không làm phiền."
+
+msgid "A few keys worth knowing"
+msgstr "Một vài phím đáng nhớ"
+
+msgid "A playlist called “{}” already exists."
+msgstr "Đã có danh sách phát tên “{}”."
+
+msgid "A-B Loop"
+msgstr "Lặp A-B"
+
+msgid "A-B loop cleared"
+msgstr "Đã xóa vòng lặp A-B"
+
+msgid "A-B loop: clear"
+msgstr "Vòng lặp A-B: xóa"
+
+msgid "A-B loop: nudge the last set point by one frame"
+msgstr "Vòng lặp A-B: dịch điểm vừa đặt một khung hình"
+
+msgid "A-B loop: set A / set B / clear"
+msgstr "Vòng lặp A-B: đặt A / đặt B / xóa"
+
+msgid "A-B loop: set A here"
+msgstr "Vòng lặp A-B: đặt A tại đây"
+
+msgid "A-B loop: set B here"
+msgstr "Vòng lặp A-B: đặt B tại đây"
+
+msgid "A-B loop: {}"
+msgstr "Vòng lặp A-B: {}"
+
+msgid "AI agents and scripts"
+msgstr "Tác nhân AI và tập lệnh"
+
+msgid "About"
+msgstr "Giới thiệu"
+
+msgid "About vivi"
+msgstr "Giới thiệu về vivi"
+
+msgid "Accent color"
+msgstr "Màu nhấn"
+
+msgid "Accent colour {}"
+msgstr "Màu nhấn {}"
+
+msgid "AcoustID API key"
+msgstr "Khóa API AcoustID"
+
+msgid "AcoustID match from the plugin: looking up MusicBrainz…"
+msgstr "Khớp AcoustID từ plugin: đang tra MusicBrainz…"
+
+msgid "AcoustID: no match for the fingerprint"
+msgstr "AcoustID: không khớp dấu vân tay"
+
+msgid "Actions"
+msgstr "Hành động"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Add Audio Tracks"
+msgstr "Thêm rãnh âm thanh"
+
+msgid "Add Audio Track…"
+msgstr "Thêm rãnh âm thanh…"
+
+msgid "Add File"
+msgstr "Thêm tệp"
+
+msgid "Add Folder"
+msgstr "Thêm thư mục"
+
+msgid "Add Subtitle File…"
+msgstr "Thêm tệp phụ đề…"
+
+msgid "Add Subtitle Tracks"
+msgstr "Thêm rãnh phụ đề"
+
+msgid "Add Subtitles"
+msgstr "Thêm phụ đề"
+
+msgid "Add a folder to the library"
+msgstr "Thêm thư mục vào thư viện"
+
+msgid "Add a vivi-mcp entry to {path} (a .bak backup is kept)."
+msgstr "Thêm mục vivi-mcp vào {path} (giữ bản sao .bak)."
+
+msgid "Add audio track"
+msgstr "Thêm rãnh âm thanh"
+
+msgid "Add audio tracks"
+msgstr "Thêm các rãnh âm thanh"
+
+msgid "Add bookmark"
+msgstr "Thêm dấu trang"
+
+msgid "Add bookmark (Ctrl+B)"
+msgstr "Thêm dấu trang (Ctrl+B)"
+
+msgid "Add files"
+msgstr "Thêm tệp"
+
+msgid "Add files or drop them on the window."
+msgstr "Thêm tệp hoặc thả chúng vào cửa sổ."
+
+msgid "Add files to the playlist"
+msgstr "Thêm tệp vào danh sách phát"
+
+msgid "Add files to the queue"
+msgstr "Thêm tệp vào hàng đợi"
+
+msgid "Add file…"
+msgstr "Thêm tệp…"
+
+msgid "Add folder"
+msgstr "Thêm thư mục"
+
+msgid "Add folders"
+msgstr "Thêm các thư mục"
+
+msgid "Add folders in Settings → Library, or open a file to start this collection."
+msgstr "Thêm thư mục trong Cài đặt → Thư viện, hoặc mở một tệp để bắt đầu bộ sưu tập này."
+
+msgid "Add folder…"
+msgstr "Thêm thư mục…"
+
+msgid "Add library folder"
+msgstr "Thêm thư mục thư viện"
+
+msgid "Add recent stream {}"
+msgstr "Thêm luồng gần đây {}"
+
+msgid "Add subtitle file"
+msgstr "Thêm tệp phụ đề"
+
+msgid "Add subtitle tracks"
+msgstr "Thêm các rãnh phụ đề"
+
+msgid "Add subtitles"
+msgstr "Thêm phụ đề"
+
+msgid "Add the folders that hold your videos and music. Vivi scans them, including sub-folders."
+msgstr "Thêm các thư mục chứa video và nhạc. Vivi quét chúng, kể cả thư mục con."
+
+msgid "Add to My playlists"
+msgstr "Thêm vào Danh sách của tôi"
+
+msgid "Add to Playlist"
+msgstr "Thêm vào danh sách phát"
+
+msgid "Add to Queue"
+msgstr "Thêm vào hàng đợi"
+
+msgid "Add to favorites"
+msgstr "Thêm vào yêu thích"
+
+msgid "Add to queue"
+msgstr "Thêm vào hàng đợi"
+
+msgid "Add to queue: {}"
+msgstr "Thêm vào hàng đợi: {}"
+
+msgid "Add {}"
+msgstr "Thêm {}"
+
+msgid "Added to My playlists. It refreshes itself; see the My playlists source."
+msgstr "Đã thêm vào Danh sách của tôi. Danh sách tự làm mới; xem nguồn Danh sách của tôi."
+
+msgid "Added to the ReplayGain value."
+msgstr "Đã cộng vào giá trị ReplayGain."
+
+msgid "Added to “{}”"
+msgstr "Đã thêm vào “{}”"
+
+msgid "Added {artist} — {title} to the queue"
+msgstr "Đã thêm {artist} — {title} vào hàng đợi"
+
+msgid "Added {artist} — {title} to the queue (downloaded copy)"
+msgstr "Đã thêm {artist} — {title} vào hàng đợi (bản đã tải)"
+
+msgid "Added {n} item to the queue"
+msgid_plural "Added {n} items to the queue"
+msgstr[0] "Đã thêm {n} mục vào hàng đợi"
+
+msgid "Added {} to the queue"
+msgstr "Đã thêm {} vào hàng đợi"
+
+msgid "Added “{}” to the queue"
+msgstr "Đã thêm “{}” vào hàng đợi"
+
+msgid "Adds LRCLIB lyrics to the review: MP3 gets SYLT + USLT, FLAC/Ogg/Opus a LYRICS comment, M4A ©lyr (LRC text)."
+msgstr "Thêm lời LRCLIB vào phần xem lại: MP3 nhận SYLT + USLT, FLAC/Ogg/Opus nhận chú thích LYRICS, M4A nhận ©lyr (văn bản LRC)."
+
+msgid "Adjustments"
+msgstr "Tinh chỉnh"
+
+msgid "Advanced Options"
+msgstr "Tùy chọn nâng cao"
+
+msgid "After N items"
+msgstr "Sau N mục"
+
+msgid "After a delay"
+msgstr "Sau một khoảng chờ"
+
+msgid "After you skip an intro or credits by hand, the button offers to skip them automatically for that show from now on."
+msgstr "Sau khi bạn tự bỏ qua intro hoặc credit, nút sẽ đề nghị tự bỏ qua chúng cho chương trình đó từ nay về sau."
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Album A-Z"
+msgstr "Album A-Z"
+
+msgid "Album Z-A"
+msgstr "Album Z-A"
+
+msgid "Album art"
+msgstr "Ảnh bìa album"
+
+msgid "Album art: the visuals take up to five main colors of the playing song's cover (a gradient from bass to treble), made readable on the theme; a cover with one clear color gives that color, and covers without one (black and white, grey) keep the theme accent. Frequency: a hue per frequency, warm bass to cool treble."
+msgstr "Ảnh bìa: hình ảnh lấy tối đa năm màu chính từ bìa bài đang phát (chuyển sắc từ tiếng trầm sang tiếng cao), chỉnh cho dễ đọc trên chủ đề; bìa có một màu rõ thì dùng màu đó, bìa không có (đen trắng, xám) giữ màu nhấn của chủ đề. Tần số: một sắc cho mỗi tần số, trầm ấm đến cao mát."
+
+msgid "Album artist"
+msgstr "Nghệ sĩ album"
+
+msgid "Album: {}"
+msgstr "Album: {}"
+
+msgid "Albums"
+msgstr "Album"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "All / Marketplace"
+msgstr "Tất cả / Cửa hàng"
+
+msgid "All files"
+msgstr "Mọi tệp"
+
+msgid "All shortcuts: press ? at any time."
+msgstr "Mọi phím tắt: nhấn ? bất cứ lúc nào."
+
+msgid "All sources"
+msgstr "Mọi nguồn"
+
+msgid "Allow & install"
+msgstr "Cho phép và cài đặt"
+
+msgid "Allow AI agents and scripts"
+msgstr "Cho phép tác nhân AI và tập lệnh"
+
+msgid "Already bookmarked at {}"
+msgstr "Đã có dấu trang tại {}"
+
+msgid "Already in My playlists"
+msgstr "Đã có trong Danh sách của tôi"
+
+msgid "Already in the download queue"
+msgstr "Đã có trong hàng đợi tải xuống"
+
+msgid "Also add files whose names start with a dot."
+msgstr "Cũng thêm các tệp có tên bắt đầu bằng dấu chấm."
+
+msgid "Also store lyrics found on LRCLIB with the song: a .lrc file next to it (never replaces one) or embedded in its tags (a tag backup is kept, Auto-tagger → Restore)."
+msgstr "Cũng lưu lời tìm thấy trên LRCLIB cùng bài hát: tệp .lrc bên cạnh (không thay tệp đã có) hoặc nhúng vào thẻ (giữ bản sao thẻ, Gắn thẻ tự động → Khôi phục)."
+
+msgid "Alternatives: {}"
+msgstr "Phương án khác: {}"
+
+msgid "Always"
+msgstr "Luôn luôn"
+
+msgid "Always (fastest, lowest quality)"
+msgstr "Luôn luôn (nhanh nhất, chất lượng thấp nhất)"
+
+msgid "Always skip the {} of this show"
+msgstr "Luôn bỏ qua {} của chương trình này"
+
+msgid "Ambient"
+msgstr "Ambient"
+
+msgid "Animation"
+msgstr "Hoạt hình"
+
+msgid "Another plugin is being installed"
+msgstr "Một plugin khác đang được cài"
+
+msgid "Any bitrate"
+msgstr "Mọi tốc độ bit"
+
+msgid "Any country"
+msgstr "Mọi quốc gia"
+
+msgid "Any genre"
+msgstr "Mọi thể loại"
+
+msgid "Any group"
+msgstr "Mọi nhóm"
+
+msgid "Any key"
+msgstr "Mọi phím"
+
+msgid "Any key shows the controls for the whole delay. Seek and volume keys can show them for about a second and a half instead, and other keys not at all."
+msgstr "Mọi phím đều hiện điều khiển trong suốt khoảng chờ. Phím tua và âm lượng có thể chỉ hiện khoảng một giây rưỡi, các phím khác thì không."
+
+msgid "Any language"
+msgstr "Mọi ngôn ngữ"
+
+msgid "Any length"
+msgstr "Mọi độ dài"
+
+msgid "Any licence"
+msgstr "Mọi giấy phép"
+
+msgid "Any mood"
+msgstr "Mọi tâm trạng"
+
+msgid "Any mouse movement"
+msgstr "Mọi chuyển động chuột"
+
+msgid "App"
+msgstr "Ứng dụng"
+
+msgid "AppImage"
+msgstr "AppImage"
+
+msgid "Appearance"
+msgstr "Diện mạo"
+
+msgid "Apply all"
+msgstr "Áp dụng tất cả"
+
+msgid "Apply field"
+msgstr "Áp dụng trường"
+
+msgid "Apply selected"
+msgstr "Áp dụng mục đã chọn"
+
+msgid "Arabic"
+msgstr "Tiếng Ả Rập"
+
+msgid "Artist"
+msgstr "Nghệ sĩ"
+
+msgid "Artist (optional)"
+msgstr "Nghệ sĩ (không bắt buộc)"
+
+msgid "Artist A-Z"
+msgstr "Nghệ sĩ A-Z"
+
+msgid "Artist Z-A"
+msgstr "Nghệ sĩ Z-A"
+
+msgid "Artist: {}"
+msgstr "Nghệ sĩ: {}"
+
+msgid "Artists"
+msgstr "Nghệ sĩ"
+
+msgid "Ask GitHub for a newer Vivi release when Vivi starts. Nothing else is sent. Settings → About can also check now."
+msgstr "Hỏi GitHub về bản Vivi mới hơn khi Vivi khởi động. Không gửi gì khác. Cài đặt → Giới thiệu cũng có thể kiểm tra ngay."
+
+msgid "Asking more sources and fetching cover art…"
+msgstr "Đang hỏi thêm nguồn và lấy ảnh bìa…"
+
+msgid "Aspect Ratio"
+msgstr "Tỷ lệ khung hình"
+
+msgid "Aspect ratio"
+msgstr "Tỷ lệ khung hình"
+
+msgid "Attack"
+msgstr "Siết"
+
+msgid "Attribution (Copy credit; also saved in the tags and a .licence.txt):"
+msgstr "Ghi công (Sao chép ghi công; cũng lưu trong thẻ và tệp .licence.txt):"
+
+msgid "Attribution copied to the clipboard"
+msgstr "Đã sao chép ghi công vào bộ nhớ tạm"
+
+msgid "Audio"
+msgstr "Âm thanh"
+
+msgid "Audio Delay"
+msgstr "Độ trễ âm thanh"
+
+msgid "Audio Settings…"
+msgstr "Cài đặt âm thanh…"
+
+msgid "Audio Visualizer"
+msgstr "Hiệu ứng nhạc"
+
+msgid "Audio menu"
+msgstr "Menu âm thanh"
+
+msgid "Audio only"
+msgstr "Chỉ âm thanh"
+
+msgid "Audio visualizer"
+msgstr "Hiệu ứng nhạc"
+
+msgid "Audio visualizer, {}"
+msgstr "Hiệu ứng nhạc, {}"
+
+msgid "Audio: {}"
+msgstr "Âm thanh: {}"
+
+msgid "Australia"
+msgstr "Úc"
+
+msgid "Austria"
+msgstr "Áo"
+
+msgid "Auto"
+msgstr "Tự động"
+
+msgid "Auto pre-amp / prevent clipping"
+msgstr "Tự chỉnh tiền khuếch đại / chống vỡ tiếng"
+
+msgid "Auto-hide"
+msgstr "Tự ẩn"
+
+msgid "Auto-load exact matches"
+msgstr "Tự tải bản khớp chính xác"
+
+msgid "Auto-sync (plugin)"
+msgstr "Tự đồng bộ (plugin)"
+
+msgid "Auto-sync to audio"
+msgstr "Tự đồng bộ theo âm thanh"
+
+msgid "Auto-tag the playing file"
+msgstr "Gắn thẻ tự động tệp đang phát"
+
+msgid "Auto-tag this file…"
+msgstr "Gắn thẻ tự động tệp này…"
+
+msgid "Auto-tagger"
+msgstr "Gắn thẻ tự động"
+
+msgid "Auto-tagger · Done"
+msgstr "Gắn thẻ tự động · Xong"
+
+msgid "Auto-tagger · Review changes"
+msgstr "Gắn thẻ tự động · Xem lại thay đổi"
+
+msgid "Auto-tagger: could not clear the cache: {}"
+msgstr "Gắn thẻ tự động: không xóa được bộ nhớ đệm: {}"
+
+msgid "Auto-tagger: forgot the cached results of {}"
+msgstr "Gắn thẻ tự động: đã quên kết quả đệm của {}"
+
+msgid "Auto-tagger: identifying untagged songs needs an AcoustID key (Extensions → Auto-tagger)"
+msgstr "Gắn thẻ tự động: nhận diện bài chưa có thẻ cần khóa AcoustID (Tiện ích mở rộng → Gắn thẻ tự động)"
+
+msgid "Auto-tagger: the identified file is gone"
+msgstr "Gắn thẻ tự động: tệp đã nhận diện không còn"
+
+msgid "Auto-tagger: {tagged} tagged, {failed} failed"
+msgstr "Gắn thẻ tự động: đã gắn thẻ {tagged}, thất bại {failed}"
+
+msgid "Auto-tagger: {} tagged"
+msgstr "Gắn thẻ tự động: đã gắn thẻ {}"
+
+msgid "Auto-tag…"
+msgstr "Gắn thẻ tự động…"
+
+msgid "Automatic"
+msgstr "Tự động"
+
+msgid "Automatic (any method)"
+msgstr "Tự động (mọi cách)"
+
+msgid "Automatic (safe)"
+msgstr "Tự động (an toàn)"
+
+msgid "Available items"
+msgstr "Mục có sẵn"
+
+msgid "Available plugins"
+msgstr "Plugin có sẵn"
+
+msgid "B = {}, set A"
+msgstr "B = {}, đặt A"
+
+msgid "BOTTOM BAR  (left → right)"
+msgstr "THANH DƯỚI  (trái → phải)"
+
+msgid "BUILD"
+msgstr "BẢN DỰNG"
+
+msgid "Back"
+msgstr "Quay lại"
+
+msgid "Back 10 s"
+msgstr "Lùi 10 giây"
+
+msgid "Back 10s"
+msgstr "Lùi 10 giây"
+
+msgid "Back button (4)"
+msgstr "Nút lùi (4)"
+
+msgid "Back to the player"
+msgstr "Về trình phát"
+
+msgid "Back to {}"
+msgstr "Quay lại {}"
+
+msgid "Background"
+msgstr "Nền"
+
+msgid "Backups kept in ~/.local/share/vivi/tag-backups · Undo restores tags, covers and names"
+msgstr "Bản sao lưu nằm trong ~/.local/share/vivi/tag-backups · Hoàn tác khôi phục thẻ, ảnh bìa và tên"
+
+msgid "Backward 10s"
+msgstr "Lùi 10 giây"
+
+msgid "Banding Removal Radius"
+msgstr "Bán kính khử dải màu"
+
+msgid "Bar"
+msgstr "Thanh"
+
+msgid "Bar density"
+msgstr "Mật độ cột"
+
+msgid "Bars"
+msgstr "Cột"
+
+msgid "Bass"
+msgstr "Tiếng trầm"
+
+msgid "Behind the lyrics: None, blurred breathing Cover art, or any music visualizer mode dimmed under the text."
+msgstr "Phía sau lời: Không, Ảnh bìa mờ thở nhẹ, hoặc bất kỳ chế độ hiệu ứng nhạc nào được làm mờ dưới chữ."
+
+msgid "Belgium"
+msgstr "Bỉ"
+
+msgid "Best available"
+msgstr "Tốt nhất hiện có"
+
+msgid "Best match"
+msgstr "Khớp nhất"
+
+msgid "Between tracks"
+msgstr "Giữa các bài"
+
+msgid "Bg"
+msgstr "Nền"
+
+msgid "Bitrate: {} kbps"
+msgstr "Tốc độ bit: {} kbps"
+
+msgid "Bold"
+msgstr "Đậm"
+
+msgid "Bookmark"
+msgstr "Dấu trang"
+
+msgid "Bookmark at {}"
+msgstr "Dấu trang tại {}"
+
+msgid "Bookmark name"
+msgstr "Tên dấu trang"
+
+msgid "Bookmark note"
+msgstr "Ghi chú dấu trang"
+
+msgid "Bookmarked {}"
+msgstr "Đã đánh dấu {}"
+
+msgid "Bookmarks"
+msgstr "Dấu trang"
+
+msgid "Border around the letters."
+msgstr "Viền quanh chữ."
+
+msgid "Bottom"
+msgstr "Dưới"
+
+msgid "Brazil"
+msgstr "Brasil"
+
+msgid "Brightens or darkens the mid-tones."
+msgstr "Làm sáng hoặc tối các tông giữa."
+
+msgid "Brightness"
+msgstr "Độ sáng"
+
+msgid "Browse"
+msgstr "Duyệt"
+
+msgid "Browser view"
+msgstr "Khung duyệt"
+
+msgid "Browse…"
+msgstr "Duyệt…"
+
+msgid "Buffer: {} s"
+msgstr "Bộ đệm: {} giây"
+
+msgid "Buffering"
+msgstr "Đang đệm"
+
+msgid "Buffering. {}"
+msgstr "Đang đệm. {}"
+
+msgid "Buffering…"
+msgstr "Đang đệm…"
+
+msgid "Build date"
+msgstr "Ngày dựng"
+
+msgid "Built-in"
+msgstr "Có sẵn"
+
+msgid "Built-in (tags, cover, licence)"
+msgstr "Có sẵn (thẻ, ảnh bìa, giấy phép)"
+
+msgid "Built-in saves tags, cover, licence and attribution. Offline Downloads (plugin) adds the file to its queue instead, without tags."
+msgstr "Có sẵn lưu thẻ, ảnh bìa, giấy phép và ghi công. Tải ngoại tuyến (plugin) thêm tệp vào hàng đợi của nó, không kèm thẻ."
+
+msgid "Buttons on the video"
+msgstr "Nút trên video"
+
+msgid "CC0 / public domain"
+msgstr "CC0 / phạm vi công cộng"
+
+msgid "CREDITS"
+msgstr "GHI CÔNG"
+
+msgid "Cache"
+msgstr "Bộ nhớ đệm"
+
+msgid "Can {}"
+msgstr "Có thể {}"
+
+msgid "Canada"
+msgstr "Canada"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Cancelled"
+msgstr "Đã hủy"
+
+msgid "Cancelled · {}"
+msgstr "Đã hủy · {}"
+
+msgid "Cancelled “{}”"
+msgstr "Đã hủy “{}”"
+
+msgid "Cartoon"
+msgstr "Hoạt hình"
+
+msgid "Catalog updated: {n} plugin, everything is up to date"
+msgid_plural "Catalog updated: {n} plugins, everything is up to date"
+msgstr[0] "Đã cập nhật danh mục: {n} plugin, tất cả đều mới nhất"
+
+msgid "Catalog: {url}. Last checked {when}."
+msgstr "Danh mục: {url}. Lần kiểm tra gần nhất {when}."
+
+msgid "Changed"
+msgstr "Đã đổi"
+
+msgid "Changelog"
+msgstr "Nhật ký thay đổi"
+
+msgid "Changes undone"
+msgstr "Đã hoàn tác các thay đổi"
+
+msgid "Channel name; the filters pick a country or category"
+msgstr "Tên kênh; bộ lọc chọn quốc gia hoặc danh mục"
+
+msgid "Channel or station name, e.g. news, jazz, bbc"
+msgstr "Tên kênh hoặc đài, ví dụ news, jazz, bbc"
+
+msgid "Chapter {}: {}"
+msgstr "Chương {}: {}"
+
+msgid "Chapters"
+msgstr "Chương"
+
+msgid "Chapters named Intro, Opening, OP, Credits, Ending or ED. Markers like “End of intro” and post-credits scenes are not skipped."
+msgstr "Các chương tên Intro, Opening, OP, Credits, Ending hoặc ED. Mốc như “End of intro” và cảnh sau credit thì không bị bỏ qua."
+
+msgid "Chapters saved to {}"
+msgstr "Đã lưu chương vào {}"
+
+msgid "Character set of text subtitles; Detect automatically suits most files. Change it when letters show up garbled."
+msgstr "Bộ ký tự của phụ đề chữ; Tự nhận dạng phù hợp với hầu hết tệp. Đổi khi chữ bị lỗi."
+
+msgid "Check automatically on startup"
+msgstr "Tự kiểm tra khi khởi động"
+
+msgid "Check for plugin updates daily"
+msgstr "Kiểm tra cập nhật plugin mỗi ngày"
+
+msgid "Check for updates"
+msgstr "Kiểm tra cập nhật"
+
+msgid "Check for updates automatically"
+msgstr "Tự kiểm tra cập nhật"
+
+msgid "Check now"
+msgstr "Kiểm tra ngay"
+
+msgid "Checking for plugin updates…"
+msgstr "Đang kiểm tra cập nhật plugin…"
+
+msgid "Checking for updates…"
+msgstr "Đang kiểm tra cập nhật…"
+
+msgid "Checking…"
+msgstr "Đang kiểm tra…"
+
+msgid "Chinese"
+msgstr "Tiếng Trung"
+
+msgid "Chinese (GB18030)"
+msgstr "Tiếng Trung (GB18030)"
+
+msgid "Choose a folder…"
+msgstr "Chọn thư mục…"
+
+msgid "Choose an audio file or a folder"
+msgstr "Chọn một tệp âm thanh hoặc một thư mục"
+
+msgid "Choose cover image"
+msgstr "Chọn ảnh bìa"
+
+msgid "Choose download folder"
+msgstr "Chọn thư mục tải xuống"
+
+msgid "Choose file…"
+msgstr "Chọn tệp…"
+
+msgid "Choose folder"
+msgstr "Chọn thư mục"
+
+msgid "Choose folder: {}"
+msgstr "Chọn thư mục: {}"
+
+msgid "Choose, order and remove bottom-bar buttons."
+msgstr "Chọn, sắp xếp và gỡ các nút trên thanh dưới."
+
+msgid "Choose…"
+msgstr "Chọn…"
+
+msgid "Cividis"
+msgstr "Cividis"
+
+msgid "Classic"
+msgstr "Cổ điển"
+
+msgid "Classic (full width on top)"
+msgstr "Cổ điển (đầy chiều ngang ở trên)"
+
+msgid "Classical"
+msgstr "Cổ điển"
+
+msgid "Claude Desktop, Cursor and VS Code were not found. Add vivi-mcp by hand from viviplayer.app/ai-agents.html, or with the Add to Cursor / Add to VS Code buttons there."
+msgstr "Không thấy Claude Desktop, Cursor và VS Code. Thêm vivi-mcp thủ công từ viviplayer.app/ai-agents.html, hoặc bằng nút Add to Cursor / Add to VS Code ở đó."
+
+msgid "Clear"
+msgstr "Xóa"
+
+msgid "Clear A-B range"
+msgstr "Xóa khoảng A-B"
+
+msgid "Clear Progress"
+msgstr "Xóa tiến trình"
+
+msgid "Clear Queue"
+msgstr "Xóa hàng đợi"
+
+msgid "Clear Recent"
+msgstr "Xóa gần đây"
+
+msgid "Clear URL history"
+msgstr "Xóa lịch sử URL"
+
+msgid "Clear bookmarks"
+msgstr "Xóa dấu trang"
+
+msgid "Clear cache"
+msgstr "Xóa bộ nhớ đệm"
+
+msgid "Clear finished"
+msgstr "Xóa mục đã xong"
+
+msgid "Clear history"
+msgstr "Xóa lịch sử"
+
+msgid "Clear image cache"
+msgstr "Xóa bộ nhớ đệm ảnh"
+
+msgid "Clear play history"
+msgstr "Xóa lịch sử phát"
+
+msgid "Clear queue"
+msgstr "Xóa hàng đợi"
+
+msgid "Clear recent files"
+msgstr "Xóa tệp gần đây"
+
+msgid "Clear recent streams"
+msgstr "Xóa luồng gần đây"
+
+msgid "Clear resume positions"
+msgstr "Xóa vị trí xem tiếp"
+
+msgid "Clear search"
+msgstr "Xóa ô tìm"
+
+msgid "Clears its marked ranges and automatic skipping."
+msgstr "Xóa các khoảng đã đánh dấu và việc tự bỏ qua."
+
+msgid "Click a line to jump   ·   [  ]  offset ±0.1 s   ·   - / =  pitch ±1 st   ·   0  reset   ·   L  mode   ·   Ctrl L  search"
+msgstr "Nhấp một dòng để nhảy   ·   [  ]  lệch ±0.1 giây   ·   - / =  cao độ ±1 st   ·   0  đặt lại   ·   L  chế độ   ·   Ctrl L  tìm kiếm"
+
+msgid "Click a line to re-sync   ·   [  ]  fine-tune ±0.1 s   ·   Shift  ±0.5 s   ·   L  Off / Text / Karaoke"
+msgstr "Nhấp một dòng để đồng bộ lại   ·   [  ]  chỉnh ±0.1 giây   ·   Shift  ±0.5 giây   ·   L  Tắt / Văn bản / Karaoke"
+
+msgid "Click a line to sync"
+msgstr "Nhấp một dòng để đồng bộ"
+
+msgid "Click or Enter on the line being sung to sync   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
+msgstr "Nhấp hoặc Enter vào dòng đang hát để đồng bộ   ·   L  Tắt / Văn bản / Karaoke   ·   Ctrl L  tìm kiếm"
+
+msgid "Click the line being sung to sync the lyrics first"
+msgstr "Nhấp dòng đang hát để đồng bộ lời trước"
+
+msgid "Clock synchronisation"
+msgstr "Đồng bộ đồng hồ"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Close media"
+msgstr "Đóng media"
+
+msgid "Close media (Ctrl+W)"
+msgstr "Đóng media (Ctrl+W)"
+
+msgid "Close Equalizer"
+msgstr "Đóng bộ chỉnh âm"
+
+msgid "Close button"
+msgstr "Nút đóng"
+
+msgid "Close command palette"
+msgstr "Đóng bảng lệnh"
+
+msgid "Close drawer"
+msgstr "Đóng ngăn kéo"
+
+msgid "Close enlarged cover"
+msgstr "Đóng ảnh bìa phóng to"
+
+msgid "Close extensions"
+msgstr "Đóng tiện ích mở rộng"
+
+msgid "Close karaoke"
+msgstr "Đóng karaoke"
+
+msgid "Close panel"
+msgstr "Đóng bảng"
+
+msgid "Close settings"
+msgstr "Đóng cài đặt"
+
+msgid "Close the top dialog or panel, then leave miniplayer / fullscreen"
+msgstr "Đóng hộp thoại hoặc bảng trên cùng, rồi thoát trình phát nhỏ / toàn màn hình"
+
+msgid "Club"
+msgstr "Club"
+
+msgid "Codec"
+msgstr "Codec"
+
+msgid "Collapse Settings"
+msgstr "Thu gọn Cài đặt"
+
+msgid "Color"
+msgstr "Màu"
+
+msgid "Color Extraction"
+msgstr "Trích màu"
+
+msgid "Color Threshold"
+msgstr "Ngưỡng màu"
+
+msgid "Colors"
+msgstr "Màu"
+
+msgid "Colors & effects"
+msgstr "Màu và hiệu ứng"
+
+msgid "Comedy"
+msgstr "Hài"
+
+msgid "Coming soon"
+msgstr "Sắp có"
+
+msgid "Comma-separated codes, e.g. en,uk (also picked in the dialog)."
+msgstr "Mã cách nhau bằng dấu phẩy, ví dụ en,uk (cũng chọn được trong hộp thoại)."
+
+msgid "Command palette"
+msgstr "Bảng lệnh"
+
+msgid "Command palette (Ctrl+K)"
+msgstr "Bảng lệnh (Ctrl+K)"
+
+msgid "Comment"
+msgstr "Bình luận"
+
+msgid "Commercial use OK"
+msgstr "Được dùng thương mại"
+
+msgid "Commit"
+msgstr "Bản commit"
+
+msgid "Compact"
+msgstr "Gọn"
+
+msgid "Compact inline"
+msgstr "Gọn trên một dòng"
+
+msgid "Compressor"
+msgstr "Nén động"
+
+msgid "Cone"
+msgstr "Nón"
+
+msgid "Connect"
+msgstr "Kết nối"
+
+msgid "Connect to…"
+msgstr "Kết nối tới…"
+
+msgid "Connected"
+msgstr "Đã kết nối"
+
+msgid "Connected {name} to {path}"
+msgstr "Đã kết nối {name} với {path}"
+
+msgid "Contacts api.github.com once per launch. Off by default."
+msgstr "Liên hệ api.github.com một lần mỗi lần mở. Tắt theo mặc định."
+
+msgid "Context menu"
+msgstr "Menu ngữ cảnh"
+
+msgid "Continue Watching"
+msgstr "Xem tiếp"
+
+msgid "Continue every file where you left off."
+msgstr "Xem tiếp mỗi tệp ở chỗ bạn đã dừng."
+
+msgid "Continue watching"
+msgstr "Xem tiếp"
+
+msgid "Contrast"
+msgstr "Độ tương phản"
+
+msgid "Control"
+msgstr "Điều khiển"
+
+msgid "Control Vivi from a phone or tablet browser on the same network (QR pairing, PIN). Installs the Remote Control extension."
+msgstr "Điều khiển Vivi từ trình duyệt điện thoại hoặc máy tính bảng trên cùng mạng (ghép QR, PIN). Cài tiện ích Điều khiển từ xa."
+
+msgid "Control Vivi from a phone or tablet browser on the same network (QR pairing, PIN). The Remote Control extension is installed but off."
+msgstr "Điều khiển Vivi từ trình duyệt điện thoại hoặc máy tính bảng trên cùng mạng (ghép QR, PIN). Tiện ích Điều khiển từ xa đã cài nhưng đang tắt."
+
+msgid "Control bar (Customize Player)"
+msgstr "Thanh điều khiển (Tùy chỉnh trình phát)"
+
+msgid "Controls"
+msgstr "Điều khiển"
+
+msgid "Copied ✓"
+msgstr "Đã sao chép ✓"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Copy credit"
+msgstr "Sao chép ghi công"
+
+msgid "Copy system info"
+msgstr "Sao chép thông tin hệ thống"
+
+msgid "Copyright"
+msgstr "Bản quyền"
+
+msgid "Could not check for updates"
+msgstr "Không kiểm tra được cập nhật"
+
+msgid "Could not connect: {}"
+msgstr "Không kết nối được: {}"
+
+msgid "Could not embed lyrics: {}"
+msgstr "Không nhúng được lời: {}"
+
+msgid "Could not install {name}: {error}"
+msgstr "Không cài được {name}: {error}"
+
+msgid "Could not load the plugin catalog: {}"
+msgstr "Không tải được danh mục plugin: {}"
+
+msgid "Could not open {name}: {why}"
+msgstr "Không mở được {name}: {why}"
+
+msgid "Could not reach OpenSubtitles; check the internet connection"
+msgstr "Không liên hệ được OpenSubtitles; hãy kiểm tra kết nối internet"
+
+msgid "Could not roll back: {}"
+msgstr "Không hoàn phiên bản được: {}"
+
+msgid "Could not save lyrics: {}"
+msgstr "Không lưu được lời: {}"
+
+msgid "Could not save the playlist: {}"
+msgstr "Không lưu được danh sách phát: {}"
+
+msgid "Could not save: {}"
+msgstr "Không lưu được: {}"
+
+msgid "Could not uninstall {name}: {error}"
+msgstr "Không gỡ được {name}: {error}"
+
+msgid "Could not uninstall: {}"
+msgstr "Không gỡ được: {}"
+
+msgid "Count the songs and videos you play, on this computer only. Smart playlists such as Top this week and Most played are built from it."
+msgstr "Đếm bài hát và video bạn phát, chỉ trên máy này. Các danh sách phát thông minh như Hàng đầu tuần này và Phát nhiều nhất được dựng từ đó."
+
+msgid "Counting the current one"
+msgstr "Tính cả mục hiện tại"
+
+msgid "Country"
+msgstr "Quốc gia"
+
+msgid "Country or code, e.g. Ukraine or UA"
+msgstr "Quốc gia hoặc mã, ví dụ Ukraine hoặc UA"
+
+msgid "Cover"
+msgstr "Ảnh bìa"
+
+msgid "Cover art"
+msgstr "Ảnh bìa"
+
+msgid "Cover image"
+msgstr "Ảnh bìa"
+
+msgid "Cover:  embedded"
+msgstr "Ảnh bìa:  đã nhúng"
+
+msgid "Cover:  front cover from the Cover Art Archive, if there is one"
+msgstr "Ảnh bìa:  bìa trước từ Cover Art Archive, nếu có"
+
+msgid "Cover:  replaced"
+msgstr "Ảnh bìa:  đã thay"
+
+msgid "Create playlist"
+msgstr "Tạo danh sách phát"
+
+msgid "Credit the artist"
+msgstr "Ghi công nghệ sĩ"
+
+msgid "Crop"
+msgstr "Cắt khung"
+
+msgid "Crossfade (s)"
+msgstr "Chồng âm (giây)"
+
+msgid "Crossfeed"
+msgstr "Crossfeed"
+
+msgid "Culture"
+msgstr "Văn hóa"
+
+msgid "Current"
+msgstr "Hiện tại"
+
+msgid "Current\n{}"
+msgstr "Hiện tại\n{}"
+
+msgid "Current · {}"
+msgstr "Hiện tại · {}"
+
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+msgid "Customize"
+msgstr "Tùy chỉnh"
+
+msgid "Customize Home"
+msgstr "Tùy chỉnh Trang chủ"
+
+msgid "Customize Player"
+msgstr "Tùy chỉnh trình phát"
+
+msgid "Customize on Home"
+msgstr "Tùy chỉnh trên Trang chủ"
+
+msgid "Customize player"
+msgstr "Tùy chỉnh trình phát"
+
+msgid "Customize…"
+msgstr "Tùy chỉnh…"
+
+msgid "Cyrillic (Windows-1251)"
+msgstr "Kirin (Windows-1251)"
+
+msgid "Czechia"
+msgstr "Séc"
+
+msgid "Damp"
+msgstr "Giảm chấn"
+
+msgid "Dance"
+msgstr "Nhạc nhảy"
+
+msgid "Dark"
+msgstr "Tối"
+
+msgid "Data sources: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
+msgstr "Nguồn dữ liệu: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
+
+msgid "Date"
+msgstr "Ngày"
+
+msgid "Decode video on the graphics card. Automatic (safe) uses it where it is known to work; Off decodes on the processor."
+msgstr "Giải mã video trên card đồ họa. Tự động (an toàn) dùng ở nơi đã biết là chạy được; Tắt thì giải mã trên bộ xử lý."
+
+msgid "Decoding"
+msgstr "Đang giải mã"
+
+msgid "Decoding threads"
+msgstr "Luồng giải mã"
+
+msgid "Deezer / iTunes / Last.fm / Discogs / lyrics {i}/{total}…"
+msgstr "Deezer / iTunes / Last.fm / Discogs / lời {i}/{total}…"
+
+msgid "Default"
+msgstr "Mặc định"
+
+msgid "Default aspect"
+msgstr "Tỷ lệ mặc định"
+
+msgid "Default audio delay (s)"
+msgstr "Độ trễ âm thanh mặc định (giây)"
+
+msgid "Default playback speed"
+msgstr "Tốc độ phát mặc định"
+
+msgid "Deinterlacing"
+msgstr "Khử xen kẽ"
+
+msgid "Delay"
+msgstr "Độ trễ"
+
+msgid "Delay / Echo"
+msgstr "Độ trễ / Vang"
+
+msgid "Delay Time"
+msgstr "Thời gian trễ"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Delete Bookmark"
+msgstr "Xóa dấu trang"
+
+msgid "Delete Playlist"
+msgstr "Xóa danh sách phát"
+
+msgid "Delete Smart Playlist"
+msgstr "Xóa danh sách phát thông minh"
+
+msgid "Delete cached lyrics, including songs remembered as not found and your manual picks."
+msgstr "Xóa lời trong bộ nhớ đệm, gồm bài được nhớ là không tìm thấy và lựa chọn thủ công của bạn."
+
+msgid "Delete every saved bookmark and its saved frame (asks first)."
+msgstr "Xóa mọi dấu trang đã lưu và khung hình đã lưu (hỏi trước)."
+
+msgid "Delete playlist"
+msgstr "Xóa danh sách phát"
+
+msgid "Delete playlist {}"
+msgstr "Xóa danh sách phát {}"
+
+msgid "Delete {n} bookmark?"
+msgid_plural "Delete {n} bookmarks?"
+msgstr[0] "Xóa {n} dấu trang?"
+
+msgid "Delete {}"
+msgstr "Xóa {}"
+
+msgid "Deleted “{}”"
+msgstr "Đã xóa “{}”"
+
+msgid "Denmark"
+msgstr "Đan Mạch"
+
+msgid "Deprecated — {}"
+msgstr "Đã lỗi thời — {}"
+
+msgid "Deprecated: {}"
+msgstr "Đã lỗi thời: {}"
+
+msgid "Design inspired by Juxtopposed's VLC redesign."
+msgstr "Thiết kế lấy cảm hứng từ bản thiết kế lại VLC của Juxtopposed."
+
+msgid "Desktop notifications"
+msgstr "Thông báo trên màn hình"
+
+msgid "Desktop notifications from extensions"
+msgstr "Thông báo trên màn hình từ tiện ích mở rộng"
+
+msgid "Detect automatically"
+msgstr "Tự nhận dạng"
+
+msgid "Detect from chapter names"
+msgstr "Nhận từ tên chương"
+
+msgid "Diagnostics"
+msgstr "Chẩn đoán"
+
+msgid "Dialog"
+msgstr "Hộp thoại"
+
+msgid "Direct3D 11 (Windows)"
+msgstr "Direct3D 11 (Windows)"
+
+msgid "Disabled"
+msgstr "Đã tắt"
+
+msgid "Discard (stop and delete what was saved)"
+msgstr "Bỏ (dừng và xóa phần đã lưu)"
+
+msgid "Discarded"
+msgstr "Đã bỏ"
+
+msgid "Discarded: {}"
+msgstr "Đã bỏ: {}"
+
+msgid "Discogs token"
+msgstr "Mã thông báo Discogs"
+
+msgid "Discover free music"
+msgstr "Khám phá nhạc miễn phí"
+
+msgid "Dismiss"
+msgstr "Bỏ qua"
+
+msgid "Dismiss menu"
+msgstr "Đóng menu"
+
+msgid "Dismiss {}"
+msgstr "Bỏ qua {}"
+
+msgid "Dismiss: {}"
+msgstr "Bỏ qua: {}"
+
+msgid "Display"
+msgstr "Màn hình"
+
+msgid "Documentary"
+msgstr "Tài liệu"
+
+msgid "Don't save"
+msgstr "Không lưu"
+
+msgid "Don't show again"
+msgstr "Đừng hiện lại"
+
+msgid "Don't synchronise"
+msgstr "Không đồng bộ"
+
+msgid "Done"
+msgstr "Xong"
+
+msgid "Done · {}"
+msgstr "Xong · {}"
+
+msgid "Dots"
+msgstr "Chấm"
+
+msgid "Download"
+msgstr "Tải xuống"
+
+msgid "Download failed"
+msgstr "Tải xuống thất bại"
+
+msgid "Download finished"
+msgstr "Đã tải xong"
+
+msgid "Download folder"
+msgstr "Thư mục tải xuống"
+
+msgid "Download for offline"
+msgstr "Tải để xem ngoại tuyến"
+
+msgid "Download the front cover from the Cover Art Archive."
+msgstr "Tải ảnh bìa trước từ Cover Art Archive."
+
+msgid "Download the plugin catalog at most once a day when Vivi starts. Nothing else is sent."
+msgstr "Tải danh mục plugin tối đa một lần mỗi ngày khi Vivi khởi động. Không gửi gì khác."
+
+msgid "Download with"
+msgstr "Tải bằng"
+
+msgid "Download {}"
+msgstr "Tải xuống {}"
+
+msgid "Downloaded"
+msgstr "Đã tải"
+
+msgid "Downloaded lyrics"
+msgstr "Lời đã tải"
+
+msgid "Downloading {name} {version}…"
+msgstr "Đang tải {name} {version}…"
+
+msgid "Downloading “{title}” {pct}%"
+msgstr "Đang tải “{title}” {pct}%"
+
+msgid "Downloading…"
+msgstr "Đang tải…"
+
+msgid "Downloads"
+msgstr "Tải xuống"
+
+msgid "Downloads ({n} active)"
+msgid_plural "Downloads ({n} active)"
+msgstr[0] "Tải xuống ({n} đang chạy)"
+
+msgid "Downloads from Free Music, Offline Downloads and other extensions show up here."
+msgstr "Bản tải từ Nhạc miễn phí, Tải ngoại tuyến và các tiện ích khác hiện ở đây."
+
+msgid "Downloads panel"
+msgstr "Bảng tải xuống"
+
+msgid "Downloads panel button"
+msgstr "Nút bảng tải xuống"
+
+msgid "Downloads panel: paste a link"
+msgstr "Bảng tải xuống: dán một liên kết"
+
+msgid "Downloads to {}"
+msgstr "Tải xuống vào {}"
+
+msgid "Downloads: {}"
+msgstr "Tải xuống: {}"
+
+msgid "Drag files into the box or click here to select files."
+msgstr "Kéo tệp vào ô hoặc nhấp vào đây để chọn tệp."
+
+msgid "Drag sideways or use the move buttons"
+msgstr "Kéo ngang hoặc dùng nút di chuyển"
+
+msgid "Drag the handle or use the arrows. The switch hides a widget."
+msgstr "Kéo tay cầm hoặc dùng mũi tên. Công tắc ẩn một tiện ích."
+
+msgid "Drag to move {}"
+msgstr "Kéo để di chuyển {}"
+
+msgid "Drag to re-order {}"
+msgstr "Kéo để sắp xếp lại {}"
+
+msgid "Drop files"
+msgstr "Thả tệp"
+
+msgid "Drop frames when the system can't keep up"
+msgstr "Bỏ khung hình khi máy không theo kịp"
+
+msgid "Drop shadow under the text."
+msgstr "Đổ bóng dưới chữ."
+
+msgid "Dry"
+msgstr "Khô"
+
+msgid "Dry Mix"
+msgstr "Pha khô"
+
+msgid "Dutch"
+msgstr "Tiếng Hà Lan"
+
+msgid "Each file's AcoustID answer is remembered (by path, size and modification time, at most 300 files) so identifying it again, playing it again or tagging its folder needs no new fingerprint. Clear it to look every file up again."
+msgstr "Mỗi câu trả lời AcoustID của tệp được nhớ (theo đường dẫn, kích thước và thời điểm sửa, tối đa 300 tệp) nên nhận diện lại, phát lại hoặc gắn thẻ thư mục không cần dấu vân tay mới. Xóa bộ nhớ này để tra lại mọi tệp."
+
+msgid "Each plugin has a tab in the Extensions window (Ctrl+E) with its actions and settings."
+msgstr "Mỗi plugin có một thẻ trong cửa sổ Tiện ích mở rộng (Ctrl+E) với hành động và cài đặt của nó."
+
+msgid "Edit Audio Tracks"
+msgstr "Sửa rãnh âm thanh"
+
+msgid "Edit Subtitle Tracks"
+msgstr "Sửa rãnh phụ đề"
+
+msgid "Education"
+msgstr "Giáo dục"
+
+msgid "Effects"
+msgstr "Hiệu ứng"
+
+msgid "Eight visualizer modes for music and radio (anything without video), drawn from what mpv plays, so the equalizer shows: Spectrometer, Scope, Spectrum (Bars, LED, Mountain, Dots), Envelope, Radial (Rays, Cover), Particles, Pitch and VU Meter. Pick a mode with the dropdown or V (Shift+V goes back); Spectrum and Radial have a style picker. Colors follow the theme accent, the song's album art or the frequency."
+msgstr "Tám chế độ hiệu ứng nhạc cho nhạc và radio (mọi thứ không có video), vẽ từ những gì mpv phát, nên bộ chỉnh âm cũng hiện: Máy đo phổ, Dao động, Phổ (Cột, LED, Núi, Chấm), Đường bao, Xuyên tâm (Tia, Ảnh bìa), Hạt, Cao độ và Đồng hồ VU. Chọn chế độ bằng danh sách hoặc V (Shift+V quay lại); Phổ và Xuyên tâm có bộ chọn kiểu. Màu theo màu nhấn của chủ đề, ảnh bìa bài hát hoặc tần số."
+
+msgid "Elapsed time"
+msgstr "Thời gian đã phát"
+
+msgid "Electronic"
+msgstr "Điện tử"
+
+msgid "Embed"
+msgstr "Nhúng"
+
+msgid "Embed cover art"
+msgstr "Nhúng ảnh bìa"
+
+msgid "Embed in tags"
+msgstr "Nhúng vào thẻ"
+
+msgid "Embed in the file's tags"
+msgstr "Nhúng vào thẻ của tệp"
+
+msgid "Embed synced lyrics"
+msgstr "Nhúng lời đã đồng bộ"
+
+msgid "Embedded tags"
+msgstr "Thẻ đã nhúng"
+
+msgid "Empty"
+msgstr "Trống"
+
+msgid "Enable"
+msgstr "Bật"
+
+msgid "Enable audio"
+msgstr "Bật âm thanh"
+
+msgid "Enable subtitles"
+msgstr "Bật phụ đề"
+
+msgid "Enable video"
+msgstr "Bật video"
+
+msgid "Enable {}"
+msgstr "Bật {}"
+
+msgid "Enabled Chapter Thumbnails"
+msgstr "Đã bật Ảnh thu nhỏ chương"
+
+msgid "Enabled Remote Control"
+msgstr "Đã bật Điều khiển từ xa"
+
+msgid "Enabled Scrobbler"
+msgstr "Đã bật Scrobbler"
+
+msgid "End of chapter"
+msgstr "Cuối chương"
+
+msgid "End of file"
+msgstr "Cuối tệp"
+
+msgid "Energetic"
+msgstr "Sôi động"
+
+msgid "English"
+msgstr "Tiếng Anh"
+
+msgid "Enlarge cover"
+msgstr "Phóng to ảnh bìa"
+
+msgid "Enter a title."
+msgstr "Nhập tiêu đề."
+
+msgid "Enter an artist and a title."
+msgstr "Nhập nghệ sĩ và tiêu đề."
+
+msgid "Enter at least one link."
+msgstr "Nhập ít nhất một liên kết."
+
+msgid "Entertainment"
+msgstr "Giải trí"
+
+msgid "Envelope"
+msgstr "Đường bao"
+
+msgid "Epic"
+msgstr "Hùng tráng"
+
+msgid "Equalizer"
+msgstr "Bộ chỉnh âm"
+
+msgid "Equalizer band {}"
+msgstr "Dải bộ chỉnh âm {}"
+
+msgid "Equalizer off"
+msgstr "Bộ chỉnh âm tắt"
+
+msgid "Equalizer on / off"
+msgstr "Bật / tắt bộ chỉnh âm"
+
+msgid "Equalizer on: {}"
+msgstr "Bộ chỉnh âm bật: {}"
+
+msgid "Equalizer preset"
+msgstr "Mẫu bộ chỉnh âm"
+
+msgid "Equalizer: {}"
+msgstr "Bộ chỉnh âm: {}"
+
+msgid "Error: {}"
+msgstr "Lỗi: {}"
+
+msgid "Errors only"
+msgstr "Chỉ lỗi"
+
+msgid "Estonia"
+msgstr "Estonia"
+
+msgid "Even out the volume between tracks with the ReplayGain tags in the files: per track, or per album so an album keeps its own dynamics. Album uses the track value where a file has no album value."
+msgstr "San đều âm lượng giữa các bài bằng thẻ ReplayGain trong tệp: theo bài, hoặc theo album để album giữ độ động riêng. Album dùng giá trị của bài khi tệp không có giá trị album."
+
+msgid "Every bookmark is already a chapter"
+msgstr "Mọi dấu trang đã là chương"
+
+msgid "Every element is movable: drag a tile (or use ‹ ›) to re-order the bottom bar (left → right) and × to remove an item. Click an item below to add it; buttons from your extensions come after the built-in items. The bar under this dialog is a live preview."
+msgstr "Mọi phần tử đều di chuyển được: kéo một ô (hoặc dùng ‹ ›) để sắp xếp lại thanh dưới (trái → phải) và × để gỡ một mục. Nhấp một mục bên dưới để thêm; nút từ tiện ích mở rộng nằm sau các mục có sẵn. Thanh dưới hộp thoại này là bản xem trước trực tiếp."
+
+msgid "Every item is already in the player."
+msgstr "Mọi mục đã có trong trình phát."
+
+msgid "Every saved bookmark of every file and its saved frame is deleted. This cannot be undone."
+msgstr "Mọi dấu trang đã lưu của mọi tệp và khung hình đã lưu sẽ bị xóa. Không hoàn tác được."
+
+msgid "Every subtitle file in the folder"
+msgstr "Mọi tệp phụ đề trong thư mục"
+
+msgid "Everything"
+msgstr "Tất cả"
+
+msgid "Exact-match subtitles loaded: {lang}{note}"
+msgstr "Đã tải phụ đề khớp chính xác: {lang}{note}"
+
+msgid "Exact-match subtitles loaded{}"
+msgstr "Đã tải phụ đề khớp chính xác{}"
+
+msgid "Exit fullscreen (F)"
+msgstr "Thoát toàn màn hình (F)"
+
+msgid "Expand Settings"
+msgstr "Mở rộng Cài đặt"
+
+msgid "Export Playlist"
+msgstr "Xuất danh sách phát"
+
+msgid "Export equalizer presets"
+msgstr "Xuất mẫu bộ chỉnh âm"
+
+msgid "Export playlist"
+msgstr "Xuất danh sách phát"
+
+msgid "Export presets (JSON)…"
+msgstr "Xuất mẫu (JSON)…"
+
+msgid "Exported to {}"
+msgstr "Đã xuất ra {}"
+
+msgid "Extensions"
+msgstr "Tiện ích mở rộng"
+
+msgid "Extensions (Ctrl+E)"
+msgstr "Tiện ích mở rộng (Ctrl+E)"
+
+msgid "Extensions window"
+msgstr "Cửa sổ tiện ích mở rộng"
+
+msgid "Extensions: All / Marketplace"
+msgstr "Tiện ích mở rộng: Tất cả / Cửa hàng"
+
+msgid "Extensions…"
+msgstr "Tiện ích mở rộng…"
+
+msgid "FFmpeg metadata"
+msgstr "Siêu dữ liệu FFmpeg"
+
+msgid "Fade"
+msgstr "Mờ dần"
+
+msgid "Fade Out"
+msgstr "Nhỏ dần"
+
+msgid "Fade out before pausing"
+msgstr "Nhỏ dần trước khi tạm dừng"
+
+msgid "Fade the ending track out and the next one in, half of this time each (a short dip, not an overlap). Music only; skipped between tracks of the same album while gapless playback is on."
+msgstr "Giảm dần âm bài đang kết thúc và tăng dần bài tiếp theo, mỗi bài một nửa thời gian này (một khoảng chùng ngắn, không chồng lên nhau). Chỉ nhạc; bỏ qua giữa các bài cùng album khi đang bật phát liền mạch."
+
+msgid "Failed"
+msgstr "Thất bại"
+
+msgid "Failed to load: {}"
+msgstr "Không tải được: {}"
+
+msgid "Failed · {}"
+msgstr "Thất bại · {}"
+
+msgid "Fast"
+msgstr "Nhanh"
+
+msgid "Fast, lightweight media player built on libmpv and Slint."
+msgstr "Trình phát đa phương tiện nhanh, nhẹ, xây trên libmpv và Slint."
+
+msgid "Faster decoding of H.264 video on slow systems, at some cost in picture quality."
+msgstr "Giải mã video H.264 nhanh hơn trên máy chậm, đổi lại chất lượng hình giảm một phần."
+
+msgid "Favorite"
+msgstr "Yêu thích"
+
+msgid "Favorites"
+msgstr "Yêu thích"
+
+msgid "Feature"
+msgstr "Tính năng"
+
+msgid "Featured"
+msgstr "Nổi bật"
+
+msgid "Features"
+msgstr "Tính năng"
+
+msgid "Feedback Gain"
+msgstr "Độ lợi phản hồi"
+
+msgid "Fetching covers {i}/{total}…"
+msgstr "Đang lấy ảnh bìa {i}/{total}…"
+
+msgid "Fetching preview…"
+msgstr "Đang lấy bản xem trước…"
+
+msgid "Fewer"
+msgstr "Ít hơn"
+
+msgid "Field"
+msgstr "Trường"
+
+msgid "Fields: {artist} {title} {album} {albumartist} {year} {date} {track} {genre}."
+msgstr "Trường: {artist} {title} {album} {albumartist} {year} {date} {track} {genre}."
+
+msgid "File"
+msgstr "Tệp"
+
+msgid "File name"
+msgstr "Tên tệp"
+
+msgid "File name pattern"
+msgstr "Mẫu tên tệp"
+
+msgid "File or folder to tag"
+msgstr "Tệp hoặc thư mục cần gắn thẻ"
+
+msgid "File: {}"
+msgstr "Tệp: {}"
+
+msgid "Files"
+msgstr "Tệp"
+
+msgid "Files without tags (dB)"
+msgstr "Tệp không có thẻ (dB)"
+
+msgid "Fill"
+msgstr "Lấp đầy"
+
+msgid "Fill 50%"
+msgstr "Lấp 50%"
+
+msgid "Fill album, track, date and add a 1000 px cover from Deezer (no account needed)."
+msgstr "Điền album, bài, ngày và thêm ảnh bìa 1000 px từ Deezer (không cần tài khoản)."
+
+msgid "Fill album, track, date, genre and add a 1400 px cover from the iTunes Search API (no account needed)."
+msgstr "Điền album, bài, ngày, thể loại và thêm ảnh bìa 1400 px từ iTunes Search API (không cần tài khoản)."
+
+msgid "Filled in by that offer. Format: show name = intro, credits; other show = intro"
+msgstr "Được điền theo gợi ý đó. Định dạng: tên chương trình = intro, credits; chương trình khác = intro"
+
+msgid "Film Grain Variance"
+msgstr "Độ biến thiên hạt phim"
+
+msgid "Filter SomaFM channels by name or genre"
+msgstr "Lọc kênh SomaFM theo tên hoặc thể loại"
+
+msgid "Filter categories, then channels by name (Go = back to categories)"
+msgstr "Lọc danh mục, rồi lọc kênh theo tên (Tìm kiếm = quay lại danh mục)"
+
+msgid "Filter countries, then channels by name (Go = back to countries)"
+msgstr "Lọc quốc gia, rồi lọc kênh theo tên (Tìm kiếm = quay lại quốc gia)"
+
+msgid "Filter genres, then stations (Go = back to genres)"
+msgstr "Lọc thể loại, rồi lọc đài (Tìm kiếm = quay lại thể loại)"
+
+msgid "Filter your playlists, then channels (Go = back). Add one from the M3U source."
+msgstr "Lọc danh sách phát của bạn, rồi lọc kênh (Tìm kiếm = quay lại). Thêm một danh sách từ nguồn M3U."
+
+msgid "Filters"
+msgstr "Bộ lọc"
+
+msgid "Find Lyrics"
+msgstr "Tìm lời"
+
+msgid "Find free music"
+msgstr "Tìm nhạc miễn phí"
+
+msgid "Find lyrics"
+msgstr "Tìm lời"
+
+msgid "Find lyrics…"
+msgstr "Tìm lời…"
+
+msgid "Find online…"
+msgstr "Tìm trên mạng…"
+
+msgid "Find subtitles on OpenSubtitles in the Add Subtitles dialog: by file hash first, then by name, episode (S01E05), year or IMDb id, with a text preview. The pick is remembered per file, and exact matches can load by themselves when a video opens without subtitles."
+msgstr "Tìm phụ đề trên OpenSubtitles trong hộp thoại Thêm phụ đề: trước hết theo mã băm tệp, rồi theo tên, tập (S01E05), năm hoặc mã IMDb, kèm xem trước văn bản. Lựa chọn được nhớ theo tệp, và bản khớp chính xác có thể tự tải khi video mở mà không có phụ đề."
+
+msgid "Find the track in Free Music again to download it"
+msgstr "Tìm lại bài trong Nhạc miễn phí để tải xuống"
+
+msgid "Finds confident matches for every audio file; you review before writing."
+msgstr "Tìm bản khớp chắc cho mọi tệp âm thanh; bạn xem lại trước khi ghi."
+
+msgid "Fingerprint: AcoustID plugin (fpcalc)"
+msgstr "Dấu vân tay: plugin AcoustID (fpcalc)"
+
+msgid "Fingerprinted by the AcoustID plugin"
+msgstr "Đã lấy dấu vân tay bằng plugin AcoustID"
+
+msgid "Fingerprinting and looking up AcoustID…"
+msgstr "Đang lấy dấu vân tay và tra AcoustID…"
+
+msgid "Finland"
+msgstr "Phần Lan"
+
+msgid "First video only"
+msgstr "Chỉ video đầu tiên"
+
+msgid "Fixed actions"
+msgstr "Hành động cố định"
+
+msgid "Flat"
+msgstr "Phẳng"
+
+msgid "Flat bar"
+msgstr "Thanh phẳng"
+
+msgid "Flatpak"
+msgstr "Flatpak"
+
+msgid "Flexible space"
+msgstr "Khoảng cách co giãn"
+
+msgid "Flip"
+msgstr "Lật"
+
+msgid "Folder"
+msgstr "Thư mục"
+
+msgid "Folder for Tag library folder; empty = first library folder."
+msgstr "Thư mục cho Gắn thẻ thư mục thư viện; để trống = thư mục thư viện đầu tiên."
+
+msgid "Folder for snapshots of the video."
+msgstr "Thư mục chứa ảnh chụp video."
+
+msgid "Folder with subtitles"
+msgstr "Thư mục chứa phụ đề"
+
+msgid "Folders are set in Settings → Library."
+msgstr "Thư mục được đặt trong Cài đặt → Thư viện."
+
+msgid "Folk"
+msgstr "Dân gian"
+
+msgid "Follow the audio"
+msgstr "Theo âm thanh"
+
+msgid "Follow the display, adjust the audio"
+msgstr "Theo màn hình, chỉnh âm thanh"
+
+msgid "Follow the display, drop frames"
+msgstr "Theo màn hình, bỏ khung hình"
+
+msgid "Font"
+msgstr "Phông"
+
+msgid "Font family name, e.g. Noto Sans."
+msgstr "Tên họ phông, ví dụ Noto Sans."
+
+msgid "Font size"
+msgstr "Cỡ chữ"
+
+msgid "For Jamendo (the biggest catalogue; searched together with the Internet Archive once set). Get a free client ID at https://devportal.jamendo.com (sign up → My Apps → Add application). Only the public client ID is needed, never the secret. The Internet Archive needs no key."
+msgstr "Dùng cho Jamendo (danh mục lớn nhất; khi đã đặt sẽ tìm cùng Internet Archive). Lấy client ID miễn phí tại https://devportal.jamendo.com (đăng ký → My Apps → Add application). Chỉ cần client ID công khai, không bao giờ cần mã bí mật. Internet Archive không cần khóa."
+
+msgid "Force these settings on ASS subs"
+msgstr "Ép các cài đặt này lên phụ đề ASS"
+
+msgid "Forget"
+msgstr "Quên"
+
+msgid "Forget cached results"
+msgstr "Quên kết quả đã đệm"
+
+msgid "Forget the list on the start screen."
+msgstr "Quên danh sách trên màn hình bắt đầu."
+
+msgid "Forget this show"
+msgstr "Quên chương trình này"
+
+msgid "Forget where you left off in every file."
+msgstr "Quên chỗ đã dừng trong mọi tệp."
+
+msgid "Forget which files you played and how often. Smart playlists start over (asks first)."
+msgstr "Quên bạn đã phát tệp nào và bao nhiêu lần. Danh sách phát thông minh bắt đầu lại (hỏi trước)."
+
+msgid "Forget {n} play?"
+msgid_plural "Forget {n} plays?"
+msgstr[0] "Quên {n} lượt phát?"
+
+msgid "Forgot ranges and automatic skipping for “{}”"
+msgstr "Đã quên khoảng và việc tự bỏ qua của “{}”"
+
+msgid "Format"
+msgstr "Định dạng"
+
+msgid "Format: show name = 0:30-2:00, 21:10-end; other show = …  The show name is the file name without the episode number."
+msgstr "Định dạng: tên chương trình = 0:30-2:00, 21:10-end; chương trình khác = …  Tên chương trình là tên tệp không có số tập."
+
+msgid "Forward"
+msgstr "Tiến"
+
+msgid "Forward 10 s"
+msgstr "Tiến 10 giây"
+
+msgid "Forward 10s"
+msgstr "Tiến 10 giây"
+
+msgid "Forward button (5)"
+msgstr "Nút tiến (5)"
+
+msgid "Frame previews on the seek bar come from the Chapter Thumbnails extension. Without it, the first hover over the seek bar of a video offers to install it (once per session)."
+msgstr "Ảnh xem trước khung hình trên thanh tua đến từ tiện ích Ảnh thu nhỏ chương. Không có nó, lần đầu rê chuột lên thanh tua của video sẽ đề nghị cài (một lần mỗi phiên)."
+
+msgid "Frame previews — enable Chapter Thumbnails"
+msgstr "Ảnh xem trước khung — bật Ảnh thu nhỏ chương"
+
+msgid "Frame previews — install Chapter Thumbnails"
+msgstr "Ảnh xem trước khung — cài Ảnh thu nhỏ chương"
+
+msgid "Frame rate: {} fps"
+msgstr "Tốc độ khung: {} fps"
+
+msgid "Framing"
+msgstr "Khung hình"
+
+msgid "France"
+msgstr "Pháp"
+
+msgid "Free Music"
+msgstr "Nhạc miễn phí"
+
+msgid "Free Music  ›  {}"
+msgstr "Nhạc miễn phí  ›  {}"
+
+msgid "Free Music download folder"
+msgstr "Thư mục tải Nhạc miễn phí"
+
+msgid "Free Music downloads go to {}"
+msgstr "Bản tải Nhạc miễn phí vào {}"
+
+msgid "French"
+msgstr "Tiếng Pháp"
+
+msgid "Frequency"
+msgstr "Tần số"
+
+msgid "Frequently Listened Artists"
+msgstr "Nghệ sĩ nghe nhiều"
+
+msgid "Frequently Visited Folders"
+msgstr "Thư mục mở nhiều"
+
+msgid "Frequently Visited Playlists"
+msgstr "Danh sách phát mở nhiều"
+
+msgid "From"
+msgstr "Từ"
+
+msgid "From Computer"
+msgstr "Từ máy tính"
+
+msgid "From OpenSubtitles"
+msgstr "Từ OpenSubtitles"
+
+msgid "From computer…"
+msgstr "Từ máy tính…"
+
+msgid "Full"
+msgstr "Đầy"
+
+msgid "Full bass"
+msgstr "Trầm đầy"
+
+msgid "Full bass & treble"
+msgstr "Trầm và cao đầy"
+
+msgid "Full player (P)"
+msgstr "Trình phát đầy đủ (P)"
+
+msgid "Full treble"
+msgstr "Cao đầy"
+
+msgid "Fullscreen"
+msgstr "Toàn màn hình"
+
+msgid "Fullscreen (F)"
+msgstr "Toàn màn hình (F)"
+
+msgid "Fullscreen (default, Settings → Controls → Mouse)"
+msgstr "Toàn màn hình (mặc định, Cài đặt → Điều khiển → Chuột)"
+
+msgid "Fwd 10s"
+msgstr "Tiến 10 giây"
+
+msgid "Gain for files that have no ReplayGain tags."
+msgstr "Độ lợi cho tệp không có thẻ ReplayGain."
+
+msgid "Gamma"
+msgstr "Gamma"
+
+msgid "Gapless playback"
+msgstr "Phát liền mạch"
+
+msgid "General"
+msgstr "Chung"
+
+msgid "Genre"
+msgstr "Thể loại"
+
+msgid "Genre tag, e.g. folk, rock, news"
+msgstr "Thẻ thể loại, ví dụ folk, rock, news"
+
+msgid "Genres"
+msgstr "Thể loại"
+
+msgid "Geometry"
+msgstr "Hình học"
+
+msgid "German"
+msgstr "Tiếng Đức"
+
+msgid "Germany"
+msgstr "Đức"
+
+msgid "Get started"
+msgstr "Bắt đầu"
+
+msgid "GitHub answered HTTP {}."
+msgstr "GitHub trả về HTTP {}."
+
+msgid "Go to Source"
+msgstr "Đến nguồn"
+
+msgid "Gradient"
+msgstr "Chuyển sắc"
+
+msgid "Greece"
+msgstr "Hy Lạp"
+
+msgid "Grid"
+msgstr "Lưới"
+
+msgid "Grid View"
+msgstr "Xem lưới"
+
+msgid "Grid view"
+msgstr "Xem lưới"
+
+msgid "Group front"
+msgstr "Ảnh bìa nhóm"
+
+msgid "Guide id: {}"
+msgstr "Mã lịch phát: {}"
+
+msgid "Guide off"
+msgstr "Tắt lịch phát sóng"
+
+msgid "Guide on"
+msgstr "Bật lịch phát sóng"
+
+msgid "HDR"
+msgstr "HDR"
+
+msgid "HTTP proxy"
+msgstr "Proxy HTTP"
+
+msgid "Happy"
+msgstr "Vui"
+
+msgid "Hardware Decoding"
+msgstr "Giải mã phần cứng"
+
+msgid "Hardware-accelerated decoding"
+msgstr "Giải mã tăng tốc phần cứng"
+
+msgid "Headphones"
+msgstr "Tai nghe"
+
+msgid "Heat"
+msgstr "Heat"
+
+msgid "Hidden. Turn it on to show it here."
+msgstr "Đang ẩn. Bật để hiện ở đây."
+
+msgid "Hide / show the interface"
+msgstr "Ẩn / hiện giao diện"
+
+msgid "Hide UI"
+msgstr "Ẩn giao diện"
+
+msgid "Hide controls"
+msgstr "Ẩn điều khiển"
+
+msgid "Hide items"
+msgstr "Ẩn mục"
+
+msgid "Hide preset"
+msgstr "Ẩn mẫu"
+
+msgid "Hide the bottom bar"
+msgstr "Ẩn thanh dưới"
+
+msgid "Hide the mouse pointer"
+msgstr "Ẩn con trỏ chuột"
+
+msgid "Hide the top bar"
+msgstr "Ẩn thanh trên"
+
+msgid "Hide window"
+msgstr "Ẩn cửa sổ"
+
+msgid "Hide {}"
+msgstr "Ẩn {}"
+
+msgid "High"
+msgstr "Cao"
+
+msgid "Highlight color for sliders, toggles and selection."
+msgstr "Màu nhấn cho thanh trượt, công tắc và vùng chọn."
+
+msgid "Hints"
+msgstr "Gợi ý"
+
+msgid "Hip-hop"
+msgstr "Hip-hop"
+
+msgid "History"
+msgstr "Lịch sử"
+
+msgid "Home"
+msgstr "Trang chủ"
+
+msgid "Homepage"
+msgstr "Trang chủ"
+
+msgid "Horizontal"
+msgstr "Ngang"
+
+msgid "How Vivi introduces itself to web servers. Empty uses mpv's default."
+msgstr "Cách Vivi tự giới thiệu với máy chủ web. Để trống thì dùng mặc định của mpv."
+
+msgid "How far the volume goes. Above 100% makes quiet files louder but may distort."
+msgstr "Âm lượng có thể lên tới đâu. Trên 100% làm tệp nhỏ tiếng to hơn nhưng có thể méo."
+
+msgid "How fast the Spectrometer scrolls."
+msgstr "Máy đo phổ cuộn nhanh đến mức nào."
+
+msgid "How many bars or dots the Spectrum styles draw across the window."
+msgstr "Kiểu Phổ vẽ bao nhiêu cột hoặc chấm ngang cửa sổ."
+
+msgid "How much of a stream is loaded ahead: Low 32 MiB, Normal 150 MiB, High 512 MiB."
+msgstr "Tải trước bao nhiêu của luồng: Thấp 32 MiB, Bình thường 150 MiB, Cao 512 MiB."
+
+msgid "How much of the video shows through the player's top and bottom bars, the library, the side panel and plugin drawers. Solid hides the video behind them."
+msgstr "Video lộ qua thanh trên và thanh dưới của trình phát, thư viện, bảng bên và ngăn plugin nhiều đến mức nào. Đặc che video phía sau chúng."
+
+msgid "How much the log records."
+msgstr "Nhật ký ghi nhiều đến mức nào."
+
+msgid "How often saved M3U playlist URLs are downloaded again. A broken link keeps the last good copy."
+msgstr "URL danh sách phát M3U đã lưu được tải lại thường xuyên đến mức nào. Liên kết hỏng giữ bản tốt gần nhất."
+
+msgid "How strong the colors are; -100 is black and white."
+msgstr "Màu đậm đến mức nào; -100 là đen trắng."
+
+msgid "How strongly the visuals react to the level: Low for loud masters, High for quiet recordings."
+msgstr "Hình phản ứng với mức âm mạnh đến đâu: Thấp cho bản master to, Cao cho bản thu nhỏ tiếng."
+
+msgid "How the bars hide and come back."
+msgstr "Thanh ẩn và hiện lại như thế nào."
+
+msgid "Hue"
+msgstr "Sắc độ"
+
+msgid "Icon + percent"
+msgstr "Biểu tượng + phần trăm"
+
+msgid "Icons on the player's top and bottom bars: two-tone with an accent detail, or single-tone. Other icons stay two-tone; small icons are always single-tone."
+msgstr "Biểu tượng trên thanh trên và thanh dưới của trình phát: hai tông có chi tiết màu nhấn, hoặc một tông. Biểu tượng khác vẫn hai tông; biểu tượng nhỏ luôn một tông."
+
+msgid "Identified: {title} ({score}%)"
+msgstr "Đã nhận diện: {title} ({score}%)"
+
+msgid "Identifies songs by their audio (AcoustID fingerprint) or tags, looks them up on MusicBrainz, Deezer, iTunes, Last.fm and Discogs and writes tags, hi-res covers and optional LRCLIB synced lyrics after a preview that shows each field's source. Originals are backed up."
+msgstr "Nhận diện bài bằng âm thanh (dấu vân tay AcoustID) hoặc thẻ, tra trên MusicBrainz, Deezer, iTunes, Last.fm và Discogs rồi ghi thẻ, ảnh bìa độ phân giải cao và lời đồng bộ LRCLIB tùy chọn sau một bản xem trước cho thấy nguồn của từng trường. Bản gốc được sao lưu."
+
+msgid "Identify"
+msgstr "Nhận diện"
+
+msgid "Identify untagged songs while playing"
+msgstr "Nhận diện bài chưa có thẻ trong khi phát"
+
+msgid "Image"
+msgstr "Ảnh"
+
+msgid "Image cache cleared"
+msgstr "Đã xóa bộ nhớ đệm ảnh"
+
+msgid "Images"
+msgstr "Ảnh"
+
+msgid "Import a playlist"
+msgstr "Nhập một danh sách phát"
+
+msgid "Import equalizer presets"
+msgstr "Nhập mẫu bộ chỉnh âm"
+
+msgid "Import presets (JSON)…"
+msgstr "Nhập mẫu (JSON)…"
+
+msgid "In the player"
+msgstr "Trong trình phát"
+
+msgid "Include file"
+msgstr "Gồm tệp"
+
+msgid "Include hidden files"
+msgstr "Gồm tệp ẩn"
+
+msgid "Info"
+msgstr "Thông tin"
+
+msgid "Install"
+msgstr "Cài đặt"
+
+msgid "Install Subtitle Auto-Sync (Settings → Extensions → Browse) to align subtitles to the audio"
+msgstr "Cài Subtitle Auto-Sync (Cài đặt → Tiện ích mở rộng → Duyệt) để căn phụ đề theo âm thanh"
+
+msgid "Install type"
+msgstr "Kiểu cài đặt"
+
+msgid "Install, update, enable and disable plugins"
+msgstr "Cài, cập nhật, bật và tắt plugin"
+
+msgid "Installed"
+msgstr "Đã cài"
+
+msgid "Installed plugins or the downloadable catalog."
+msgstr "Plugin đã cài hoặc danh mục có thể tải."
+
+msgid "Installed {name} {version}"
+msgstr "Đã cài {name} {version}"
+
+msgid "Installed {name} {version} (enable it to load)"
+msgstr "Đã cài {name} {version} (bật để tải)"
+
+msgid "Installed {}"
+msgstr "Đã cài {}"
+
+msgid "Installed {} · update available"
+msgstr "Đã cài {} · có bản cập nhật"
+
+msgid "Installed: v{version} ({install})"
+msgstr "Đã cài: v{version} ({install})"
+
+msgid "Instant"
+msgstr "Ngay"
+
+msgid "Instrumental track: LRCLIB lists no lyrics for it."
+msgstr "Bài nhạc không lời: LRCLIB không có lời cho bài này."
+
+msgid "Instrumental · LRCLIB"
+msgstr "Không lời · LRCLIB"
+
+msgid "Interface"
+msgstr "Giao diện"
+
+msgid "Interface hidden · press {} to show it again"
+msgstr "Đã ẩn giao diện · nhấn {} để hiện lại"
+
+msgid "Interface language"
+msgstr "Ngôn ngữ giao diện"
+
+msgid "Internet radio (radio-browser.info, SomaFM), iptv-org TV by country and category, your own M3U/IPTV playlists that refresh themselves, favorites, Search all (TV + radio), group and category chips, channel logos as a list or a grid, an XMLTV program guide (now / next) and stream info."
+msgstr "Radio internet (radio-browser.info, SomaFM), TV iptv-org theo quốc gia và danh mục, danh sách phát M3U/IPTV của bạn tự làm mới, yêu thích, Tìm tất cả (TV + radio), chip nhóm và danh mục, logo kênh dạng danh sách hoặc lưới, lịch phát sóng XMLTV (đang phát / tiếp theo) và thông tin luồng."
+
+msgid "Interrupted when Vivi closed"
+msgstr "Bị ngắt khi Vivi đóng"
+
+msgid "Italian"
+msgstr "Tiếng Ý"
+
+msgid "Italy"
+msgstr "Ý"
+
+msgid "Items"
+msgstr "Mục"
+
+msgid "Its settings and downloaded data are removed."
+msgstr "Cài đặt và dữ liệu đã tải của nó bị xóa."
+
+msgid "Its settings and downloaded data stay, ready if you install it again."
+msgstr "Cài đặt và dữ liệu đã tải được giữ, sẵn sàng nếu bạn cài lại."
+
+msgid "JSON"
+msgstr "JSON"
+
+msgid "Jamendo client ID"
+msgstr "Client ID Jamendo"
+
+msgid "Jamendo is off (no client ID in the settings)."
+msgstr "Jamendo đang tắt (không có client ID trong cài đặt)."
+
+msgid "Jamendo needs a client ID (free at devportal.jamendo.com → Settings → Extensions → Free Music). Showing the Internet Archive only."
+msgstr "Jamendo cần client ID (miễn phí tại devportal.jamendo.com → Cài đặt → Tiện ích mở rộng → Nhạc miễn phí). Chỉ hiện Internet Archive."
+
+msgid "Jamendo tracks stream here; download them on jamendo.com (Open on Jamendo). Jamendo's API terms do not allow in-app downloads."
+msgstr "Bài Jamendo phát trực tiếp ở đây; tải chúng trên jamendo.com (Mở trên Jamendo). Điều khoản API của Jamendo không cho tải trong ứng dụng."
+
+msgid "Jamendo: failed"
+msgstr "Jamendo: thất bại"
+
+msgid "Japan"
+msgstr "Nhật Bản"
+
+msgid "Japanese"
+msgstr "Tiếng Nhật"
+
+msgid "Japanese (Shift JIS)"
+msgstr "Tiếng Nhật (Shift JIS)"
+
+msgid "Jazz"
+msgstr "Jazz"
+
+msgid "Jump Back In"
+msgstr "Xem tiếp chỗ cũ"
+
+msgid "Jump over intros and credits without asking; an Undo button shows for a few seconds (Alt+Shift+K undoes later too). Segments from extensions follow the extension's own setting."
+msgstr "Nhảy qua intro và credit mà không hỏi; nút Hoàn tác hiện vài giây (Alt+Shift+K cũng hoàn tác sau đó). Đoạn từ tiện ích mở rộng theo cài đặt riêng của tiện ích đó."
+
+msgid "Jump to this line: "
+msgstr "Nhảy tới dòng này: "
+
+msgid "Jump to this line: instrumental"
+msgstr "Nhảy tới dòng này: không lời"
+
+msgid "Jump to this line: {}"
+msgstr "Nhảy tới dòng này: {}"
+
+msgid "Jump to {}, {}"
+msgstr "Nhảy tới {}, {}"
+
+msgid "Karaoke"
+msgstr "Karaoke"
+
+msgid "Karaoke Background"
+msgstr "Nền Karaoke"
+
+msgid "Karaoke Style"
+msgstr "Kiểu Karaoke"
+
+msgid "Karaoke background"
+msgstr "Nền karaoke"
+
+msgid "Karaoke background: {}"
+msgstr "Nền karaoke: {}"
+
+msgid "Karaoke lyrics view"
+msgstr "Khung lời karaoke"
+
+msgid "Karaoke style: {}"
+msgstr "Kiểu karaoke: {}"
+
+msgid "Karaoke text style"
+msgstr "Kiểu chữ karaoke"
+
+msgid "Karaoke: Next background"
+msgstr "Karaoke: Nền tiếp theo"
+
+msgid "Karaoke: Next text style"
+msgstr "Karaoke: Kiểu chữ tiếp theo"
+
+msgid "Karaoke: {}"
+msgstr "Karaoke: {}"
+
+msgid "Karaoke: {}, {}"
+msgstr "Karaoke: {}, {}"
+
+msgid "Keep a play history"
+msgstr "Giữ lịch sử phát"
+
+msgid "Keep a read-ahead cache. Automatic uses it for network streams only."
+msgstr "Giữ bộ nhớ đệm đọc trước. Tự động chỉ dùng cho luồng mạng."
+
+msgid "Keep current"
+msgstr "Giữ hiện tại"
+
+msgid "Keep downloaded lyrics"
+msgstr "Giữ lời đã tải"
+
+msgid "Keep downloaded subtitles as <video>.<lang>.srt beside the file (else in the cache)."
+msgstr "Giữ phụ đề đã tải thành <video>.<lang>.srt cạnh tệp (nếu không thì trong bộ nhớ đệm)."
+
+msgid "Keep its data"
+msgstr "Giữ dữ liệu của nó"
+
+msgid "Keep pitch shift across tracks"
+msgstr "Giữ dịch cao độ qua các bài"
+
+msgid "Keep shown for audio only"
+msgstr "Vẫn hiện khi chỉ có âm thanh"
+
+msgid "Keep shown while a panel or menu is open"
+msgstr "Vẫn hiện khi bảng hoặc menu đang mở"
+
+msgid "Keep shown while paused"
+msgstr "Vẫn hiện khi tạm dừng"
+
+msgid "Keep shown while the pointer is over a bar"
+msgstr "Vẫn hiện khi con trỏ ở trên một thanh"
+
+msgid "Keep the current semitone pitch shift when opening the next track instead of resetting to 0 st."
+msgstr "Giữ mức dịch cao độ theo nửa cung hiện tại khi mở bài tiếp theo thay vì đặt lại về 0 st."
+
+msgid "Keep the screen on while a video plays."
+msgstr "Giữ màn hình sáng khi video đang phát."
+
+msgid "Keep window above other windows"
+msgstr "Giữ cửa sổ trên các cửa sổ khác"
+
+msgid "Keeps the picture in time with the sound on slow systems."
+msgstr "Giữ hình khớp tiếng trên máy chậm."
+
+msgid "Keyboard Shortcuts"
+msgstr "Phím tắt"
+
+msgid "Keyboard shortcuts"
+msgstr "Phím tắt"
+
+msgid "Kids"
+msgstr "Thiếu nhi"
+
+msgid "Knee Radius"
+msgstr "Bán kính knee"
+
+msgid "Korean"
+msgstr "Tiếng Hàn"
+
+msgid "L cycles Off, Text and Karaoke"
+msgstr "L xoay vòng Tắt, Văn bản và Karaoke"
+
+msgid "LED"
+msgstr "LED"
+
+msgid "LED peak caps"
+msgstr "Nắp đỉnh LED"
+
+msgid "LRCLIB (cached)"
+msgstr "LRCLIB (đã đệm)"
+
+msgid "LRCLIB plain"
+msgstr "LRCLIB lời thường"
+
+msgid "LRCLIB synced"
+msgstr "LRCLIB đã đồng bộ"
+
+msgid "Land on the exact frame instead of the nearest keyframe. Slower on some files."
+msgstr "Dừng đúng khung hình thay vì khung khóa gần nhất. Chậm hơn với một số tệp."
+
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+msgid "Language codes in order of preference, separated by commas, e.g. uk,en."
+msgstr "Mã ngôn ngữ theo thứ tự ưu tiên, cách nhau bằng dấu phẩy, ví dụ uk,en."
+
+msgid "Language of menus and dialogs."
+msgstr "Ngôn ngữ của menu và hộp thoại."
+
+msgid "Language: {lang}  ·  {downloads}"
+msgstr "Ngôn ngữ: {lang}  ·  {downloads}"
+
+msgid "Languages"
+msgstr "Ngôn ngữ"
+
+msgid "Large"
+msgstr "Lớn"
+
+msgid "Large hall"
+msgstr "Hội trường lớn"
+
+msgid "Largest First"
+msgstr "Lớn nhất trước"
+
+msgid "Last.fm API key"
+msgstr "Khóa API Last.fm"
+
+msgid "Latvia"
+msgstr "Latvia"
+
+msgid "Left"
+msgstr "Trái"
+
+msgid "Left click"
+msgstr "Nhấp trái"
+
+msgid "Left double-click"
+msgstr "Nháy đúp trái"
+
+msgid "Length"
+msgstr "Độ dài"
+
+msgid "Library"
+msgstr "Thư viện"
+
+msgid "Library folder"
+msgstr "Thư mục thư viện"
+
+msgid "Library folder: {}"
+msgstr "Thư mục thư viện: {}"
+
+msgid "Library folders"
+msgstr "Thư mục thư viện"
+
+msgid "Licence"
+msgstr "Giấy phép"
+
+msgid "Licence unknown: check the source page before reusing."
+msgstr "Không rõ giấy phép: xem trang nguồn trước khi dùng lại."
+
+msgid "Licence: {}"
+msgstr "Giấy phép: {}"
+
+msgid "License"
+msgstr "Giấy phép"
+
+msgid "Light"
+msgstr "Sáng"
+
+msgid "Light (non-reference frames)"
+msgstr "Nhẹ (khung không tham chiếu)"
+
+msgid "Line {n}: “{url}” is not a stream URL (http, https, rtsp, rtmp, udp, srt…)."
+msgstr "Dòng {n}: “{url}” không phải URL luồng (http, https, rtsp, rtmp, udp, srt…)."
+
+msgid "Link crop sides"
+msgstr "Liên kết các cạnh cắt"
+
+msgid "Link to download"
+msgstr "Liên kết để tải"
+
+msgid "List"
+msgstr "Danh sách"
+
+msgid "List View"
+msgstr "Xem danh sách"
+
+msgid "List this plugin under Sources in the sidebar and on Home."
+msgstr "Liệt kê plugin này trong Nguồn ở thanh bên và trên Trang chủ."
+
+msgid "List view"
+msgstr "Xem danh sách"
+
+msgid "Listen Again"
+msgstr "Nghe lại"
+
+msgid "Lithuania"
+msgstr "Litva"
+
+msgid "Live"
+msgstr "Trực tiếp"
+
+msgid "Live stream · click the line being sung to sync"
+msgstr "Luồng trực tiếp · nhấp dòng đang hát để đồng bộ"
+
+msgid "Lo-fi"
+msgstr "Lo-fi"
+
+msgid "Load"
+msgstr "Tải"
+
+msgid "Load add-ons on startup"
+msgstr "Tải phần bổ trợ khi khởi động"
+
+msgid "Load enabled mpv scripts and downloaded plugins when Vivi starts."
+msgstr "Tải tập lệnh mpv đang bật và plugin đã tải khi Vivi khởi động."
+
+msgid "Load exact matches automatically"
+msgstr "Tự tải bản khớp chính xác"
+
+msgid "Load exact matches automatically when a video opens without subtitles"
+msgstr "Tự tải bản khớp chính xác khi video mở mà không có phụ đề"
+
+msgid "Load from Computer…"
+msgstr "Tải từ máy tính…"
+
+msgid "Load more"
+msgstr "Tải thêm"
+
+msgid "Load playlist {}"
+msgstr "Tải danh sách phát {}"
+
+msgid "Load subtitle files (.srt, .ass, …) found next to the video."
+msgstr "Tải tệp phụ đề (.srt, .ass, …) tìm thấy cạnh video."
+
+msgid "Load subtitle files automatically"
+msgstr "Tự tải tệp phụ đề"
+
+msgid "Load {}"
+msgstr "Tải {}"
+
+msgid "Loaded"
+msgstr "Đã tải"
+
+msgid "Loaded {}"
+msgstr "Đã tải {}"
+
+msgid "Loading countries…"
+msgstr "Đang tải quốc gia…"
+
+msgid "Loading playlist…"
+msgstr "Đang tải danh sách phát…"
+
+msgid "Loading subtitles"
+msgstr "Đang tải phụ đề"
+
+msgid "Loading the catalog…"
+msgstr "Đang tải danh mục…"
+
+msgid "Loading {}…"
+msgstr "Đang tải {}…"
+
+msgid "Loading…"
+msgstr "Đang tải…"
+
+msgid "Location"
+msgstr "Vị trí"
+
+msgid "Log details"
+msgstr "Chi tiết nhật ký"
+
+msgid "Log file"
+msgstr "Tệp nhật ký"
+
+msgid "Logged-in users get more downloads per day."
+msgstr "Người đã đăng nhập được tải nhiều hơn mỗi ngày."
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Long skip"
+msgstr "Bước tua dài"
+
+msgid "Long skip backward"
+msgstr "Tua dài lùi"
+
+msgid "Long skip forward"
+msgstr "Tua dài tiến"
+
+msgid "Longest"
+msgstr "Dài nhất"
+
+msgid "Look of the current mode"
+msgstr "Diện mạo của chế độ hiện tại"
+
+msgid "Looking for lyrics…"
+msgstr "Đang tìm lời…"
+
+msgid "Loop File"
+msgstr "Lặp tệp"
+
+msgid "Loop end"
+msgstr "Cuối vòng lặp"
+
+msgid "Loop end 0.5 s later"
+msgstr "Cuối vòng lặp muộn hơn 0,5 giây"
+
+msgid "Loop point {point}: {time}"
+msgstr "Điểm lặp {point}: {time}"
+
+msgid "Loop point {point}: {time} (set {next} next)"
+msgstr "Điểm lặp {point}: {time} (đặt {next} tiếp theo)"
+
+msgid "Loop start"
+msgstr "Đầu vòng lặp"
+
+msgid "Loop start 0.5 s earlier"
+msgstr "Đầu vòng lặp sớm hơn 0,5 giây"
+
+msgid "Loop {a} → {b} ({point} set)"
+msgstr "Lặp {a} → {b} (đã đặt {point})"
+
+msgid "Looping {a} → {b}"
+msgstr "Đang lặp {a} → {b}"
+
+msgid "Loudness normalization is on"
+msgstr "Đang bật chuẩn hóa độ lớn"
+
+msgid "Low"
+msgstr "Thấp"
+
+msgid "Lower the gain where ReplayGain would push the peaks of a track past full scale."
+msgstr "Hạ độ lợi khi ReplayGain sẽ đẩy đỉnh của bài vượt mức tối đa."
+
+msgid "Lowers the volume before pausing"
+msgstr "Hạ âm lượng trước khi tạm dừng"
+
+msgid "Lyrics"
+msgstr "Lời bài hát"
+
+msgid "Lyrics cache cleared"
+msgstr "Đã xóa bộ nhớ đệm lời"
+
+msgid "Lyrics display"
+msgstr "Hiển thị lời"
+
+msgid "Lyrics display: Off / Text / Karaoke"
+msgstr "Hiển thị lời: Tắt / Văn bản / Karaoke"
+
+msgid "Lyrics embedded in the file's tags"
+msgstr "Lời nhúng trong thẻ của tệp"
+
+msgid "Lyrics offset +0.1 s"
+msgstr "Lệch lời +0,1 giây"
+
+msgid "Lyrics offset +{} s"
+msgstr "Lệch lời +{} giây"
+
+msgid "Lyrics offset {}"
+msgstr "Lệch lời {}"
+
+msgid "Lyrics offset {} (double-click to reset)"
+msgstr "Lệch lời {} (nháy đúp để đặt lại)"
+
+msgid "Lyrics offset {} s"
+msgstr "Lệch lời {} giây"
+
+msgid "Lyrics offset −0.1 s"
+msgstr "Lệch lời −0,1 giây"
+
+msgid "Lyrics saved for this track"
+msgstr "Đã lưu lời cho bài này"
+
+msgid "Lyrics timing offset ±0.1 s (Shift: 0.5 s)"
+msgstr "Lệch thời gian lời ±0,1 giây (Shift: 0,5 giây)"
+
+msgid "Lyrics: {}"
+msgstr "Lời: {}"
+
+msgid "M3U / IPTV playlist"
+msgstr "Danh sách phát M3U / IPTV"
+
+msgid "MIT License"
+msgstr "Giấy phép MIT"
+
+msgid "Machine"
+msgstr "Máy"
+
+msgid "Magma"
+msgstr "Magma"
+
+msgid "Make quiet and loud passages more even while playing (dynamic range compression)."
+msgstr "Làm các đoạn nhỏ tiếng và to tiếng đều hơn khi phát (nén dải động)."
+
+msgid "Make video thumbnails and album covers with ffmpeg (if installed), cached in ~/.cache/vivi/thumbs."
+msgstr "Tạo ảnh thu nhỏ video và ảnh bìa album bằng ffmpeg (nếu đã cài), đệm trong ~/.cache/vivi/thumbs."
+
+msgid "Makeup Gain"
+msgstr "Độ lợi bù"
+
+msgid "Manage"
+msgstr "Quản lý"
+
+msgid "Manual lyrics removed"
+msgstr "Đã xóa lời thủ công"
+
+msgid "Mark"
+msgstr "Đánh dấu"
+
+msgid "Mark as Unwatched"
+msgstr "Đánh dấu chưa xem"
+
+msgid "Mark as Watched"
+msgstr "Đánh dấu đã xem"
+
+msgid "Mark intro / credits here"
+msgstr "Đánh dấu intro / credit tại đây"
+
+msgid "Mark range for this show"
+msgstr "Đánh dấu khoảng cho chương trình này"
+
+msgid "Maximum volume"
+msgstr "Âm lượng tối đa"
+
+msgid "Media"
+msgstr "Media"
+
+msgid "Media files"
+msgstr "Tệp media"
+
+msgid "Medium"
+msgstr "Vừa"
+
+msgid "Medium (B-frames)"
+msgstr "Vừa (khung B)"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Metadata and artwork"
+msgstr "Siêu dữ liệu và ảnh"
+
+msgid "Metal"
+msgstr "Metal"
+
+msgid "Middle click"
+msgstr "Nhấp giữa"
+
+msgid "Mini player"
+msgstr "Trình phát nhỏ"
+
+msgid "Minimal"
+msgstr "Tối giản"
+
+msgid "Minimize to tray"
+msgstr "Thu nhỏ xuống khay"
+
+msgid "Minimize to tray keeps music and radio playing with an icon in the system tray (click it to bring Vivi back). Without a system tray, closing quits."
+msgstr "Thu nhỏ xuống khay giữ nhạc và radio phát với một biểu tượng trong khay hệ thống (nhấp để đưa Vivi trở lại). Không có khay hệ thống thì đóng là thoát."
+
+msgid "Miniplayer"
+msgstr "Trình phát nhỏ"
+
+msgid "Miniplayer (P)"
+msgstr "Trình phát nhỏ (P)"
+
+msgid "Miniplayer on / off"
+msgstr "Bật / tắt trình phát nhỏ"
+
+msgid "Minutes"
+msgstr "Phút"
+
+msgid "Moldova"
+msgstr "Moldova"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "More"
+msgstr "Thêm"
+
+msgid "More Settings"
+msgstr "Thêm cài đặt"
+
+msgid "More information"
+msgstr "Thêm thông tin"
+
+msgid "More options (several URLs, playlist name)"
+msgstr "Thêm tùy chọn (nhiều URL, tên danh sách phát)"
+
+msgid "More options: {}"
+msgstr "Thêm tùy chọn: {}"
+
+msgid "Most played"
+msgstr "Phát nhiều nhất"
+
+msgid "Most played right now"
+msgstr "Đang được phát nhiều nhất"
+
+msgid "Most voted stations"
+msgstr "Đài được bình chọn nhiều nhất"
+
+msgid "Mountain"
+msgstr "Núi"
+
+msgid "Mouse"
+msgstr "Chuột"
+
+msgid "Mouse movement, ignoring small bumps"
+msgstr "Chuyển động chuột, bỏ qua rung nhẹ"
+
+msgid "Mouse near the top or bottom edge"
+msgstr "Chuột gần mép trên hoặc mép dưới"
+
+msgid "Move down"
+msgstr "Chuyển xuống"
+
+msgid "Move left"
+msgstr "Chuyển trái"
+
+msgid "Move right"
+msgstr "Chuyển phải"
+
+msgid "Move up"
+msgstr "Chuyển lên"
+
+msgid "Move {} down"
+msgstr "Chuyển {} xuống"
+
+msgid "Move {} up"
+msgstr "Chuyển {} lên"
+
+msgid "Movies"
+msgstr "Phim"
+
+msgid "Music"
+msgstr "Nhạc"
+
+msgid "Music Visualizer"
+msgstr "Hiệu ứng nhạc"
+
+msgid "Music and radio (no video)"
+msgstr "Nhạc và radio (không video)"
+
+msgid "Music and radio without a video track."
+msgstr "Nhạc và radio không có rãnh video."
+
+msgid "Music: SomaFM"
+msgstr "Nhạc: SomaFM"
+
+msgid "Music: genres"
+msgstr "Nhạc: thể loại"
+
+msgid "MusicBrainz recording"
+msgstr "Bản ghi MusicBrainz"
+
+msgid "MusicBrainz release"
+msgstr "Bản phát hành MusicBrainz"
+
+msgid "MusicBrainz search"
+msgstr "Tìm MusicBrainz"
+
+msgid "Mute"
+msgstr "Tắt tiếng"
+
+msgid "Mute {}"
+msgstr "Tắt tiếng {}"
+
+msgid "My playlists"
+msgstr "Danh sách của tôi"
+
+msgid "NOW PLAYING"
+msgstr "ĐANG PHÁT"
+
+msgid "NVDEC (NVIDIA)"
+msgstr "NVDEC (NVIDIA)"
+
+msgid "Names containing the video's name"
+msgstr "Tên chứa tên video"
+
+msgid "Needs Vivi {} or newer"
+msgstr "Cần Vivi {} trở lên"
+
+msgid "Negate Colors"
+msgstr "Đảo màu"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Netherlands"
+msgstr "Hà Lan"
+
+msgid "Network"
+msgstr "Mạng"
+
+msgid "Network Streams"
+msgstr "Luồng mạng"
+
+msgid "Network URL"
+msgstr "URL mạng"
+
+msgid "Network streams: lyrics are looked up when the stream title changes. The song's start is unknown, so they start as a list; with synced lyrics, click the line being sung to sync them."
+msgstr "Luồng mạng: lời được tra khi tiêu đề luồng đổi. Không biết lúc bài bắt đầu, nên lúc đầu hiện thành danh sách; với lời đã đồng bộ, nhấp dòng đang hát để đồng bộ."
+
+msgid "Never"
+msgstr "Không bao giờ"
+
+msgid "Never played"
+msgstr "Chưa từng phát"
+
+msgid "New"
+msgstr "Mới"
+
+msgid "New Playlist"
+msgstr "Danh sách phát mới"
+
+msgid "New Playlist…"
+msgstr "Danh sách phát mới…"
+
+msgid "New Preset"
+msgstr "Mẫu mới"
+
+msgid "New playlist"
+msgstr "Danh sách phát mới"
+
+msgid "Newest"
+msgstr "Mới nhất"
+
+msgid "Newest First"
+msgstr "Mới nhất trước"
+
+msgid "News"
+msgstr "Tin tức"
+
+msgid "Next"
+msgstr "Tiếp theo"
+
+msgid "Next / previous in queue"
+msgstr "Tiếp theo / trước đó trong hàng đợi"
+
+msgid "Next / previous visualizer mode (music and radio)"
+msgstr "Chế độ hiệu ứng nhạc tiếp theo / trước đó (nhạc và radio)"
+
+msgid "Next Item"
+msgstr "Mục tiếp theo"
+
+msgid "Next equalizer preset (turns it on)"
+msgstr "Mẫu bộ chỉnh âm tiếp theo (bật nó lên)"
+
+msgid "Next in queue"
+msgstr "Tiếp theo trong hàng đợi"
+
+msgid "Next visualizer mode"
+msgstr "Chế độ hiệu ứng nhạc tiếp theo"
+
+msgid "Night"
+msgstr "Đêm"
+
+msgid "No A-B loop point to move (Alt+A sets A)"
+msgstr "Không có điểm lặp A-B để dịch (Alt+A đặt A)"
+
+msgid "No OpenGL driver: software rendering, video may be slow"
+msgstr "Không có trình điều khiển OpenGL: kết xuất bằng phần mềm, video có thể chậm"
+
+msgid "No OpenGL driver: video output is off, audio still plays"
+msgstr "Không có trình điều khiển OpenGL: đầu ra video tắt, âm thanh vẫn phát"
+
+msgid "No audio tracks"
+msgstr "Không có rãnh âm thanh"
+
+msgid "No bookmarks to clear"
+msgstr "Không có dấu trang để xóa"
+
+msgid "No bookmarks yet"
+msgstr "Chưa có dấu trang"
+
+msgid "No candidates"
+msgstr "Không có ứng viên"
+
+msgid "No chapters"
+msgstr "Không có chương"
+
+msgid "No cover"
+msgstr "Không có ảnh bìa"
+
+msgid "No downloaded plugins yet. Open Browse to install some."
+msgstr "Chưa có plugin đã tải. Mở Duyệt để cài vài plugin."
+
+msgid "No downloads yet"
+msgstr "Chưa có bản tải"
+
+msgid "No fade"
+msgstr "Không nhỏ dần"
+
+msgid "No favorite streams yet"
+msgstr "Chưa có luồng yêu thích"
+
+msgid "No favorites yet"
+msgstr "Chưa có mục yêu thích"
+
+msgid "No folders yet"
+msgstr "Chưa có thư mục"
+
+msgid "No keys"
+msgstr "Không có khóa"
+
+msgid "No lyrics"
+msgstr "Không có lời"
+
+msgid "No lyrics for this track yet."
+msgstr "Bài này chưa có lời."
+
+msgid "No lyrics found"
+msgstr "Không tìm thấy lời"
+
+msgid "No lyrics found. Try another spelling, or only the title."
+msgstr "Không tìm thấy lời. Thử cách viết khác, hoặc chỉ tiêu đề."
+
+msgid "No lyrics to embed"
+msgstr "Không có lời để nhúng"
+
+msgid "No lyrics to save"
+msgstr "Không có lời để lưu"
+
+msgid "No lyrics to shift for this track"
+msgstr "Không có lời để dịch thời gian cho bài này"
+
+msgid "No match found on MusicBrainz"
+msgstr "Không tìm thấy bản khớp trên MusicBrainz"
+
+msgid "No matching commands."
+msgstr "Không có lệnh khớp."
+
+msgid "No matching files"
+msgstr "Không có tệp khớp"
+
+msgid "No matching settings"
+msgstr "Không có cài đặt khớp"
+
+msgid "No music services"
+msgstr "Không có dịch vụ nhạc"
+
+msgid "No network stream is playing. Pick a radio station or TV channel in Library → Streams."
+msgstr "Không có luồng mạng nào đang phát. Chọn một đài radio hoặc kênh TV trong Thư viện → Luồng."
+
+msgid "No playlists yet"
+msgstr "Chưa có danh sách phát"
+
+msgid "No playlists yet. Load an M3U URL in the M3U / IPTV source, then Add to My playlists."
+msgstr "Chưa có danh sách phát. Tải một URL M3U trong nguồn M3U / IPTV, rồi Thêm vào Danh sách của tôi."
+
+msgid "No plugin offers a drawer panel: turn one on in Extensions"
+msgstr "Không plugin nào có ngăn kéo: bật một plugin trong Tiện ích mở rộng"
+
+msgid "No presets yet. Save one from the side panel → Subtitles."
+msgstr "Chưa có mẫu. Lưu một mẫu từ bảng bên → Phụ đề."
+
+msgid "No recent streams"
+msgstr "Không có luồng gần đây"
+
+msgid "No recent streams yet"
+msgstr "Chưa có luồng gần đây"
+
+msgid "No releases published yet."
+msgstr "Chưa có bản phát hành nào."
+
+msgid "No rights reserved: use it for anything."
+msgstr "Không giữ quyền: dùng cho mọi việc."
+
+msgid "No saved playlists"
+msgstr "Không có danh sách phát đã lưu"
+
+msgid "No scripts yet. Put mpv .lua or .js scripts in {} and press Rescan."
+msgstr "Chưa có tập lệnh. Đặt tập lệnh mpv .lua hoặc .js vào {} và nhấn Quét lại."
+
+msgid "No settings"
+msgstr "Không có cài đặt"
+
+msgid "No special permissions"
+msgstr "Không có quyền đặc biệt"
+
+msgid "No subtitle file"
+msgstr "Không có tệp phụ đề"
+
+msgid "No subtitle files in this folder."
+msgstr "Không có tệp phụ đề trong thư mục này."
+
+msgid "No subtitle tracks"
+msgstr "Không có rãnh phụ đề"
+
+msgid "No subtitles found. Try another query, an IMDb id (tt…) or more languages."
+msgstr "Không tìm thấy phụ đề. Thử truy vấn khác, mã IMDb (tt…) hoặc thêm ngôn ngữ."
+
+msgid "No such file"
+msgstr "Không có tệp đó"
+
+msgid "No tag backup for this file"
+msgstr "Không có bản sao thẻ cho tệp này"
+
+msgid "No videos in this folder."
+msgstr "Không có video trong thư mục này."
+
+msgid "None"
+msgstr "Không"
+
+msgid "Normal"
+msgstr "Bình thường"
+
+msgid "Normal speed"
+msgstr "Tốc độ bình thường"
+
+msgid "Normalize loudness"
+msgstr "Chuẩn hóa độ lớn"
+
+msgid "Norway"
+msgstr "Na Uy"
+
+msgid "Not available for {} yet"
+msgstr "Chưa có cho {}"
+
+msgid "Not loaded: \"Load add-ons on startup\" is off"
+msgstr "Chưa tải: “Tải phần bổ trợ khi khởi động” đang tắt"
+
+msgid "Not loaded: disabled"
+msgstr "Chưa tải: đã tắt"
+
+msgid "Not played for a month"
+msgstr "Không phát trong một tháng"
+
+msgid "Not set"
+msgstr "Chưa đặt"
+
+msgid "Note (optional)"
+msgstr "Ghi chú (không bắt buộc)"
+
+msgid "Notes: {}"
+msgstr "Ghi chú: {}"
+
+msgid "Nothing"
+msgstr "Không có gì"
+
+msgid "Nothing found"
+msgstr "Không tìm thấy gì"
+
+msgid "Nothing found. Try other words, another genre or fewer filters."
+msgstr "Không tìm thấy gì. Thử từ khác, thể loại khác hoặc bớt bộ lọc."
+
+msgid "Nothing here yet"
+msgstr "Ở đây chưa có gì"
+
+msgid "Nothing here yet. It fills in as you use Vivi."
+msgstr "Ở đây chưa có gì. Sẽ đầy dần khi bạn dùng Vivi."
+
+msgid "Nothing in the library matches “{}”. Try another search, or add more folders."
+msgstr "Không có gì trong thư viện khớp “{}”. Thử tìm khác, hoặc thêm thư mục."
+
+msgid "Nothing is playing"
+msgstr "Không có gì đang phát"
+
+msgid "Nothing matches yet"
+msgstr "Chưa có gì khớp"
+
+msgid "Nothing on Home"
+msgstr "Không có gì trên Trang chủ"
+
+msgid "Nothing playing"
+msgstr "Không phát gì"
+
+msgid "Nothing selected to change"
+msgstr "Chưa chọn gì để đổi"
+
+msgid "Nothing to change: tags already match"
+msgstr "Không có gì để đổi: thẻ đã khớp"
+
+msgid "Nothing to skip here"
+msgstr "Không có gì để bỏ qua ở đây"
+
+msgid "Nothing to undo"
+msgstr "Không có gì để hoàn tác"
+
+msgid "Nothing was written"
+msgstr "Không ghi gì"
+
+msgid "Nothing yet"
+msgstr "Chưa có gì"
+
+msgid "Now playing: {}"
+msgstr "Đang phát: {}"
+
+msgid "Now playing: {}, {}"
+msgstr "Đang phát: {}, {}"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "OLED"
+msgstr "OLED"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid "Off (decode on the processor)"
+msgstr "Tắt (giải mã trên bộ xử lý)"
+
+msgid "Off hides lyrics, Text is the overlay on the player, Karaoke is the full-screen view. L cycles the three."
+msgstr "Tắt ẩn lời, Văn bản là lớp phủ trên trình phát, Karaoke là khung toàn màn hình. L xoay vòng cả ba."
+
+msgid "Off hides the controls of a paused video too."
+msgstr "Tắt cũng ẩn điều khiển của video đang tạm dừng."
+
+msgid "Off plays only the sound of video files."
+msgstr "Tắt thì chỉ phát tiếng của tệp video."
+
+msgid "Off plays video without sound."
+msgstr "Tắt thì phát video không có tiếng."
+
+msgid "Off, repeat the current file, or repeat the whole queue."
+msgstr "Tắt, lặp tệp hiện tại, hoặc lặp cả hàng đợi."
+
+msgid "Off: files open paused, ready to play."
+msgstr "Tắt: tệp mở ở trạng thái tạm dừng, sẵn sàng phát."
+
+msgid "Offer to always skip for a show"
+msgstr "Đề nghị luôn bỏ qua cho một chương trình"
+
+msgid "Offline Downloads is not enabled; using the built-in downloader."
+msgstr "Tải ngoại tuyến chưa bật; đang dùng trình tải có sẵn."
+
+msgid "Offline Downloads queue"
+msgstr "Hàng đợi Tải ngoại tuyến"
+
+msgid "Offset"
+msgstr "Độ lệch"
+
+msgid "Oldest First"
+msgstr "Cũ nhất trước"
+
+msgid "One"
+msgstr "Một"
+
+msgid "One Skip button for intros, credits and the segments extensions such as SponsorBlock find: from chapter names, your per-show ranges or the extension. Skip, ask or off per category, Undo after automatic skips, Alt+K / Alt+Shift+K."
+msgstr "Một nút Bỏ qua cho intro, credit và các đoạn mà tiện ích như SponsorBlock tìm thấy: từ tên chương, khoảng theo chương trình của bạn hoặc từ tiện ích. Bỏ qua, hỏi hoặc tắt theo từng danh mục, Hoàn tác sau khi tự bỏ qua, Alt+K / Alt+Shift+K."
+
+msgid "One frame back / forward (paused; 1 s while playing)"
+msgstr "Lùi / tiến một khung (khi tạm dừng; 1 giây khi đang phát)"
+
+msgid "Online video"
+msgstr "Video trực tuyến"
+
+msgid "Only in fullscreen"
+msgstr "Chỉ khi toàn màn hình"
+
+msgid "Opacity of the text color."
+msgstr "Độ đục của màu chữ."
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Open Advanced Settings"
+msgstr "Mở cài đặt nâng cao"
+
+msgid "Open Equalizer"
+msgstr "Mở bộ chỉnh âm"
+
+msgid "Open Extensions"
+msgstr "Mở tiện ích mở rộng"
+
+msgid "Open File(s)"
+msgstr "Mở tệp"
+
+msgid "Open Folder"
+msgstr "Mở thư mục"
+
+msgid "Open Media"
+msgstr "Mở media"
+
+msgid "Open Music"
+msgstr "Mở nhạc"
+
+msgid "Open Network Stream"
+msgstr "Mở luồng mạng"
+
+msgid "Open Recent"
+msgstr "Mở gần đây"
+
+msgid "Open Source"
+msgstr "Mã nguồn mở"
+
+msgid "Open Stream / URL…"
+msgstr "Mở luồng / URL…"
+
+msgid "Open Vivi at the size and place it had when it was closed."
+msgstr "Mở Vivi đúng kích thước và vị trí lúc đóng."
+
+msgid "Open Vivi at the size it had when it was closed. Wayland compositors choose where windows open."
+msgstr "Mở Vivi đúng kích thước lúc đóng. Bộ tổng hợp Wayland chọn chỗ cửa sổ mở."
+
+msgid "Open a file first"
+msgstr "Hãy mở một tệp trước"
+
+msgid "Open a file, or add folders in Settings → Library (Ctrl+,). Drop files anywhere to play."
+msgstr "Mở một tệp, hoặc thêm thư mục trong Cài đặt → Thư viện (Ctrl+,). Thả tệp vào bất cứ đâu để phát."
+
+msgid "Open a local control socket for vivi-mcp (MCP server for AI agents). Off: agents and scripts are refused at once."
+msgstr "Mở ổ cắm điều khiển cục bộ cho vivi-mcp (máy chủ MCP cho tác nhân AI). Tắt: tác nhân và tập lệnh bị từ chối ngay."
+
+msgid "Open a local file or click the folder bar to choose a folder."
+msgstr "Mở một tệp cục bộ hoặc nhấp thanh thư mục để chọn thư mục."
+
+msgid "Open catalog"
+msgstr "Mở danh mục"
+
+msgid "Open file"
+msgstr "Mở tệp"
+
+msgid "Open files or add them to the queue"
+msgstr "Mở tệp hoặc thêm chúng vào hàng đợi"
+
+msgid "Open folder"
+msgstr "Mở thư mục"
+
+msgid "Open it first, then favorite a stream"
+msgstr "Hãy mở trước, rồi đánh dấu yêu thích một luồng"
+
+msgid "Open media"
+msgstr "Mở media"
+
+msgid "Open on Internet Archive"
+msgstr "Mở trên Internet Archive"
+
+msgid "Open on Jamendo"
+msgstr "Mở trên Jamendo"
+
+msgid "Open release page"
+msgstr "Mở trang phát hành"
+
+msgid "Open stream"
+msgstr "Mở luồng"
+
+msgid "Open {}"
+msgstr "Mở {}"
+
+msgid "Open {} ({})"
+msgstr "Mở {} ({})"
+
+msgid "OpenSubtitles API key"
+msgstr "Khóa API OpenSubtitles"
+
+msgid "OpenSubtitles Pick"
+msgstr "Lựa chọn OpenSubtitles"
+
+msgid "OpenSubtitles did not answer in time; try again"
+msgstr "OpenSubtitles không trả lời kịp; thử lại"
+
+msgid "OpenSubtitles error {}"
+msgstr "Lỗi OpenSubtitles {}"
+
+msgid "OpenSubtitles needs an API key. Get a free one at opensubtitles.com/consumers and enter it in Settings → Extensions → Subtitle Search."
+msgstr "OpenSubtitles cần khóa API. Lấy khóa miễn phí tại opensubtitles.com/consumers và nhập trong Cài đặt → Tiện ích mở rộng → Tìm phụ đề."
+
+msgid "OpenSubtitles rejected the API key or login"
+msgstr "OpenSubtitles từ chối khóa API hoặc đăng nhập"
+
+msgid "OpenSubtitles sent an empty subtitle file"
+msgstr "OpenSubtitles gửi một tệp phụ đề trống"
+
+msgid "OpenSubtitles: answer too large"
+msgstr "OpenSubtitles: câu trả lời quá lớn"
+
+msgid "OpenSubtitles: daily download limit reached"
+msgstr "OpenSubtitles: đã hết lượt tải trong ngày"
+
+msgid "OpenSubtitles: login failed"
+msgstr "OpenSubtitles: đăng nhập thất bại"
+
+msgid "OpenSubtitles: network error"
+msgstr "OpenSubtitles: lỗi mạng"
+
+msgid "OpenSubtitles: too many requests, try again later"
+msgstr "OpenSubtitles: quá nhiều yêu cầu, thử lại sau"
+
+msgid "OpenSubtitles: unexpected redirect"
+msgstr "OpenSubtitles: chuyển hướng không mong đợi"
+
+msgid "OpenSubtitles: unreadable answer"
+msgstr "OpenSubtitles: câu trả lời không đọc được"
+
+msgid "OpenSubtitles: {} (check the API key and login)"
+msgstr "OpenSubtitles: {} (kiểm tra khóa API và đăng nhập)"
+
+msgid "Opening. {}"
+msgstr "Đang mở. {}"
+
+msgid "Opening…"
+msgstr "Đang mở…"
+
+msgid "Opens a prefilled GitHub issue"
+msgstr "Mở một issue GitHub đã điền sẵn"
+
+msgid "Opens submenu"
+msgstr "Mở menu con"
+
+msgid "Opens the preview dialog for the current file."
+msgstr "Mở hộp thoại xem trước cho tệp hiện tại."
+
+msgid "Opens the search and browse dialog."
+msgstr "Mở hộp thoại tìm và duyệt."
+
+msgid "Optional XMLTV guide URL(s) (.xml or .xml.gz) for channels with a tvg-id, in addition to the playlist's own url-tvg. Only the next 12 hours are kept."
+msgstr "URL lịch phát sóng XMLTV tùy chọn (.xml hoặc .xml.gz) cho kênh có tvg-id, thêm vào url-tvg của chính danh sách phát. Chỉ giữ 12 giờ tới."
+
+msgid "Optional. Genre from Last.fm's top tags; create a free key at last.fm/api/account/create."
+msgstr "Không bắt buộc. Thể loại từ thẻ hàng đầu của Last.fm; tạo khóa miễn phí tại last.fm/api/account/create."
+
+msgid "Optional. Register a free application at acoustid.org/new-application for audio fingerprint matching; without it songs are matched by tags or file name."
+msgstr "Không bắt buộc. Đăng ký ứng dụng miễn phí tại acoustid.org/new-application để khớp dấu vân tay âm thanh; không có thì bài được khớp theo thẻ hoặc tên tệp."
+
+msgid "Optional. Year, genre/style and cover from Discogs; personal access token from discogs.com/settings/developers."
+msgstr "Không bắt buộc. Năm, thể loại/phong cách và ảnh bìa từ Discogs; mã truy cập cá nhân từ discogs.com/settings/developers."
+
+msgid "Order"
+msgstr "Thứ tự"
+
+msgid "Original tags restored"
+msgstr "Đã khôi phục thẻ gốc"
+
+msgid "Other codes…"
+msgstr "Mã khác…"
+
+msgid "Other colors can be set as #RRGGBB in config.toml."
+msgstr "Màu khác có thể đặt dạng #RRGGBB trong config.toml."
+
+msgid "Outline Color"
+msgstr "Màu viền"
+
+msgid "Outline color"
+msgstr "Màu viền"
+
+msgid "Outline thickness"
+msgstr "Độ dày viền"
+
+msgid "Output"
+msgstr "Đầu ra"
+
+msgid "Output Device"
+msgstr "Thiết bị đầu ra"
+
+msgid "Output device"
+msgstr "Thiết bị đầu ra"
+
+msgid "Over 6 min"
+msgstr "Trên 6 phút"
+
+msgid "Over the video, together with the bars."
+msgstr "Trên video, cùng với các thanh."
+
+msgid "Override Embedded Style"
+msgstr "Ghi đè kiểu đã nhúng"
+
+msgid "PNG keeps every pixel; JPG and WebP files are smaller."
+msgstr "PNG giữ mọi điểm ảnh; tệp JPG và WebP nhỏ hơn."
+
+msgid "Pan & scan to fill"
+msgstr "Lia và quét để lấp đầy"
+
+msgid "Panel transparency"
+msgstr "Độ trong của bảng"
+
+msgid "Particles"
+msgstr "Hạt"
+
+msgid "Party"
+msgstr "Tiệc"
+
+msgid "Passthrough"
+msgstr "Truyền thẳng"
+
+msgid "Password (optional)"
+msgstr "Mật khẩu (không bắt buộc)"
+
+msgid "Paste a URL or search"
+msgstr "Dán URL hoặc tìm"
+
+msgid "Paste a link to download"
+msgstr "Dán liên kết để tải xuống"
+
+msgid "Paste a playlist URL or path (.m3u / .m3u8), or Choose file…"
+msgstr "Dán URL hoặc đường dẫn danh sách phát (.m3u / .m3u8), hoặc Chọn tệp…"
+
+msgid "Paste a stream or video URL, or type to search"
+msgstr "Dán URL luồng hoặc video, hoặc gõ để tìm"
+
+msgid "Pause"
+msgstr "Tạm dừng"
+
+msgid "Paused"
+msgstr "Đã tạm dừng"
+
+msgid "Paused · {done} of {total}"
+msgstr "Đã tạm dừng · {done} / {total}"
+
+msgid "Pausing after {n} file (this one included)"
+msgid_plural "Pausing after {n} files (this one included)"
+msgstr[0] "Tạm dừng sau {n} tệp (kể cả tệp này)"
+
+msgid "Pausing at the end of this chapter"
+msgstr "Tạm dừng ở cuối chương này"
+
+msgid "Pausing at the end of this file"
+msgstr "Tạm dừng ở cuối tệp này"
+
+msgid "Pausing in {}"
+msgstr "Tạm dừng sau {}"
+
+msgid "Per category or source"
+msgstr "Theo danh mục hoặc nguồn"
+
+msgid "Per-show presets"
+msgstr "Mẫu theo chương trình"
+
+msgid "Per-show ranges"
+msgstr "Khoảng theo chương trình"
+
+msgid "Percent"
+msgstr "Phần trăm"
+
+msgid "Performance"
+msgstr "Hiệu năng"
+
+msgid "Phone or tablet"
+msgstr "Điện thoại hoặc máy tính bảng"
+
+msgid "Phone remote control"
+msgstr "Điều khiển từ điện thoại"
+
+msgid "Pick the download folder with a dialog."
+msgstr "Chọn thư mục tải xuống bằng hộp thoại."
+
+msgid "Pick up scripts added since Vivi started."
+msgstr "Nhận các tập lệnh thêm vào từ khi Vivi khởi động."
+
+msgid "Picture"
+msgstr "Hình"
+
+msgid "Pitch"
+msgstr "Cao độ"
+
+msgid "Pitch +1 semitone"
+msgstr "Cao độ +1 nửa cung"
+
+msgid "Pitch +1 semitone (tempo unchanged)"
+msgstr "Cao độ +1 nửa cung (nhịp không đổi)"
+
+msgid "Pitch Shift"
+msgstr "Dịch cao độ"
+
+msgid "Pitch {} (double-click to reset)"
+msgstr "Cao độ {} (nháy đúp để đặt lại)"
+
+msgid "Pitch −1 semitone"
+msgstr "Cao độ −1 nửa cung"
+
+msgid "Pitch −1 semitone (tempo unchanged)"
+msgstr "Cao độ −1 nửa cung (nhịp không đổi)"
+
+msgid "Pitch: {}"
+msgstr "Cao độ: {}"
+
+msgid "Plain"
+msgstr "Thường"
+
+msgid "Plain lyrics"
+msgstr "Lời thường"
+
+msgid "Plain lyrics have no timing to shift"
+msgstr "Lời thường không có thời gian để dịch"
+
+msgid "Plain thin"
+msgstr "Mảnh thường"
+
+msgid "Plain, {count}: {first}"
+msgstr "Thường, {count}: {first}"
+
+msgid "Play"
+msgstr "Phát"
+
+msgid "Play / pause"
+msgstr "Phát / tạm dừng"
+
+msgid "Play / pause (default, Settings → Controls → Mouse)"
+msgstr "Phát / tạm dừng (mặc định, Cài đặt → Điều khiển → Chuột)"
+
+msgid "Play a local file first"
+msgstr "Hãy phát một tệp cục bộ trước"
+
+msgid "Play backwards (mpv play-direction)"
+msgstr "Phát ngược (mpv play-direction)"
+
+msgid "Play controls"
+msgstr "Điều khiển phát"
+
+msgid "Play from Here"
+msgstr "Phát từ đây"
+
+msgid "Play music tracks back to back without a gap. Video and streams are not affected."
+msgstr "Phát các bài nhạc nối tiếp không có khoảng nghỉ. Video và luồng không bị ảnh hưởng."
+
+msgid "Play now"
+msgstr "Phát ngay"
+
+msgid "Play {}"
+msgstr "Phát {}"
+
+msgid "Playback"
+msgstr "Phát"
+
+msgid "Playback by libmpv (mpv.io) · Interface by Slint (slint.dev)"
+msgstr "Phát bằng libmpv (mpv.io) · Giao diện bằng Slint (slint.dev)"
+
+msgid "Playback controls"
+msgstr "Điều khiển phát"
+
+msgid "Playback speed"
+msgstr "Tốc độ phát"
+
+msgid "Playback speed down / up"
+msgstr "Giảm / tăng tốc độ phát"
+
+msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is installed but off."
+msgstr "Bài đã phát được gửi bởi tiện ích Scrobbler (Last.fm, ListenBrainz). Tiện ích đã cài nhưng đang tắt."
+
+msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is not installed: Install opens it in Extensions, where it asks for its permissions first."
+msgstr "Bài đã phát được gửi bởi tiện ích Scrobbler (Last.fm, ListenBrainz). Tiện ích chưa được cài: nút Cài đặt mở nó trong Tiện ích mở rộng, nơi nó hỏi quyền trước."
+
+msgid "Player"
+msgstr "Trình phát"
+
+msgid "Player bar icons"
+msgstr "Biểu tượng thanh trình phát"
+
+msgid "Player side drawer"
+msgstr "Ngăn bên của trình phát"
+
+msgid "Playing at {}"
+msgstr "Đang phát tại {}"
+
+msgid "Playing {artist} — {title}"
+msgstr "Đang phát {artist} — {title}"
+
+msgid "Playing {artist} — {title} (downloaded copy)"
+msgstr "Đang phát {artist} — {title} (bản đã tải)"
+
+msgid "Playing {}"
+msgstr "Đang phát {}"
+
+msgid "Playlist"
+msgstr "Danh sách phát"
+
+msgid "Playlist Details"
+msgstr "Chi tiết danh sách phát"
+
+msgid "Playlist Name"
+msgstr "Tên danh sách phát"
+
+msgid "Playlist name"
+msgstr "Tên danh sách phát"
+
+msgid "Playlist path or URL (.m3u / .m3u8), Choose file…, or a TV channel name"
+msgstr "Đường dẫn hoặc URL danh sách phát (.m3u / .m3u8), Chọn tệp…, hoặc tên kênh TV"
+
+msgid "Playlist thumbnail"
+msgstr "Ảnh thu nhỏ danh sách phát"
+
+msgid "Playlists"
+msgstr "Danh sách phát"
+
+msgid "Plugin"
+msgstr "Plugin"
+
+msgid "Plugin catalog"
+msgstr "Danh mục plugin"
+
+msgid "Plugin catalog on the web"
+msgstr "Danh mục plugin trên web"
+
+msgid "Plugin updates available: {} (Settings → Extensions)"
+msgstr "Có cập nhật plugin: {} (Cài đặt → Tiện ích mở rộng)"
+
+msgid "Plugins"
+msgstr "Plugin"
+
+msgid "Plugins that can notify (for example when a download finishes) show a system notification. Off: the message shows in the player instead."
+msgstr "Plugin có thể thông báo (ví dụ khi tải xong) hiện thông báo hệ thống. Tắt: thông báo hiện trong trình phát."
+
+msgid "Poland"
+msgstr "Ba Lan"
+
+msgid "Polish"
+msgstr "Tiếng Ba Lan"
+
+msgid "Pop"
+msgstr "Pop"
+
+msgid "Pop-up slider"
+msgstr "Thanh trượt nổi"
+
+msgid "Popular"
+msgstr "Phổ biến"
+
+msgid "Popup"
+msgstr "Cửa sổ nổi"
+
+msgid "Portugal"
+msgstr "Bồ Đào Nha"
+
+msgid "Portuguese (BR)"
+msgstr "Tiếng Bồ Đào Nha (BR)"
+
+msgid "Position"
+msgstr "Vị trí"
+
+msgid "Position in Sources"
+msgstr "Vị trí trong Nguồn"
+
+msgid "Position on Home"
+msgstr "Vị trí trên Trang chủ"
+
+msgid "Posterize"
+msgstr "Tách tông"
+
+msgid "Power"
+msgstr "Nâng cao"
+
+msgid "Preamp"
+msgstr "Tiền khuếch đại"
+
+msgid "Preamp (dB)"
+msgstr "Tiền khuếch đại (dB)"
+
+msgid "Preferred audio language"
+msgstr "Ngôn ngữ âm thanh ưu tiên"
+
+msgid "Preferred language"
+msgstr "Ngôn ngữ ưu tiên"
+
+msgid "Preferred video quality"
+msgstr "Chất lượng video ưu tiên"
+
+msgid "Preset name"
+msgstr "Tên mẫu"
+
+msgid "Preset saved for “{}”"
+msgstr "Đã lưu mẫu cho “{}”"
+
+msgid "Press ? or Esc to close · also in Settings → Controls → Keyboard Shortcuts"
+msgstr "Nhấn ? hoặc Esc để đóng · cũng có trong Cài đặt → Điều khiển → Phím tắt"
+
+msgid "Press Go for the most popular stations"
+msgstr "Nhấn Tìm kiếm để xem các đài phổ biến nhất"
+
+msgid "Press Go to show favorites"
+msgstr "Nhấn Tìm kiếm để hiện mục yêu thích"
+
+msgid "Press Go to show recently played streams"
+msgstr "Nhấn Tìm kiếm để hiện các luồng vừa phát"
+
+msgid "Press once at the start of the intro (or credits) and again at its end."
+msgstr "Nhấn một lần ở đầu intro (hoặc credit) và một lần nữa ở cuối."
+
+msgid "Prevent clipping"
+msgstr "Chống vỡ tiếng"
+
+msgid "Preview only"
+msgstr "Chỉ xem trước"
+
+msgid "Preview ready{}"
+msgstr "Bản xem trước sẵn sàng{}"
+
+msgid "Preview text (uses one download)"
+msgstr "Xem trước văn bản (dùng một lượt tải)"
+
+msgid "Previous"
+msgstr "Trước đó"
+
+msgid "Previous Item"
+msgstr "Mục trước đó"
+
+msgid "Previous in queue"
+msgstr "Trước đó trong hàng đợi"
+
+msgid "Previous tags, cover and name restored"
+msgstr "Đã khôi phục thẻ, ảnh bìa và tên trước đó"
+
+msgid "Previous tags, covers and file names restored"
+msgstr "Đã khôi phục thẻ, ảnh bìa và tên tệp trước đó"
+
+msgid "Previous visualizer mode"
+msgstr "Chế độ hiệu ứng nhạc trước đó"
+
+msgid "Privacy"
+msgstr "Quyền riêng tư"
+
+msgid "Profile"
+msgstr "Hồ sơ"
+
+msgid "Profile: {}"
+msgstr "Hồ sơ: {}"
+
+msgid "Program guide (XMLTV)"
+msgstr "Lịch phát sóng (XMLTV)"
+
+msgid "Progress bar"
+msgstr "Thanh tiến trình"
+
+msgid "Progress bar: {}"
+msgstr "Thanh tiến trình: {}"
+
+msgid "Properties & Metadata"
+msgstr "Thuộc tính và siêu dữ liệu"
+
+msgid "Properties: {}"
+msgstr "Thuộc tính: {}"
+
+msgid "Proposed"
+msgstr "Đề xuất"
+
+msgid "Proxy"
+msgstr "Proxy"
+
+msgid "Public Domain Mark"
+msgstr "Dấu phạm vi công cộng"
+
+msgid "Public domain"
+msgstr "Phạm vi công cộng"
+
+msgid "Puts back the tags of the playing file from before the first auto-tag."
+msgstr "Trả lại thẻ của tệp đang phát về trước lần gắn thẻ tự động đầu tiên."
+
+msgid "QR code"
+msgstr "Mã QR"
+
+msgid "Quality picked for online videos (links and streams played with yt-dlp)."
+msgstr "Chất lượng chọn cho video trực tuyến (liên kết và luồng phát bằng yt-dlp)."
+
+msgid "Queue"
+msgstr "Hàng đợi"
+
+msgid "Queue is empty"
+msgstr "Hàng đợi trống"
+
+msgid "Queue {}"
+msgstr "Hàng đợi {}"
+
+msgid "Queued"
+msgstr "Đã xếp hàng"
+
+msgid "Queued {}"
+msgstr "Đã xếp hàng {}"
+
+msgid "Queued {}."
+msgstr "Đã xếp hàng {}."
+
+msgid "Quit"
+msgstr "Thoát"
+
+msgid "Quit Vivi"
+msgstr "Thoát Vivi"
+
+msgid "RELEASE NOTES"
+msgstr "GHI CHÚ PHÁT HÀNH"
+
+msgid "RMS / Peak"
+msgstr "RMS / Đỉnh"
+
+msgid "Radial"
+msgstr "Xuyên tâm"
+
+msgid "Radio"
+msgstr "Radio"
+
+msgid "Radio & TV"
+msgstr "Radio và TV"
+
+msgid "Radio lyrics"
+msgstr "Lời radio"
+
+msgid "Radio: by country"
+msgstr "Radio: theo quốc gia"
+
+msgid "Radio: by genre"
+msgstr "Radio: theo thể loại"
+
+msgid "Radio: search"
+msgstr "Radio: tìm kiếm"
+
+msgid "Radio: top voted"
+msgstr "Radio: bình chọn cao nhất"
+
+msgid "Range starts at {}; mark again at its end"
+msgstr "Khoảng bắt đầu tại {}; đánh dấu lại ở cuối"
+
+msgid "Rating: {rating} / 10 ({votes})"
+msgstr "Điểm: {rating} / 10 ({votes})"
+
+msgid "Ratio"
+msgstr "Tỷ lệ"
+
+msgid "Rays"
+msgstr "Tia"
+
+msgid "Read ahead (s)"
+msgstr "Đọc trước (giây)"
+
+msgid "Recent"
+msgstr "Gần đây"
+
+msgid "Recent files cleared"
+msgstr "Đã xóa tệp gần đây"
+
+msgid "Recent streams"
+msgstr "Luồng gần đây"
+
+msgid "Recently Added"
+msgstr "Mới thêm"
+
+msgid "Recently Played"
+msgstr "Mới phát"
+
+msgid "Recently played"
+msgstr "Mới phát"
+
+msgid "Recommended"
+msgstr "Gợi ý"
+
+msgid "Record"
+msgstr "Ghi"
+
+msgid "Recording"
+msgstr "Đang ghi"
+
+msgid "Recording stopped · saved to {}"
+msgstr "Đã dừng ghi · lưu vào {}"
+
+msgid "Recording to {path} · press {key} to stop"
+msgstr "Đang ghi vào {path} · nhấn {key} để dừng"
+
+msgid "Refresh"
+msgstr "Làm mới"
+
+msgid "Refresh my playlists"
+msgstr "Làm mới danh sách của tôi"
+
+msgid "Refreshed. {}."
+msgstr "Đã làm mới. {}."
+
+msgid "Refreshing your playlists…"
+msgstr "Đang làm mới danh sách phát của bạn…"
+
+msgid "Refreshing…"
+msgstr "Đang làm mới…"
+
+msgid "Refuse HTTPS streams whose certificate the system does not trust."
+msgstr "Từ chối luồng HTTPS có chứng chỉ mà hệ thống không tin cậy."
+
+msgid "Reggae"
+msgstr "Reggae"
+
+msgid "Relaxing"
+msgstr "Thư giãn"
+
+msgid "Release"
+msgstr "Nhả"
+
+msgid "Release: {}"
+msgstr "Bản phát hành: {}"
+
+msgid "Remember the playback position"
+msgstr "Nhớ vị trí phát"
+
+msgid "Remember window size and position"
+msgstr "Nhớ kích thước và vị trí cửa sổ"
+
+msgid "Remix allowed"
+msgstr "Được remix"
+
+msgid "Remote Control is on: pair a phone, change the port or the PIN in its settings."
+msgstr "Điều khiển từ xa đang bật: ghép điện thoại, đổi cổng hoặc PIN trong cài đặt của nó."
+
+msgid "Remote control: agent socket and phone remote are on"
+msgstr "Điều khiển từ xa: ổ cắm tác nhân và điều khiển điện thoại đang bật"
+
+msgid "Remote control: the agent socket (vivi-mcp) is on"
+msgstr "Điều khiển từ xa: ổ cắm tác nhân (vivi-mcp) đang bật"
+
+msgid "Remote control: the agent socket is on; the phone remote is turned off and stops after restart"
+msgstr "Điều khiển từ xa: ổ cắm tác nhân đang bật; điều khiển điện thoại đã tắt và dừng sau khi khởi động lại"
+
+msgid "Remote control: the phone remote is on"
+msgstr "Điều khiển từ xa: điều khiển điện thoại đang bật"
+
+msgid "Remote control: the phone remote is turned off and stops after restart"
+msgstr "Điều khiển từ xa: điều khiển điện thoại đã tắt và dừng sau khi khởi động lại"
+
+msgid "Remotes"
+msgstr "Điều khiển từ xa"
+
+msgid "Remove"
+msgstr "Gỡ"
+
+msgid "Remove from Favorites"
+msgstr "Gỡ khỏi Yêu thích"
+
+msgid "Remove from Recent"
+msgstr "Gỡ khỏi Gần đây"
+
+msgid "Remove from Recent: {}"
+msgstr "Gỡ khỏi Gần đây: {}"
+
+msgid "Remove from bar"
+msgstr "Gỡ khỏi thanh"
+
+msgid "Remove from favorites"
+msgstr "Gỡ khỏi yêu thích"
+
+msgid "Remove from list"
+msgstr "Gỡ khỏi danh sách"
+
+msgid "Remove from queue"
+msgstr "Gỡ khỏi hàng đợi"
+
+msgid "Remove from the library"
+msgstr "Gỡ khỏi thư viện"
+
+msgid "Remove selected"
+msgstr "Gỡ mục đã chọn"
+
+msgid "Remove the comb-like lines of interlaced video (TV recordings, DVDs). Automatic only does it for interlaced video."
+msgstr "Xóa các vạch dạng lược của video xen kẽ (bản ghi TV, DVD). Tự động chỉ làm với video xen kẽ."
+
+msgid "Remove {}"
+msgstr "Gỡ {}"
+
+msgid "Removed playlist {}"
+msgstr "Đã gỡ danh sách phát {}"
+
+msgid "Removed {}"
+msgstr "Đã gỡ {}"
+
+msgid "Removed {} from favorites"
+msgstr "Đã gỡ {} khỏi yêu thích"
+
+msgid "Rename"
+msgstr "Đổi tên"
+
+msgid "Rename {}"
+msgstr "Đổi tên {}"
+
+msgid "Rendering"
+msgstr "Kết xuất"
+
+msgid "Reorder {}"
+msgstr "Sắp xếp lại {}"
+
+msgid "Repeat"
+msgstr "Lặp lại"
+
+msgid "Repeat Queue"
+msgstr "Lặp hàng đợi"
+
+msgid "Replace"
+msgstr "Thay"
+
+msgid "Replace cover"
+msgstr "Thay ảnh bìa"
+
+msgid "Replay"
+msgstr "Phát lại"
+
+msgid "ReplayGain"
+msgstr "ReplayGain"
+
+msgid "ReplayGain ({}) and loudness normalization are on"
+msgstr "ReplayGain ({}) và chuẩn hóa độ lớn đang bật"
+
+msgid "ReplayGain ({}) is on"
+msgstr "ReplayGain ({}) đang bật"
+
+msgid "Report a bug"
+msgstr "Báo lỗi"
+
+msgid "Required. Create a free consumer key at opensubtitles.com/consumers."
+msgstr "Bắt buộc. Tạo khóa consumer miễn phí tại opensubtitles.com/consumers."
+
+msgid "Rescan"
+msgstr "Quét lại"
+
+msgid "Rescan scripts"
+msgstr "Quét lại tập lệnh"
+
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgid "Reset Home Widgets"
+msgstr "Đặt lại tiện ích Trang chủ"
+
+msgid "Reset Home widgets to the defaults?"
+msgstr "Đặt lại tiện ích Trang chủ về mặc định?"
+
+msgid "Reset offset"
+msgstr "Đặt lại độ lệch"
+
+msgid "Reset pick"
+msgstr "Đặt lại lựa chọn"
+
+msgid "Reset picture"
+msgstr "Đặt lại hình"
+
+msgid "Reset pitch to 0 st"
+msgstr "Đặt lại cao độ về 0 st"
+
+msgid "Reset playback speed (1×)"
+msgstr "Đặt lại tốc độ phát (1×)"
+
+msgid "Reset to default"
+msgstr "Đặt lại về mặc định"
+
+msgid "Reset {} to default"
+msgstr "Đặt lại {} về mặc định"
+
+msgid "Resize window to fit video"
+msgstr "Đổi cỡ cửa sổ vừa video"
+
+msgid "Restarts the timer"
+msgstr "Khởi động lại bộ đếm"
+
+msgid "Restore"
+msgstr "Khôi phục"
+
+msgid "Restore original tags"
+msgstr "Khôi phục thẻ gốc"
+
+msgid "Results"
+msgstr "Kết quả"
+
+msgid "Results for “{}”"
+msgstr "Kết quả cho “{}”"
+
+msgid "Results, grid"
+msgstr "Kết quả, lưới"
+
+msgid "Resume"
+msgstr "Xem tiếp"
+
+msgid "Resume positions cleared"
+msgstr "Đã xóa vị trí xem tiếp"
+
+msgid "Resume {}"
+msgstr "Xem tiếp {}"
+
+msgid "Resume ▸"
+msgstr "Xem tiếp ►"
+
+msgid "Resumed from {}"
+msgstr "Đã xem tiếp từ {}"
+
+msgid "Resync"
+msgstr "Đồng bộ lại"
+
+msgid "Retry"
+msgstr "Thử lại"
+
+msgid "Reverb"
+msgstr "Vang"
+
+msgid "Reverse"
+msgstr "Đảo"
+
+msgid "Reverse scroll direction"
+msgstr "Đảo hướng cuộn"
+
+msgid "Review all files…"
+msgstr "Xem lại mọi tệp…"
+
+msgid "Review changes…"
+msgstr "Xem lại thay đổi…"
+
+msgid "Review tags"
+msgstr "Xem lại thẻ"
+
+msgid "Right"
+msgstr "Phải"
+
+msgid "Right-click"
+msgstr "Nhấp phải"
+
+msgid "Right-click on a library item"
+msgstr "Nhấp phải một mục trong thư viện"
+
+msgid "Right-click on the player"
+msgstr "Nhấp phải trên trình phát"
+
+msgid "Rock"
+msgstr "Rock"
+
+msgid "Roll back"
+msgstr "Hoàn phiên bản"
+
+msgid "Rolled back to {}. Restart Vivi to use it"
+msgstr "Đã hoàn về {}. Khởi động lại Vivi để dùng"
+
+msgid "Romania"
+msgstr "Romania"
+
+msgid "Romantic"
+msgstr "Lãng mạn"
+
+msgid "Rotate"
+msgstr "Xoay"
+
+msgid "Rotate 90°"
+msgstr "Xoay 90°"
+
+msgid "Run"
+msgstr "Chạy"
+
+msgid "Russian"
+msgstr "Tiếng Nga"
+
+msgid "S is ⅓ of the row, M is ⅔, L is full width."
+msgstr "S bằng ⅓ hàng, M bằng ⅔, L là đầy chiều ngang."
+
+msgid "Sad"
+msgstr "Buồn"
+
+msgid "Same name as the video"
+msgstr "Cùng tên với video"
+
+msgid "Saturation"
+msgstr "Độ bão hòa"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Save .lrc"
+msgstr "Lưu .lrc"
+
+msgid "Save .lrc next to the song"
+msgstr "Lưu .lrc cạnh bài hát"
+
+msgid "Save a log"
+msgstr "Lưu nhật ký"
+
+msgid "Save as .lrc"
+msgstr "Lưu thành .lrc"
+
+msgid "Save as Playlist"
+msgstr "Lưu thành danh sách phát"
+
+msgid "Save bookmarks as chapters"
+msgstr "Lưu dấu trang thành chương"
+
+msgid "Save chapters…"
+msgstr "Lưu chương…"
+
+msgid "Save next to the video"
+msgstr "Lưu cạnh video"
+
+msgid "Save preset for this show"
+msgstr "Lưu mẫu cho chương trình này"
+
+msgid "Save queue as playlist"
+msgstr "Lưu hàng đợi thành danh sách phát"
+
+msgid "Save recordings to"
+msgstr "Lưu bản ghi vào"
+
+msgid "Save snapshots to"
+msgstr "Lưu ảnh chụp vào"
+
+msgid "Save the current queue as a playlist to see it here."
+msgstr "Lưu hàng đợi hiện tại thành danh sách phát để thấy nó ở đây."
+
+msgid "Save the queue from the side panel, or create a playlist to see it here."
+msgstr "Lưu hàng đợi từ bảng bên, hoặc tạo danh sách phát để thấy nó ở đây."
+
+msgid "Saved per file"
+msgstr "Đã lưu theo tệp"
+
+msgid "Saved per track · [ ] ±0.1 s, Shift ±0.5 s"
+msgstr "Đã lưu theo bài · [ ] ±0,1 giây, Shift ±0,5 giây"
+
+msgid "Saved the queue as a playlist"
+msgstr "Đã lưu hàng đợi thành danh sách phát"
+
+msgid "Saved to {}"
+msgstr "Đã lưu vào {}"
+
+msgid "Saved {start}–{end} for “{show}”"
+msgstr "Đã lưu {start}–{end} cho “{show}”"
+
+msgid "Saved {}"
+msgstr "Đã lưu {}"
+
+msgid "Saved “{}”"
+msgstr "Đã lưu “{}”"
+
+msgid "Saved “{}” to Playlists"
+msgstr "Đã lưu “{}” vào Danh sách phát"
+
+msgid "Saves delays, subtitle size/position and track languages for “{}”. Applied automatically to other episodes."
+msgstr "Lưu độ trễ, cỡ/vị trí phụ đề và ngôn ngữ rãnh cho “{}”. Tự áp dụng cho các tập khác."
+
+msgid "Scanned for video and music, sub-folders included. Vivi also rescans on start."
+msgstr "Được quét video và nhạc, gồm thư mục con. Vivi cũng quét lại khi khởi động."
+
+msgid "Scanning folder…"
+msgstr "Đang quét thư mục…"
+
+msgid "Scanning…"
+msgstr "Đang quét…"
+
+msgid "Scope"
+msgstr "Dao động"
+
+msgid "Scripts folder"
+msgstr "Thư mục tập lệnh"
+
+msgid "Scrobbling"
+msgstr "Gửi lịch sử nghe"
+
+msgid "Scroll wheel"
+msgstr "Bánh xe cuộn"
+
+msgid "Scrolling down raises the volume or speed and seeks forward."
+msgstr "Cuộn xuống tăng âm lượng hoặc tốc độ và tua tới."
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Search (Ctrl+F)"
+msgstr "Tìm kiếm (Ctrl+F)"
+
+msgid "Search all (TV + radio)"
+msgstr "Tìm tất cả (TV + radio)"
+
+msgid "Search and browse Creative Commons and public-domain music from Jamendo, the Internet Archive and the Free Music Archive: genres, moods, licence filters, album and artist pages, play similar, the licence on every track and on the now-playing card, and Internet Archive downloads with tags, cover and licence attribution that play from disk once saved (Jamendo tracks link to jamendo.com for downloading)."
+msgstr "Tìm và duyệt nhạc Creative Commons và phạm vi công cộng từ Jamendo, Internet Archive và Free Music Archive: thể loại, tâm trạng, bộ lọc giấy phép, trang album và nghệ sĩ, phát bài tương tự, giấy phép trên mỗi bài và trên thẻ đang phát, cùng bản tải Internet Archive kèm thẻ, ảnh bìa và ghi công giấy phép, phát từ đĩa sau khi lưu (bài Jamendo dẫn tới jamendo.com để tải)."
+
+msgid "Search failed: {}"
+msgstr "Tìm thất bại: {}"
+
+msgid "Search library"
+msgstr "Tìm trong thư viện"
+
+msgid "Search lyrics online (LRCLIB)"
+msgstr "Tìm lời trên mạng (LRCLIB)"
+
+msgid "Search lyrics…"
+msgstr "Tìm lời…"
+
+msgid "Search online…"
+msgstr "Tìm trên mạng…"
+
+msgid "Search settings"
+msgstr "Tìm trong cài đặt"
+
+msgid "Search songs, artists, albums, genres…"
+msgstr "Tìm bài, nghệ sĩ, album, thể loại…"
+
+msgid "Search subtitles online"
+msgstr "Tìm phụ đề trên mạng"
+
+msgid "Search the library"
+msgstr "Tìm trong thư viện"
+
+msgid "Searching"
+msgstr "Đang tìm"
+
+msgid "Searching LRCLIB…"
+msgstr "Đang tìm LRCLIB…"
+
+msgid "Searching MusicBrainz…"
+msgstr "Đang tìm MusicBrainz…"
+
+msgid "Searching OpenSubtitles by file hash…"
+msgstr "Đang tìm OpenSubtitles theo mã băm tệp…"
+
+msgid "Searching OpenSubtitles…"
+msgstr "Đang tìm OpenSubtitles…"
+
+msgid "Searching TV and radio…"
+msgstr "Đang tìm TV và radio…"
+
+msgid "Searching iptv-org channels…"
+msgstr "Đang tìm kênh iptv-org…"
+
+msgid "Searching radio-browser.info…"
+msgstr "Đang tìm radio-browser.info…"
+
+msgid "Searching {a} and {b}…"
+msgstr "Đang tìm {a} và {b}…"
+
+msgid "Searching {}…"
+msgstr "Đang tìm {}…"
+
+msgid "Search…"
+msgstr "Tìm kiếm…"
+
+msgid "Seconds of a stream to load ahead."
+msgstr "Số giây của luồng cần tải trước."
+
+msgid "Security"
+msgstr "Bảo mật"
+
+msgid "Seek"
+msgstr "Tua"
+
+msgid "Seek (Shift: long skip)"
+msgstr "Tua (Shift: bước tua dài)"
+
+msgid "Seek and volume keys, briefly"
+msgstr "Phím tua và âm lượng, trong chốc lát"
+
+msgid "Seek back (Shift: long skip)"
+msgstr "Tua lùi (Shift: bước tua dài)"
+
+msgid "Seek forward (Shift: long skip)"
+msgstr "Tua tới (Shift: bước tua dài)"
+
+msgid "Seek precisely"
+msgstr "Tua chính xác"
+
+msgid "Seek step for Shift + ← and →."
+msgstr "Bước tua cho Shift + ← và →."
+
+msgid "Seek step for ← and →."
+msgstr "Bước tua cho ← và →."
+
+msgid "Seekbar"
+msgstr "Thanh tua"
+
+msgid "Seeking"
+msgstr "Tua"
+
+msgid "Seeking & Steps"
+msgstr "Tua và bước nhảy"
+
+msgid "Select Files"
+msgstr "Chọn tệp"
+
+msgid "Select a match first"
+msgstr "Hãy chọn một bản khớp trước"
+
+msgid "Select a result to preview its lyrics."
+msgstr "Chọn một kết quả để xem trước lời."
+
+msgid "Select a result to see its details. Exact matches were made for this very file and need no syncing."
+msgstr "Chọn một kết quả để xem chi tiết. Bản khớp chính xác được làm cho đúng tệp này và không cần đồng bộ."
+
+msgid "Select a result to see the details."
+msgstr "Chọn một kết quả để xem chi tiết."
+
+msgid "Select a stream first"
+msgstr "Hãy chọn một luồng trước"
+
+msgid "Select a subtitle first"
+msgstr "Hãy chọn một phụ đề trước"
+
+msgid "Select a track first"
+msgstr "Hãy chọn một rãnh trước"
+
+msgid "Select at least one subtitle file"
+msgstr "Chọn ít nhất một tệp phụ đề"
+
+msgid "Select your preferred theme and color."
+msgstr "Chọn chủ đề và màu bạn muốn."
+
+msgid "Sends artist, title, album and duration to lrclib.net (radio: the stream title). Results are cached; songs not found are asked again after a week."
+msgstr "Gửi nghệ sĩ, tiêu đề, album và thời lượng tới lrclib.net (radio: tiêu đề luồng). Kết quả được đệm; bài không tìm thấy sẽ được hỏi lại sau một tuần."
+
+msgid "Sensitivity"
+msgstr "Độ nhạy"
+
+msgid "Sent “{}” to Offline Downloads (credit: Copy credit)"
+msgstr "Đã gửi “{}” tới Tải ngoại tuyến (ghi công: Sao chép ghi công)"
+
+msgid "Sepia Intensity"
+msgstr "Cường độ nâu đỏ"
+
+msgid "Series"
+msgstr "Phim bộ"
+
+msgid "Set A / B"
+msgstr "Đặt A / B"
+
+msgid "Settings"
+msgstr "Cài đặt"
+
+msgid "Settings (Ctrl+,)"
+msgstr "Cài đặt (Ctrl+,)"
+
+msgid "Settings category"
+msgstr "Danh mục cài đặt"
+
+msgid "Settings…"
+msgstr "Cài đặt…"
+
+msgid "Shadow"
+msgstr "Bóng"
+
+msgid "Sharpen Sigma"
+msgstr "Sigma làm nét"
+
+msgid "Shift the sound of every file by this much; per-show presets can override it."
+msgstr "Dịch tiếng của mọi tệp ngần này; mẫu theo chương trình có thể ghi đè."
+
+msgid "Shifts all colors around the color wheel."
+msgstr "Dịch mọi màu quanh vòng màu."
+
+msgid "Short skip"
+msgstr "Bước tua ngắn"
+
+msgid "Short skip backward"
+msgstr "Tua ngắn lùi"
+
+msgid "Short skip forward"
+msgstr "Tua ngắn tiến"
+
+msgid "Shortest"
+msgstr "Ngắn nhất"
+
+msgid "Show"
+msgstr "Hiện"
+
+msgid "Show Preset"
+msgstr "Hiện mẫu"
+
+msgid "Show Queue"
+msgstr "Hiện hàng đợi"
+
+msgid "Show Statistics"
+msgstr "Hiện thống kê"
+
+msgid "Show UI"
+msgstr "Hiện giao diện"
+
+msgid "Show all streams"
+msgstr "Hiện mọi luồng"
+
+msgid "Show all {n} item"
+msgid_plural "Show all {n} items"
+msgstr[0] "Hiện tất cả {n} mục"
+
+msgid "Show all: {}"
+msgstr "Hiện tất cả: {}"
+
+msgid "Show in File Explorer"
+msgstr "Hiện trong File Explorer"
+
+msgid "Show in Sources"
+msgstr "Hiện trong Nguồn"
+
+msgid "Show in folder"
+msgstr "Hiện trong thư mục"
+
+msgid "Show on Home"
+msgstr "Hiện trên Trang chủ"
+
+msgid "Show preset"
+msgstr "Hiện mẫu"
+
+msgid "Show stations as a list or as a grid of logos. The buttons in the browser's header switch it too."
+msgstr "Hiện đài dạng danh sách hoặc lưới logo. Các nút ở đầu trình duyệt cũng chuyển được."
+
+msgid "Show subtitles when a file has them."
+msgstr "Hiện phụ đề khi tệp có phụ đề."
+
+msgid "Show the first-run introduction again."
+msgstr "Hiện lại phần giới thiệu lần đầu."
+
+msgid "Show the picture in this shape. Automatic uses the video's own."
+msgstr "Hiện hình theo tỷ lệ này. Tự động dùng tỷ lệ của video."
+
+msgid "Show this plugin's widgets on the Home screen."
+msgstr "Hiện tiện ích của plugin này trên Trang chủ."
+
+msgid "Show window"
+msgstr "Hiện cửa sổ"
+
+msgid "Show with the keyboard"
+msgstr "Hiện bằng bàn phím"
+
+msgid "Show with the mouse"
+msgstr "Hiện bằng chuột"
+
+msgid "Show {}"
+msgstr "Hiện {}"
+
+msgid "Shows skipped automatically"
+msgstr "Chương trình được tự bỏ qua"
+
+msgid "Shows the now-playing title, codec, bitrate and buffer of the current stream."
+msgstr "Hiện tiêu đề đang phát, codec, tốc độ bit và bộ đệm của luồng hiện tại."
+
+msgid "Shuffle"
+msgstr "Ngẫu nhiên"
+
+msgid "Shuffle Queue"
+msgstr "Xáo hàng đợi"
+
+msgid "Side drawer"
+msgstr "Ngăn bên"
+
+msgid "Side drawer: {}"
+msgstr "Ngăn bên: {}"
+
+msgid "Sidebar"
+msgstr "Thanh bên"
+
+msgid "Sidebar → Sources"
+msgstr "Thanh bên → Nguồn"
+
+msgid "Similar"
+msgstr "Tương tự"
+
+msgid "Similar to This Track"
+msgstr "Tương tự bài này"
+
+msgid "Similar to {}"
+msgstr "Tương tự {}"
+
+msgid "Similarity"
+msgstr "Độ tương tự"
+
+msgid "Single-tone"
+msgstr "Một tông"
+
+msgid "Size"
+msgstr "Cỡ"
+
+msgid "Size of {}"
+msgstr "Cỡ của {}"
+
+msgid "Ska"
+msgstr "Ska"
+
+msgid "Skip"
+msgstr "Bỏ qua"
+
+msgid "Skip Intro & Credits"
+msgstr "Bỏ qua intro và credit"
+
+msgid "Skip automatically"
+msgstr "Tự bỏ qua"
+
+msgid "Skip intro, credits or segment (the Skip button)"
+msgstr "Bỏ qua intro, credit hoặc đoạn (nút Bỏ qua)"
+
+msgid "Skip segment"
+msgstr "Bỏ qua đoạn"
+
+msgid "Skip the H.264 loop filter"
+msgstr "Bỏ bộ lọc vòng H.264"
+
+msgid "Skip undone: playing the {}"
+msgstr "Đã hoàn tác bỏ qua: đang phát {}"
+
+msgid "Skip {}"
+msgstr "Bỏ qua {}"
+
+msgid "Skipped"
+msgstr "Đã bỏ qua"
+
+msgid "Skipped {}"
+msgstr "Đã bỏ qua {}"
+
+msgid "Skipped {} · Undo"
+msgstr "Đã bỏ qua {} · Hoàn tác"
+
+msgid "Sleep Timer"
+msgstr "Hẹn giờ ngủ"
+
+msgid "Sleep after items"
+msgstr "Ngủ sau số mục"
+
+msgid "Sleep minutes"
+msgstr "Số phút ngủ"
+
+msgid "Sleep timer"
+msgstr "Hẹn giờ ngủ"
+
+msgid "Sleep timer — {}"
+msgstr "Hẹn giờ ngủ — {}"
+
+msgid "Sleep timer: paused"
+msgstr "Hẹn giờ ngủ: đã tạm dừng"
+
+msgid "Slide"
+msgstr "Trượt"
+
+msgid "Slightly transparent"
+msgstr "Hơi trong"
+
+msgid "Slovakia"
+msgstr "Slovakia"
+
+msgid "Slow"
+msgstr "Chậm"
+
+msgid "Small"
+msgstr "Nhỏ"
+
+msgid "Smart"
+msgstr "Thông minh"
+
+msgid "Smart playlists fill themselves from what you play. Play a few songs and come back."
+msgstr "Danh sách phát thông minh tự điền từ những gì bạn phát. Hãy phát vài bài rồi quay lại."
+
+msgid "Smooth playback"
+msgstr "Phát mượt"
+
+msgid "Snapshot"
+msgstr "Ảnh chụp"
+
+msgid "Snapshot saved"
+msgstr "Đã lưu ảnh chụp"
+
+msgid "Snapshots"
+msgstr "Ảnh chụp"
+
+msgid "Soft"
+msgstr "Mềm"
+
+msgid "Soft rock"
+msgstr "Soft rock"
+
+msgid "Solid"
+msgstr "Đặc"
+
+msgid "Song title"
+msgstr "Tên bài hát"
+
+msgid "Songs"
+msgstr "Bài hát"
+
+msgid "Sort"
+msgstr "Sắp xếp"
+
+msgid "Sort by name"
+msgstr "Sắp xếp theo tên"
+
+msgid "Soundtrack"
+msgstr "Nhạc phim"
+
+msgid "Source"
+msgstr "Nguồn"
+
+msgid "Source code"
+msgstr "Mã nguồn"
+
+msgid "Source: {}"
+msgstr "Nguồn: {}"
+
+msgid "Sources"
+msgstr "Nguồn"
+
+msgid "Sources: {} · lyrics embedding off"
+msgstr "Nguồn: {} · tắt nhúng lời"
+
+msgid "Sources: {} · lyrics: LRCLIB"
+msgstr "Nguồn: {} · lời: LRCLIB"
+
+msgid "Spain"
+msgstr "Tây Ban Nha"
+
+msgid "Spanish"
+msgstr "Tiếng Tây Ban Nha"
+
+msgid "Spectrometer"
+msgstr "Máy đo phổ"
+
+msgid "Spectrum"
+msgstr "Phổ"
+
+msgid "Spectrum, Bars style: the falling peak caps as glowing LED blocks instead of thin lines."
+msgstr "Phổ, kiểu Cột: nắp đỉnh rơi xuống là khối LED phát sáng thay vì đường mảnh."
+
+msgid "Speed"
+msgstr "Tốc độ"
+
+msgid "Speed & Chapters…"
+msgstr "Tốc độ và chương…"
+
+msgid "Speed change for < and >, the side panel's speed slider, and the scroll wheel when it is set to Speed (Mouse)."
+msgstr "Mức đổi tốc độ cho < và >, thanh trượt tốc độ ở bảng bên, và bánh xe cuộn khi đặt thành Tốc độ (Chuột)."
+
+msgid "Speed of every file when it opens."
+msgstr "Tốc độ của mọi tệp khi mở."
+
+msgid "Speed step"
+msgstr "Bước tốc độ"
+
+msgid "Speed {}×"
+msgstr "Tốc độ {}×"
+
+msgid "Sports"
+msgstr "Thể thao"
+
+msgid "Stage"
+msgstr "Sân khấu"
+
+msgid "Stage centres the current line and scrolls smoothly; Classic shows two lines with word or line fill; Neon pulses with the music."
+msgstr "Sân khấu căn giữa dòng hiện tại và cuộn mượt; Cổ điển hiện hai dòng với tô theo từ hoặc theo dòng; Neon nhịp theo nhạc."
+
+msgid "Star a stream (★ on its card or in the now-playing card) to keep it here."
+msgstr "Đánh dấu sao một luồng (★ trên thẻ của nó hoặc trên thẻ đang phát) để giữ ở đây."
+
+msgid "Start / stop recording"
+msgstr "Bắt đầu / dừng ghi"
+
+msgid "Start over"
+msgstr "Bắt đầu lại"
+
+msgid "Start playing as soon as a file opens"
+msgstr "Phát ngay khi tệp mở"
+
+msgid "Starting values for every video. 0 leaves the picture as it is."
+msgstr "Giá trị ban đầu cho mọi video. 0 giữ hình như vốn có."
+
+msgid "Startup"
+msgstr "Khởi động"
+
+msgid "Startup volume"
+msgstr "Âm lượng khi khởi động"
+
+msgid "Station name, e.g. jazz fm"
+msgstr "Tên đài, ví dụ jazz fm"
+
+msgid "Station name; the filters narrow it down"
+msgstr "Tên đài; bộ lọc thu hẹp kết quả"
+
+msgid "Station: {}"
+msgstr "Đài: {}"
+
+msgid "Stay in front of other windows. The miniplayer always does."
+msgstr "Nằm trước các cửa sổ khác. Trình phát nhỏ luôn làm vậy."
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Stereo Mode"
+msgstr "Chế độ stereo"
+
+msgid "Stop"
+msgstr "Dừng"
+
+msgid "Stop Recording"
+msgstr "Dừng ghi"
+
+msgid "Stop and close the miniplayer"
+msgstr "Dừng và đóng trình phát nhỏ"
+
+msgid "Stop recording"
+msgstr "Dừng ghi"
+
+msgid "Stop the screensaver during playback"
+msgstr "Tắt trình bảo vệ màn hình khi đang phát"
+
+msgid "Stream"
+msgstr "Luồng"
+
+msgid "Stream URL or search"
+msgstr "URL luồng hoặc tìm kiếm"
+
+msgid "Stream info"
+msgstr "Thông tin luồng"
+
+msgid "Streams"
+msgstr "Luồng"
+
+msgid "Streams hub → Music"
+msgstr "Trung tâm luồng → Nhạc"
+
+msgid "Streams you play show here: radio, TV, links you paste and music services."
+msgstr "Luồng bạn phát hiện ở đây: radio, TV, liên kết bạn dán và dịch vụ nhạc."
+
+msgid "Streams: Music → {}"
+msgstr "Luồng: Nhạc → {}"
+
+msgid "Streams: open a URL"
+msgstr "Luồng: mở một URL"
+
+msgid "Streams: {}"
+msgstr "Luồng: {}"
+
+msgid "Strong (all but keyframes)"
+msgstr "Mạnh (mọi khung trừ khung khóa)"
+
+msgid "Style"
+msgstr "Kiểu"
+
+msgid "Submit played tracks to Last.fm / ListenBrainz"
+msgstr "Gửi bài đã phát tới Last.fm / ListenBrainz"
+
+msgid "Subtitle"
+msgstr "Phụ đề"
+
+msgid "Subtitle Search"
+msgstr "Tìm phụ đề"
+
+msgid "Subtitle Settings…"
+msgstr "Cài đặt phụ đề…"
+
+msgid "Subtitle Timeline on Seekbar"
+msgstr "Dòng thời gian phụ đề trên thanh tua"
+
+msgid "Subtitle and audio adjustments saved for a show from the side panel → Subtitles."
+msgstr "Đã lưu chỉnh phụ đề và âm thanh cho một chương trình từ bảng bên → Phụ đề."
+
+msgid "Subtitle delay +{} s"
+msgstr "Độ trễ phụ đề +{} giây"
+
+msgid "Subtitle delay {sub_delay} s · audio delay {audio_delay} s · subtitle size {sub_scale} · subtitle position {sub_pos} · subtitle language {sub_lang} · audio language {audio_lang}"
+msgstr "Độ trễ phụ đề {sub_delay} giây · độ trễ âm thanh {audio_delay} giây · cỡ phụ đề {sub_scale} · vị trí phụ đề {sub_pos} · ngôn ngữ phụ đề {sub_lang} · ngôn ngữ âm thanh {audio_lang}"
+
+msgid "Subtitle delay {} (double-click to reset)"
+msgstr "Độ trễ phụ đề {} (nháy đúp để đặt lại)"
+
+msgid "Subtitle delay {} s"
+msgstr "Độ trễ phụ đề {} giây"
+
+msgid "Subtitle download failed (HTTP {})"
+msgstr "Tải phụ đề thất bại (HTTP {})"
+
+msgid "Subtitle font"
+msgstr "Phông phụ đề"
+
+msgid "Subtitle offset reset"
+msgstr "Đã đặt lại độ lệch phụ đề"
+
+msgid "Subtitle offset {}"
+msgstr "Độ lệch phụ đề {}"
+
+msgid "Subtitle offset {} · saved for this file"
+msgstr "Độ lệch phụ đề {} · đã lưu cho tệp này"
+
+msgid "Subtitle offset ±0.1 s (Alt+Shift: 1 s), per file"
+msgstr "Độ lệch phụ đề ±0,1 giây (Alt+Shift: 1 giây), theo tệp"
+
+msgid "Subtitle offset ±0.1 s (Shift: 1 s), per file"
+msgstr "Độ lệch phụ đề ±0,1 giây (Shift: 1 giây), theo tệp"
+
+msgid "Subtitle pick forgotten for this file"
+msgstr "Đã quên lựa chọn phụ đề cho tệp này"
+
+msgid "Subtitles"
+msgstr "Phụ đề"
+
+msgid "Subtitles assigned to {n} video"
+msgid_plural "Subtitles assigned to {n} videos"
+msgstr[0] "Đã gán phụ đề cho {n} video"
+
+msgid "Subtitles loaded{}"
+msgstr "Đã tải phụ đề{}"
+
+msgid "Subtitles menu"
+msgstr "Menu phụ đề"
+
+msgid "Suggest file names"
+msgstr "Gợi ý tên tệp"
+
+msgid "Suggest seek-bar frame previews"
+msgstr "Gợi ý ảnh xem trước khung trên thanh tua"
+
+msgid "Swap L/R"
+msgstr "Đổi trái/phải"
+
+msgid "Sweden"
+msgstr "Thụy Điển"
+
+msgid "Switzerland"
+msgstr "Thụy Sĩ"
+
+msgid "Sync"
+msgstr "Đồng bộ"
+
+msgid "Sync lyrics to this line: "
+msgstr "Đồng bộ lời với dòng này: "
+
+msgid "Synced"
+msgstr "Đã đồng bộ"
+
+msgid "Synced lyrics as a karaoke overlay, a full-screen karaoke view with word highlight or a side-drawer list, from your pick, a .lrc file, the file's tags or LRCLIB; click a line to jump there, per-track timing offset, save as .lrc or embed, radio lyrics by stream title, instrumental tracks recognised."
+msgstr "Lời đã đồng bộ dạng lớp phủ karaoke, khung karaoke toàn màn hình có tô sáng từng từ hoặc danh sách ở ngăn bên, từ lựa chọn của bạn, tệp .lrc, thẻ của tệp hoặc LRCLIB; nhấp một dòng để nhảy tới đó, lệch thời gian theo bài, lưu thành .lrc hoặc nhúng, lời radio theo tiêu đề luồng, nhận ra bài không lời."
+
+msgid "Synced, {count}: {first}"
+msgstr "Đã đồng bộ, {count}: {first}"
+
+msgid "Synchronization"
+msgstr "Đồng bộ"
+
+msgid "Syncing “{}”…"
+msgstr "Đang đồng bộ “{}”…"
+
+msgid "System"
+msgstr "Hệ thống"
+
+msgid "System default"
+msgstr "Theo hệ thống"
+
+msgid "System proxy"
+msgstr "Proxy hệ thống"
+
+msgid "System, Light, Dark or OLED (pure black) interface colors. System follows the desktop color scheme when it can be detected, and Light when it cannot (for example a bare session with no portal)."
+msgstr "Màu giao diện Hệ thống, Sáng, Tối hoặc OLED (đen tuyệt đối). Hệ thống theo bảng màu của máy khi nhận ra được, và Sáng khi không nhận ra (ví dụ phiên trống không có cổng)."
+
+msgid "TV"
+msgstr "TV"
+
+msgid "TV channels"
+msgstr "Kênh TV"
+
+msgid "TV channels named “{}” from iptv-org. Paste a URL or use Choose file… to import a playlist."
+msgstr "Kênh TV tên “{}” từ iptv-org. Dán URL hoặc dùng Chọn tệp… để nhập danh sách phát."
+
+msgid "TV: by category"
+msgstr "TV: theo danh mục"
+
+msgid "TV: by country"
+msgstr "TV: theo quốc gia"
+
+msgid "Tag file…"
+msgstr "Gắn thẻ tệp…"
+
+msgid "Tag folder…"
+msgstr "Gắn thẻ thư mục…"
+
+msgid "Tag library folder"
+msgstr "Gắn thẻ thư mục thư viện"
+
+msgid "Tag the playing file"
+msgstr "Gắn thẻ tệp đang phát"
+
+msgid "Tagged"
+msgstr "Đã gắn thẻ"
+
+msgid "Tagged + renamed"
+msgstr "Đã gắn thẻ + đổi tên"
+
+msgid "Tags / group"
+msgstr "Thẻ / nhóm"
+
+msgid "Tags already match."
+msgstr "Thẻ đã khớp."
+
+msgid "Tags not written: {}"
+msgstr "Không ghi được thẻ: {}"
+
+msgid "Tags: {}"
+msgstr "Thẻ: {}"
+
+msgid "Take Snapshot"
+msgstr "Chụp ảnh"
+
+msgid "Target"
+msgstr "Đích"
+
+msgid "Techno"
+msgstr "Techno"
+
+msgid "Text"
+msgstr "Văn bản"
+
+msgid "Text Color"
+msgstr "Màu chữ"
+
+msgid "Text color"
+msgstr "Màu chữ"
+
+msgid "Text encoding"
+msgstr "Bảng mã chữ"
+
+msgid "Text opacity"
+msgstr "Độ đục chữ"
+
+msgid "Text size"
+msgstr "Cỡ chữ"
+
+msgid "Text subtitles only; styled (ASS) subtitles keep their own look."
+msgstr "Chỉ phụ đề chữ; phụ đề có kiểu (ASS) giữ diện mạo riêng."
+
+msgid "The Scrobbler extension is on: accounts, filters and the offline queue are in its settings."
+msgstr "Tiện ích Scrobbler đang bật: tài khoản, bộ lọc và hàng đợi ngoại tuyến nằm trong cài đặt của nó."
+
+msgid "The artist allows streaming only, no download."
+msgstr "Nghệ sĩ chỉ cho phát trực tiếp, không cho tải."
+
+msgid "The artist does not allow downloads of this track (preview only)"
+msgstr "Nghệ sĩ không cho tải bài này (chỉ xem trước)"
+
+msgid "The bar with the title, Open, Library and Settings. Pointing at the top edge still shows it."
+msgstr "Thanh có tiêu đề, Mở, Thư viện và Cài đặt. Trỏ vào mép trên vẫn hiện thanh."
+
+msgid "The bars stay while you read the seek bar or a button's tooltip."
+msgstr "Các thanh giữ nguyên khi bạn đọc thanh tua hoặc chú thích của một nút."
+
+msgid "The catalog has not been downloaded yet. Press Check now."
+msgstr "Danh mục chưa được tải. Nhấn Kiểm tra ngay."
+
+msgid "The end must be after the start"
+msgstr "Điểm cuối phải sau điểm đầu"
+
+msgid "The extension that made this download is off"
+msgstr "Tiện ích tạo bản tải này đang tắt"
+
+msgid "The extension that made this playlist is off"
+msgstr "Tiện ích tạo danh sách phát này đang tắt"
+
+msgid "The file is gone"
+msgstr "Tệp không còn"
+
+msgid "The play history is empty"
+msgstr "Lịch sử phát trống"
+
+msgid "The playlist will be saved and displayed with this title and thumbnail."
+msgstr "Danh sách phát sẽ được lưu và hiện với tiêu đề và ảnh thu nhỏ này."
+
+msgid "The playlist will be saved and displayed with this title."
+msgstr "Danh sách phát sẽ được lưu và hiện với tiêu đề này."
+
+msgid "The seek bar and the playback buttons."
+msgstr "Thanh tua và các nút phát."
+
+msgid "The side buttons of mice that have them."
+msgstr "Các nút bên của chuột có những nút đó."
+
+msgid "The side panel, the library, a plugin drawer or a menu."
+msgstr "Bảng bên, thư viện, ngăn plugin hoặc menu."
+
+msgid "The sleep timer (side panel → Playback) lowers the volume over this many seconds, then pauses and restores it. Off pauses at once."
+msgstr "Hẹn giờ ngủ (bảng bên → Phát) hạ âm lượng trong ngần này giây, rồi tạm dừng và khôi phục. Tắt thì tạm dừng ngay."
+
+msgid "The visualizer shows while music or radio (no video) plays"
+msgstr "Hiệu ứng nhạc hiện khi nhạc hoặc radio (không video) đang phát"
+
+msgid "The {kind} of “{show}” will be skipped automatically (Settings → Skip Intro & Credits)"
+msgstr "{kind} của “{show}” sẽ được tự bỏ qua (Cài đặt → Bỏ qua intro và credit)"
+
+msgid "The {name} plugin is deprecated: built into Vivi {version}"
+msgstr "Plugin {name} đã lỗi thời: đã được tích hợp vào Vivi {version}"
+
+msgid "The {} plugin is deprecated"
+msgstr "Plugin {} đã lỗi thời"
+
+msgid "Theme"
+msgstr "Chủ đề"
+
+msgid "Theme accent"
+msgstr "Màu nhấn của chủ đề"
+
+msgid "These files will be added to the playlist."
+msgstr "Các tệp này sẽ được thêm vào danh sách phát."
+
+msgid "They are saved with the file and shown on the seek bar. Press + or Ctrl+B."
+msgstr "Chúng được lưu cùng tệp và hiện trên thanh tua. Nhấn + hoặc Ctrl+B."
+
+msgid "Thick"
+msgstr "Dày"
+
+msgid "Thin"
+msgstr "Mỏng"
+
+msgid "This file has no bookmarks"
+msgstr "Tệp này không có dấu trang"
+
+msgid "This file has no chapter markers."
+msgstr "Tệp này không có mốc chương."
+
+msgid "This plugin has nothing to configure."
+msgstr "Plugin này không có gì để cấu hình."
+
+msgid "This plugin is not running yet: restart Vivi"
+msgstr "Plugin này chưa chạy: hãy khởi động lại Vivi"
+
+msgid "Threshold"
+msgstr "Ngưỡng"
+
+msgid "Thumbnails"
+msgstr "Ảnh thu nhỏ"
+
+msgid "Thumbnails, covers and station logos in ~/.cache/vivi use {used} MB (at most {max} MB; oldest go first). They are made again when needed."
+msgstr "Ảnh thu nhỏ, ảnh bìa và logo đài trong ~/.cache/vivi dùng {used} MB (tối đa {max} MB; cũ nhất bị xóa trước). Chúng được tạo lại khi cần."
+
+msgid "Time without mouse movement before the controls hide."
+msgstr "Thời gian không di chuyển chuột trước khi điều khiển ẩn."
+
+msgid "Timing Offset"
+msgstr "Độ lệch thời gian"
+
+msgid "Title"
+msgstr "Tiêu đề"
+
+msgid "Title A-Z"
+msgstr "Tiêu đề A-Z"
+
+msgid "Title Z-A"
+msgstr "Tiêu đề Z-A"
+
+msgid "Title, episode, or IMDb id (tt0133093)"
+msgstr "Tiêu đề, tập, hoặc mã IMDb (tt0133093)"
+
+msgid "To This File"
+msgstr "Vào tệp này"
+
+msgid "To This Folder"
+msgstr "Vào thư mục này"
+
+msgid "Tone mapping"
+msgstr "Ánh xạ tông"
+
+msgid "Tone-map to SDR"
+msgstr "Ánh xạ tông về SDR"
+
+msgid "Toolbar"
+msgstr "Thanh công cụ"
+
+msgid "Toolbar profile"
+msgstr "Hồ sơ thanh công cụ"
+
+msgid "Top"
+msgstr "Trên"
+
+msgid "Top this week"
+msgstr "Hàng đầu tuần này"
+
+msgid "Top this week, Most played and the other smart playlists start over. Your files and playlists are not touched."
+msgstr "Hàng đầu tuần này, Phát nhiều nhất và các danh sách phát thông minh khác bắt đầu lại. Tệp và danh sách phát của bạn không bị đụng tới."
+
+msgid "Top voted"
+msgstr "Bình chọn cao nhất"
+
+msgid "Total length"
+msgstr "Tổng thời lượng"
+
+msgid "Total size"
+msgstr "Tổng kích thước"
+
+msgid "Total time"
+msgstr "Tổng thời gian"
+
+msgid "Track"
+msgstr "Bài"
+
+msgid "Track Number Ascending"
+msgstr "Số bài tăng dần"
+
+msgid "Track Number Descending"
+msgstr "Số bài giảm dần"
+
+msgid "Track downloads"
+msgstr "Lượt tải bài"
+
+msgid "Tracks"
+msgstr "Bài"
+
+msgid "Tracks and languages"
+msgstr "Rãnh và ngôn ngữ"
+
+msgid "Transparent"
+msgstr "Trong suốt"
+
+msgid "Tray menu"
+msgstr "Menu khay"
+
+msgid "Trending"
+msgstr "Đang thịnh hành"
+
+msgid "Trusted"
+msgstr "Đáng tin"
+
+msgid "Try a different search, or browse a category in the sidebar."
+msgstr "Thử tìm khác, hoặc duyệt một danh mục ở thanh bên."
+
+msgid "Try a different search."
+msgstr "Thử tìm khác."
+
+msgid "Turbo"
+msgstr "Turbo"
+
+msgid "Turkey"
+msgstr "Thổ Nhĩ Kỳ"
+
+msgid "Turkish"
+msgstr "Tiếng Thổ Nhĩ Kỳ"
+
+msgid "Turn it on with the switch above to use it."
+msgstr "Bật bằng công tắc phía trên để dùng."
+
+msgid "Turn on Free Music or install YouTube Music in Extensions (Ctrl+E)."
+msgstr "Bật Nhạc miễn phí hoặc cài YouTube Music trong Tiện ích mở rộng (Ctrl+E)."
+
+msgid "Turn on some widgets, or play something so they can fill in."
+msgstr "Bật vài tiện ích, hoặc phát gì đó để chúng có nội dung."
+
+msgid "Turn on the Auto-tagger plugin to review AcoustID matches"
+msgstr "Bật plugin Gắn thẻ tự động để xem lại bản khớp AcoustID"
+
+msgid "Two-tone"
+msgstr "Hai tông"
+
+msgid "Type"
+msgstr "Loại"
+
+msgid "Type a command or plugin action"
+msgstr "Gõ một lệnh hoặc hành động plugin"
+
+msgid "Type something first"
+msgstr "Hãy gõ gì đó trước"
+
+msgid "URI Ascending"
+msgstr "URI tăng dần"
+
+msgid "URI Descending"
+msgstr "URI giảm dần"
+
+msgid "URL history"
+msgstr "Lịch sử URL"
+
+msgid "Ukraine"
+msgstr "Ukraina"
+
+msgid "Ukrainian"
+msgstr "Tiếng Ukraina"
+
+msgid "Ukrainian (KOI8-U)"
+msgstr "Tiếng Ukraina (KOI8-U)"
+
+msgid "Unchanged"
+msgstr "Không đổi"
+
+msgid "Under 3 min"
+msgstr "Dưới 3 phút"
+
+msgid "Undo"
+msgstr "Hoàn tác"
+
+msgid "Undo all"
+msgstr "Hoàn tác tất cả"
+
+msgid "Undo failed: {}"
+msgstr "Hoàn tác thất bại: {}"
+
+msgid "Undo last skip"
+msgstr "Hoàn tác lần bỏ qua gần nhất"
+
+msgid "Undo the last skip or mute"
+msgstr "Hoàn tác lần bỏ qua hoặc tắt tiếng gần nhất"
+
+msgid "Undone"
+msgstr "Đã hoàn tác"
+
+msgid "Unfavorite"
+msgstr "Bỏ yêu thích"
+
+msgid "Unicode (UTF-8)"
+msgstr "Unicode (UTF-8)"
+
+msgid "Uninstall"
+msgstr "Gỡ cài đặt"
+
+msgid "Uninstall {}?"
+msgstr "Gỡ cài đặt {}?"
+
+msgid "Uninstalled {}. If it is running, it stops when Vivi restarts"
+msgstr "Đã gỡ {}. Nếu đang chạy, nó dừng khi Vivi khởi động lại"
+
+msgid "Uninstalled. A running script stops when Vivi restarts"
+msgstr "Đã gỡ. Tập lệnh đang chạy dừng khi Vivi khởi động lại"
+
+msgid "Uninstall…"
+msgstr "Gỡ cài đặt…"
+
+msgid "United Kingdom"
+msgstr "Vương quốc Anh"
+
+msgid "United States"
+msgstr "Hoa Kỳ"
+
+msgid "Unknown licence"
+msgstr "Giấy phép không rõ"
+
+msgid "Unmute {}"
+msgstr "Bật tiếng {}"
+
+msgid "Unmuted: the segment plays with sound"
+msgstr "Đã bật tiếng: đoạn phát có tiếng"
+
+msgid "Unticked in the review"
+msgstr "Bỏ chọn trong phần xem lại"
+
+msgid "Unwatched First"
+msgstr "Chưa xem trước"
+
+msgid "Update"
+msgstr "Cập nhật"
+
+msgid "Updated {name} to {version}. Restart Vivi to use the new version"
+msgstr "Đã cập nhật {name} lên {version}. Khởi động lại Vivi để dùng bản mới"
+
+msgid "Updates"
+msgstr "Bản cập nhật"
+
+msgid "Updates available: {}"
+msgstr "Có bản cập nhật: {}"
+
+msgid "Uploaded by {user} on {date}"
+msgstr "Tải lên bởi {user} vào {date}"
+
+msgid "Uploaded by {}"
+msgstr "Tải lên bởi {}"
+
+msgid "Uploaded on {}"
+msgstr "Tải lên vào {}"
+
+msgid "Use as chapters"
+msgstr "Dùng làm chương"
+
+msgid "Use lyrics"
+msgstr "Dùng lời"
+
+msgid "Use plain text"
+msgstr "Dùng chữ thường"
+
+msgid "User agent"
+msgstr "User agent"
+
+msgid "Username (optional)"
+msgstr "Tên người dùng (không bắt buộc)"
+
+msgid "VA-API (Linux)"
+msgstr "VA-API (Linux)"
+
+msgid "VU Meter"
+msgstr "Đồng hồ VU"
+
+msgid "Verify certificates against the system trust store"
+msgstr "Kiểm tra chứng chỉ theo kho tin cậy của hệ thống"
+
+msgid "Version"
+msgstr "Phiên bản"
+
+msgid "Version {}"
+msgstr "Phiên bản {}"
+
+msgid "Version {} available"
+msgstr "Có phiên bản {}"
+
+msgid "Vertical"
+msgstr "Dọc"
+
+msgid "Vertical position"
+msgstr "Vị trí dọc"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Video Adjustments…"
+msgstr "Chỉnh video…"
+
+msgid "Video menu"
+msgstr "Menu video"
+
+msgid "Video: {}"
+msgstr "Video: {}"
+
+msgid "VideoToolbox (macOS)"
+msgstr "VideoToolbox (macOS)"
+
+msgid "Videos"
+msgstr "Video"
+
+msgid "View"
+msgstr "Xem"
+
+msgid "Viridis"
+msgstr "Viridis"
+
+msgid "Visualizer"
+msgstr "Hiệu ứng nhạc"
+
+msgid "Visualizer style"
+msgstr "Kiểu hiệu ứng nhạc"
+
+msgid "Vivi Media Player"
+msgstr "Trình phát đa phương tiện Vivi"
+
+msgid "Vocal"
+msgstr "Giọng hát"
+
+msgid "Volume"
+msgstr "Âm lượng"
+
+msgid "Volume Boost"
+msgstr "Tăng âm lượng"
+
+msgid "Volume and speed"
+msgstr "Âm lượng và tốc độ"
+
+msgid "Volume change for ↑ and ↓."
+msgstr "Mức đổi âm lượng cho ↑ và ↓."
+
+msgid "Volume control: {}"
+msgstr "Điều khiển âm lượng: {}"
+
+msgid "Volume down"
+msgstr "Giảm âm lượng"
+
+msgid "Volume leveling"
+msgstr "San âm lượng"
+
+msgid "Volume step"
+msgstr "Bước âm lượng"
+
+msgid "Volume up"
+msgstr "Tăng âm lượng"
+
+msgid "Volume when Vivi starts."
+msgstr "Âm lượng khi Vivi khởi động."
+
+msgid "Vulkan"
+msgstr "Vulkan"
+
+msgid "Warnings"
+msgstr "Cảnh báo"
+
+msgid "Watched"
+msgstr "Đã xem"
+
+msgid "Watched First"
+msgstr "Đã xem trước"
+
+msgid "Waterfall speed"
+msgstr "Tốc độ thác"
+
+msgid "Waveform"
+msgstr "Dạng sóng"
+
+msgid "Waveform (audio)"
+msgstr "Dạng sóng (âm thanh)"
+
+msgid "Wayland does not let apps keep themselves on top: use your compositor's pin or always-on-top rule instead. Works on X11, Windows and macOS."
+msgstr "Wayland không cho ứng dụng tự nằm trên cùng: hãy dùng ghim hoặc quy tắc luôn nổi của bộ tổng hợp. Có tác dụng trên X11, Windows và macOS."
+
+msgid "Web"
+msgstr "Web"
+
+msgid "Web video"
+msgstr "Video web"
+
+msgid "Website"
+msgstr "Trang web"
+
+msgid "Welcome to Vivi!"
+msgstr "Chào mừng đến với Vivi!"
+
+msgid "Welcome to vivi"
+msgstr "Chào mừng đến với vivi"
+
+msgid "Welcome tour"
+msgstr "Hướng dẫn làm quen"
+
+msgid "Western (ISO-8859-1)"
+msgstr "Tây Âu (ISO-8859-1)"
+
+msgid "Western (Windows-1252)"
+msgstr "Tây Âu (Windows-1252)"
+
+msgid "Wet"
+msgstr "Ướt"
+
+msgid "What brings hidden controls back. Ignoring small bumps helps with a shaky desk or touchpad."
+msgstr "Điều gì đưa điều khiển đã ẩn trở lại. Bỏ qua rung nhẹ giúp khi bàn rung hoặc bàn di chuột."
+
+msgid "What keeps the video in time: the sound, or the display's refresh rate."
+msgstr "Cái gì giữ video đúng nhịp: tiếng, hay tần số làm mới của màn hình."
+
+msgid "What turning the wheel over the video does: volume by the volume step, speed by the speed step, seeking by the short skip (Seeking & Steps)."
+msgstr "Xoay bánh xe trên video sẽ làm gì: âm lượng theo bước âm lượng, tốc độ theo bước tốc độ, tua theo bước tua ngắn (Tua và bước nhảy)."
+
+msgid "What's new"
+msgstr "Có gì mới"
+
+msgid "What's new: {}"
+msgstr "Có gì mới: {}"
+
+msgid "When a local song without title / artist tags starts, identify it in the background by its audio fingerprint (AcoustID). When the match is at least 70% sure, the player, the now-playing card, MPRIS and extensions show its title, artist and album; the file is not changed until you review and apply the tags."
+msgstr "Khi một bài cục bộ không có thẻ tiêu đề / nghệ sĩ bắt đầu, nhận diện nó ở nền bằng dấu vân tay âm thanh (AcoustID). Khi bản khớp chắc từ 70% trở lên, trình phát, thẻ đang phát, MPRIS và tiện ích mở rộng hiện tiêu đề, nghệ sĩ và album; tệp không đổi cho đến khi bạn xem lại và áp dụng thẻ."
+
+msgid "When a local video opens without subtitles in your languages, load the most downloaded subtitle made for that exact file (hash match). Uses one download per new file."
+msgstr "Khi video cục bộ mở mà không có phụ đề đúng ngôn ngữ của bạn, tải phụ đề được tải nhiều nhất làm cho đúng tệp đó (khớp mã băm). Dùng một lượt tải cho mỗi tệp mới."
+
+msgid "When a video starts, size the window to the video (at most 90 % of the screen). Not while full screen or maximized, and not for windows your window manager tiles."
+msgstr "Khi video bắt đầu, chỉnh cửa sổ theo video (tối đa 90% màn hình). Không làm khi toàn màn hình hoặc đã phóng to, và không làm với cửa sổ mà trình quản lý cửa sổ đang xếp ô."
+
+msgid "When the audio fingerprint identifies a song, the review offers a new file name (unticked: renaming is opt-in). Never overwrites a file; characters not allowed in file names become _."
+msgstr "Khi dấu vân tay âm thanh nhận ra một bài, phần xem lại đề nghị tên tệp mới (bỏ chọn: đổi tên là tùy chọn). Không bao giờ ghi đè tệp; ký tự không được phép trong tên tệp thành _."
+
+msgid "When the bars and the mouse pointer get out of the way of the video. Never keeps them on screen."
+msgstr "Khi các thanh và con trỏ chuột tránh khỏi video. Không bao giờ thì giữ chúng trên màn hình."
+
+msgid "Where downloads go (one folder per artist). Add it to the library to see them there."
+msgstr "Nơi bản tải được lưu (một thư mục mỗi nghệ sĩ). Thêm vào thư viện để thấy chúng ở đó."
+
+msgid "Where it shows up"
+msgstr "Nơi nó hiện"
+
+msgid "Where recordings of live streams (R) are saved. Empty: your Videos folder."
+msgstr "Nơi lưu bản ghi luồng trực tiếp (R). Để trống: thư mục Video của bạn."
+
+msgid "Where the log is written."
+msgstr "Nơi ghi nhật ký."
+
+msgid "Where the sound plays. System default follows your desktop's choice."
+msgstr "Nơi phát tiếng. Theo hệ thống đi theo lựa chọn của máy."
+
+msgid "Which buttons appear in the bottom bar. Minimal, Default and Power are built in; Custom is your own layout."
+msgstr "Nút nào hiện trên thanh dưới. Tối giản, Mặc định và Nâng cao có sẵn; Tùy chỉnh là bố cục của bạn."
+
+msgid "Widgets on the Home screen, in order. Customize Home on the Home screen edits the same list."
+msgstr "Tiện ích trên Trang chủ, theo thứ tự. Tùy chỉnh Trang chủ trên màn hình Trang chủ sửa cùng danh sách đó."
+
+msgid "Width"
+msgstr "Chiều ngang"
+
+msgid "Window"
+msgstr "Cửa sổ"
+
+msgid "Write a log of the player to a file, for bug reports (mpv log-file)."
+msgstr "Ghi nhật ký trình phát ra tệp, để báo lỗi (mpv log-file)."
+
+msgid "Writing tags {i}/{total}…"
+msgstr "Đang ghi thẻ {i}/{total}…"
+
+msgid "Writing tags…"
+msgstr "Đang ghi thẻ…"
+
+msgid "Year"
+msgstr "Năm"
+
+msgid "You can change this later in Settings → Interface."
+msgstr "Bạn có thể đổi sau trong Cài đặt → Giao diện."
+
+msgid "You can enter multiple links to load. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… Install yt-dlp to play YouTube and other sites."
+msgstr "Bạn có thể nhập nhiều liên kết để tải. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… Cài yt-dlp để phát YouTube và các trang khác."
+
+msgid "You can enter multiple links to load. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… YouTube and other sites play through yt-dlp."
+msgstr "Bạn có thể nhập nhiều liên kết để tải. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… YouTube và các trang khác phát qua yt-dlp."
+
+msgid "You have v{}."
+msgstr "Bạn đang dùng v{}."
+
+msgid "Your Mixes"
+msgstr "Bản phối của bạn"
+
+msgid "Your custom layout, sizes and widths go back to the defaults. This cannot be undone."
+msgstr "Bố cục, kích thước và chiều ngang tùy chỉnh của bạn trở về mặc định. Không hoàn tác được."
+
+msgid "Your library is empty"
+msgstr "Thư viện của bạn trống"
+
+msgid "Your pattern"
+msgstr "Mẫu của bạn"
+
+msgid "Your pick"
+msgstr "Lựa chọn của bạn"
+
+msgid "Z / X or Alt+Z / X ±0.1 s, Shift ±1 s"
+msgstr "Z / X hoặc Alt+Z / X ±0,1 giây, Shift ±1 giây"
+
+msgid "Zoom"
+msgstr "Thu phóng"
+
+msgid "album"
+msgstr "album"
+
+msgid "ambient"
+msgstr "ambient"
+
+msgid "any length"
+msgstr "mọi độ dài"
+
+msgid "artist"
+msgstr "nghệ sĩ"
+
+msgid "audio"
+msgstr "âm thanh"
+
+msgid "blues"
+msgstr "blues"
+
+msgid "cannot create a tag"
+msgstr "không tạo được thẻ"
+
+msgid "chillout"
+msgstr "chillout"
+
+msgid "classical"
+msgstr "cổ điển"
+
+msgid "commercial use OK"
+msgstr "được dùng thương mại"
+
+msgid "connect to the internet"
+msgstr "kết nối internet"
+
+msgid "country"
+msgstr "đồng quê"
+
+msgid "credits"
+msgstr "credit"
+
+msgid "czech"
+msgstr "tiếng séc"
+
+msgid "dB · preamp 12 dB = unity"
+msgstr "dB · tiền khuếch đại 12 dB = mức chuẩn"
+
+msgid "dB · preamp 12 dB = unity · auto pre-amp {} dB"
+msgstr "dB · tiền khuếch đại 12 dB = mức chuẩn · tự chỉnh tiền khuếch đại {} dB"
+
+msgid "dance"
+msgstr "nhạc nhảy"
+
+msgid "download failed ({})"
+msgstr "tải thất bại ({})"
+
+msgid "dutch"
+msgstr "tiếng hà lan"
+
+msgid "e.g. http://host:3128. Empty uses no proxy."
+msgstr "ví dụ http://host:3128. Để trống thì không dùng proxy."
+
+msgid "e.g. uk,en"
+msgstr "ví dụ uk,en"
+
+msgid "e.g., Favorite TV Channels"
+msgstr "ví dụ, Kênh TV yêu thích"
+
+msgid "e.g., Favorite Videos"
+msgstr "ví dụ, Video yêu thích"
+
+msgid "e.g., https://www.example.com/stream.avi"
+msgstr "ví dụ, https://www.example.com/stream.avi"
+
+msgid "electronic"
+msgstr "điện tử"
+
+msgid "empty download"
+msgstr "bản tải trống"
+
+msgid "end"
+msgstr "cuối"
+
+msgid "english"
+msgstr "tiếng anh"
+
+msgid "folder"
+msgstr "thư mục"
+
+msgid "folk"
+msgstr "dân gian"
+
+msgid "french"
+msgstr "tiếng pháp"
+
+msgid "full"
+msgstr "đầy"
+
+msgid "genre"
+msgstr "thể loại"
+
+msgid "german"
+msgstr "tiếng đức"
+
+msgid "group"
+msgstr "nhóm"
+
+msgid "hearing impaired (sound descriptions)"
+msgstr "khiếm thính (mô tả âm thanh)"
+
+msgid "hiphop"
+msgstr "hiphop"
+
+msgid "in the cache"
+msgstr "trong bộ nhớ đệm"
+
+msgid "instrumental"
+msgstr "không lời"
+
+msgid "intro"
+msgstr "intro"
+
+msgid "italian"
+msgstr "tiếng ý"
+
+msgid "japanese"
+msgstr "tiếng nhật"
+
+msgid "jazz"
+msgstr "jazz"
+
+msgid "just now"
+msgstr "vừa xong"
+
+msgid "like {}"
+msgstr "như {}"
+
+msgid "local files"
+msgstr "tệp cục bộ"
+
+msgid "longer than {}"
+msgstr "dài hơn {}"
+
+msgid "lounge"
+msgstr "lounge"
+
+msgid "machine translated"
+msgstr "dịch máy"
+
+msgid "matches this exact file (hash)"
+msgstr "khớp đúng tệp này (mã băm)"
+
+msgid "metal"
+msgstr "metal"
+
+msgid "mpv Scripts"
+msgstr "Tập lệnh mpv"
+
+msgid "mpv cannot unload scripts: restart Vivi to stop it"
+msgstr "mpv không gỡ được tập lệnh: khởi động lại Vivi để dừng"
+
+msgid "mpv script"
+msgstr "tập lệnh mpv"
+
+msgid "mpv scripts"
+msgstr "tập lệnh mpv"
+
+msgid "mpv stats overlay"
+msgstr "lớp thống kê mpv"
+
+msgid "never"
+msgstr "không bao giờ"
+
+msgid "never played"
+msgstr "chưa từng phát"
+
+msgid "news"
+msgstr "tin tức"
+
+msgid "no remixes / edits"
+msgstr "không remix / không chỉnh sửa"
+
+msgid "non-commercial use only"
+msgstr "chỉ dùng phi thương mại"
+
+msgid "not played for {days} days"
+msgstr "không phát trong {days} ngày"
+
+msgid "not renamed: {}"
+msgstr "không đổi tên: {}"
+
+msgid "oldies"
+msgstr "nhạc xưa"
+
+msgid "pacman package"
+msgstr "gói pacman"
+
+msgid "plain"
+msgstr "thường"
+
+msgid "played in the last {days} days"
+msgstr "đã phát trong {days} ngày gần đây"
+
+msgid "played this month"
+msgstr "đã phát tháng này"
+
+msgid "played this week"
+msgstr "đã phát tuần này"
+
+msgid "played {times}+ times"
+msgstr "đã phát từ {times} lần"
+
+msgid "playlist"
+msgstr "danh sách phát"
+
+msgid "polish"
+msgstr "tiếng ba lan"
+
+msgid "pop"
+msgstr "pop"
+
+msgid "portuguese"
+msgstr "tiếng bồ đào nha"
+
+msgid "previous {}"
+msgstr "trước {}"
+
+msgid "read and write files outside its own folder"
+msgstr "đọc và ghi tệp ngoài thư mục của chính nó"
+
+msgid "reggae"
+msgstr "reggae"
+
+msgid "remixes OK"
+msgstr "được remix"
+
+msgid "remixes must use the same licence"
+msgstr "bản remix phải dùng cùng giấy phép"
+
+msgid "request failed (check the client ID)"
+msgstr "yêu cầu thất bại (kiểm tra client ID)"
+
+msgid "rock"
+msgstr "rock"
+
+msgid "run other programs"
+msgstr "chạy chương trình khác"
+
+msgid "saved next to the video"
+msgstr "đã lưu cạnh video"
+
+msgid "shorter than {}"
+msgstr "ngắn hơn {}"
+
+msgid "skip, ask or off; overrides the rest. Categories: intro, credits and the ones extensions send (sponsor, selfpromo, outro, filler, …). Sources: chapters, show, or an extension id (sponsorblock). Both: sponsorblock:intro=off."
+msgstr "skip, ask hoặc off; ghi đè phần còn lại. Danh mục: intro, credits và những mục tiện ích gửi (sponsor, selfpromo, outro, filler, …). Nguồn: chapters, show, hoặc mã tiện ích (sponsorblock). Cả hai: sponsorblock:intro=off."
+
+msgid "songs"
+msgstr "bài hát"
+
+msgid "spanish"
+msgstr "tiếng tây ban nha"
+
+msgid "streams"
+msgstr "luồng"
+
+msgid "synced"
+msgstr "đã đồng bộ"
+
+msgid "talk"
+msgstr "trò chuyện"
+
+msgid "tarball"
+msgstr "tarball"
+
+msgid "the stream did not respond"
+msgstr "luồng không phản hồi"
+
+msgid "track"
+msgstr "bài"
+
+msgid "trusted uploader"
+msgstr "người tải lên đáng tin"
+
+msgid "turkish"
+msgstr "tiếng thổ nhĩ kỳ"
+
+msgid "ukrainian"
+msgstr "tiếng ukraina"
+
+msgid "unknown"
+msgstr "không rõ"
+
+msgid "video"
+msgstr "video"
+
+msgid "videos"
+msgstr "video"
+
+msgid "vivi icon"
+msgstr "biểu tượng vivi"
+
+msgid "vivi is up to date"
+msgstr "vivi đã là bản mới nhất"
+
+msgid "vivi-mcp is already in {path}."
+msgstr "vivi-mcp đã có trong {path}."
+
+msgid "v{current} is the latest release ({latest})."
+msgstr "v{current} là bản phát hành mới nhất ({latest})."
+
+msgid "when the plugin offers it"
+msgstr "khi plugin cung cấp"
+
+msgid "word-synced"
+msgstr "đồng bộ theo từ"
+
+msgid "{channels} · updated {when}"
+msgstr "{channels} · cập nhật {when}"
+
+msgid "{done} of {total}"
+msgstr "{done} / {total}"
+
+msgid "{favs} · {recents}"
+msgstr "{favs} · {recents}"
+
+msgid "{field}: {value}"
+msgstr "{field}: {value}"
+
+msgid "{files}: {matches} to review, {skipped} unchanged or not found"
+msgstr "{files}: {matches} cần xem lại, {skipped} không đổi hoặc không tìm thấy"
+
+msgid "{h}h {m}m left"
+msgstr "còn {h} giờ {m} phút"
+
+msgid "{items} · {desc}"
+msgstr "{items} · {desc}"
+
+msgid "{items} · {h}h {m}m"
+msgstr "{items} · {h} giờ {m} phút"
+
+msgid "{items} · {m}m"
+msgstr "{items} · {m} phút"
+
+msgid "{lang} · {where}"
+msgstr "{lang} · {where}"
+
+msgid "{line} ({when})"
+msgstr "{line} ({when})"
+
+msgid "{m}m {s}s left"
+msgstr "còn {m} phút {s} giây"
+
+msgid "{name} already has vivi-mcp ({path})"
+msgstr "{name} đã có vivi-mcp ({path})"
+
+msgid "{name} is deprecated: built into Vivi since {version}."
+msgstr "{name} đã lỗi thời: được tích hợp vào Vivi từ {version}."
+
+msgid "{name} needs Vivi {version}"
+msgstr "{name} cần Vivi {version}"
+
+msgid "{name}: {count}. Type to filter, Go to go back."
+msgstr "{name}: {count}. Gõ để lọc, Tìm kiếm để quay lại."
+
+msgid "{n} Bookmark"
+msgid_plural "{n} Bookmarks"
+msgstr[0] "{n} dấu trang"
+
+msgid "{n} Item in Queue"
+msgid_plural "{n} Items in Queue"
+msgstr[0] "{n} mục trong hàng đợi"
+
+msgid "{n} audio file"
+msgid_plural "{n} audio files"
+msgstr[0] "{n} tệp âm thanh"
+
+msgid "{n} bookmark added as chapters"
+msgid_plural "{n} bookmarks added as chapters"
+msgstr[0] "đã thêm {n} dấu trang thành chương"
+
+msgid "{n} bookmark cleared"
+msgid_plural "{n} bookmarks cleared"
+msgstr[0] "đã xóa {n} dấu trang"
+
+msgid "{n} candidate"
+msgid_plural "{n} candidates"
+msgstr[0] "{n} ứng viên"
+
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} kênh"
+
+msgid "{n} confident match"
+msgid_plural "{n} confident matches"
+msgstr[0] "{n} bản khớp chắc"
+
+msgid "{n} country"
+msgid_plural "{n} countries"
+msgstr[0] "{n} quốc gia"
+
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} ngày trước"
+
+msgid "{n} download"
+msgid_plural "{n} downloads"
+msgstr[0] "{n} lượt tải"
+
+msgid "{n} download left today"
+msgid_plural "{n} downloads left today"
+msgstr[0] "còn {n} lượt tải hôm nay"
+
+msgid "{n} exact match for this file · searching by name…"
+msgid_plural "{n} exact matches for this file · searching by name…"
+msgstr[0] "{n} bản khớp chính xác cho tệp này · đang tìm theo tên…"
+
+msgid "{n} favorite"
+msgid_plural "{n} favorites"
+msgstr[0] "{n} mục yêu thích"
+
+msgid "{n} favorite stream"
+msgid_plural "{n} favorite streams"
+msgstr[0] "{n} luồng yêu thích"
+
+msgid "{n} field"
+msgid_plural "{n} fields"
+msgstr[0] "{n} trường"
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} tệp"
+
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} mục"
+
+msgid "{n} line"
+msgid_plural "{n} lines"
+msgstr[0] "{n} dòng"
+
+msgid "{n} matches this exact file"
+msgid_plural "{n} match this exact file"
+msgstr[0] "{n} khớp đúng tệp này"
+
+msgid "{n} mpv script found"
+msgid_plural "{n} mpv scripts found"
+msgstr[0] "tìm thấy {n} tập lệnh mpv"
+
+msgid "{n} play forgotten"
+msgid_plural "{n} plays forgotten"
+msgstr[0] "đã quên {n} lượt phát"
+
+msgid "{n} playlist"
+msgid_plural "{n} playlists"
+msgstr[0] "{n} danh sách phát"
+
+msgid "{n} plugin update available"
+msgid_plural "{n} plugin updates available"
+msgstr[0] "có {n} bản cập nhật plugin"
+
+msgid "{n} recent stream"
+msgid_plural "{n} recent streams"
+msgstr[0] "{n} luồng gần đây"
+
+msgid "{n} result"
+msgid_plural "{n} results · synced first, then closest duration"
+msgstr[0] "{n} kết quả · lời đã đồng bộ trước, rồi thời lượng gần nhất"
+
+msgid "{n} similar track"
+msgid_plural "{n} similar tracks"
+msgstr[0] "{n} bài tương tự"
+
+msgid "{n} song"
+msgid_plural "{n} songs"
+msgstr[0] "{n} bài hát"
+
+msgid "{n} station"
+msgid_plural "{n} stations"
+msgstr[0] "{n} đài"
+
+msgid "{n} stream"
+msgid_plural "{n} streams"
+msgstr[0] "{n} luồng"
+
+msgid "{n} subtitle"
+msgid_plural "{n} subtitles"
+msgstr[0] "{n} phụ đề"
+
+msgid "{n} subtitle file added"
+msgid_plural "{n} subtitle files added"
+msgstr[0] "đã thêm {n} tệp phụ đề"
+
+msgid "{n} subtitle found"
+msgid_plural "{n} subtitles found"
+msgstr[0] "tìm thấy {n} phụ đề"
+
+msgid "{n} track"
+msgid_plural "{n} tracks"
+msgstr[0] "{n} bài"
+
+msgid "{n} video"
+msgid_plural "{n} videos"
+msgstr[0] "{n} video"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} lượt bình chọn"
+
+msgid "{pct}% · identifying {i}/{total}: {name} · {found} matched, {skipped} skipped"
+msgstr "{pct}% · đang nhận diện {i}/{total}: {name} · khớp {found}, bỏ qua {skipped}"
+
+msgid "{point}: {label}"
+msgstr "{point}: {label}"
+
+msgid "{selected} of {total} files selected · {changes} changes · ⇄ switches to another source's value · 🔍 enlarges a cover"
+msgstr "{selected}/{total} tệp đã chọn · {changes} thay đổi · ⇅ chuyển sang giá trị của nguồn khác · 🔍 phóng to ảnh bìa"
+
+msgid "{shown} of {total}"
+msgstr "{shown} / {total}"
+
+msgid "{source} · {kind}"
+msgstr "{source} · {kind}"
+
+msgid "{total} · {matched}"
+msgstr "{total} · {matched}"
+
+msgid "{}  ·  click to close"
+msgstr "{}  ·  nhấp để đóng"
+
+msgid "{} (scroll for more). Double-click plays; Download saves with tags and the licence."
+msgstr "{} (cuộn để xem thêm). Nháy đúp để phát; Tải xuống lưu kèm thẻ và giấy phép."
+
+msgid "{} + cover"
+msgstr "{} + ảnh bìa"
+
+msgid "{} Settings"
+msgstr "Cài đặt {}"
+
+msgid "{} asks for permissions: review and allow"
+msgstr "{} xin quyền: hãy xem lại và cho phép"
+
+msgid "{} available"
+msgstr "có {}"
+
+msgid "{} d ago"
+msgstr "{} ngày trước"
+
+msgid "{} down"
+msgstr "{} xuống"
+
+msgid "{} downloading"
+msgstr "{} đang tải"
+
+msgid "{} exists again"
+msgstr "{} lại tồn tại"
+
+msgid "{} failed"
+msgstr "{} thất bại"
+
+msgid "{} fps"
+msgstr "{} fps"
+
+msgid "{} h ago"
+msgstr "{} giờ trước"
+
+msgid "{} hex"
+msgstr "{} hex"
+
+msgid "{} is already running"
+msgstr "{} đang chạy"
+
+msgid "{} is deprecated."
+msgstr "{} đã lỗi thời."
+
+msgid "{} is not in the plugin catalog"
+msgstr "{} không có trong danh mục plugin"
+
+msgid "{} is not running"
+msgstr "{} không chạy"
+
+msgid "{} min"
+msgstr "{} phút"
+
+msgid "{} min ago"
+msgstr "{} phút trước"
+
+msgid "{} more queued"
+msgstr "còn {} trong hàng đợi"
+
+msgid "{} of {}"
+msgstr "{} / {}"
+
+msgid "{} paused"
+msgstr "{} đã tạm dừng"
+
+msgid "{} queued"
+msgstr "{} đã xếp hàng"
+
+msgid "{} renamed"
+msgstr "{} đã đổi tên"
+
+msgid "{} s"
+msgstr "{} giây"
+
+msgid "{} saved"
+msgstr "đã lưu {}"
+
+msgid "{} settings"
+msgstr "cài đặt {}"
+
+msgid "{} skipped"
+msgstr "đã bỏ qua {}"
+
+msgid "{} tagged"
+msgstr "đã gắn thẻ {}"
+
+msgid "{} undone"
+msgstr "đã hoàn tác {}"
+
+msgid "{} up"
+msgstr "{} lên"
+
+msgid "{} {}"
+msgstr "{} {}"
+
+msgid "{} · Resume ▸"
+msgstr "{} · Xem tiếp ►"
+
+msgid "{} — open Audio settings"
+msgstr "{} — mở cài đặt Âm thanh"
+
+msgid "{}, favorite"
+msgstr "{}, yêu thích"
+
+msgid "{}, smart playlist, {}"
+msgstr "{}, danh sách phát thông minh, {}"
+
+msgid "{}, {}"
+msgstr "{}, {}"
+
+msgid "{}, {}% played"
+msgstr "{}, đã phát {}%"
+
+msgid "{}, {}% played, favorite"
+msgstr "{}, đã phát {}%, yêu thích"
+
+msgid "{}, {}, downloaded"
+msgstr "{}, {}, đã tải"
+
+msgid "{}. Double-click plays; Download saves with tags and the licence."
+msgstr "{}. Nháy đúp để phát; Tải xuống lưu kèm thẻ và giấy phép."
+
+msgid "{}. Double-click to play."
+msgstr "{}. Nháy đúp để phát."
+
+msgid "{}. Pick one, or use the filters."
+msgstr "{}. Chọn một, hoặc dùng bộ lọc."
+
+msgid "{}. Plugins run as mpv scripts with your user's rights; install only ones you trust."
+msgstr "{}. Plugin chạy như tập lệnh mpv với quyền của người dùng; chỉ cài những plugin bạn tin."
+
+msgid "{}. Select one to preview the changes."
+msgstr "{}. Chọn một để xem trước thay đổi."
+
+msgid "{}/s"
+msgstr "{}/s"
+
+msgid "{}: {}"
+msgstr "{}: {}"
+
+msgid "{}s left"
+msgstr "còn {} giây"
+
+msgid "— Playing —"
+msgstr "— Đang phát —"
+
+msgid "— Program guide —"
+msgstr "— Lịch phát sóng —"
+
+msgid "“{title}” failed: {err}"
+msgstr "“{title}” thất bại: {err}"
+
+msgid "“{}” is already downloaded"
+msgstr "“{}” đã được tải"
+
+msgid "“{}” is empty"
+msgstr "“{}” trống"
+
+msgid "‹ Back"
+msgstr "‹ Quay lại"
+
+msgid "↑ ↓ select  ·  Enter run  ·  Esc close  ·  {n} command"
+msgid_plural "↑ ↓ select  ·  Enter run  ·  Esc close  ·  {n} commands"
+msgstr[0] "↑ ↓ chọn  ·  Enter chạy  ·  Esc đóng  ·  {n} lệnh"
+
+msgid "− / = ±1 st, 0 reset · tempo unchanged"
+msgstr "− / = ±1 st, 0 đặt lại · nhịp không đổi"
+
+msgid "★ {} added to favorites"
+msgstr "★ đã thêm {} vào yêu thích"
+
+msgid "✓ Exact match"
+msgstr "✓ Khớp chính xác"
+
+msgctxt "panel"
+msgid "Track"
+msgstr "Rãnh"
+
+msgctxt "subtitle"
+msgid "HI"
+msgstr "HI"
+
+msgctxt "toolbar"
+msgid "Elapsed"
+msgstr "Đã phát"
+
+msgctxt "toolbar"
+msgid "Space"
+msgstr "Khoảng cách"
+
+msgctxt "toolbar"
+msgid "Speed"
+msgstr "Tốc độ"
+
+msgctxt "toolbar"
+msgid "Total"
+msgstr "Tổng"
+
+msgid "Controlled by Karaoke background"
+msgstr "Do nền Karaoke điều khiển"
+
+msgid "More karaoke actions"
+msgstr "Thêm hành động karaoke"
+
+msgid "Paused while Karaoke is open"
+msgstr "Tạm dừng khi Karaoke đang mở"
+
+msgid "Preview · click a line to jump"
+msgstr "Xem trước · nhấp một dòng để nhảy"
+
+msgid "Install or enable Torrent Streaming to open magnet links"
+msgstr "Cài hoặc bật Torrent Streaming để mở liên kết magnet"
+
+msgid "Install or enable Torrent Streaming to open .torrent links"
+msgstr "Cài hoặc bật Torrent Streaming để mở liên kết .torrent"
+
+msgid "Default: {key} (leave blank to disable)"
+msgstr "Mặc định: {key} (để trống để tắt)"
+
+msgid "Use a shortcut with Alt or Ctrl, e.g. Alt+T"
+msgstr "Dùng phím tắt có Alt hoặc Ctrl, ví dụ Alt+T"
