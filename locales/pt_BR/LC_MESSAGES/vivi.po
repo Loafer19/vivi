@@ -2072,7 +2072,7 @@ msgid "Grid view"
 msgstr "Visualização em grade"
 
 msgid "Group front"
-msgstr "Trazer grupo para a frente"
+msgstr "Capa do grupo"
 
 msgid "Guide id: {}"
 msgstr "ID do guia: {}"
@@ -2354,7 +2354,7 @@ msgid "Jump over intros and credits without asking; an Undo button shows for a f
 msgstr "Pular aberturas e créditos sem perguntar; um botão Desfazer aparece por alguns segundos (Alt+Shift+K também desfaz depois). Trechos vindos de extensões seguem a configuração da própria extensão."
 
 msgid "Jump to this line: "
-msgstr "Ir para esta linha:"
+msgstr "Ir para esta linha: "
 
 msgid "Jump to this line: instrumental"
 msgstr "Ir para esta linha: instrumental"
@@ -3814,7 +3814,7 @@ msgid "Posterize"
 msgstr "Posterizar"
 
 msgid "Power"
-msgstr "Potência"
+msgstr "Avançado"
 
 msgid "Preamp"
 msgstr "Pré-amplificação"
@@ -5072,7 +5072,7 @@ msgid "Sync"
 msgstr "Sincronizar"
 
 msgid "Sync lyrics to this line: "
-msgstr "Sincronizar a letra com esta linha:"
+msgstr "Sincronizar a letra com esta linha: "
 
 msgid "Synced"
 msgstr "Sincronizada"
@@ -5711,7 +5711,7 @@ msgid "Where the sound plays. System default follows your desktop's choice."
 msgstr "Onde o som é reproduzido. Padrão do sistema segue a escolha da sua área de trabalho."
 
 msgid "Which buttons appear in the bottom bar. Minimal, Default and Power are built in; Custom is your own layout."
-msgstr "Quais botões aparecem na barra inferior. Minimalista, Padrão e Potência vêm prontos; Personalizado é o seu próprio layout."
+msgstr "Quais botões aparecem na barra inferior. Minimalista, Padrão e Avançado vêm prontos; Personalizado é o seu próprio layout."
 
 msgid "Widgets on the Home screen, in order. Customize Home on the Home screen edits the same list."
 msgstr "Widgets da tela Início, em ordem. Personalizar Início, na tela Início, edita a mesma lista."
@@ -6258,7 +6258,7 @@ msgstr[1] "{n} transmissões recentes"
 msgid "{n} result"
 msgid_plural "{n} results · synced first, then closest duration"
 msgstr[0] "{n} resultado"
-msgstr[1] "{n} resultados · sincronizadas primeiro, depois a duração mais próxima"
+msgstr[1] "{n} resultados · sincronizados primeiro, depois a duração mais próxima"
 
 msgid "{n} similar track"
 msgid_plural "{n} similar tracks"
