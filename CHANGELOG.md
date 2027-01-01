@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Added
+- **Async downloads in vivi-mcp** (#143): `download_start`, `download_status`, `download_cancel` and `download_list`. `download_start` accepts an http(s) media URL, a `magnet:?xt=urn:btih:<hex|base32>` link, or a `.torrent` path or URL, returns a download id immediately and fetches in the background through the same `downloads.url` routing as Library → Downloads. Magnet links and `.torrent` files go to the torrent plugin; with none enabled the tools return the structured `plugin_missing` error. `download_status` reports `queued`, `running`, `done`, `failed` or `cancelled`, plus progress, bytes, speed and the output path or error. Thanks to @veawho for the suggestions (Loafer19/vivi#143).
 - **Interface language: Brazilian Portuguese**: choose *Português (Brasil)* in **Settings → General → Interface language**; *System* picks it up on `pt_BR` locales (#161). Thanks to @tassiovirginio for the Brazilian Portuguese localization (#161).
 
 ### Security

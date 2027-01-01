@@ -13,6 +13,8 @@ use serde_json::{json, Value};
 #[cfg(unix)]
 mod bookmarks;
 #[cfg(unix)]
+mod downloads;
+#[cfg(unix)]
 mod playback;
 #[cfg(unix)]
 pub(crate) mod plugins;
@@ -635,6 +637,11 @@ const COMMANDS: &[(&str, Handler)] = &[
     ("lyrics_offset", plugins::lyrics_offset),
     ("karaoke", plugins::karaoke),
     ("visualizer", plugins::visualizer),
+    // downloads.rs — async fetches for vivi-mcp (the panel's downloads.url routing)
+    ("download_start", downloads::download_start),
+    ("download_status", downloads::download_status),
+    ("download_cancel", downloads::download_cancel),
+    ("download_list", downloads::download_list),
 ];
 
 #[cfg(unix)]
@@ -642,13 +649,7 @@ const COMMANDS: &[(&str, Handler)] = &[
 /// is passed to `open` / `playlist_add` with no enabled torrent plugin (#143).
 pub(super) fn check_torrent_target(t: &str) -> crate::error::Result<()> {
     if crate::downloads::is_torrent_input(t) && !crate::downloads::has_torrent_plugin() {
-        return Err(json!({
-            "error": "plugin_missing",
-            "plugin": "torrent-streaming",
-            "message": "Install or enable Torrent Streaming to open magnet links and .torrent files",
-        })
-        .to_string()
-        .into());
+        return Err(crate::downloads::torrent_plugin_missing_error().into());
     }
     Ok(())
 }
@@ -686,6 +687,14 @@ mod tests {
         names.dedup();
         assert_eq!(names.len(), n);
         assert!(n >= 55);
+        for name in [
+            "download_start",
+            "download_status",
+            "download_cancel",
+            "download_list",
+        ] {
+            assert!(names.contains(&name), "{name}");
+        }
     }
     use crate::plugins::Contributed;
 

@@ -292,6 +292,23 @@ struct Store {
     discarded: std::collections::HashSet<String>,
     /// Toasts to show on the next refresh ("Discarded: …").
     toasts: Vec<String>,
+    /// `download_start` tasks for this process (not written to `downloads.json`).
+    tasks: Vec<AgentTask>,
+    next_dl: u64,
+}
+
+/// One agent download. The plugin reports its own job id; `job` is filled in when that
+/// row shows up in the panel.
+struct AgentTask {
+    id: String,
+    url: String,
+    plugin: String,
+    job: Option<String>,
+    cancelled: bool,
+    cancel_sent: bool,
+    failed: bool,
+    error: String,
+    added: u64,
 }
 
 thread_local! {
@@ -481,6 +498,8 @@ pub fn report(plugin: &str, job: &str, r: Report) {
     if ST.with(|st| st.borrow().dirty) {
         arm();
     }
+    // A cancel that arrived before the plugin created its row is delivered here.
+    agent::reconcile_cancels();
 }
 
 /// What the host's Discard deletes once the job ended: the reported file and its `.part`
@@ -783,40 +802,19 @@ pub fn setup(app: &AppWindow, player: &Rc<Player>, cfg: crate::app::state::AppSt
                 .iter()
                 .any(|e| e.id == plugin.as_str() && e.command == cmd.as_str())
             {
-                if let Some(hint) = unhandled_torrent_hint(&urls, &arg) {
-                    if let Some(a) = UI.with(|u| u.borrow().as_ref().and_then(|u| u.app.upgrade()))
-                    {
-                        crate::plugins::toast(&a, hint);
-                    }
-                    return;
-                }
-                if let Some(t) = route_url(&urls, &arg) {
-                    // Remote http(s) URLs without a `.torrent` suffix may still be served
-                    // as `application/x-bittorrent` (#146): probe with HEAD off the UI thread.
-                    if !is_specific(t)
-                        && matches!(uri_scheme(&arg).as_deref(), Some("http" | "https"))
-                    {
-                        if let Some(tor) = torrent_url_owner(&urls) {
-                            let url = arg.trim().to_string();
-                            let tor_id = tor.id.clone();
-                            let tor_cmd = tor.command.clone();
-                            let fb_id = t.id.clone();
-                            let fb_cmd = t.command.clone();
-                            std::thread::spawn(move || {
-                                let is_tor = probe_bittorrent_url(&url);
-                                let _ = slint::invoke_from_event_loop(move || {
-                                    if is_tor {
-                                        crate::plugins::run(&tor_id, &tor_cmd, &args);
-                                    } else {
-                                        crate::plugins::run(&fb_id, &fb_cmd, &args);
-                                    }
-                                });
-                            });
-                            return;
+                match dispatch_download(&arg, &args) {
+                    Dispatch::TorrentMissing => {
+                        if let Some(hint) = unhandled_torrent_hint(&urls, &arg) {
+                            if let Some(a) =
+                                UI.with(|u| u.borrow().as_ref().and_then(|u| u.app.upgrade()))
+                            {
+                                crate::plugins::toast(&a, hint);
+                            }
                         }
+                        return;
                     }
-                    crate::plugins::run(&t.id, &t.command, &args);
-                    return;
+                    Dispatch::Sent { .. } => return,
+                    Dispatch::NoPlugin => {}
                 }
             }
         }
@@ -1099,6 +1097,73 @@ pub(crate) fn is_torrent_input(input: &str) -> bool {
         || input_extension(input).as_deref() == Some("torrent")
 }
 
+/// The structured `plugin_missing` error from #158 (`open` / `playlist_add` and
+/// `download_start` share it; do not invent a second shape).
+#[cfg_attr(not(unix), allow(dead_code))]
+pub(crate) fn torrent_plugin_missing_error() -> String {
+    serde_json::json!({
+        "error": "plugin_missing",
+        "plugin": "torrent-streaming",
+        "message": "Install or enable Torrent Streaming to open magnet links and .torrent files",
+    })
+    .to_string()
+}
+
+/// Where [`dispatch_download`] sent an input, or why it did not.
+enum Dispatch {
+    /// The plugin command was sent, or a HEAD probe will send it.
+    Sent { plugin: String, command: String },
+    /// A `magnet:` or `.torrent` input with no enabled plugin claiming it.
+    TorrentMissing,
+    /// No `downloads.url` plugin is enabled.
+    NoPlugin,
+}
+
+/// Route `input` the way the Downloads panel's paste field does, and run that plugin.
+/// `args` is what the plugin receives (the panel passes the raw field text).
+fn dispatch_download(input: &str, args: &[String]) -> Dispatch {
+    let urls = crate::plugins::contributions(crate::plugins::contrib::DOWNLOADS_URL);
+    if unhandled_torrent_hint(&urls, input).is_some() {
+        return Dispatch::TorrentMissing;
+    }
+    let Some(t) = route_url(&urls, input) else {
+        return Dispatch::NoPlugin;
+    };
+    // Remote http(s) URLs without a `.torrent` suffix may still be served as
+    // `application/x-bittorrent` (#146): probe with HEAD off the UI thread.
+    if !is_specific(t) && matches!(uri_scheme(input).as_deref(), Some("http" | "https")) {
+        if let Some(tor) = torrent_url_owner(&urls) {
+            let url = input.trim().to_string();
+            let tor_id = tor.id.clone();
+            let tor_cmd = tor.command.clone();
+            let fb_id = t.id.clone();
+            let fb_cmd = t.command.clone();
+            let args = args.to_vec();
+            let plugin = t.id.clone();
+            let command = t.command.clone();
+            std::thread::spawn(move || {
+                let is_tor = probe_bittorrent_url(&url);
+                let url2 = url.clone();
+                let _ = slint::invoke_from_event_loop(move || {
+                    let (id, cmd) = if is_tor {
+                        (tor_id, tor_cmd)
+                    } else {
+                        (fb_id, fb_cmd)
+                    };
+                    agent::retarget(&url2, &id, &cmd);
+                    let _ = crate::plugins::run(&id, &cmd, &args);
+                });
+            });
+            return Dispatch::Sent { plugin, command };
+        }
+    }
+    let _ = crate::plugins::run(&t.id, &t.command, args);
+    Dispatch::Sent {
+        plugin: t.id.clone(),
+        command: t.command.clone(),
+    }
+}
+
 /// Whether any enabled `downloads.url` plugin claims `magnet` or `torrent`.
 pub(crate) fn has_torrent_plugin() -> bool {
     let urls = crate::plugins::contributions(crate::plugins::contrib::DOWNLOADS_URL);
@@ -1211,6 +1276,431 @@ fn done_heading(done_title: &str) -> std::borrow::Cow<'_, str> {
     match done_title.trim() {
         "" => std::borrow::Cow::Borrowed(i18n::tr("Download finished")),
         t => i18n::tr_dyn(t),
+    }
+}
+
+/// Agent downloads (`download_start` / `status` / `cancel` / `list`).
+///
+/// The panel's plugins do the transfer. This module only validates the input, routes
+/// through [`dispatch_download`], and reports the plugin's row once it appears.
+#[cfg_attr(not(unix), allow(dead_code))]
+pub(crate) mod agent {
+    use super::*;
+
+    const INVALID_URL: &str = "invalid download url: give an http(s) URL, a magnet:?xt=urn:btih:<hex|base32> link, or a .torrent path or URL";
+
+    pub(super) fn retarget(url: &str, plugin: &str, _command: &str) {
+        ST.with(|s| {
+            for t in &mut s.borrow_mut().tasks {
+                if t.url == url && t.job.is_none() {
+                    t.plugin = plugin.to_string();
+                }
+            }
+        });
+    }
+
+    /// Deliver cancels that raced ahead of the plugin's first report.
+    pub(super) fn reconcile_cancels() {
+        let pending: Vec<(String, String, bool)> = ST.with(|s| {
+            let mut s = s.borrow_mut();
+            let jobs = s.jobs.clone();
+            bind_tasks(&mut s.tasks, &jobs);
+            let mut out = Vec::new();
+            for t in &mut s.tasks {
+                if !t.cancelled || t.cancel_sent {
+                    continue;
+                }
+                let Some(id) = t.job.clone() else { continue };
+                let job = jobs.iter().find(|j| j.plugin == t.plugin && j.job == id);
+                let Some(job) = job else {
+                    t.cancel_sent = true;
+                    continue;
+                };
+                if !job.state.running() {
+                    t.cancel_sent = true;
+                    continue;
+                }
+                let queued = job.state == State::Queued;
+                t.cancel_sent = true;
+                out.push((t.plugin.clone(), id, queued));
+            }
+            out
+        });
+        for (plugin, job, queued) in pending {
+            let _ = crate::plugins::run(&plugin, "download-cancel", &[job.clone()]);
+            if queued {
+                report(
+                    &plugin,
+                    &job,
+                    Report {
+                        state: Some("cancelled".into()),
+                        error: Some("Cancelled".into()),
+                        ..Report::default()
+                    },
+                );
+            }
+        }
+    }
+
+    pub(crate) fn start(
+        url: &str,
+        target: Option<&str>,
+        options: Option<&serde_json::Value>,
+    ) -> Result<serde_json::Value, String> {
+        let url = url.trim();
+        validate_url(url)?;
+        validate_target(target)?;
+        validate_options(options)?;
+        let args = plugin_args(url, target, options);
+        match dispatch_download(url, &args) {
+            Dispatch::TorrentMissing => Err(torrent_plugin_missing_error()),
+            Dispatch::NoPlugin => Err(
+                "no plugin offers downloads.url; enable a Downloads plugin such as Offline Downloads"
+                    .into(),
+            ),
+            Dispatch::Sent { plugin, command: _ } => {
+                let id = ST.with(|s| {
+                    let mut s = s.borrow_mut();
+                    s.next_dl += 1;
+                    let id = format!("dl-{}", s.next_dl);
+                    s.tasks.insert(
+                        0,
+                        AgentTask {
+                            id: id.clone(),
+                            url: url.to_string(),
+                            plugin,
+                            job: None,
+                            cancelled: false,
+                            cancel_sent: false,
+                            failed: false,
+                            error: String::new(),
+                            added: now(),
+                        },
+                    );
+                    id
+                });
+                Ok(serde_json::json!({ "id": id, "state": "queued" }))
+            }
+        }
+    }
+
+    pub(crate) fn status(id: &str) -> Result<serde_json::Value, String> {
+        let id = id.trim();
+        if id.is_empty() {
+            return Err("missing \"id\"".into());
+        }
+        reconcile_cancels();
+        ST.with(|s| {
+            let s = s.borrow();
+            let t = s
+                .tasks
+                .iter()
+                .find(|t| t.id == id)
+                .ok_or_else(|| format!("unknown download id {id:?}"))?;
+            Ok(view(t, &s.jobs))
+        })
+    }
+
+    pub(crate) fn cancel(id: &str) -> Result<serde_json::Value, String> {
+        let id = id.trim();
+        if id.is_empty() {
+            return Err("missing \"id\"".into());
+        }
+        let found = ST.with(|s| {
+            let mut s = s.borrow_mut();
+            let jobs = s.jobs.clone();
+            bind_tasks(&mut s.tasks, &jobs);
+            let Some(t) = s.tasks.iter_mut().find(|t| t.id == id) else {
+                return false;
+            };
+            let terminal = t.job.as_ref().and_then(|job| {
+                jobs.iter()
+                    .find(|j| j.plugin == t.plugin && j.job == *job)
+                    .map(|j| j.state)
+            });
+            if !matches!(terminal, Some(State::Done | State::Failed)) {
+                t.cancelled = true;
+                if t.error.is_empty() {
+                    t.error = "Cancelled".into();
+                }
+            }
+            true
+        });
+        if !found {
+            return Err(format!("unknown download id {id:?}"));
+        }
+        reconcile_cancels();
+        status(id)
+    }
+
+    pub(crate) fn list() -> serde_json::Value {
+        reconcile_cancels();
+        ST.with(|s| {
+            let s = s.borrow();
+            let downloads: Vec<_> = s.tasks.iter().map(|t| view(t, &s.jobs)).collect();
+            serde_json::json!({ "downloads": downloads })
+        })
+    }
+
+    fn validate_url(s: &str) -> Result<(), String> {
+        if s.is_empty() || s.len() > 8192 {
+            return Err(INVALID_URL.into());
+        }
+        if valid_magnet(s) || valid_torrent_ref(s) || valid_http(s) {
+            return Ok(());
+        }
+        Err(INVALID_URL.into())
+    }
+
+    fn valid_magnet(s: &str) -> bool {
+        let lower = s.to_ascii_lowercase();
+        let Some(rest) = lower.strip_prefix("magnet:") else {
+            return false;
+        };
+        if !rest.starts_with('?') {
+            return false;
+        }
+        let Some(i) = lower.find("xt=urn:btih:") else {
+            return false;
+        };
+        let hash = &s[i + "xt=urn:btih:".len()..];
+        let hash = hash.split(['&', '#']).next().unwrap_or("").trim();
+        let hex = hash.len() == 40 && hash.chars().all(|c| c.is_ascii_hexdigit());
+        let b32 = hash.len() == 32
+            && hash
+                .chars()
+                .all(|c| matches!(c.to_ascii_uppercase(), 'A'..='Z' | '2'..='7'));
+        hex || b32
+    }
+
+    fn valid_http(s: &str) -> bool {
+        let Some(scheme) = uri_scheme(s) else {
+            return false;
+        };
+        if scheme != "http" && scheme != "https" {
+            return false;
+        }
+        let Some((_, rest)) = s.trim().split_once(':') else {
+            return false;
+        };
+        let Some(rest) = rest.strip_prefix("//") else {
+            return false;
+        };
+        let host = rest.split(['/', '?', '#']).next().unwrap_or("");
+        let host = host.rsplit('@').next().unwrap_or(host);
+        let host = host.split(':').next().unwrap_or(host);
+        !host.is_empty() && !host.contains(' ') && host != "."
+    }
+
+    fn valid_torrent_ref(s: &str) -> bool {
+        if input_extension(s).as_deref() != Some("torrent") {
+            return false;
+        }
+        match uri_scheme(s).as_deref() {
+            Some("http" | "https") => valid_http(s),
+            Some("file") | None => !has_dotdot(s),
+            Some(_) => false,
+        }
+    }
+
+    fn has_dotdot(s: &str) -> bool {
+        let s = s.trim().trim_matches(['"', '\'']);
+        let path = s.split(['?', '#']).next().unwrap_or(s);
+        path.split(['/', '\\']).any(|p| p == "..")
+    }
+
+    fn validate_target(target: Option<&str>) -> Result<(), String> {
+        let Some(t) = target else { return Ok(()) };
+        let t = t.trim();
+        if t.is_empty() || t.len() > 4096 || t.chars().any(|c| c.is_control()) || has_dotdot(t) {
+            return Err(
+                "invalid target: a save-path hint cannot be empty or contain \"..\" or control characters"
+                    .into(),
+            );
+        }
+        Ok(())
+    }
+
+    fn validate_options(options: Option<&serde_json::Value>) -> Result<(), String> {
+        let Some(o) = options else { return Ok(()) };
+        if !o.is_object() {
+            return Err("\"options\" must be an object".into());
+        }
+        if serde_json::to_string(o)
+            .map(|s| s.len())
+            .unwrap_or(usize::MAX)
+            > 8192
+        {
+            return Err("\"options\" is too large".into());
+        }
+        Ok(())
+    }
+
+    fn plugin_args(
+        url: &str,
+        target: Option<&str>,
+        options: Option<&serde_json::Value>,
+    ) -> Vec<String> {
+        let mut args = vec![url.to_string()];
+        if target.is_none() && options.is_none() {
+            return args;
+        }
+        args.push(target.unwrap_or("").trim().to_string());
+        if let Some(o) = options {
+            args.push(serde_json::to_string(o).unwrap_or_else(|_| "{}".into()));
+        }
+        args
+    }
+
+    fn bind_tasks(tasks: &mut [AgentTask], jobs: &[Job]) {
+        for t in tasks.iter_mut() {
+            if t.job
+                .as_ref()
+                .is_some_and(|id| !jobs.iter().any(|j| j.plugin == t.plugin && j.job == *id))
+            {
+                t.job = None;
+            }
+        }
+        let mut claimed: Vec<(String, String)> = tasks
+            .iter()
+            .filter_map(|t| t.job.clone().map(|j| (t.plugin.clone(), j)))
+            .collect();
+        let fresh = |job: &Job, task: &AgentTask| job.added + 2 >= task.added;
+        let free = |job: &Job, claimed: &[(String, String)]| {
+            !claimed
+                .iter()
+                .any(|(p, id)| p == &job.plugin && id == &job.job)
+        };
+        for t in tasks.iter_mut() {
+            if t.job.is_some() {
+                continue;
+            }
+            if let Some(job) = jobs.iter().find(|j| j.plugin == t.plugin && j.job == t.id) {
+                claimed.push((t.plugin.clone(), job.job.clone()));
+                t.job = Some(job.job.clone());
+            }
+        }
+        for t in tasks.iter_mut() {
+            if t.job.is_some() {
+                continue;
+            }
+            if let Some(job) = jobs.iter().find(|j| {
+                j.plugin == t.plugin && free(j, &claimed) && fresh(j, t) && mentions(j, &t.url)
+            }) {
+                claimed.push((t.plugin.clone(), job.job.clone()));
+                t.job = Some(job.job.clone());
+            }
+        }
+        let plugins: Vec<String> = tasks.iter().map(|t| t.plugin.clone()).collect();
+        let mut seen = std::collections::HashSet::new();
+        for plugin in plugins {
+            if !seen.insert(plugin.clone()) {
+                continue;
+            }
+            let mut free_jobs: Vec<&Job> = jobs
+                .iter()
+                .filter(|j| j.plugin == plugin && free(j, &claimed))
+                .collect();
+            free_jobs.sort_by_key(|j| (j.added, j.job.clone()));
+            let mut idxs: Vec<usize> = tasks
+                .iter()
+                .enumerate()
+                .filter(|(_, t)| t.plugin == plugin && t.job.is_none())
+                .map(|(i, _)| i)
+                .collect();
+            idxs.sort_by_key(|&i| tasks[i].added);
+            for i in idxs {
+                let Some(pos) = free_jobs.iter().position(|j| fresh(j, &tasks[i])) else {
+                    continue;
+                };
+                let job = free_jobs.remove(pos);
+                claimed.push((plugin.clone(), job.job.clone()));
+                tasks[i].job = Some(job.job.clone());
+            }
+        }
+    }
+
+    fn mentions(j: &Job, url: &str) -> bool {
+        !url.is_empty()
+            && [&j.title, &j.subtitle, &j.path, &j.detail, &j.error]
+                .iter()
+                .any(|s| s.contains(url))
+    }
+
+    fn percent(j: &Job) -> u32 {
+        let p = if j.state == State::Done {
+            100.0
+        } else if j.total > 0 {
+            (j.done as f64 / j.total as f64 * 100.0).min(100.0)
+        } else if (0.0..=1.0).contains(&j.progress) {
+            j.progress as f64 * 100.0
+        } else {
+            0.0
+        };
+        p.round().clamp(0.0, 100.0) as u32
+    }
+
+    fn mcp_state(s: State) -> &'static str {
+        match s {
+            State::Queued => "queued",
+            // The panel's paused row is still an in-progress transfer.
+            State::Active | State::Paused => "running",
+            State::Done => "done",
+            State::Failed => "failed",
+            State::Cancelled => "cancelled",
+        }
+    }
+
+    fn view(t: &AgentTask, jobs: &[Job]) -> serde_json::Value {
+        let job = t
+            .job
+            .as_ref()
+            .and_then(|id| jobs.iter().find(|j| j.plugin == t.plugin && j.job == *id));
+        let (state, progress, bytes, total, speed, path, error) = if t.cancelled {
+            (
+                "cancelled",
+                job.map(percent).unwrap_or(0),
+                job.map(|j| j.done).unwrap_or(0),
+                job.map(|j| j.total).unwrap_or(0),
+                0u64,
+                job.map(|j| j.path.clone()).unwrap_or_default(),
+                if t.error.is_empty() {
+                    "Cancelled".into()
+                } else {
+                    t.error.clone()
+                },
+            )
+        } else if let Some(j) = job {
+            let err = if j.error.is_empty() {
+                t.error.clone()
+            } else {
+                j.error.clone()
+            };
+            (
+                mcp_state(j.state),
+                percent(j),
+                j.done,
+                j.total,
+                j.speed,
+                j.path.clone(),
+                err,
+            )
+        } else if t.failed {
+            ("failed", 0, 0, 0, 0, String::new(), t.error.clone())
+        } else {
+            ("queued", 0, 0, 0, 0, String::new(), t.error.clone())
+        };
+        serde_json::json!({
+            "id": t.id,
+            "url": t.url,
+            "state": state,
+            "progress": progress,
+            "bytes": bytes,
+            "total": total,
+            "speed": speed,
+            "path": path,
+            "error": error,
+        })
     }
 }
 
@@ -1837,5 +2327,180 @@ mod tests {
         assert_eq!(m.contributes[0].schemes, ["magnet"]);
         assert_eq!(m.contributes[0].extensions, ["torrent", ".torrent"]);
         assert!(m.contributes[1].schemes.is_empty() && m.contributes[1].extensions.is_empty());
+    }
+
+    fn clear_agent_tasks() {
+        ST.with(|s| {
+            let mut s = s.borrow_mut();
+            s.tasks.clear();
+            s.next_dl = 0;
+        });
+    }
+
+    fn put_task(id: &str, url: &str, plugin: &str, job: Option<&str>, added: u64) {
+        ST.with(|s| {
+            s.borrow_mut().tasks.insert(
+                0,
+                AgentTask {
+                    id: id.into(),
+                    url: url.into(),
+                    plugin: plugin.into(),
+                    job: job.map(str::to_string),
+                    cancelled: false,
+                    cancel_sent: false,
+                    failed: false,
+                    error: String::new(),
+                    added,
+                },
+            );
+        });
+    }
+
+    #[test]
+    fn agent_download_handlers() {
+        clear_agent_tasks();
+        let bad = agent::start("ftp://example.com/a.mp4", None, None).unwrap_err();
+        assert!(bad.contains("invalid download url"), "{bad}");
+        assert!(agent::start("  ", None, None).is_err());
+        assert!(agent::start("https://", None, None).is_err());
+        assert!(agent::start("magnet:?xt=urn:btih:zz", None, None).is_err());
+        assert!(agent::start("../secret.torrent", None, None).is_err());
+        assert!(
+            agent::start("https://example.com/a.mp4", Some("../out"), None)
+                .unwrap_err()
+                .contains("target")
+        );
+        assert!(agent::start(
+            "https://example.com/a.mp4",
+            None,
+            Some(&serde_json::json!([1]))
+        )
+        .unwrap_err()
+        .contains("object"));
+
+        // No torrent plugin in this test: the same JSON `open` returns (#158).
+        let missing = agent::start(MAGNET, None, None).unwrap_err();
+        let v: serde_json::Value = serde_json::from_str(&missing).unwrap();
+        assert_eq!(v["error"], "plugin_missing");
+        assert_eq!(v["plugin"], "torrent-streaming");
+        assert!(v["message"].as_str().unwrap().contains("Torrent Streaming"));
+        assert_eq!(
+            v,
+            serde_json::from_str::<serde_json::Value>(&torrent_plugin_missing_error()).unwrap()
+        );
+        let b32 = "magnet:?xt=urn:btih:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
+        assert_eq!(
+            serde_json::from_str::<serde_json::Value>(&agent::start(b32, None, None).unwrap_err())
+                .unwrap()["error"],
+            "plugin_missing"
+        );
+        assert_eq!(
+            serde_json::from_str::<serde_json::Value>(
+                &agent::start("https://example.com/a.torrent", None, None).unwrap_err()
+            )
+            .unwrap()["error"],
+            "plugin_missing"
+        );
+        assert_eq!(
+            serde_json::from_str::<serde_json::Value>(
+                &agent::start("/tmp/show.torrent", None, None).unwrap_err()
+            )
+            .unwrap()["error"],
+            "plugin_missing"
+        );
+        let plain = agent::start("https://example.com/movie.mp4", None, None).unwrap_err();
+        assert!(!plain.contains("plugin_missing"), "{plain}");
+        assert!(plain.contains("downloads.url"), "{plain}");
+
+        assert!(agent::status("no-such").unwrap_err().contains("unknown"));
+        assert!(agent::cancel("no-such").unwrap_err().contains("unknown"));
+        assert!(agent::status("  ").is_err());
+
+        let url = "https://cdn.example/movie.mp4";
+        put_task("dl-9", url, "offline-downloads", None, now());
+        assert_eq!(agent::status("dl-9").unwrap()["state"], "queued");
+        report(
+            "offline-downloads",
+            "job-9",
+            Report {
+                state: Some("active".into()),
+                done: Some(250),
+                total: Some(1000),
+                speed: Some(80),
+                path: Some("/tmp/movie.mp4".into()),
+                title: Some(url.into()),
+                ..Report::default()
+            },
+        );
+        let running = agent::status("dl-9").unwrap();
+        assert_eq!(running["state"], "running");
+        assert_eq!(running["progress"], 25);
+        assert_eq!(running["bytes"], 250);
+        assert_eq!(running["total"], 1000);
+        assert_eq!(running["speed"], 80);
+        assert_eq!(running["path"], "/tmp/movie.mp4");
+        assert_eq!(running["url"], url);
+        assert_eq!(running["error"], "");
+
+        // Paused is still in progress for an agent.
+        report(
+            "offline-downloads",
+            "job-9",
+            Report {
+                state: Some("paused".into()),
+                ..Report::default()
+            },
+        );
+        assert_eq!(agent::status("dl-9").unwrap()["state"], "running");
+
+        let cancelled = agent::cancel("dl-9").unwrap();
+        assert_eq!(cancelled["state"], "cancelled");
+        assert_eq!(cancelled["error"], "Cancelled");
+        assert_eq!(agent::cancel("dl-9").unwrap()["state"], "cancelled");
+        assert_eq!(agent::list()["downloads"][0]["id"], "dl-9");
+
+        put_task(
+            "dl-done",
+            "https://cdn.example/done.mp4",
+            "offline-downloads",
+            Some("job-done"),
+            now(),
+        );
+        report(
+            "offline-downloads",
+            "job-done",
+            Report {
+                state: Some("done".into()),
+                done: Some(4),
+                total: Some(4),
+                path: Some("/tmp/done.mp4".into()),
+                ..Report::default()
+            },
+        );
+        let done = agent::cancel("dl-done").unwrap();
+        assert_eq!(done["state"], "done");
+        assert_eq!(done["progress"], 100);
+        assert_eq!(done["path"], "/tmp/done.mp4");
+
+        report(
+            "offline-downloads",
+            "job-fail",
+            Report {
+                state: Some("failed".into()),
+                error: Some("disk full".into()),
+                ..Report::default()
+            },
+        );
+        put_task(
+            "dl-fail",
+            "https://cdn.example/fail.mp4",
+            "offline-downloads",
+            Some("job-fail"),
+            now(),
+        );
+        let failed = agent::status("dl-fail").unwrap();
+        assert_eq!(failed["state"], "failed");
+        assert_eq!(failed["error"], "disk full");
+        clear_agent_tasks();
     }
 }

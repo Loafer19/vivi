@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Video player with MCP: control Vivi from Claude, Cursor and AI agents</title>
-<meta name="description" content="Control the Vivi media player from AI agents with the vivi-mcp Model Context Protocol server: example prompts, setup for Claude Desktop, Cursor, Claude Code and VS Code, and all 58 tools.">
+<meta name="description" content="Control the Vivi media player from AI agents with the vivi-mcp Model Context Protocol server: example prompts, setup for Claude Desktop, Cursor, Claude Code and VS Code, and all 62 tools.">
 <link rel="icon" href="img/vivi.svg">
 <meta name="theme-color" content="#0e0e0e">
 <link rel="stylesheet" href="style.css">
@@ -80,7 +80,7 @@ section[id]{scroll-margin-top:120px}
   <div class="cta"><a class="btn primary" href="#setup"><i data-lucide="terminal"></i>Set it up</a>
   <a class="btn ghost" data-mcp="cursor" href="cursor://anysphere.cursor-deeplink/mcp/install"><i data-lucide="sparkles"></i>Add to Cursor</a>
   <a class="btn ghost" data-mcp="vscode" href="vscode:mcp/install"><i data-lucide="code-xml"></i>Add to VS Code</a>
-  <a class="btn ghost" href="#tools"><i data-lucide="wrench"></i>All 58 tools</a></div>
+  <a class="btn ghost" href="#tools"><i data-lucide="wrench"></i>All 62 tools</a></div>
 </section>
 <nav class="pnav" aria-label="On this page">
   <a href="#prompts">Prompts</a><a href="#setup">Setup</a><a href="#clients">Clients</a><a href="#how">How it works</a><a href="#tools">Tools</a><a href="#security">Security</a><a href="#troubleshooting">Troubleshooting</a>
@@ -172,7 +172,7 @@ section[id]{scroll-margin-top:120px}
 <div class="flow" role="img" aria-label="AI client talks stdio JSON-RPC to vivi-mcp, which talks JSON lines over a Unix socket to Vivi">
   <div class="n"><b>AI client</b><span>Claude, Cursor, VS Code…</span></div>
   <div class="a">stdio<br>JSON-RPC</div>
-  <div class="n"><b>vivi-mcp</b><span>MCP server, 58 tools</span></div>
+  <div class="n"><b>vivi-mcp</b><span>MCP server, 62 tools</span></div>
   <div class="a">Unix socket<br>JSON lines</div>
   <div class="n v"><b>Vivi</b><span>mpv playback, plugins</span></div>
 </div>
@@ -181,7 +181,7 @@ section[id]{scroll-margin-top:120px}
 <section id="tools">
 <h2>Tools</h2>
 <p class="lead">Resources <code>vivi://status</code> and <code>vivi://playlist</code> (JSON) are also exposed. So are <code>vivi://recent</code>, <code>vivi://lyrics</code> and <code>vivi://plugin-commands</code>, with change notifications for all of them; there are also prompts (<code>play_radio</code>, <code>fix_subtitles</code>, …), tool annotations so clients ask before destructive calls, argument checks, pagination, and MCP 2026-07-28 next to the handshake versions.</p>
-<div class="tsearch"><input type="search" id="tq" placeholder="Filter tools, e.g. subtitle, stream, chapter…" aria-label="Filter tools"><span id="tcount">58 tools</span></div>
+<div class="tsearch"><input type="search" id="tq" placeholder="Filter tools, e.g. subtitle, stream, chapter…" aria-label="Filter tools"><span id="tcount">62 tools</span></div>
 <table id="tooltable">
 <thead><tr><th>Tool</th><th>Arguments</th><th>What it does</th></tr></thead>
 <tbody><tr class="grp"><th colspan="3">Playback <span>10</span></th></tr>
@@ -247,6 +247,12 @@ section[id]{scroll-margin-top:120px}
 <tr><td><code>set_karaoke</code></td><td><code>enabled</code></td><td>Open or close the karaoke view</td></tr>
 <tr><td><code>set_visualizer</code></td><td><code>mode</code> (name, <code>next</code>/<code>prev</code>), optional <code>style</code></td><td>Music Visualizer mode for music and radio without video (eight modes; Spectrum styles Bars / LED / Mountain / Dots, Radial styles Rays / Cover; old names still work); without <code>mode</code> or <code>style</code> it only reports. Returns the mode, style, the lists and whether it is showing</td></tr>
 <tr><td><code>screenshot</code></td><td><code>path</code>, <code>mode</code> (<code>subtitles</code>/<code>video</code>/<code>window</code>)</td><td>Saves the current frame and returns its path and the image itself, so the agent can see the frame; <code>save: false</code> keeps no file</td></tr>
+</tbody>
+<tbody><tr class="grp"><th colspan="3">Downloads <span>4</span></th></tr>
+<tr><td><code>download_start</code></td><td><code>url</code>, optional <code>target</code>, <code>options</code></td><td>Start a download and return its id immediately. <code>url</code> is an http(s) media URL, a <code>magnet:?xt=urn:btih:</code> link, or a <code>.torrent</code> path or URL. Magnet links and <code>.torrent</code> files use the torrent plugin (the same <code>downloads.url</code> routing as Library → Downloads). With no torrent plugin, the tool returns a structured <code>plugin_missing</code> error. Poll <code>download_status</code></td></tr>
+<tr><td><code>download_status</code></td><td><code>id</code></td><td>State <code>queued</code>, <code>running</code>, <code>done</code>, <code>failed</code> or <code>cancelled</code>, progress percent, bytes, speed, output path or error. Unknown id is an error</td></tr>
+<tr><td><code>download_cancel</code></td><td><code>id</code></td><td>Cancel that download. Unknown id is an error; a finished download stays finished</td></tr>
+<tr><td><code>download_list</code></td><td>–</td><td>Downloads started this session, newest first, with the same fields as <code>download_status</code></td></tr>
 </tbody>
 <tbody><tr class="grp"><th colspan="3">Plugins <span>4</span></th></tr>
 <tr><td><code>list_plugins</code></td><td>–</td><td>Plugins: <code>id</code>, <code>name</code>, <code>version</code>, <code>kind</code>, <code>enabled</code></td></tr>

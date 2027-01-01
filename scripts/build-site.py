@@ -30,7 +30,7 @@ PAGES = {
     "index.html": ("Vivi is a free, fast and lightweight desktop media player for Windows, Linux and macOS, written in "
                    "Rust on top of mpv: plugins, music visualizer, karaoke lyrics, library and a light, dark or OLED UI.", "1.0"),
     "ai-agents.html": ("A video player with MCP: the vivi-mcp server lets Claude, Cursor, Claude Code and other AI agents control "
-                       "the Vivi media player. Example prompts, setup and all 58 tools (Linux and macOS).", "0.5"),
+                       "the Vivi media player. Example prompts, setup and all 62 tools (Linux and macOS).", "0.5"),
     "compare.html": ("Looking for a VLC alternative or an mpv GUI? Vivi compared with mpv, VLC, MPC-HC, IINA, Celluloid and "
                      "foobar2000: features, measured size, start time and memory, licenses and platforms.", "0.6"),
 }

@@ -25,7 +25,7 @@ const META_VERSION: &str = "io.modelcontextprotocol/protocolVersion";
 const META_SUB: &str = "io.modelcontextprotocol/subscriptionId";
 /// Largest screenshot returned inline as image content.
 const MAX_IMAGE: u64 = 4 * 1024 * 1024;
-const INSTRUCTIONS: &str = "Controls the Vivi media player. Use get_status to see what is playing (subscribe to vivi://status for changes). Find media with search_library or list_recent, then open or playlist_add with a returned path. For radio and TV use search_streams, then open_network_stream with a returned URL. Plugins add their own commands: list_plugin_commands / run_plugin_command (they are also listed as plugin_* tools). open replaces the queue; ask the user before clearing or removing queue entries.";
+const INSTRUCTIONS: &str = "Controls the Vivi media player. Use get_status to see what is playing (subscribe to vivi://status for changes). Find media with search_library or list_recent, then open or playlist_add with a returned path. For radio and TV use search_streams, then open_network_stream with a returned URL. To save media to disk, call download_start (it returns an id immediately) and poll download_status; magnet links and .torrent files need a torrent plugin or they return plugin_missing. Plugins add their own commands: list_plugin_commands / run_plugin_command (they are also listed as plugin_* tools). open replaces the queue; ask the user before clearing or removing queue entries.";
 
 fn supported() -> Vec<&'static str> {
     std::iter::once(MODERN)
@@ -220,6 +220,22 @@ fn status_schema() -> Value {
     } })
 }
 
+fn download_state_schema() -> Value {
+    json!({ "type": "object", "required": ["id", "url", "state", "progress", "bytes", "total", "speed", "path", "error"],
+        "properties": {
+            "id": { "type": "string" },
+            "url": { "type": "string", "description": "The url passed to download_start" },
+            "state": { "type": "string", "enum": ["queued", "running", "done", "failed", "cancelled"],
+                "description": "queued: accepted, the plugin has not reported yet. running: transferring (a paused plugin job stays running). done: file is at path. failed: error is set. cancelled: stopped with download_cancel" },
+            "progress": { "type": "integer", "minimum": 0, "maximum": 100, "description": "Percent complete" },
+            "bytes": { "type": "integer", "minimum": 0, "description": "Bytes downloaded" },
+            "total": { "type": "integer", "minimum": 0, "description": "Total bytes, 0 if unknown" },
+            "speed": { "type": "integer", "minimum": 0, "description": "Bytes per second" },
+            "path": { "type": "string", "description": "Output file. Empty until the plugin reports one" },
+            "error": { "type": "string", "description": "Empty unless state is failed or cancelled" },
+        } })
+}
+
 fn tools() -> Vec<Tool> {
     let none = json!({});
     let target =
@@ -337,6 +353,24 @@ fn tools() -> Vec<Tool> {
                     "overwrite": { "type": "boolean" },
                     "save": { "type": "boolean", "default": true, "description": "Keep the file (default) or return the image only" },
                     "image": { "type": "boolean", "default": true, "description": "Return the image content (up to 4 MB)" } }), &[]),
+        // Downloads (same downloads.url routing as Library → Downloads)
+        tool("download_start", "Start download", "download_start", "Start a download and return immediately with its id. url is an http(s) media URL, a magnet:?xt=urn:btih:<hex|base32> link, or a .torrent file path or http(s) URL. Optional target is a save-path hint; optional options is a JSON object. Both are forwarded to the plugin after the URL (the URL alone is what the Downloads panel sends). Routing is the panel's downloads.url rules: magnet links and .torrent files go to the enabled torrent plugin. Returns id and state queued. The transfer runs in the background; poll download_status. Errors: invalid url; a structured plugin_missing error (error, plugin torrent-streaming, message) when a magnet or .torrent target has no enabled torrent plugin; no downloads.url plugin for other URLs.",
+            json!({ "url": { "type": "string", "minLength": 1, "description": "http(s) media URL, magnet:?xt=urn:btih:<hex|base32> link, or .torrent path/URL" },
+                    "target": { "type": "string", "minLength": 1, "description": "Optional save-path hint forwarded to the plugin. Cannot contain .. or control characters" },
+                    "options": { "type": "object", "description": "Optional plugin options, forwarded as a JSON object" } }), &["url"]).repeats().web()
+            .out(json!({ "type": "object", "required": ["id", "state"], "properties": {
+                "id": { "type": "string", "description": "Download id for download_status, download_cancel and download_list" },
+                "state": { "type": "string", "enum": ["queued"], "description": "Always queued: the transfer has been handed to the plugin" } } })),
+        tool("download_status", "Download status", "download_status", "Progress for an id from download_start. Returns id, url, state (queued, running, done, failed or cancelled; a paused plugin job stays running), progress (percent, 0-100), bytes downloaded, total bytes (0 if unknown), speed (bytes per second), path (output file, empty until known) and error (set when failed or cancelled). Unknown id is an error.",
+            json!({ "id": { "type": "string", "minLength": 1, "description": "Download id from download_start" } }), &["id"]).ro()
+            .out(download_state_schema()),
+        tool("download_cancel", "Cancel download", "download_cancel", "Cancel a download by id (sends download-cancel to the plugin that owns it). Returns the same object as download_status. Unknown id is an error. A download that already finished (done or failed) is left as it is; cancelling twice is safe.",
+            json!({ "id": { "type": "string", "minLength": 1, "description": "Download id from download_start" } }), &["id"])
+            .out(download_state_schema()),
+        tool("download_list", "List downloads", "download_list", "Downloads started by download_start in this session, newest first. Each entry has the same fields as download_status: id, url, state (queued, running, done, failed, cancelled), progress percent, bytes, total, speed, path and error.",
+            none.clone(), &[]).ro()
+            .out(json!({ "type": "object", "required": ["downloads"], "properties": {
+                "downloads": { "type": "array", "items": download_state_schema(), "description": "Newest first" } } })),
         // Plugins
         tool("list_plugins", "Plugins", "plugins", "Installed plugins: id, name, version, kind, enabled.", none.clone(), &[]).ro(),
         tool("plugin_info", "Plugin details", "plugin_info", "Details of one plugin: description, version, author, settings (keys and titles, no values).",
@@ -1163,5 +1197,88 @@ mod tests {
             .as_str()
             .unwrap()
             .contains("up to 20"));
+    }
+
+    #[test]
+    fn download_tools_document_contract() {
+        let t = tools();
+        let get = |n: &str| {
+            t.iter()
+                .find(|x| x.name == n)
+                .unwrap_or_else(|| panic!("missing {n}"))
+        };
+        let start = get("download_start");
+        for phrase in [
+            "http",
+            "magnet:?xt=urn:btih:",
+            ".torrent",
+            "id",
+            "queued",
+            "plugin_missing",
+            "download_status",
+        ] {
+            assert!(
+                start.desc.contains(phrase),
+                "download_start missing {phrase}"
+            );
+        }
+        assert_eq!(start.cmd, "download_start");
+        assert!(validate(&start.input, &json!({ "url": "https://example.com/a.mp4" })).is_ok());
+        assert!(validate(
+            &start.input,
+            &json!({ "url": "https://example.com/a.mp4", "target": "/tmp/out" })
+        )
+        .is_ok());
+        assert!(validate(
+            &start.input,
+            &json!({ "url": "https://example.com/a.mp4", "options": { "format": "bv" } })
+        )
+        .is_ok());
+        assert!(validate(&start.input, &json!({ "url": "  " }))
+            .unwrap_err()
+            .contains("empty"));
+        assert!(validate(&start.input, &json!({}))
+            .unwrap_err()
+            .contains("missing"));
+        assert!(validate(
+            &start.input,
+            &json!({ "url": "https://example.com/a", "nope": 1 })
+        )
+        .is_err());
+        let status = get("download_status");
+        for state in ["queued", "running", "done", "failed", "cancelled"] {
+            assert!(
+                status.desc.contains(state),
+                "download_status missing {state}"
+            );
+        }
+        for phrase in ["progress", "bytes", "speed", "path", "error", "unknown"] {
+            assert!(
+                status.desc.contains(phrase),
+                "download_status missing {phrase}"
+            );
+        }
+        assert!(status.hints.0, "download_status is read-only");
+        assert!(validate(&status.input, &json!({ "id": "dl-1" })).is_ok());
+        assert!(validate(&status.input, &json!({})).is_err());
+        assert!(validate(&status.input, &json!({ "id": "  " })).is_err());
+        let cancel = get("download_cancel");
+        assert!(cancel.desc.contains("unknown"));
+        assert!(cancel.desc.contains("done"));
+        assert!(validate(&cancel.input, &json!({ "id": "dl-1" })).is_ok());
+        assert!(validate(&cancel.input, &json!({})).is_err());
+        let list = get("download_list");
+        assert!(
+            list.desc.contains("queued")
+                && list.desc.contains("running")
+                && list.desc.contains("cancelled")
+        );
+        assert!(validate(&list.input, &json!({})).is_ok());
+        assert!(validate(&list.input, &json!({ "id": "dl-1" })).is_err());
+        let states = &status.json()["outputSchema"]["properties"]["state"]["enum"];
+        assert_eq!(
+            states,
+            &json!(["queued", "running", "done", "failed", "cancelled"])
+        );
     }
 }

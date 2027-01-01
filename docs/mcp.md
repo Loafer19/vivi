@@ -176,6 +176,15 @@ fix. Results always carry `structuredContent`; list tools take `offset` / `limit
 | `run_plugin_command` | `plugin`, `command`, `target` | Run one of them (only declared contributions can run; `target` is the item path for library-item actions) |
 | `plugin_<id>_<command>` | `target` for item actions | **Every plugin contribution is also a tool of its own**, generated from the list above, so installing a plugin gives the agent its commands. The list is re-read on `tools/list`; subscribers get `notifications/tools/list_changed` when plugins change |
 
+**Downloads**
+
+| Tool | Arguments | What it does |
+|---|---|---|
+| `download_start` | `url`, `target`, `options` | Start a download and return `{id, state: "queued"}` immediately. `url` is an http(s) media URL, a `magnet:?xt=urn:btih:` link (40 hex or 32 base32 characters), or a `.torrent` path or http(s) URL. Optional `target` is a save-path hint (no `..`); optional `options` is a JSON object. Both are forwarded to the plugin after the URL. Routing is the same as Library → Downloads (`downloads.url`): magnet links and `.torrent` files go to the enabled torrent plugin. The transfer runs in the background; poll `download_status`. Errors: invalid url; a structured `plugin_missing` error (`error`, `plugin` = `torrent-streaming`, `message`) when a magnet or `.torrent` target has no enabled torrent plugin; no `downloads.url` plugin for other URLs |
+| `download_status` | `id` | `id`, `url`, `state` (`queued`, `running`, `done`, `failed`, `cancelled`; a paused plugin job stays `running`), `progress` (percent, 0–100), `bytes`, `total` (0 if unknown), `speed` (bytes per second), `path` (output file, empty until known), `error` (set when failed or cancelled). Unknown id is an error |
+| `download_cancel` | `id` | Cancel that download. Returns the same object as `download_status`. Unknown id is an error. A download that is already `done` or `failed` stays that way; cancelling twice is safe |
+| `download_list` | – | Downloads started by `download_start` in this session, newest first, each with the same fields as `download_status` |
+
 IPTV / radio: `open` also plays URLs, but `open_network_stream` validates the URL, can
 queue instead of replacing, and shows a station name. A whole `.m3u` playlist URL can be
 passed to `open` (mpv expands it into the queue).
@@ -231,6 +240,8 @@ overrides the interval) and sends `notifications/resources/updated` /
   `save_queue_as_playlist` writes only into Vivi's playlist folder.
 - Plugin commands are limited to what plugins declare as contributions; plugin settings
   cannot be read or changed.
+- Downloads use the same `downloads.url` routing as Library → Downloads. The file is written
+  where that plugin saves it; `target` is only a hint forwarded to the plugin.
 
 ## Limitations
 
