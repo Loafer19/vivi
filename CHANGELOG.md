@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Added
+- **Interface language: Vietnamese**: choose *Tiếng Việt* in **Settings → General → Interface language**; *System* picks it up on `vi` locales (#162).
 - **Interface language: Brazilian Portuguese**: choose *Português (Brasil)* in **Settings → General → Interface language**; *System* picks it up on `pt_BR` locales (#161). Thanks to @tassiovirginio for the Brazilian Portuguese localization (#161).
 - **Async downloads in vivi-mcp** (#143): `download_start` returns a download id immediately and routes the URL the same way as Library → Downloads (http(s) media, `magnet:?xt=urn:btih:` links, and `.torrent` paths or URLs; magnet and `.torrent` go to the torrent plugin). `download_status`, `download_cancel` and `download_list` report `queued` / `running` / `done` / `failed` / `cancelled`, progress, bytes and speed. Every Downloads panel row has a stable id kept in `downloads.json` across restarts; `download_list` lists all panel downloads, newest first, with an optional `state` filter, and `download_status` / `download_cancel` accept any of those ids. A torrent target with no enabled torrent plugin returns the structured `plugin_missing` error. Thanks to @veawho (Loafer19/vivi#143).
 

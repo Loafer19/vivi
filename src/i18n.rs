@@ -362,6 +362,21 @@ mod tests {
     }
 
     #[test]
+    fn vietnamese_resolves_and_translates() {
+        let idx = resolve_locale("system", Some("vi_VN.UTF-8"));
+        assert_eq!(LANGUAGES[idx].id, "vi");
+        assert_eq!(LANGUAGES[idx].autonym, "Tiếng Việt");
+        assert_eq!(resolve_locale("vi", None), idx);
+        assert_eq!(resolve_locale("vi-VN", None), idx);
+
+        let _guard = TestLocaleGuard::set("vi");
+        assert_eq!(tr("Settings"), "Cài đặt");
+        assert_eq!(tr("Search"), "Tìm kiếm");
+        assert_eq!(tr_n("{n} video", "{n} videos", 1), "1 video");
+        assert_eq!(tr_n("{n} video", "{n} videos", 2), "2 video");
+    }
+
+    #[test]
     fn resolve_locale_handles_system_variants_and_fallbacks() {
         assert_eq!(LANGUAGES[resolve_locale("en", Some("zh-CN"))].id, "en");
         assert_eq!(LANGUAGES[resolve_locale("zh-CN", None)].id, "zh-CN");
