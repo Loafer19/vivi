@@ -2,7 +2,7 @@
 # Prebuilt binaries from the GitHub release tarball. pkgver and sha256sums are bumped by
 # the release workflow (.github/workflows/release.yml, job "packaging"); see packaging/aur/README.md.
 pkgname=vivi-bin
-pkgver=0.18.0
+pkgver=0.18.1
 pkgrel=1
 pkgdesc="Fast, minimal media player built on mpv (Slint UI)"
 arch=('x86_64' 'aarch64')
@@ -21,9 +21,9 @@ options=('!debug' '!strip')
 source_x86_64=("${url}/releases/download/v${pkgver}/vivi-${pkgver}-linux-x64.tar.gz")
 source_aarch64=("${url}/releases/download/v${pkgver}/vivi-${pkgver}-linux-arm64.tar.gz")
 source=("io.github.loafer19.vivi.metainfo.xml::${url}/raw/v${pkgver}/packaging/flatpak/io.github.loafer19.vivi.metainfo.xml")
-sha256sums=('a52e2decce5171aa8cc2088c09bf22c9154f83ff2a6f619952882b549a289968')
-sha256sums_x86_64=('24f6b95b3fb62fefed88708d24ddc3f8998e40deaece1f7fedbd503aa7d97a13')
-sha256sums_aarch64=('11942f36c1ef196eb6b38eab04d1607d5502e37a85c3bc315787a62ba9319f2b')
+sha256sums=('e9327424cae2d672cb4ea64072be7771c1640d261b65db1ea587740f097ed2c5')
+sha256sums_x86_64=('27facaf5786d71ed9a1d00dd9a082df832371fda48f4abd58df64cd040976584')
+sha256sums_aarch64=('92a52dd2e368b4d44629d2f4d1b83b3f7408ac5680bdaff3a04bea3f97509c65')
 
 package() {
   case $CARCH in

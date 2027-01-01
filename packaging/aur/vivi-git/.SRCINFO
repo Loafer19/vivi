@@ -1,6 +1,6 @@
 pkgbase = vivi-git
 	pkgdesc = Fast, minimal media player built on mpv (Slint UI) - development version
-	pkgver = 0.18.0.r0.gc6617c1
+	pkgver = 0.18.1.r0.gac5b74a
 	pkgrel = 1
 	url = https://github.com/Loafer19/vivi
 	arch = x86_64
