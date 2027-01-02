@@ -2,7 +2,7 @@
 
 **A fast, beautiful media player in Rust.** Slint UI on top of libmpv: instant startup, under 100 MB, simple by default, deep when you want it.
 
-[viviplayer.app](https://viviplayer.app/?utm_source=github&utm_medium=readme) · [Plugins](https://plugins.viviplayer.app/?utm_source=github&utm_medium=readme) · [Write a plugin](https://plugins.viviplayer.app/dev/?utm_source=github&utm_medium=readme) · [MCP](docs/dev/mcp.md) · [Features](docs/features.md) · [Install](docs/install.md) · [Shortcuts](docs/shortcuts.md)
+[viviplayer.app](https://viviplayer.app/?utm_source=github&utm_medium=readme) · [Guides](https://viviplayer.app/guides/?utm_source=github&utm_medium=readme) · [Plugins](https://plugins.viviplayer.app/?utm_source=github&utm_medium=readme) · [Write a plugin](https://plugins.viviplayer.app/dev/?utm_source=github&utm_medium=readme) · [MCP](docs/dev/mcp.md) · [Features](docs/features.md) · [Install](docs/install.md) · [Shortcuts](docs/shortcuts.md)
 
 ![Vivi](docs/screenshots/home-hero.png)
 

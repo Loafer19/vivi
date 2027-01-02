@@ -33,6 +33,16 @@ PAGES = {
                        "the Vivi media player. Example prompts, setup and all 58 tools (Linux and macOS).", "0.5"),
     "compare.html": ("Looking for a VLC alternative or an mpv GUI? Vivi compared with mpv, VLC, MPC-HC, IINA, Celluloid and "
                      "foobar2000: features, measured size, start time and memory, licenses and platforms.", "0.6"),
+    "guides/index.html": ("Short practical guides for the Vivi media player: karaoke synced lyrics, "
+                          "controlling Vivi from Claude or Cursor via MCP, writing Lua plugins, and switching from mpv.", "0.8"),
+    "guides/switching-from-mpv.html": ("Looking for an mpv alternative with a GUI? See how mpv Lua/JS scripts carry over to Vivi, "
+                                       "where mpv.conf options live in Settings, and how to remap shortcuts.", "0.7"),
+    "guides/karaoke-lyrics.html": ("Turn any song into karaoke in Vivi: automatic LRCLIB synced lyrics, Off/Text/Karaoke modes "
+                                   "with L, pitch shift, per-track timing offset, and saving .lrc files.", "0.7"),
+    "guides/mcp-claude-cursor.html": ("Set up vivi-mcp in two minutes to control Vivi from Claude Desktop, Claude Code, or Cursor: "
+                                      "playback, queues, library search, and async background downloads.", "0.7"),
+    "guides/write-a-plugin.html": ("Write a minimal mpv-Lua plugin for Vivi with manifest.toml, test it locally in Extensions, "
+                                   "and publish it to the Vivi plugin marketplace.", "0.7"),
 }
 JSONLD = {
     "@context": "https://schema.org",
@@ -57,7 +67,7 @@ def seo(name: str, text: str) -> str:
     """Description, canonical, Open Graph / Twitter tags (and JSON-LD on the home page)."""
     desc, _ = PAGES.get(name, (None, None))
     title = re.search(r"<title>(.*?)</title>", text, re.S).group(1)
-    url = SITE + ("/" if name == "index.html" else f"/{name}")
+    url = SITE + ("/" if name == "index.html" else f"/{name[:-10]}" if name.endswith("/index.html") else f"/{name}")
     text = re.sub(r'\s*<meta (name="description"|property="og:[a-z]+")[^>]*>', "", text)
     e = lambda v: html.escape(v, quote=True)
     tags = [f'<link rel="canonical" href="{url}">']
@@ -169,7 +179,7 @@ def llms_txt(version: str, files: dict[str, str]) -> str:
 
 def sitemap(out: Path) -> None:
     urls = "".join(
-        f"<url><loc>{SITE}{'/' if n == 'index.html' else '/' + n}</loc><priority>{pr}</priority></url>"
+        f"<url><loc>{SITE}{'/' if n == 'index.html' else '/' + n[:-10] if n.endswith('/index.html') else '/' + n}</loc><priority>{pr}</priority></url>"
         for n, (_, pr) in PAGES.items()
         if (out / n).exists()
     )
@@ -369,16 +379,17 @@ def main() -> None:
     VERSION = version
     print(f"release v{version}: {', '.join(f'{k}={v}' for k, v in files.items())}")
     print(f"sizes: {', '.join(f'{k}={v:,}' for k, v in sizes.items()) or 'unknown'}")
-    for page in OUT.glob("*.html"):
+    for page in sorted(OUT.rglob("*.html")):
+        rel = page.relative_to(OUT).as_posix()
         text = fill_downloads(page.read_text().replace("@VIVI_VERSION@", version), version, files, sizes)
-        page.write_text(seo(page.name, inline_icons(text)))
+        page.write_text(seo(rel, inline_icons(text)))
     sitemap(OUT)
     (OUT / "llms.txt").write_text(llms_txt(version, files))
     missing = [
-        (page.name, ref)
-        for page in OUT.glob("*.html")
+        (page.relative_to(OUT).as_posix(), ref)
+        for page in sorted(OUT.rglob("*.html"))
         for ref in re.findall(r'(?:href|src)="([^"#:]+)"', page.read_text())
-        if not (OUT / ref).exists()
+        if not (page.parent / ref).exists()
     ]
     if missing:
         sys.exit(f"broken local links: {missing}")

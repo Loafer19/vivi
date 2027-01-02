@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control Vivi from Claude or Cursor with MCP — setup guide</title>
+<link rel="icon" href="../img/vivi.svg">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="stylesheet" href="../style.css">
+<script defer src="https://stats.popelyshyn.art/script.js" data-website-id="538243c4-25a9-4280-8408-ff9a925017ca" data-domains="viviplayer.app,www.viviplayer.app" data-do-not-track="true"></script>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <a class="brand" href="../" aria-label="Vivi home"><img src="../img/vivi.svg" alt="">Vivi</a>
+  <nav>
+    <a class="on" href="./"><i data-lucide="library-big"></i>Guides</a>
+    <a href="https://plugins.viviplayer.app/"><i data-lucide="puzzle"></i>Plugins</a>
+    <a href="../ai-agents.html"><i data-lucide="bot"></i><span class="wide">AI agents</span><span class="narrow">MCP</span></a>
+    <a href="../compare.html"><i data-lucide="scale"></i>Compare</a>
+    <a class="hide-xs" href="https://github.com/Loafer19/vivi"><i data-lucide="git-fork"></i>GitHub</a>
+    <a class="dl" href="https://github.com/Loafer19/vivi/releases/latest" data-dl="nav"><i data-lucide="download"></i>Download</a>
+  </nav>
+</div></header>
+
+<main class="guide-main">
+<div class="crumb"><a href="./">Guides</a> / Control Vivi with MCP</div>
+<header class="guide-head">
+  <h1>Control Vivi from <span>Claude or Cursor</span> with MCP</h1>
+  <p>The <code>vivi-mcp</code> server exposes 62 tools over stdio so AI agents can play media, manage your queue, search your library, and track background downloads. Setup takes about two minutes on Linux and macOS.</p>
+</header>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">1</span><h2>Enable AI agents &amp; scripts in Vivi</h2></div>
+  <p>Open <strong>Settings → Controls → Remotes</strong>, turn on <strong>Allow AI agents and scripts</strong>, and restart Vivi (or launch it once with <code>VIVI_IPC=1 vivi</code>). Vivi opens a local Unix socket at <code>$XDG_RUNTIME_DIR/vivi.sock</code> (mode <code>0600</code>, your user only; Windows is not supported yet).</p>
+  <figure class="gfig">
+    <img class="shot" src="img/mcp-remotes.webp" alt="Vivi Settings Remotes showing Allow AI agents and scripts enabled and Connect to Cursor button" loading="lazy">
+    <figcaption>Settings → Controls → Remotes lets you enable the control socket and wire up detected MCP clients in one click.</figcaption>
+  </figure>
+</section>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">2</span><h2>Add <code>vivi-mcp</code> to your client</h2></div>
+  <p>Use the <strong>Connect to…</strong> buttons in Settings → Remotes (Vivi backs up your existing config as <code>.bak</code> first), or paste the config manually:</p>
+  <div class="cols2">
+    <div class="card">
+      <h3>Claude Code</h3>
+      <pre><code>claude mcp add vivi -- vivi-mcp</code></pre>
+      <p style="margin-top:10px">For Flatpak installs:</p>
+      <pre><code>claude mcp add vivi -- flatpak run --command=vivi-mcp io.github.loafer19.vivi</code></pre>
+    </div>
+    <div class="card">
+      <h3>Claude Desktop &amp; Cursor</h3>
+      <p><code>~/.config/Claude/claude_desktop_config.json</code> (macOS: <code>~/Library/Application Support/Claude/…</code>) or <code>~/.cursor/mcp.json</code>:</p>
+      <pre><code>{
+  "mcpServers": {
+    "vivi": { "command": "vivi-mcp" }
+  }
+}</code></pre>
+    </div>
+  </div>
+</section>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">3</span><h2>Drive playback and queues with prompts</h2></div>
+  <p>Restart Claude Desktop or Cursor and try natural-language requests. Your agent can open files or URLs, build a queue, switch audio or subtitle tracks, seek to chapters, or toggle karaoke mode.</p>
+  <ul class="prompts">
+    <li>Open Sintel Trailer, pause at 0:27, and add Tears of Steel and Code Monkey to the queue.</li>
+    <li>Switch to English subtitles and nudge them forward by 0.3 seconds.</li>
+    <li>Find all tracks by Jonathan Coulton in my library and queue them.</li>
+  </ul>
+  <figure class="gfig">
+    <img class="shot" src="img/mcp-queue.webp" alt="Vivi playing Sintel Trailer with the Queue panel showing three queued items" loading="lazy">
+    <figcaption>A queue built via MCP commands, ready to play or reorder right inside Vivi’s side panel.</figcaption>
+  </figure>
+</section>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">4</span><h2>Start and monitor background downloads</h2></div>
+  <p>Vivi includes four async download tools that return immediately so your agent never blocks while a file fetches: <code>download_start</code> (HTTP/HTTPS media URLs, <code>magnet:</code> links, or <code>.torrent</code> files), <code>download_status</code>, <code>download_list</code> (with optional <code>state</code> filter: <code>queued</code>, <code>running</code>, <code>done</code>, <code>failed</code>, <code>cancelled</code>), and <code>download_cancel</code>. Download IDs stay stable even if Vivi restarts.</p>
+  <ul class="prompts">
+    <li>Start downloading this open-movie MP4 in the background and give me its download ID.</li>
+    <li>Show all running or failed downloads in Vivi.</li>
+    <li>Cancel download dl-5.</li>
+  </ul>
+</section>
+
+<aside class="tips">
+  <h3><i data-lucide="sparkles"></i>Tips</h3>
+  <ul>
+    <li>Magnet and <code>.torrent</code> targets require an enabled torrent plugin; without one, <code>download_start</code> returns a <code>plugin_missing</code> error.</li>
+    <li>Need a custom socket path? Set <code>VIVI_SOCKET=/path/to/vivi.sock</code> for both Vivi and <code>vivi-mcp</code>.</li>
+    <li>Browse all 62 tools and interactive prompt ideas on the <a href="../ai-agents.html">AI agents page</a> or in <a href="https://github.com/Loafer19/vivi/blob/master/docs/dev/mcp.md">docs/dev/mcp.md</a>.</li>
+  </ul>
+</aside>
+
+<section class="related">
+  <h2>Next up</h2>
+  <div class="cols2">
+    <a class="card rcard" href="karaoke-lyrics.html">
+      <h3>Karaoke from any song</h3>
+      <p>Turn on synced lyrics and full-screen karaoke with L or via MCP.</p>
+    </a>
+    <a class="card rcard" href="write-a-plugin.html">
+      <h3>Write your own plugin</h3>
+      <p>Extend Vivi’s playback hooks directly in Lua and share it on the marketplace.</p>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer><a href="./">Guides</a> · <a href="../compare.html">Compare players</a> · <a href="../ai-agents.html">AI agents</a> · <a href="https://plugins.viviplayer.app/">Plugins</a><br>Vivi is <a href="https://github.com/Loafer19/vivi/blob/master/LICENSE">MIT licensed</a> ·
+site icons from <a href="https://lucide.dev">Lucide</a> (ISC) · screenshots show <a href="https://durian.blender.org">Sintel</a> (© Blender Foundation, CC BY 3.0)</footer>
+</body>
+</html>

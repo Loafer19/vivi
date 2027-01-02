@@ -2,7 +2,7 @@
 
 A fast, lightweight media player written in Rust (Slint + libmpv), inspired by
 [Juxtopposed's VLC redesign](https://www.youtube.com/watch?v=ERFeOgqk324).
-Short overview: [README](../README.md) · Install: [install.md](install.md) · Shortcuts: [shortcuts.md](shortcuts.md).
+Short overview: [README](../README.md) · Install: [install.md](install.md) · Shortcuts: [shortcuts.md](shortcuts.md) · Step-by-step [guides](https://viviplayer.app/guides/).
 
 ![Vivi](screenshots/player.png)
 
