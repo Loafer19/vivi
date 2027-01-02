@@ -362,6 +362,21 @@ mod tests {
     }
 
     #[test]
+    fn turkish_resolves_and_translates() {
+        let idx = resolve_locale("system", Some("tr_TR.UTF-8"));
+        assert_eq!(LANGUAGES[idx].id, "tr");
+        assert_eq!(LANGUAGES[idx].autonym, "Türkçe");
+        assert_eq!(resolve_locale("tr", None), idx);
+        assert_eq!(resolve_locale("tr-TR", None), idx);
+
+        let _guard = TestLocaleGuard::set("tr");
+        assert_eq!(tr("Settings"), "Ayarlar");
+        assert_eq!(tr("Search"), "Ara");
+        assert_eq!(tr_n("{n} video", "{n} videos", 1), "1 video");
+        assert_eq!(tr_n("{n} video", "{n} videos", 2), "2 video");
+    }
+
+    #[test]
     fn vietnamese_resolves_and_translates() {
         let idx = resolve_locale("system", Some("vi_VN.UTF-8"));
         assert_eq!(LANGUAGES[idx].id, "vi");

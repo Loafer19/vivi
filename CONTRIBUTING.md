@@ -54,7 +54,7 @@ If a test build uses too much memory, limit parallel jobs with `cargo test -j 1`
 
 ## Translations
 
-English is the source language. Translations are gettext `.po` catalogs in `locales/<lang>/LC_MESSAGES/vivi.po`, currently for Brazilian Portuguese (`pt_BR`), Russian (`ru`), Ukrainian (`uk`), Vietnamese (`vi`) and Simplified Chinese (`zh_CN`).
+English is the source language. Translations are gettext `.po` catalogs in `locales/<lang>/LC_MESSAGES/vivi.po`, currently for Brazilian Portuguese (`pt_BR`), Russian (`ru`), Turkish (`tr`), Ukrainian (`uk`), Vietnamese (`vi`) and Simplified Chinese (`zh_CN`).
 
 - Translate from the English `msgid`, and keep placeholders such as `{}` and `{n}` unchanged.
 - When you add, change or remove UI strings in `src/` or `ui/`, run `cargo run --bin vivi-i18n -- update` to synchronize all catalogs, then fill in the new translations.
@@ -63,7 +63,7 @@ English is the source language. Translations are gettext `.po` catalogs in `loca
 - Every catalog must be 100% translated. `vivi-i18n check` reports the coverage and fails on missing or stale entries and mismatched placeholders. Empty and fuzzy entries count as untranslated. To enforce full coverage, pass `--require <lang>:100` for each language:
 
 ```sh
-cargo run --bin vivi-i18n -- check --require pt_BR:100 --require ru:100 --require uk:100 --require vi:100 --require zh_CN:100
+cargo run --bin vivi-i18n -- check --require pt_BR:100 --require ru:100 --require tr:100 --require uk:100 --require vi:100 --require zh_CN:100
 ```
 
 To add a language, create `locales/<lang>/LC_MESSAGES/vivi.po` from the generated template, set the `Language`, `Plural-Forms` and `X-Vivi-Autonym` headers (the language's own name). The build discovers catalogs automatically. Update the language tests in `src/settings/rows.rs` and `src/settings/schema.rs` to include the new language.
