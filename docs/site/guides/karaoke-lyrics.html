@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karaoke from any song in Vivi — synced lyrics player</title>
+<link rel="icon" href="../img/vivi.svg">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav"><div class="in">
+  <a class="brand" href="../" aria-label="Vivi home"><img src="../img/vivi.svg" alt="">Vivi</a>
+  <nav>
+    <a class="on" href="./"><i data-lucide="library-big"></i>Guides</a>
+    <a href="https://plugins.viviplayer.app/"><i data-lucide="puzzle"></i>Plugins</a>
+    <a href="../ai-agents.html"><i data-lucide="bot"></i><span class="wide">AI agents</span><span class="narrow">MCP</span></a>
+    <a href="../compare.html"><i data-lucide="scale"></i>Compare</a>
+    <a class="hide-xs" href="https://github.com/Loafer19/vivi"><i data-lucide="git-fork"></i>GitHub</a>
+    <a class="dl" href="https://github.com/Loafer19/vivi/releases/latest" data-dl="nav"><i data-lucide="download"></i>Download</a>
+  </nav>
+</div></header>
+
+<main class="guide-main">
+<div class="crumb"><a href="./">Guides</a> / Karaoke from any song</div>
+<header class="guide-head">
+  <h1>Karaoke from <span>any song</span></h1>
+  <p>Vivi’s built-in Lyrics extension fetches synced lyrics automatically and turns any track or radio stream into a full-screen karaoke view with word highlighting, pitch shift, and per-track timing offset.</p>
+</header>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">1</span><h2>Play a song and press <code>L</code></h2></div>
+  <p>Open any audio track. Vivi looks for lyrics in order: an adjacent <code>.lrc</code> file, embedded tags (ID3 <code>SYLT</code>/<code>USLT</code>, Vorbis/FLAC <code>LYRICS</code>, MP4 <code>©lyr</code>), its local cache, and finally <a href="https://lrclib.net">LRCLIB</a>. Press <code>L</code> to cycle display modes: <strong>Off → Text → Karaoke</strong>.</p>
+  <figure class="gfig">
+    <img class="shot" src="img/karaoke-text.webp" alt="Vivi playing Code Monkey with music visualizer and synced lyrics overlay" loading="lazy">
+    <figcaption>Text mode overlays the current synced lyric line right over the music visualizer.</figcaption>
+  </figure>
+</section>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">2</span><h2>Open full-screen Karaoke mode</h2></div>
+  <p>Press <code>L</code> once more for full-screen Karaoke. Use the top bar to switch styles (<strong>Stage</strong>, <strong>Classic</strong> two-line, or <strong>Neon</strong>) and backgrounds (<strong>None</strong>, <strong>Cover art</strong>, or any of the 8 visualizer modes). Click any line to jump straight to that moment in the song.</p>
+  <figure class="gfig">
+    <img class="shot" src="img/karaoke-stage.webp" alt="Vivi full-screen Karaoke Stage view showing synced LRCLIB lyrics and style controls" loading="lazy">
+    <figcaption>Full-screen Karaoke mode with Classic styling, source badge (LRCLIB · synced), and style/background controls.</figcaption>
+  </figure>
+</section>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">3</span><h2>Nudge timing or shift the key</h2></div>
+  <p>If synced lyrics land slightly early or late for your rip, press <code>[</code> or <code>]</code> to adjust the offset in <code>0.1 s</code> steps (hold <code>Shift</code> for <code>0.5 s</code>); Vivi saves the offset per track. Want to sing in a different key? Press <code>-</code> or <code>=</code> to shift pitch by <code>±1</code> semitone for the current session, and <code>0</code> to reset.</p>
+  <figure class="gfig">
+    <img class="shot" src="img/karaoke-offset.webp" alt="Vivi Karaoke view with active word highlight and Lyrics offset +0.2 s toast" loading="lazy">
+    <figcaption>Adjusting lyrics timing with ] shows an instant toast and remembers the offset for this track.</figcaption>
+  </figure>
+</section>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">4</span><h2>Pick a better match with Find Lyrics (<code>Ctrl+L</code>)</h2></div>
+  <p>If the automatic match is unsynced or belongs to a live version, press <code>Ctrl+L</code> to open <strong>Find Lyrics</strong>. Browse LRCLIB results with <strong>Synced</strong> badges, preview lines, and save your pick as an adjacent <code>.lrc</code> file or embed it directly into the track’s tags.</p>
+  <figure class="gfig">
+    <img class="shot" src="img/karaoke-find.webp" alt="Vivi Find Lyrics dialog listing synced LRCLIB matches for Code Monkey" loading="lazy">
+    <figcaption>Find Lyrics (Ctrl+L) searches LRCLIB and lets you preview, apply, or save synced .lrc files locally.</figcaption>
+  </figure>
+</section>
+
+<aside class="tips">
+  <h3><i data-lucide="sparkles"></i>Tips</h3>
+  <ul>
+    <li>Karaoke works on radio streams too: once lyrics load for the announced track, click the line currently playing to anchor sync.</li>
+    <li>Saving as <code>.lrc</code> places a standard sidecar file next to your audio track so future plays load instantly offline.</li>
+    <li>Lyrics settings (default style, background, and auto-fetch) live under <strong>Settings → Extensions → Lyrics</strong>.</li>
+  </ul>
+</aside>
+
+<section class="related">
+  <h2>Next up</h2>
+  <div class="cols2">
+    <a class="card rcard" href="switching-from-mpv.html">
+      <h3>Switching from mpv</h3>
+      <p>Bring over your mpv scripts and map your favorite playback shortcuts.</p>
+    </a>
+    <a class="card rcard" href="mcp-claude-cursor.html">
+      <h3>Control Vivi with MCP</h3>
+      <p>Ask Claude or Cursor to queue songs, toggle karaoke mode, or adjust lyrics offset.</p>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer><a href="./">Guides</a> · <a href="../compare.html">Compare players</a> · <a href="../ai-agents.html">AI agents</a> · <a href="https://plugins.viviplayer.app/">Plugins</a><br>Vivi is <a href="https://github.com/Loafer19/vivi/blob/master/LICENSE">MIT licensed</a> ·
+site icons from <a href="https://lucide.dev">Lucide</a> (ISC) · screenshots show “Code Monkey” by <a href="https://www.jonathancoulton.com">Jonathan Coulton</a> (CC BY-NC 3.0)</footer>
+</body>
+</html>

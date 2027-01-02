@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switching from mpv to Vivi — mpv alternative with GUI</title>
+<link rel="icon" href="../img/vivi.svg">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav"><div class="in">
+  <a class="brand" href="../" aria-label="Vivi home"><img src="../img/vivi.svg" alt="">Vivi</a>
+  <nav>
+    <a class="on" href="./"><i data-lucide="library-big"></i>Guides</a>
+    <a href="https://plugins.viviplayer.app/"><i data-lucide="puzzle"></i>Plugins</a>
+    <a href="../ai-agents.html"><i data-lucide="bot"></i><span class="wide">AI agents</span><span class="narrow">MCP</span></a>
+    <a href="../compare.html"><i data-lucide="scale"></i>Compare</a>
+    <a class="hide-xs" href="https://github.com/Loafer19/vivi"><i data-lucide="git-fork"></i>GitHub</a>
+    <a class="dl" href="https://github.com/Loafer19/vivi/releases/latest" data-dl="nav"><i data-lucide="download"></i>Download</a>
+  </nav>
+</div></header>
+
+<main class="guide-main">
+<div class="crumb"><a href="./">Guides</a> / Switching from mpv</div>
+<header class="guide-head">
+  <h1>Switching from <span>mpv</span></h1>
+  <p>Vivi runs on <code>libmpv</code>, so you keep mpv’s codec support and Lua/JS user scripts while gaining a native UI, media library, and plugin marketplace. Here is what carries over and where your usual settings live.</p>
+</header>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">1</span><h2>Bring your mpv Lua &amp; JS user scripts</h2></div>
+  <p>Vivi intentionally starts <code>libmpv</code> without loading <code>~/.config/mpv/mpv.conf</code> or <code>input.conf</code>, so your existing mpv setup stays untouched. Your <code>.lua</code> and <code>.js</code> user scripts do carry over: drop single files or folders containing <code>main.lua</code>/<code>main.js</code> into <code>~/.config/vivi/scripts/</code>, or open <strong>Settings → Extensions → mpv scripts → Open folder</strong> and click <strong>Rescan</strong>.</p>
+  <figure class="gfig">
+    <img class="shot" src="img/mpv-scripts.webp" alt="Vivi Settings Extensions showing the mpv scripts card with Open folder and Rescan buttons" loading="lazy">
+    <figcaption>Settings → Extensions shows every discovered mpv script alongside built-in extensions, with one-click folder access and Rescan.</figcaption>
+  </figure>
+</section>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">2</span><h2>Find your mpv.conf options in Settings</h2></div>
+  <p>Open Settings with <code>Ctrl+,</code>. Hardware decoding (<code>hwdec</code>, default <code>auto-safe</code>), loop-filter skipping, decode threads, frame drop, and <strong>Advanced Options → <code>video-sync</code></strong> live under <strong>Performance</strong>. Playback, Video, Audio, and Subtitles each have their own tab, saved to <code>$XDG_CONFIG_HOME/vivi/config.toml</code>. Playback resume still uses mpv’s watch-later files under <code>$XDG_STATE_HOME/vivi/watch_later</code>.</p>
+  <figure class="gfig">
+    <img class="shot" src="img/mpv-performance.webp" alt="Vivi Settings Performance showing hardware decoding, frame drop, and video-sync options" loading="lazy">
+    <figcaption>Settings → Performance exposes hardware decoding, threading, frame drop, and video-sync without hand-editing mpv.conf.</figcaption>
+  </figure>
+</section>
+
+<section class="gstep">
+  <div class="gstep-head"><span class="gnum">3</span><h2>Keep your muscle memory with Keyboard Shortcuts</h2></div>
+  <p>Familiar playback keys work right away: <code>Space</code> to play/pause, <code>Left</code>/<code>Right</code> to seek, <code>Up</code>/<code>Down</code> for volume, <code>F</code> for fullscreen, <code>M</code> to mute, <code>S</code> for subtitles, <code>A</code> for audio tracks, and <code>L</code> for lyrics. Open <strong>Settings → Controls → Keyboard Shortcuts</strong> to view or remap any action without maintaining an <code>input.conf</code>.</p>
+  <figure class="gfig">
+    <img class="shot" src="img/mpv-shortcuts.webp" alt="Vivi Settings Keyboard Shortcuts showing customizable playback and navigation bindings" loading="lazy">
+    <figcaption>Every playback, window, and library binding can be inspected or remapped in Settings → Controls → Keyboard Shortcuts.</figcaption>
+  </figure>
+</section>
+
+<aside class="tips">
+  <h3><i data-lucide="sparkles"></i>Tips for mpv users</h3>
+  <ul>
+    <li>Add <code>-- @name</code>, <code>-- @description</code>, <code>-- @version</code>, and <code>-- @author</code> comments at the top of a Lua script so it displays a tidy card in Extensions.</li>
+    <li>Vivi loads enabled scripts at startup via mpv’s <code>load-script</code>; restart Vivi after disabling one.</li>
+    <li>User scripts can show native Vivi toasts with <code>mp.commandv("script-message", "vivi-toast", "Message")</code>.</li>
+  </ul>
+</aside>
+
+<section class="related">
+  <h2>Next up</h2>
+  <div class="cols2">
+    <a class="card rcard" href="write-a-plugin.html">
+      <h3>Write your own plugin</h3>
+      <p>Package an mpv Lua script with a <code>manifest.toml</code> and publish it to the marketplace.</p>
+    </a>
+    <a class="card rcard" href="mcp-claude-cursor.html">
+      <h3>Control Vivi with MCP</h3>
+      <p>Drive playback, queues, and downloads from Claude or Cursor over Vivi’s local socket.</p>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer><a href="./">Guides</a> · <a href="../compare.html">Compare players</a> · <a href="../ai-agents.html">AI agents</a> · <a href="https://plugins.viviplayer.app/">Plugins</a><br>Vivi is <a href="https://github.com/Loafer19/vivi/blob/master/LICENSE">MIT licensed</a> ·
+site icons from <a href="https://lucide.dev">Lucide</a> (ISC)</footer>
+</body>
+</html>
