@@ -31,7 +31,7 @@
 
 <section class="gstep">
   <div class="gstep-head"><span class="gnum">1</span><h2>Enable AI agents &amp; scripts in Vivi</h2></div>
-  <p>Open <strong>Settings → Controls → Remotes</strong>, turn on <strong>Allow AI agents and scripts</strong>, and restart Vivi (or launch it once with <code>VIVI_IPC=1 vivi</code>). Vivi opens a local Unix socket at <code>$XDG_RUNTIME_DIR/vivi.sock</code> (mode <code>0600</code>, your user only; Windows is not supported yet).</p>
+  <p>Open <strong>Settings → Controls → Remotes</strong> and turn on <strong>Allow AI agents and scripts</strong>. The change takes effect immediately, with no restart needed. Alternatively, launch Vivi once with <code>VIVI_IPC=1 vivi</code>. Vivi opens a local Unix socket at <code>$XDG_RUNTIME_DIR/vivi.sock</code> (mode <code>0600</code>, your user only; Windows is not supported yet).</p>
   <figure class="gfig">
     <img class="shot" src="img/mcp-remotes.webp" alt="Vivi Settings Remotes showing Allow AI agents and scripts enabled and Connect to Cursor button" loading="lazy">
     <figcaption>Settings → Controls → Remotes lets you enable the control socket and wire up detected MCP clients in one click.</figcaption>
@@ -76,7 +76,7 @@
 
 <section class="gstep">
   <div class="gstep-head"><span class="gnum">4</span><h2>Start and monitor background downloads</h2></div>
-  <p>Vivi includes four async download tools that return immediately so your agent never blocks while a file fetches: <code>download_start</code> (HTTP/HTTPS media URLs, <code>magnet:</code> links, or <code>.torrent</code> files), <code>download_status</code>, <code>download_list</code> (with optional <code>state</code> filter: <code>queued</code>, <code>running</code>, <code>done</code>, <code>failed</code>, <code>cancelled</code>), and <code>download_cancel</code>. Download IDs stay stable even if Vivi restarts.</p>
+  <p>Vivi includes four async download tools that return immediately so your agent never blocks while a file downloads: <code>download_start</code> (HTTP/HTTPS media URLs, <code>magnet:</code> links, or <code>.torrent</code> files), <code>download_status</code>, <code>download_list</code> (with optional <code>state</code> filter: <code>queued</code>, <code>running</code>, <code>done</code>, <code>failed</code>, <code>cancelled</code>), and <code>download_cancel</code>. Download IDs stay stable even if Vivi restarts.</p>
   <ul class="prompts">
     <li>Start downloading this open-movie MP4 in the background and give me its download ID.</li>
     <li>Show all running or failed downloads in Vivi.</li>
@@ -102,7 +102,7 @@
     </a>
     <a class="card rcard" href="write-a-plugin.html">
       <h3>Write your own plugin</h3>
-      <p>Extend Vivi’s playback hooks directly in Lua and share it on the marketplace.</p>
+      <p>Extend Vivi’s playback hooks directly in Lua and share your plugin on the marketplace.</p>
     </a>
   </div>
 </section>
