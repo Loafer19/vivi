@@ -33,8 +33,8 @@ PAGES = {
                        "the Vivi media player. Example prompts, setup and all 58 tools (Linux and macOS).", "0.5"),
     "compare.html": ("Looking for a VLC alternative or an mpv GUI? Vivi compared with mpv, VLC, MPC-HC, IINA, Celluloid and "
                      "foobar2000: features, measured size, start time and memory, licenses and platforms.", "0.6"),
-    "guides/index.html": ("Short practical guides for the Vivi media player: switching from mpv, karaoke synced lyrics, "
-                          "controlling Vivi from Claude or Cursor via MCP, and writing Lua plugins.", "0.8"),
+    "guides/index.html": ("Short practical guides for the Vivi media player: karaoke synced lyrics, "
+                          "controlling Vivi from Claude or Cursor via MCP, writing Lua plugins, and switching from mpv.", "0.8"),
     "guides/switching-from-mpv.html": ("Looking for an mpv alternative with a GUI? See how mpv Lua/JS scripts carry over to Vivi, "
                                        "where mpv.conf options live in Settings, and how to remap shortcuts.", "0.7"),
     "guides/karaoke-lyrics.html": ("Turn any song into karaoke in Vivi: automatic LRCLIB synced lyrics, Off/Text/Karaoke modes "
