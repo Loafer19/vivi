@@ -7,7 +7,7 @@
 //!   marked from Settings while watching,
 //! * ranges that plugin packages submit for the current file with
 //!   `script-message vivi-skip-ranges <source> <json>` (SponsorBlock 1.3+, see
-//!   docs/plugins-architecture.md). Vivi sets `user-data/vivi/skip-api` to the integer 1
+//!   docs/dev/plugins-architecture.md). Vivi sets `user-data/vivi/skip-api` to the integer 1
 //!   while this plugin is on, so packages can tell that the core shows the button.
 //!
 //! Overlapping ranges that describe the same segment are shown once (your per-show

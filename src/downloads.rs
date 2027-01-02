@@ -15,7 +15,7 @@
 //!   `download-discard <job id>` to a job that reported `can_discard`. Discard on any
 //!   other job is a Cancel after which the host deletes the reported file itself.
 //!
-//! See docs/plugins-architecture.md, "Downloads".
+//! See docs/dev/plugins-architecture.md, "Downloads".
 
 use crate::i18n;
 use crate::player::Player;

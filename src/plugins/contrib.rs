@@ -12,7 +12,7 @@
 //! `point`, `label`, `command`, optional `icon`). Packages that predate the fields get
 //! the defaults from [`known_defaults`], everything else is a feature with no entries
 //! (Extensions window only), so old manifests keep working. Unknown points are ignored.
-//! See `docs/plugins-architecture.md` ("Contribution points").
+//! See `docs/dev/plugins-architecture.md` ("Contribution points").
 //!
 //! Entries in the player menus can carry conditions (#93): `when` (what is playing:
 //! `local` / `stream`, `video` / `audio`), `when_source` (where a stream is from:

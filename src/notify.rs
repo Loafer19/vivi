@@ -1,5 +1,5 @@
 //! Desktop notifications for plugins that contribute `notify` (see
-//! docs/plugins-architecture.md). Linux: `org.freedesktop.Notifications` over the session
+//! docs/dev/plugins-architecture.md). Linux: `org.freedesktop.Notifications` over the session
 //! bus (zbus, already used for MPRIS), sent from a short-lived thread so the UI never
 //! waits on D-Bus. Elsewhere (or without a session bus) callers fall back to the toast.
 

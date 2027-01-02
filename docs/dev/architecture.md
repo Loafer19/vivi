@@ -14,7 +14,7 @@ distribution and the package format are in [plugins-architecture.md](plugins-arc
 * The **player event thread** (`player.rs`) forwards libmpv events over a channel; the
   UI drains them in `app/wiring/events.rs`.
 * **Background jobs** (network lookups, scans, downloads) run on plain threads and hand
-  one result back through [`util::Task<T>`](../src/util.rs) (spawn, then `poll` from a
+  one result back through [`util::Task<T>`](../../src/util.rs) (spawn, then `poll` from a
   timer) or, for long-lived workers, a channel of messages.
 
 ## `src/`
@@ -97,7 +97,7 @@ banner with Retry / Copy), and others listed there.
   `assets/icons` (a name without layers draws single-tone, so `duo` is safe for any icon).
   Lookups that feed these take names too: `Tools.duo(id)`, `Icons.plugin-duo(key)`,
   `Icons.kind-duo(kind)`. New art: `<name>-twotone.svg` with the accent parts in `#D37918`
-  and dim parts in `#AB6314`, then run the script (see docs/design/icon-map.md).
+  and dim parts in `#AB6314`, then run the script (see `tools/icon_layers.py`).
 * Player top / bottom bar buttons set `IconButton { bar: true; }`: they follow `Theme.bar-duo`
   (Settings → *Player bar icons*); `TriIcon { flat: true; }` draws the name single-tone (`Duo.single`).
 
