@@ -76,7 +76,7 @@
 
 <section class="gstep">
   <div class="gstep-head"><span class="gnum">4</span><h2>Start and monitor background downloads</h2></div>
-  <p>Vivi includes four async download tools that return immediately so your agent never blocks while a file fetches: <code>download_start</code> (HTTP/HTTPS media URLs, <code>magnet:</code> links, or <code>.torrent</code> files), <code>download_status</code>, <code>download_list</code> (with optional <code>state</code> filter: <code>queued</code>, <code>running</code>, <code>done</code>, <code>failed</code>, <code>cancelled</code>), and <code>download_cancel</code>. Download IDs stay stable even if Vivi restarts.</p>
+  <p>Vivi includes four async download tools that return immediately so your agent never blocks while a file downloads: <code>download_start</code> (HTTP/HTTPS media URLs, <code>magnet:</code> links, or <code>.torrent</code> files), <code>download_status</code>, <code>download_list</code> (with optional <code>state</code> filter: <code>queued</code>, <code>running</code>, <code>done</code>, <code>failed</code>, <code>cancelled</code>), and <code>download_cancel</code>. Download IDs stay stable even if Vivi restarts.</p>
   <ul class="prompts">
     <li>Start downloading this open-movie MP4 in the background and give me its download ID.</li>
     <li>Show all running or failed downloads in Vivi.</li>
@@ -102,7 +102,7 @@
     </a>
     <a class="card rcard" href="write-a-plugin.html">
       <h3>Write your own plugin</h3>
-      <p>Extend Vivi’s playback hooks directly in Lua and share it on the marketplace.</p>
+      <p>Extend Vivi’s playback hooks directly in Lua and share your plugin on the marketplace.</p>
     </a>
   </div>
 </section>

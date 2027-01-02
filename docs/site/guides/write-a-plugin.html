@@ -74,7 +74,7 @@ end)</code></pre>
 
 <section class="gstep">
   <div class="gstep-head"><span class="gnum">3</span><h2>Verify events and logs in Vivi</h2></div>
-  <p>Open any video or audio file. Your <code>file-loaded</code> hook runs and sends a <code>vivi-toast</code> script message that renders natively at the bottom of the player. Launch Vivi from a terminal to read <code>mp.msg.info(...)</code> output while iterating.</p>
+  <p>Open any video or audio file. Your <code>file-loaded</code> hook runs and sends a <code>vivi-toast</code> script message, which displays a native notification at the bottom of the player. Launch Vivi from a terminal to read <code>mp.msg.info(...)</code> output while iterating.</p>
   <figure class="gfig">
     <img class="shot" src="img/plugin-toast.webp" alt="Vivi playing Sintel Trailer with the Hello, Sintel Trailer toast notification" loading="lazy">
     <figcaption>The Hello plugin firing on file-loaded and displaying a native Vivi toast over Sintel Trailer.</figcaption>
@@ -95,9 +95,9 @@ git commit -m "Add hello plugin"</code></pre>
 <aside class="tips">
   <h3><i data-lucide="sparkles"></i>Tips</h3>
   <ul>
-    <li>If your plugin <code>id</code> has hyphens (like <code>my-plugin</code>), pass underscores to <code>read_options(o, "my_plugin")</code>.</li>
+    <li>If your plugin <code>id</code> has hyphens (like <code>my-plugin</code>), replace them with underscores in <code>read_options(o, "my_plugin")</code>.</li>
     <li>Add <code>[[settings]]</code> blocks to <code>manifest.toml</code> to get automatic UI controls in Vivi’s Extensions settings.</li>
-    <li>For full manifest fields, permissions, and native process/package plugins, read the <a href="https://plugins.viviplayer.app/dev/">Plugin Developer Guide</a> and <a href="https://github.com/Loafer19/vivi/blob/master/docs/dev/plugins-architecture.md">plugins-architecture.md</a>.</li>
+    <li>For a full list of manifest fields and permissions, and for details on native process/package plugins, read the <a href="https://plugins.viviplayer.app/dev/">Plugin Developer Guide</a> and <a href="https://github.com/Loafer19/vivi/blob/master/docs/dev/plugins-architecture.md">plugins-architecture.md</a>.</li>
   </ul>
 </aside>
 

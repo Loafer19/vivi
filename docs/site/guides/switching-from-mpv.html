@@ -40,7 +40,7 @@
 
 <section class="gstep">
   <div class="gstep-head"><span class="gnum">2</span><h2>Find your mpv.conf options in Settings</h2></div>
-  <p>Open Settings with <code>Ctrl+,</code>. Hardware decoding (<code>hwdec</code>, default <code>auto-safe</code>), loop-filter skipping, decode threads, frame drop, and <strong>Advanced Options → <code>video-sync</code></strong> live under <strong>Performance</strong>. Playback, Video, Audio, and Subtitles each have their own tab, saved to <code>$XDG_CONFIG_HOME/vivi/config.toml</code>. Playback resume still uses mpv’s watch-later files under <code>$XDG_STATE_HOME/vivi/watch_later</code>.</p>
+  <p>Open Settings with <code>Ctrl+,</code>. Hardware decoding (<code>hwdec</code>, default <code>auto-safe</code>), loop-filter skipping, decode threads, frame drop, and <strong>Advanced Options → <code>video-sync</code></strong> live under <strong>Performance</strong>. Playback, Video, Audio, and Subtitles each have their own tab; their settings are saved to <code>$XDG_CONFIG_HOME/vivi/config.toml</code>. To resume playback, Vivi still uses mpv’s watch-later files under <code>$XDG_STATE_HOME/vivi/watch_later</code>.</p>
   <figure class="gfig">
     <img class="shot" src="img/mpv-performance.webp" alt="Vivi Settings Performance showing hardware decoding, frame drop, and video-sync options" loading="lazy">
     <figcaption>Settings → Performance exposes hardware decoding, threading, frame drop, and video-sync without hand-editing mpv.conf.</figcaption>

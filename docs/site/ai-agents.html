@@ -77,7 +77,7 @@ section[id]{scroll-margin-top:120px}
 <section class="mhero">
   <h1>A video player with <span>MCP</span> for AI agents</h1>
   <p><code>vivi-mcp</code> is a tiny <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server: ask Claude, Cursor
-  or any MCP client to play, search, queue, subtitle, bookmark, loop and inspect media in a running Vivi.</p>
+  or any MCP client to play, search for, queue, bookmark, loop and inspect media in a running Vivi, and to add subtitles.</p>
   <div class="cta"><a class="btn primary" href="#setup"><i data-lucide="terminal"></i>Set it up</a>
   <a class="btn ghost" data-mcp="cursor" href="cursor://anysphere.cursor-deeplink/mcp/install"><i data-lucide="sparkles"></i>Add to Cursor</a>
   <a class="btn ghost" data-mcp="vscode" href="vscode:mcp/install"><i data-lucide="code-xml"></i>Add to VS Code</a>
@@ -97,9 +97,9 @@ section[id]{scroll-margin-top:120px}
 <section id="setup">
 <h2>Set up in two minutes</h2>
 <div class="steps">
-  <div class="step"><h3>Enable remote control</h3><p>Off by default. Turn on <em>Settings → Controls → Remotes → Allow AI agents and scripts</em> (<em>General → Remote control</em> before 0.15); since 0.16 it applies at once, before that restart Vivi. Or run <code>VIVI_IPC=1 vivi</code> once.</p></div>
-  <div class="step"><h3>Get <code>vivi-mcp</code></h3><p>It ships with Vivi: Arch installs <code>/usr/bin/vivi-mcp</code>, Flatpak <code>/app/bin/vivi-mcp</code>, <code>cargo build --release</code> gives <code>target/release/vivi-mcp</code>.</p></div>
-  <div class="step"><h3>Add it to your client</h3><p>Use <em>Add to Cursor</em> or <em>Add to VS Code</em> above, or in Vivi <em>Settings → Controls → Remotes → Connect to…</em>. Or paste the config below and restart the client. <code>vivi-mcp --help</code> prints the socket path it uses.</p></div>
+  <div class="step"><h3>Enable remote control</h3><p>Off by default. Turn on <em>Settings → Controls → Remotes → Allow AI agents and scripts</em> (<em>General → Remote control</em> before 0.15). Since 0.16, the change takes effect immediately; earlier versions require a restart. Or run <code>VIVI_IPC=1 vivi</code> once.</p></div>
+  <div class="step"><h3>Get <code>vivi-mcp</code></h3><p>It ships with Vivi: Arch installs it to <code>/usr/bin/vivi-mcp</code>, Flatpak to <code>/app/bin/vivi-mcp</code>, and <code>cargo build --release</code> builds it in <code>target/release/vivi-mcp</code>.</p></div>
+  <div class="step"><h3>Add it to your client</h3><p>Use <em>Add to Cursor</em> or <em>Add to VS Code</em> above, or go to <em>Settings → Controls → Remotes → Connect to…</em> in Vivi. Or paste the config below and restart the client. <code>vivi-mcp --help</code> prints the socket path it uses.</p></div>
 </div>
 </section>
 
@@ -155,7 +155,7 @@ section[id]{scroll-margin-top:120px}
     }
   }
 }</code></pre></div>
-  <p><strong>Flatpak:</strong> run it through the sandbox instead:</p>
+  <p>For <strong>Flatpak</strong>, run it through the sandbox instead:</p>
   <div class="code"><button type="button" class="copy" data-target="c-fp">Copy</button><pre><code id="c-fp">{
   &quot;mcpServers&quot;: {
     &quot;vivi&quot;: {
@@ -170,7 +170,7 @@ section[id]{scroll-margin-top:120px}
 <section id="how">
 <h2>How it works</h2>
 <p class="lead">A separate small binary that speaks MCP over <strong>stdio</strong> and forwards tool calls to Vivi through a private local socket. It depends on nothing but <code>std</code> and <code>serde_json</code>; there is no network listener and nothing leaves your machine.</p>
-<div class="flow" role="img" aria-label="AI client talks stdio JSON-RPC to vivi-mcp, which talks JSON lines over a Unix socket to Vivi">
+<div class="flow" role="img" aria-label="The AI client communicates with vivi-mcp using JSON-RPC over stdio; vivi-mcp communicates with Vivi using JSON lines over a Unix socket">
   <div class="n"><b>AI client</b><span>Claude, Cursor, VS Code…</span></div>
   <div class="a">stdio<br>JSON-RPC</div>
   <div class="n"><b>vivi-mcp</b><span>MCP server, 62 tools</span></div>
@@ -181,13 +181,13 @@ section[id]{scroll-margin-top:120px}
 
 <section id="tools">
 <h2>Tools</h2>
-<p class="lead">Resources <code>vivi://status</code> and <code>vivi://playlist</code> (JSON) are also exposed. So are <code>vivi://recent</code>, <code>vivi://lyrics</code> and <code>vivi://plugin-commands</code>, with change notifications for all of them; there are also prompts (<code>play_radio</code>, <code>fix_subtitles</code>, …), tool annotations so clients ask before destructive calls, argument checks, pagination, and MCP 2026-07-28 next to the handshake versions.</p>
+<p class="lead">The server also exposes the JSON resources <code>vivi://status</code>, <code>vivi://playlist</code>, <code>vivi://recent</code>, <code>vivi://lyrics</code> and <code>vivi://plugin-commands</code>, all with change notifications. It also provides prompts (<code>play_radio</code>, <code>fix_subtitles</code>, …), tool annotations so clients ask before destructive calls, argument checks and pagination. It supports MCP 2026-07-28 as well as the versions that use a handshake.</p>
 <div class="tsearch"><input type="search" id="tq" placeholder="Filter tools, e.g. subtitle, stream, chapter…" aria-label="Filter tools"><span id="tcount">62 tools</span></div>
 <table id="tooltable">
 <thead><tr><th>Tool</th><th>Arguments</th><th>What it does</th></tr></thead>
 <tbody><tr class="grp"><th colspan="3">Playback <span>10</span></th></tr>
 <tr><td><code>get_status</code></td><td>–</td><td>Now playing: title, artist, album, path, position, duration, volume, mute, speed, playing, subtitles, tracks, queue position, chapter, repeat, shuffle, EQ preset</td></tr>
-<tr><td><code>play</code>, <code>pause</code>, <code>toggle_pause</code>, <code>stop</code></td><td>–</td><td>Transport (<code>stop</code> pauses and rewinds)</td></tr>
+<tr><td><code>play</code>, <code>pause</code>, <code>toggle_pause</code>, <code>stop</code></td><td>–</td><td>Playback controls (<code>stop</code> pauses and rewinds)</td></tr>
 <tr><td><code>seek</code></td><td><code>position</code> <em>or</em> <code>offset</code> (s)</td><td>Absolute or relative seek</td></tr>
 <tr><td><code>set_volume</code></td><td><code>level</code>, <code>muted</code></td><td>Volume in % and/or mute</td></tr>
 <tr><td><code>set_speed</code></td><td><code>speed</code> (0.1–4)</td><td>Playback speed</td></tr>
@@ -196,7 +196,7 @@ section[id]{scroll-margin-top:120px}
 </tbody>
 <tbody><tr class="grp"><th colspan="3">Find &amp; open <span>5</span></th></tr>
 <tr><td><code>open</code></td><td><code>target</code></td><td>Play a file path or URL now, replacing the queue (yt-dlp sites work when yt-dlp is installed)</td></tr>
-<tr><td><code>search_library</code></td><td><code>query</code>, <code>kind</code>, <code>limit</code></td><td>Words matched in title/artist/album/genre/path of the scanned library</td></tr>
+<tr><td><code>search_library</code></td><td><code>query</code>, <code>kind</code>, <code>limit</code></td><td>Match words in the title, artist, album, genre or path of items in the scanned library</td></tr>
 <tr><td><code>list_recent</code></td><td><code>query</code>, <code>kind</code></td><td>The Recent list from Home: files, folders, playlists, streams, radio, web video, Free Music</td></tr>
 <tr><td><code>open_network_stream</code></td><td><code>target</code>, <code>name</code>, <code>queue</code></td><td>Play (or queue) a stream URL: Internet radio, IPTV <code>.m3u8</code>/HLS, DASH, RTMP/RTSP/UDP, Icecast. <code>name</code> is shown while it loads</td></tr>
 <tr><td><code>search_streams</code></td><td><code>query</code>, <code>kind</code> (<code>radio</code>/<code>tv</code>), <code>limit</code></td><td>Search radio-browser.info, SomaFM, iptv-org TV, your Network Streams favorites and playlists; each item has a <code>kind</code> (<code>radio</code> / <code>tv</code>) and a <code>url</code> for <code>open_network_stream</code></td></tr>
@@ -222,7 +222,7 @@ section[id]{scroll-margin-top:120px}
 </tbody>
 <tbody><tr class="grp"><th colspan="3">Subtitles online <span>4</span></th></tr>
 <tr><td><code>search_subtitles</code></td><td><code>query</code>, <code>languages</code>, <code>limit</code></td><td>OpenSubtitles results for the playing file: hash matches first, then by name or IMDb id (<code>tt…</code>); returns <code>file_id</code>, language, downloads, rating. Needs the API key in the Subtitle Search plugin</td></tr>
-<tr><td><code>load_subtitle</code></td><td><code>file_id</code>, <code>language</code></td><td>Download (one from the daily quota; cached copies are free) and show it; remembered for the file</td></tr>
+<tr><td><code>load_subtitle</code></td><td><code>file_id</code>, <code>language</code></td><td>Download and show a subtitle (uses one download from the daily quota; cached copies are free); remembered for the file</td></tr>
 <tr><td><code>set_subtitle_offset</code></td><td><code>seconds</code> / <code>delta</code> / <code>reset</code></td><td>Subtitle timing (positive = later), saved per file</td></tr>
 <tr><td><code>sync_subtitles</code></td><td>–</td><td>Align subtitles to the audio (Subtitle Auto-Sync plugin)</td></tr>
 </tbody>
@@ -241,7 +241,7 @@ section[id]{scroll-margin-top:120px}
 <tr><td><code>cancel_sleep_timer</code></td><td>–</td><td>Turn the timer off (the volume comes back if it was fading)</td></tr>
 </tbody>
 <tbody><tr class="grp"><th colspan="3">Audio, lyrics &amp; screenshots <span>7</span></th></tr>
-<tr><td><code>list_eq_presets</code></td><td>–</td><td>Built-in and custom EQ presets, current one</td></tr>
+<tr><td><code>list_eq_presets</code></td><td>–</td><td>Built-in and custom EQ presets, and the current preset</td></tr>
 <tr><td><code>set_eq_preset</code></td><td><code>name</code></td><td>Select a preset, or <code>Off</code> to disable the equalizer</td></tr>
 <tr><td><code>get_lyrics</code></td><td>–</td><td>Lines shown by the Lyrics plugin, <code>synced</code>, <code>current_line</code>, <code>source</code>, <code>offset_seconds</code>, <code>karaoke</code></td></tr>
 <tr><td><code>set_lyrics_offset</code></td><td><code>seconds</code> / <code>delta</code> / <code>reset</code></td><td>Synced-lyrics timing (±30 s), saved per track</td></tr>
@@ -253,12 +253,12 @@ section[id]{scroll-margin-top:120px}
 <tr><td><code>download_start</code></td><td><code>url</code>, optional <code>target</code>, <code>options.title</code></td><td>Start a download and return its id immediately. <code>url</code> is an http(s) media URL, a <code>magnet:?xt=urn:btih:</code> link, or a <code>.torrent</code> path or URL. Routed like Library → Downloads; magnet and <code>.torrent</code> go to the torrent plugin. A torrent target with no torrent plugin returns <code>plugin_missing</code></td></tr>
 <tr><td><code>download_status</code></td><td><code>id</code></td><td>State (<code>queued</code>, <code>running</code>, <code>done</code>, <code>failed</code>, <code>cancelled</code>), progress percent, bytes, speed, output path or error. <code>paused</code> is true while a running download is paused</td></tr>
 <tr><td><code>download_cancel</code></td><td><code>id</code></td><td>Cancel that download. Unknown ids are an error. Cancelling again returns the same state</td></tr>
-<tr><td><code>download_list</code></td><td><code>offset</code>, <code>limit</code>, optional <code>state</code></td><td>Every download in the Downloads panel, however it was started and including rows kept from earlier runs, newest first, with the <code>download_status</code> fields. <code>state</code> (<code>queued</code>, <code>running</code>, <code>done</code>, <code>failed</code>, <code>cancelled</code>) keeps only downloads in that state</td></tr>
+<tr><td><code>download_list</code></td><td><code>offset</code>, <code>limit</code>, optional <code>state</code></td><td>Every download in the Downloads panel, regardless of how it was started, including those kept from earlier runs, newest first, with the <code>download_status</code> fields. <code>state</code> (<code>queued</code>, <code>running</code>, <code>done</code>, <code>failed</code>, <code>cancelled</code>) keeps only downloads in that state</td></tr>
 </tbody>
 <tbody><tr class="grp"><th colspan="3">Plugins <span>4</span></th></tr>
 <tr><td><code>list_plugins</code></td><td>–</td><td>Plugins: <code>id</code>, <code>name</code>, <code>version</code>, <code>kind</code>, <code>enabled</code></td></tr>
 <tr><td><code>plugin_info</code></td><td><code>id</code></td><td>Description, author, version and setting keys/titles (no values)</td></tr>
-<tr><td><code>list_plugin_commands</code>, <code>run_plugin_command</code></td><td><code>plugin</code>, <code>command</code>, <code>target</code></td><td>Commands plugins add to the command palette, menus, tray and control bar, and running them</td></tr>
+<tr><td><code>list_plugin_commands</code>, <code>run_plugin_command</code></td><td><code>plugin</code>, <code>command</code>, <code>target</code></td><td>List or run the commands that plugins add to the command palette, menus, tray and control bar</td></tr>
 <tr><td><code class="dyn">plugin_&lt;id&gt;_&lt;command&gt;</code></td><td>–</td><td>Every plugin command is also a tool of its own: install a plugin and the agent gets its commands</td></tr>
 </tbody>
 </table>
@@ -273,7 +273,7 @@ replacing, and shows a station name. A whole <code>.m3u</code> playlist URL can 
 <strong>Local only.</strong> The socket is <code>$XDG_RUNTIME_DIR/vivi.sock</code> (fallback <code>~/.cache/vivi/vivi.sock</code>,
 override with <code>VIVI_SOCKET</code>), created with mode <code>0600</code>, so only your user can connect. There is no TCP or HTTP listener.<br>
 <strong>Limited reach.</strong> Agents can control playback and read what is playing; plugin settings cannot be read or changed
-(agents can run the commands plugins add to menus; clients ask first, since those tools are marked destructive). Anything an agent opens plays with your user's permissions, so keep the usual care with untrusted URLs.</p>
+(agents can run the commands plugins add to menus; clients ask first, since those tools are marked destructive). Anything an agent opens plays with your user's permissions, so take the usual care with untrusted URLs.</p>
 </div>
 
 </section>
@@ -281,9 +281,9 @@ override with <code>VIVI_SOCKET</code>), created with mode <code>0600</code>, so
 <h2>Troubleshooting</h2>
 <dl class="faq">
   <dt>“Vivi is not running” or connection refused</dt>
-  <dd>Start Vivi with <em>Allow AI agents and scripts</em> on (Settings → Controls → Remotes; it applies at once since 0.16, older versions need a restart) or run <code>VIVI_IPC=1 vivi</code>. Only one Vivi instance owns the socket.</dd>
+  <dd>Start Vivi with <em>Allow AI agents and scripts</em> on (Settings → Controls → Remotes; since 0.16, the change takes effect immediately; older versions need a restart) or run <code>VIVI_IPC=1 vivi</code>. Only one Vivi instance owns the socket.</dd>
   <dt>The client cannot find the socket</dt>
-  <dd>Some clients do not inherit <code>XDG_RUNTIME_DIR</code>. Pass it explicitly: <code>"env": { "VIVI_SOCKET": "/run/user/1000/vivi.sock" }</code> (check the path with <code>vivi-mcp --help</code>).</dd>
+  <dd>Some clients do not inherit <code>XDG_RUNTIME_DIR</code>. Set the socket path explicitly: <code>"env": { "VIVI_SOCKET": "/run/user/1000/vivi.sock" }</code> (check the path with <code>vivi-mcp --help</code>).</dd>
   <dt>“command not found: vivi-mcp”</dt>
   <dd>Use the absolute path (<code>/usr/bin/vivi-mcp</code> or <code>target/release/vivi-mcp</code>); GUI clients often have a minimal <code>PATH</code>.</dd>
   <dt>Test without an AI client</dt>

@@ -32,14 +32,14 @@ PAGES = {
                    "Rust on top of mpv: plugins, music visualizer, karaoke lyrics, library and a light, dark or OLED UI.", "1.0"),
     "ai-agents.html": ("A video player with MCP: the vivi-mcp server lets Claude, Cursor, Claude Code and other AI agents control "
                        "the Vivi media player. Example prompts, setup and all 58 tools (Linux and macOS).", "0.5"),
-    "compare.html": ("Looking for a VLC alternative or an mpv GUI? Vivi compared with mpv, VLC, MPC-HC, IINA, Celluloid and "
+    "compare.html": ("Looking for a VLC alternative or an mpv GUI? Compare Vivi with mpv, VLC, MPC-HC, IINA, Celluloid and "
                      "foobar2000: features, measured size, start time and memory, licenses and platforms.", "0.6"),
-    "guides/index.html": ("Short practical guides for the Vivi media player: karaoke synced lyrics, "
+    "guides/index.html": ("Short practical guides for the Vivi media player: synced karaoke lyrics, "
                           "controlling Vivi from Claude or Cursor via MCP, writing Lua plugins, and switching from mpv.", "0.8"),
     "guides/switching-from-mpv.html": ("Looking for an mpv alternative with a GUI? See how mpv Lua/JS scripts carry over to Vivi, "
                                        "where mpv.conf options live in Settings, and how to remap shortcuts.", "0.7"),
-    "guides/karaoke-lyrics.html": ("Turn any song into karaoke in Vivi: automatic LRCLIB synced lyrics, Off/Text/Karaoke modes "
-                                   "with L, pitch shift, per-track timing offset, and saving .lrc files.", "0.7"),
+    "guides/karaoke-lyrics.html": ("Turn any song into karaoke in Vivi: synced lyrics fetched automatically from LRCLIB, Off/Text/Karaoke modes "
+                                   "toggled with L, pitch shift, per-track timing offset, and saving .lrc files.", "0.7"),
     "guides/mcp-claude-cursor.html": ("Set up vivi-mcp in two minutes to control Vivi from Claude Desktop, Claude Code, or Cursor: "
                                       "playback, queues, library search, and async background downloads.", "0.7"),
     "guides/write-a-plugin.html": ("Write a minimal mpv-Lua plugin for Vivi with manifest.toml, test it locally in Extensions, "
@@ -141,7 +141,7 @@ def llms_txt(version: str, files: dict[str, str]) -> str:
         "",
         "- Plays what mpv plays, with hardware decoding, on Wayland, X11, Windows and macOS.",
         "- Media library: Home screen with widgets, video folders, music by album, artist and genre, playlists, resume, search.",
-        "- Karaoke lyrics: full-screen synced lyrics with word highlight; lyrics from .lrc files, tags or LRCLIB.",
+        "- Karaoke lyrics: full-screen synced lyrics with word highlighting; lyrics from .lrc files, tags or LRCLIB.",
         "- Music visualizer, 10-band equalizer, ReplayGain volume leveling, gapless playback and crossfade.",
         "- Subtitles: load files, search OpenSubtitles, per-file offsets; bookmarks, chapters, A-B loop, sleep timer, miniplayer.",
         "- Auto-tagger for music files, Free Music (Creative Commons and public domain), network streams, radio and IPTV.",
