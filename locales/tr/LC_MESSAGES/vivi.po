@@ -295,7 +295,7 @@ msgid "Album art"
 msgstr "Albüm kapağı"
 
 msgid "Album art: the visuals take up to five main colors of the playing song's cover (a gradient from bass to treble), made readable on the theme; a cover with one clear color gives that color, and covers without one (black and white, grey) keep the theme accent. Frequency: a hue per frequency, warm bass to cool treble."
-msgstr "Albüm kapağı: görseller, çalan şarkının kapağındaki en fazla beş ana rengi alır (bastan tize renk geçişi) ve temada okunacak biçimde ayarlar. Tek belirgin rengi olan kapak o rengi verir; renksiz kapaklarda (siyah beyaz, gri) temanın vurgu rengi kalır. Frekans: her frekansın bir rengi vardır, baslar sıcak, tizler soğuk tonlardadır."
+msgstr "Albüm kapağı: görseller, çalan şarkının kapağındaki en fazla beş ana rengi alır (bastan tize renk geçişi); bu renkler temada okunacak biçimde ayarlanır. Tek belirgin rengi olan kapak o rengi verir; renksiz kapaklarda (siyah beyaz, gri) temanın vurgu rengi kalır. Frekans: her frekansın bir rengi vardır, baslar sıcak, tizler soğuk tonlardadır."
 
 msgid "Album artist"
 msgstr "Albüm sanatçısı"
@@ -523,10 +523,10 @@ msgid "Auto-tagger · Review changes"
 msgstr "Otomatik Etiketleyici · Değişiklikleri incele"
 
 msgid "Auto-tagger: could not clear the cache: {}"
-msgstr "Otomatik Etiketleyici: saklanan sonuçlar silinemedi: {}"
+msgstr "Otomatik Etiketleyici: önbellek temizlenemedi: {}"
 
 msgid "Auto-tagger: forgot the cached results of {}"
-msgstr "Otomatik Etiketleyici: saklanan sonuçlar silindi ({})"
+msgstr "Otomatik Etiketleyici: önbellekteki sonuçlar silindi ({})"
 
 msgid "Auto-tagger: identifying untagged songs needs an AcoustID key (Extensions → Auto-tagger)"
 msgstr "Otomatik Etiketleyici: etiketsiz şarkıları tanımak için AcoustID anahtarı gerekiyor (Eklentiler → Otomatik Etiketleyici)"
@@ -864,7 +864,7 @@ msgid "Clear bookmarks"
 msgstr "Yer imlerini sil"
 
 msgid "Clear cache"
-msgstr "Saklananları temizle"
+msgstr "Önbelleği temizle"
 
 msgid "Clear finished"
 msgstr "Bitenleri temizle"
@@ -873,7 +873,7 @@ msgid "Clear history"
 msgstr "Geçmişi temizle"
 
 msgid "Clear image cache"
-msgstr "Saklanan görselleri temizle"
+msgstr "Görsel önbelleğini temizle"
 
 msgid "Clear play history"
 msgstr "Oynatma geçmişini temizle"
@@ -1155,7 +1155,7 @@ msgid "Crossfade (s)"
 msgstr "Yumuşak geçiş (sn)"
 
 msgid "Crossfeed"
-msgstr "Kanallar arası geçiş"
+msgstr "Kanallar arası karışım (crossfeed)"
 
 msgid "Culture"
 msgstr "Kültür"
@@ -1236,7 +1236,7 @@ msgid "Default playback speed"
 msgstr "Varsayılan oynatma hızı"
 
 msgid "Deinterlacing"
-msgstr "Geçmeli görüntüyü düzeltme (deinterlace)"
+msgstr "Geçmeli görüntüyü düzeltme"
 
 msgid "Delay"
 msgstr "Gecikme"
@@ -1260,7 +1260,7 @@ msgid "Delete Smart Playlist"
 msgstr "Akıllı çalma listesini sil"
 
 msgid "Delete cached lyrics, including songs remembered as not found and your manual picks."
-msgstr "Saklanan şarkı sözlerini siler. Bulunamadı olarak işaretlenen şarkılar ve elle yaptığınız seçimler de silinir."
+msgstr "Önbellekteki şarkı sözlerini siler. Bulunamadı olarak işaretlenen şarkılar ve elle yaptığınız seçimler de silinir."
 
 msgid "Delete every saved bookmark and its saved frame (asks first)."
 msgstr "Kayıtlı tüm yer imlerini ve kaydedilen karelerini siler (önce onay ister)."
@@ -1382,7 +1382,7 @@ msgid "Download folder"
 msgstr "İndirme klasörü"
 
 msgid "Download for offline"
-msgstr "Çevrimdışı için indir"
+msgstr "Çevrimdışı kullanım için indir"
 
 msgid "Download the front cover from the Cover Art Archive."
 msgstr "Ön kapağı Cover Art Archive'dan indirir."
@@ -1894,7 +1894,7 @@ msgid "Forget"
 msgstr "Unut"
 
 msgid "Forget cached results"
-msgstr "Saklanan sonuçları unut"
+msgstr "Önbellekteki sonuçları unut"
 
 msgid "Forget the list on the start screen."
 msgstr "Başlangıç ekranındaki listeyi siler."
@@ -2220,7 +2220,7 @@ msgid "Image"
 msgstr "Görsel"
 
 msgid "Image cache cleared"
-msgstr "Saklanan görseller temizlendi"
+msgstr "Görsel önbelleği temizlendi"
 
 msgid "Images"
 msgstr "Görseller"
@@ -2415,7 +2415,7 @@ msgid "Keep downloaded lyrics"
 msgstr "İndirilen şarkı sözlerini sakla"
 
 msgid "Keep downloaded subtitles as <video>.<lang>.srt beside the file (else in the cache)."
-msgstr "İndirilen altyazıları dosyanın yanına <video>.<dil>.srt olarak kaydeder (kapalıyken geçici olarak saklanır)."
+msgstr "İndirilen altyazıları dosyanın yanına <video>.<dil>.srt olarak kaydeder (kapalıyken önbellekte saklanır)."
 
 msgid "Keep its data"
 msgstr "Verileri kalsın"
@@ -2472,7 +2472,7 @@ msgid "LED peak caps"
 msgstr "LED tepe göstergeleri"
 
 msgid "LRCLIB (cached)"
-msgstr "LRCLIB (saklanan)"
+msgstr "LRCLIB (önbellek)"
 
 msgid "LRCLIB plain"
 msgstr "LRCLIB düz metin"
@@ -2724,7 +2724,7 @@ msgid "Lyrics"
 msgstr "Şarkı sözleri"
 
 msgid "Lyrics cache cleared"
-msgstr "Saklanan şarkı sözleri temizlendi"
+msgstr "Şarkı sözü önbelleği temizlendi"
 
 msgid "Lyrics display"
 msgstr "Şarkı sözü görünümü"
@@ -2778,7 +2778,7 @@ msgid "Make quiet and loud passages more even while playing (dynamic range compr
 msgstr "Oynatırken kısık ve yüksek sesli yerleri birbirine yaklaştırır (dinamik aralık sıkıştırma)."
 
 msgid "Make video thumbnails and album covers with ffmpeg (if installed), cached in ~/.cache/vivi/thumbs."
-msgstr "Video küçük resimlerini ve albüm kapaklarını ffmpeg ile (kuruluysa) oluşturur ve ~/.cache/vivi/thumbs klasöründe saklar."
+msgstr "Video küçük resimlerini ve albüm kapaklarını ffmpeg ile (kuruluysa) oluşturur ve bunları ~/.cache/vivi/thumbs klasöründeki önbellekte saklar."
 
 msgid "Makeup Gain"
 msgstr "Telafi kazancı"
@@ -4313,7 +4313,7 @@ msgid "Russian"
 msgstr "Rusça"
 
 msgid "S is ⅓ of the row, M is ⅔, L is full width."
-msgstr "S satırın ⅓'ü, M ⅔'ü, L ise tamamıdır."
+msgstr "S satırın ⅓'i, M ⅔'si, L ise tamamıdır."
 
 msgid "Sad"
 msgstr "Hüzünlü"
@@ -4562,7 +4562,7 @@ msgid "Select your preferred theme and color."
 msgstr "Tema ve renk seçin."
 
 msgid "Sends artist, title, album and duration to lrclib.net (radio: the stream title). Results are cached; songs not found are asked again after a week."
-msgstr "Sanatçı, şarkı adı, albüm ve süreyi lrclib.net'e gönderir (radyoda: yayın başlığını). Sonuçlar saklanır; bulunamayan şarkılar bir hafta sonra yeniden sorulur."
+msgstr "Sanatçı, şarkı adı, albüm ve süreyi lrclib.net'e gönderir (radyoda: yayın başlığını). Sonuçlar önbellekte tutulur; bulunamayan şarkılar bir hafta sonra yeniden sorulur."
 
 msgid "Sensitivity"
 msgstr "Hassasiyet"
@@ -5874,13 +5874,13 @@ msgid "group"
 msgstr "grup"
 
 msgid "hearing impaired (sound descriptions)"
-msgstr "işitme engelliler için (ses betimlemeli)"
+msgstr "işitme engelliler için (ses açıklamalarıyla)"
 
 msgid "hiphop"
 msgstr "hiphop"
 
 msgid "in the cache"
-msgstr "geçici olarak saklanıyor"
+msgstr "önbellekte"
 
 msgid "instrumental"
 msgstr "enstrümantal"
@@ -6072,7 +6072,7 @@ msgid "vivi is up to date"
 msgstr "vivi güncel"
 
 msgid "vivi-mcp is already in {path}."
-msgstr "vivi-mcp zaten şu dosyada ekli: {path}."
+msgstr "vivi-mcp şu dosyaya zaten eklenmiş: {path}."
 
 msgid "v{current} is the latest release ({latest})."
 msgstr "En yeni sürümü kullanıyorsunuz: v{current} (yayımlanan: {latest})."
