@@ -2,7 +2,7 @@
 
 **A fast, beautiful media player in Rust.** Slint UI on top of libmpv: instant startup, under 100 MB, simple by default, deep when you want it.
 
-[viviplayer.app](https://viviplayer.app/?utm_source=github&utm_medium=readme) · [Guides](https://viviplayer.app/guides/?utm_source=github&utm_medium=readme) · [Plugins](https://plugins.viviplayer.app/?utm_source=github&utm_medium=readme) · [Write a plugin](https://plugins.viviplayer.app/dev/?utm_source=github&utm_medium=readme) · [MCP](docs/mcp.md) · [Full feature reference](docs/features.md)
+[viviplayer.app](https://viviplayer.app/?utm_source=github&utm_medium=readme) · [Guides](https://viviplayer.app/guides/?utm_source=github&utm_medium=readme) · [Plugins](https://plugins.viviplayer.app/?utm_source=github&utm_medium=readme) · [Write a plugin](https://plugins.viviplayer.app/dev/?utm_source=github&utm_medium=readme) · [MCP](docs/dev/mcp.md) · [Features](docs/features.md) · [Install](docs/install.md) · [Shortcuts](docs/shortcuts.md)
 
 ![Vivi](docs/screenshots/home-hero.png)
 
@@ -17,7 +17,7 @@
 - **Free Music**: Jamendo + Internet Archive/FMA search, album/artist pages, download queue (Internet Archive/FMA; Jamendo links to its site)
 - **Network Streams / IPTV**: radio, iptv-org TV, M3U playlists, XMLTV now/next guide, favorites
 - **Remote Control**: control playback from your phone, pair with a QR code
-- **MCP**: let Claude, Cursor and other AI agents control the player ([docs/mcp.md](docs/mcp.md))
+- **MCP**: let Claude, Cursor and other AI agents control the player ([docs/dev/mcp.md](docs/dev/mcp.md))
 - **Plugin marketplace**: Discord, SponsorBlock, scrobbling, YouTube downloads and more, plus your own mpv scripts
 
 ## Install
@@ -38,9 +38,16 @@ Or grab a file from [Releases](https://github.com/Loafer19/vivi/releases/latest)
 | macOS (Apple Silicon) | `vivi-<version>-macos-arm64.zip` → unsigned, right-click → Open first time |
 | NixOS / Nix | `nix run github:Loafer19/vivi` (Linux; or `nix build` / `nix develop` in a checkout) |
 
-Build from source: `cargo build --release` (needs libmpv; see [docs/features.md](docs/features.md#build-from-source-arch--omarchy)).
+Build from source: `cargo build --release` (needs libmpv; see [docs/install.md](docs/install.md#build-from-source-arch--omarchy)).
 
 NixOS: `nix run github:Loafer19/vivi`. The flake wraps the GUI libraries Vivi loads at runtime; it does not bundle `ffmpeg` or `yt-dlp`. Those are optional: a system `ffmpeg` on PATH is used for library thumbnails and album covers, and the YouTube plugin can install a managed yt-dlp (and a small ffmpeg when a download needs to merge or convert). Local playback does not need either.
 
 ## License
-MIT. UI based on Juxtopposed's “VLC Redesign” Figma file. Credits in [docs/features.md](docs/features.md#credits).
+MIT. UI based on Juxtopposed's “VLC Redesign” Figma file.
+
+## Credits
+- UI design and app icons: Figma community file “VLC Redesign” by [Juxtopposed](https://www.figma.com/@juxtopposed)
+- Site icons: [Lucide](https://lucide.dev) (ISC license)
+- Screenshot video: [Sintel](https://durian.blender.org) © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- Screenshot music: “Local Forecast – Elevator” by Kevin MacLeod ([incompetech.com](https://incompetech.com)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Playback: [mpv](https://mpv.io) · UI toolkit: [Slint](https://slint.dev)

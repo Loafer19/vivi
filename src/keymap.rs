@@ -2,7 +2,7 @@
 //!
 //! [`BINDINGS`] drives both the key handler (`main.rs`, via [`lookup`]) and every place
 //! that lists shortcuts: Settings → Controls → Keyboard Shortcuts, the `?` overlay, the
-//! onboarding page and the menu hints ([`hint`]). `docs/features.md` is checked against
+//! onboarding page and the menu hints ([`hint`]). `docs/shortcuts.md` is checked against
 //! [`markdown_table`] by a test, so the docs cannot drift either.
 //!
 //! Keys that match no binding go to mpv (`forward_key`), so mpv's own defaults and the
@@ -305,7 +305,7 @@ pub fn rows_of(actions: &[Action]) -> Vec<(&'static str, &'static str)> {
         .collect()
 }
 
-/// The shortcut table of `docs/features.md` (checked by a test).
+/// The shortcut table of `docs/shortcuts.md` (checked by a test).
 #[cfg(test)]
 pub fn markdown_table() -> String {
     let cell = |s: &str| {
@@ -508,11 +508,11 @@ mod tests {
     #[test]
     fn docs_match_keymap() {
         // A Windows checkout may have CRLF line ends.
-        let docs = include_str!("../docs/features.md").replace("\r\n", "\n");
+        let docs = include_str!("../docs/shortcuts.md").replace("\r\n", "\n");
         let table = markdown_table();
         assert!(
             docs.contains(&table),
-            "docs/features.md shortcut table is out of date; expected:\n{table}"
+            "docs/shortcuts.md shortcut table is out of date; expected:\n{table}"
         );
     }
 }

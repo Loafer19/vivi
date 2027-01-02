@@ -24,7 +24,7 @@
 //!
 //! Covers are http(s) URLs or local paths; Vivi downloads them into its image cache
 //! (`plugin-covers`) and decodes them at row / tile size. Packages that never send these
-//! messages are unaffected. See docs/plugins-architecture.md ("Host API for packages").
+//! messages are unaffected. See docs/dev/plugins-architecture.md ("Host API for packages").
 
 use serde::Deserialize;
 use slint::{ComponentHandle, Model, ModelRc, SharedString, VecModel};

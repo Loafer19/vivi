@@ -2,7 +2,43 @@ name: CI
 on:
   push:
     branches: [master]
+    paths-ignore:
+      # Docs-only changes skip CI. docs/shortcuts.md is not listed: src/keymap.rs
+      # checks its shortcut table in a test. docs/site is built by pages.yml.
+      - 'README.md'
+      - 'CHANGELOG.md'
+      - 'CONTRIBUTING.md'
+      - 'SECURITY.md'
+      - 'CODE_OF_CONDUCT.md'
+      - 'assets/**/*.md'
+      - 'packaging/**/*.md'
+      - 'docs/features.md'
+      - 'docs/install.md'
+      - 'docs/dev/**'
+      - 'docs/screenshots/**'
+      - 'docs/site/**'
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/pull_request_template.md'
+      - 'LICENSE'
   pull_request:
+    paths-ignore:
+      # Docs-only changes skip CI. docs/shortcuts.md is not listed: src/keymap.rs
+      # checks its shortcut table in a test. docs/site is built by pages.yml.
+      - 'README.md'
+      - 'CHANGELOG.md'
+      - 'CONTRIBUTING.md'
+      - 'SECURITY.md'
+      - 'CODE_OF_CONDUCT.md'
+      - 'assets/**/*.md'
+      - 'packaging/**/*.md'
+      - 'docs/features.md'
+      - 'docs/install.md'
+      - 'docs/dev/**'
+      - 'docs/screenshots/**'
+      - 'docs/site/**'
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/pull_request_template.md'
+      - 'LICENSE'
   # Manual runs on any branch (e.g. a feature branch before its pull request).
   workflow_dispatch:
 concurrency:
