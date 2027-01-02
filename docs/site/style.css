@@ -37,6 +37,9 @@ main { max-width: 1080px; margin: 0 auto; padding: 0 24px 80px; }
 .btn { display: inline-block; padding: 11px 20px; border-radius: 8px; font-weight: 600; font-size: 15px; margin: 4px; }
 .btn.primary { background: var(--accent); color: #111; }
 .btn.ghost { border: 1px solid var(--line); color: var(--fg); }
+.btn.star { display: inline-flex; align-items: center; gap: 8px; }
+.btn.star svg { color: #e3b341; }
+.btn.star .count { padding-left: 8px; border-left: 1px solid var(--line); color: var(--fg2); font-weight: 500; }
 .btn:hover { text-decoration: none; filter: brightness(1.1); }
 .shot { display: block; width: 100%; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0, 0, 0, .6); }
 h2 { font-size: 28px; margin: 64px 0 8px; letter-spacing: -.01em; }

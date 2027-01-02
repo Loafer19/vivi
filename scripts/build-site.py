@@ -16,6 +16,7 @@ import json
 import shutil
 import sys
 import tarfile
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -206,6 +207,68 @@ def inline_icons(text: str) -> str:
     return re.sub(r'<i data-lucide="([a-z0-9-]+)"></i>', lambda m: icon(m.group(1)), text)
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def latest_tag() -> str | None:
+    """Latest release version from the github.com redirect of /releases/latest (not the API, so no
+    API rate limit), or None when offline."""
+    try:
+        urllib.request.build_opener(_NoRedirect).open(f"https://github.com/{REPO}/releases/latest", timeout=20)
+    except urllib.error.HTTPError as e:
+        m = re.search(r"/releases/tag/v?([^/?#]+)", e.headers.get("Location") or "")
+        if m:
+            return m.group(1)
+    except OSError:
+        pass
+    return None
+
+
+def asset_size(version: str, name: str) -> int | None:
+    """Size in bytes of a release asset from the Content-Length of its download (github.com, not
+    the API), or None."""
+    url = f"https://github.com/{REPO}/releases/download/v{version}/{name}"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=30) as r:
+            n = r.headers.get("Content-Length")
+            return int(n) if n and int(n) > 0 else None
+    except (OSError, ValueError):
+        return None
+
+
+def star_count() -> int | None:
+    """GitHub stars of the repo: the API, else the repo page ("stargazerCount"), else None."""
+    req = urllib.request.Request(f"https://api.github.com/repos/{REPO}",
+                                 headers={"Accept": "application/vnd.github+json"})
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            n = json.load(r).get("stargazers_count")
+            if isinstance(n, int):
+                return n
+    except (OSError, ValueError):
+        pass
+    try:
+        with urllib.request.urlopen(f"https://github.com/{REPO}", timeout=20) as r:
+            m = re.search(r'"stargazerCount":(\d+)', r.read().decode("utf-8", "replace"))
+            if m:
+                return int(m.group(1))
+    except OSError:
+        pass
+    print("warning: star count not readable; the Star on GitHub button shows no number")
+    return None
+
+
+def fill_stars(text: str, stars: int | None) -> str:
+    """<!--if:stars--> ... <!--/if:stars--> stays only when the star count is known; @STARS@."""
+    text = re.sub(r"<!--if:stars-->(.*?)<!--/if:stars-->", (lambda m: m.group(1)) if stars is not None else "",
+                  text, flags=re.S)
+    return text.replace("@STARS@", f"{stars:,}") if stars is not None else text
+
 def release_version() -> str:
     """Latest app release: the vivi-bin pkgver, which the release workflow bumps on every release."""
     return re.search(r"^pkgver=(\S+)$", (ROOT / "packaging/aur/vivi-bin/PKGBUILD").read_text(), re.M).group(1)
@@ -369,19 +432,30 @@ def main() -> None:
         assets = {a["name"]: a for a in release.get("assets", [])}
         files = downloads(version, set(assets))
     else:
-        version, assets = release_version(), {}
+        # The API failed (viviplayer.app is built by Dokploy without a token, and the server's
+        # address often hits the unauthenticated API rate limit). github.com itself is not
+        # rate-limited that way: take the version from its redirect and the sizes from HEAD.
+        version, assets = latest_tag() or release_version(), {}
         files = downloads(version, None)
     sizes = {k: assets[f]["size"] for k, f in files.items() if assets.get(f, {}).get("size")}
-    tar = assets.get(files.get("tar_x64"), {}).get("browser_download_url")
-    if tar and (n := installed_size(tar)):
-        sizes["installed"] = n
+    if not assets:
+        for k, f in files.items():
+            if n := asset_size(version, f):
+                sizes[k] = n
+    if "tar_x64" in files:
+        tar = (assets.get(files["tar_x64"], {}).get("browser_download_url")
+               or f"https://github.com/{REPO}/releases/download/v{version}/{files['tar_x64']}")
+        if n := installed_size(tar):
+            sizes["installed"] = n
     global VERSION
     VERSION = version
+    stars = star_count()
+    print(f"stars: {stars if stars is not None else 'unknown'}")
     print(f"release v{version}: {', '.join(f'{k}={v}' for k, v in files.items())}")
     print(f"sizes: {', '.join(f'{k}={v:,}' for k, v in sizes.items()) or 'unknown'}")
     for page in sorted(OUT.rglob("*.html")):
         rel = page.relative_to(OUT).as_posix()
-        text = fill_downloads(page.read_text().replace("@VIVI_VERSION@", version), version, files, sizes)
+        text = fill_downloads(fill_stars(page.read_text().replace("@VIVI_VERSION@", version), stars), version, files, sizes)
         page.write_text(seo(rel, inline_icons(text)))
     sitemap(OUT)
     (OUT / "llms.txt").write_text(llms_txt(version, files))

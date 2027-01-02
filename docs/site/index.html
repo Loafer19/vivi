@@ -32,6 +32,7 @@
   <div class="cta" id="dl-desktop">
     <a class="btn primary big" id="dl-main" href="https://github.com/Loafer19/vivi/releases/latest" data-urls="@DL_URLS@" data-dl="hero"><i data-lucide="download"></i><span>Download</span></a>
     <a class="btn ghost" href="#install"><i data-lucide="terminal"></i>Other platforms &amp; install options</a>
+    <a class="btn ghost star" href="https://github.com/Loafer19/vivi" data-dl="hero-star"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path fill="currentColor" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>Star on GitHub<!--if:stars--><span class="count">@STARS@</span><!--/if:stars--></a>
   </div>
   <div class="mobile-note" id="dl-mobile" hidden>
     <p><i data-lucide="monitor-smartphone"></i><b>Vivi is a desktop app</b> for Windows, Linux and macOS, so it does not run on this device. Copy the link and open it on your computer.</p>
@@ -53,12 +54,12 @@
     <li><b>&lt;1 s</b><span>to first window</span></li>
     <li><b>MIT</b><span>free and open source</span></li>
   </ul>
-  <p class="meta">v@VIVI_VERSION@, Linux x64 tarball; installed size excludes the system libmpv.
+  <p class="meta">v@VIVI_VERSION@, Linux x64 tarball<!--if:size_installed-->; installed size excludes the system libmpv<!--/if:size_installed-->.
   <a href="compare.html#numbers">How we measured</a> · Linux, Windows, macOS</p>
 </section>
 <div class="demo">
   <video class="shot" autoplay muted loop playsinline preload="none" poster="video/vivi-demo.jpg" width="1280" height="720"
-    aria-label="Vivi in action: welcome screen, library, video playback with chapters, music visualizer with lyrics, settings and About">
+    aria-label="Vivi in action: Home with a library of films and music, video playback with chapters on the seek bar, music with the visualizer and lyrics, full-screen karaoke lyrics, the Streams hub's radio stations, and the Settings page">
     <source src="video/vivi-demo.webm" type="video/webm">
     <source src="video/vivi-demo.mp4" type="video/mp4">
     <img src="video/vivi-demo.jpg" alt="Vivi playing a film" width="1280" height="720">
@@ -66,16 +67,16 @@
 </div>
 
 <h2 id="highlights">See Vivi in action</h2>
-<p class="lead">A video player that is surprisingly good at music. Click any picture to see it full size.</p>
+<p class="lead">Library, lyrics, streams, plugins and more, as they look in the app. Click any picture to see it full size.</p>
 <div class="bento">
   <div class="tile"><h3>A library with a Home screen</h3><p>Continue Watching, mixes and recently added on a Home you can rearrange, plus video folders, music by artist and album, and playlists.</p><a href="img/home-dark.webp"><img class="shot" src="img/home-dark.webp" alt="Vivi’s Home in the dark theme: Continue Watching and Jump Back In on the top row, Your Mixes and Recently Added below, then Listen Again and For You shelves of films and music" loading="lazy" decoding="async" width="1280" height="800"></a><p class="shot-credit">Demo media: Blender Foundation and CC-licensed artists (CC BY)</p></div>
   <div class="tile"><h3>Karaoke lyrics</h3><p>Press <kbd>L</kbd> for full-screen synced lyrics with a word-by-word highlight, from <code>.lrc</code> files, your tags or LRCLIB. Press it again for plain text lyrics.</p><a href="img/lyrics-karaoke.webp"><img class="shot" src="img/lyrics-karaoke.webp" alt="Full-screen karaoke lyrics with a word-by-word highlight" loading="lazy" decoding="async" width="1280" height="800"></a></div>
   <div class="tile"><h3>Auto-tagger</h3><p>Identifies songs by audio fingerprint or tags, merges several sources ranked by confidence, and lets you review every field before it writes. Every write can be undone.</p><a href="img/tagger-review.webp"><img class="shot" src="img/tagger-review.webp" alt="Auto-tagger review: current and proposed tags side by side with source badges" loading="lazy" decoding="async" width="1280" height="800"></a></div>
   <div class="tile"><h3>Streams hub</h3><p>One Library page for everything you stream: a URL bar with history, Recent, Favorites, Radio, TV and Music tabs with the same cards and ★, and a shared now-playing card with lyrics, record and download. Services like Free Music and YouTube Music open straight from the sidebar.</p><a href="img/streams.png"><img class="shot" src="img/streams.webp" alt="Streams hub: the Radio tab with country, genre, language, bitrate and sort filters, and the now-playing card of a SomaFM station" loading="lazy" decoding="async" width="1280" height="720"></a></div>
-  <div class="tile"><h3>YouTube Music</h3><p>Your own YouTube Music account in Vivi: search (no sign-in needed), your library, album, playlist and artist pages, up next and mixes, likes and opt-in downloads. Open it from the sidebar or, new in 0.14, from the Streams hub's Music tab. An unofficial plugin from the marketplace.</p><a href="img/youtube-music.webp"><img class="shot" src="img/youtube-music.webp" alt="YouTube Music plugin: search results as a cover grid, with the selected song's cover, details and actions in the side pane" loading="lazy" decoding="async" width="1280" height="774"></a></div>
+  <div class="tile"><h3>YouTube Music</h3><p>Your own YouTube Music account in Vivi: search (no sign-in needed), your library, album, playlist and artist pages, up next and mixes, likes and opt-in downloads. Open it from the sidebar or from the Streams hub's Music tab. An unofficial plugin from the marketplace.</p><a href="img/youtube-music.webp"><img class="shot" src="img/youtube-music.webp" alt="YouTube Music plugin: search results as a cover grid, with the selected song's cover, details and actions in the side pane" loading="lazy" decoding="async" width="1280" height="774"></a></div>
   <div class="tile"><h3>Volume leveling, gapless and crossfade</h3><p>ReplayGain by track or album with a preamp, clipping protection and a gain for untagged files, so tagged songs play at a similar loudness. Local music plays gapless by default, and an optional soft crossfade of up to 12 s fades one track out before the next fades in. Settings → Audio.</p><a href="img/audio-leveling.webp"><img class="shot" src="img/audio-leveling.webp" alt="Audio settings: ReplayGain set to Album, Preamp, Prevent clipping and Files without tags under Volume leveling, and Gapless playback on with a 6 s Crossfade under Between tracks" loading="lazy" decoding="async" width="1054" height="659"></a></div>
   <div class="tile"><h3>Bookmarks, sleep timer and status chips</h3><p><kbd>Ctrl B</kbd> bookmarks the spot: bookmarks are saved per file with a small frame, pinned on the seek bar and listed in the side panel. The sleep timer runs for any number of minutes, to the end of the chapter or for a number of items, and fades the volume out. <em>Use as chapters</em> turns bookmarks into chapters and <em>Save chapters…</em> writes an FFmpeg chapters file. Clickable chips in the top bar show what is on: sleep timer, loudness, A-B loop, speed or remote.</p><a href="img/bookmarks-sleep.webp"><img class="shot" src="img/bookmarks-sleep.webp" alt="Big Buck Bunny paused in an A-B loop with the side panel's Bookmarks tab: four bookmarks with frames and the Use as chapters and Save chapters… buttons, bookmark pins and the loop on the seek bar, and sleep timer, A-B loop, 1.25× speed and remote chips in the top bar" loading="lazy" decoding="async" width="1280" height="800"></a></div>
-  <div class="tile"><h3>Remote control from your phone</h3><p>Control Vivi from your phone, tablet or another computer on the same network: cover art, a seek bar with chapter marks, volume, audio and subtitle tracks, the queue and library search. Pair by QR code; a PIN keeps others out. Version 1.3.0 shows and sets Vivi’s own sleep timer. A free plugin from the marketplace.</p><a href="img/remote-control.webp"><img class="shot" src="img/remote-control.webp" alt="Remote Control phone page in three phone layouts: now playing, library search and the audio track picker" loading="lazy" decoding="async" width="1280" height="720"></a></div>
+  <div class="tile"><h3>Remote control from your phone</h3><p>Control Vivi from your phone, tablet or another computer on the same network: cover art, a seek bar with chapter marks, volume, audio and subtitle tracks, the queue and library search. Pair by QR code; a PIN keeps others out. It shows and sets Vivi’s own sleep timer. A free plugin from the marketplace.</p><a href="img/remote-control.webp"><img class="shot" src="img/remote-control.webp" alt="Remote Control phone page in three phone layouts: now playing, library search and the audio track picker" loading="lazy" decoding="async" width="1280" height="720"></a></div>
 </div>
 
 <h2 id="features">All features</h2>
@@ -115,13 +116,15 @@
 
 <section class="explore" aria-labelledby="explore-h">
 <h2 id="explore-h">Compare, extend, automate</h2>
-<div class="grid links three">
+<div class="grid links">
   <a class="card link" href="compare.html"><div class="ic"><i data-lucide="scale"></i></div><h3>Compare with VLC, mpv and others <i data-lucide="arrow-right"></i></h3>
     <p>Vivi side by side with mpv, VLC, MPC-HC, IINA, Celluloid and foobar2000: features, measured size, start time and memory, and when another player fits better.</p></a>
   <a class="card link" href="https://plugins.viviplayer.app/"><div class="ic"><i data-lucide="puzzle"></i></div><h3>Browse the plugins <i data-lucide="arrow-right"></i></h3>
     <p>Screenshots and install steps for every plugin: YouTube Music, YouTube downloads, Chapters &amp; Previews, SponsorBlock, a phone remote and more.</p></a>
   <a class="card link" href="ai-agents.html"><div class="ic"><i data-lucide="bot"></i></div><h3>Control Vivi from AI agents <i data-lucide="arrow-right"></i></h3>
     <p>The optional <code>vivi-mcp</code> server lets Claude, Cursor and other MCP clients play, queue, subtitle and bookmark media in Vivi.</p></a>
+  <a class="card link" href="guides/"><div class="ic"><i data-lucide="library-big"></i></div><h3>Read the guides <i data-lucide="arrow-right"></i></h3>
+    <p>Short walkthroughs for karaoke lyrics, controlling Vivi from Claude or Cursor with MCP, writing your own Lua plugins, and switching from mpv.</p></a>
 </div>
 </section>
 
@@ -298,7 +301,9 @@ for (const link of document.querySelectorAll('[data-os-goto]')) {
 <footer><a href="guides/">Guides</a> · <a href="compare.html">Compare players</a> · <a href="ai-agents.html">AI agents</a> · <a href="https://plugins.viviplayer.app/">Plugins</a><br>Vivi is <a href="https://github.com/Loafer19/vivi/blob/master/LICENSE">MIT licensed</a> ·
 UI design based on the Figma community file “VLC Redesign” by Juxtopposed ·
 site icons from <a href="https://lucide.dev">Lucide</a> (ISC) ·
-screenshots and demo video show <a href="https://durian.blender.org">Sintel</a> and <a href="https://peach.blender.org">Big Buck Bunny</a> (© Blender Foundation, CC BY 3.0) and
-music such as “Local Forecast – Elevator” by <a href="https://incompetech.com">Kevin MacLeod</a> (CC BY 4.0)</footer>
+screenshots and demo video show <a href="https://durian.blender.org">Sintel</a>, <a href="https://peach.blender.org">Big Buck Bunny</a>,
+<a href="https://mango.blender.org">Tears of Steel</a> and <a href="https://orange.blender.org">Elephants Dream</a> (© Blender Foundation, CC BY 3.0) and
+music such as “Local Forecast – Elevator” by <a href="https://incompetech.com">Kevin MacLeod</a> (CC BY 4.0)
+and “Code Monkey” by <a href="https://www.jonathancoulton.com">Jonathan Coulton</a> (CC BY-NC 3.0)</footer>
 </body>
 </html>

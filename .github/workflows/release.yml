@@ -461,6 +461,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add packaging
+          # viviplayer.app (Dokploy) rebuilds on pushes to master, and its download links follow the
+          # latest release, so make sure this release leaves a commit even if packaging is unchanged.
+          if git diff --cached --quiet; then
+            mkdir -p deploy/site
+            echo "$GITHUB_REF_NAME" > deploy/site/release.txt
+            git add deploy/site/release.txt
+          fi
           git diff --cached --quiet && exit 0
           git commit -m "Packaging: AUR, Flathub, winget and Scoop manifests for $GITHUB_REF_NAME"
           git push origin HEAD:master
