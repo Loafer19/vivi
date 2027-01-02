@@ -897,7 +897,7 @@ mod tests {
         let lang_labels: Vec<String> = lang.labels.iter().map(|s| s.to_string()).collect();
         assert_eq!(
             lang_opts,
-            ["system", "en", "pt-BR", "ru", "uk", "vi", "zh-CN"]
+            ["system", "en", "pt-BR", "ru", "tr", "uk", "vi", "zh-CN"]
         );
         assert_eq!(
             lang_labels,
@@ -906,6 +906,7 @@ mod tests {
                 "English",
                 "Português (Brasil)",
                 "Русский",
+                "Türkçe",
                 "Українська",
                 "Tiếng Việt",
                 "简体中文"

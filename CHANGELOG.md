@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Added
+- **Interface language: Turkish**: choose *Türkçe* in **Settings → General → Interface language**; *System* picks it up on `tr` locales.
+
 ### Changed
 - **Docs restructured**: `docs/features.md` is now a short feature catalogue; install and build instructions moved to `docs/install.md`, keyboard shortcuts and controls settings to `docs/shortcuts.md`, and the developer docs to `docs/dev/` (`architecture.md`, `plugins-architecture.md`, `mcp.md`). Credits moved to the README. Removed the outdated roadmap, `docs/design/`, `docs/audits/` and `docs/RESEARCH.md`.
 

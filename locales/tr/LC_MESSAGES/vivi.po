@@ -1,0 +1,6557 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: vivi\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Vivi-Autonym: Türkçe\n"
+
+
+msgid " · could not save next to the video ({})"
+msgstr " · videonun yanına kaydedilemedi ({})"
+
+msgid " · saved as {}"
+msgstr " · {} adıyla kaydedildi"
+
+msgid "(optional)"
+msgstr "(isteğe bağlı)"
+
+msgid "- / =  pitch ±1 st   ·   0  reset   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
+msgstr "- / =  ton ±1 st   ·   0  sıfırla   ·   L  Kapalı / Metin / Karaoke   ·   Ctrl L  ara"
+
+msgid ".lrc file"
+msgstr ".lrc dosyası"
+
+msgid "0 picks the number automatically."
+msgstr "0, sayıyı otomatik seçer."
+
+msgid "1.0 is the normal size."
+msgstr "1.0 normal boyuttur."
+
+msgid "100 is the bottom edge of the picture; lower values move subtitles up."
+msgstr "100, görüntünün alt kenarıdır; daha düşük değerler altyazıyı yukarı taşır."
+
+msgid "15 min"
+msgstr "15 dk"
+
+msgid "1:1 Original"
+msgstr "1:1 Özgün"
+
+msgid "24 hours"
+msgstr "24 saat"
+
+msgid "30 min"
+msgstr "30 dk"
+
+msgid "3–6 min"
+msgstr "3-6 dakika"
+
+msgid "6 hours"
+msgstr "6 saat"
+
+msgid "60 min"
+msgstr "60 dk"
+
+msgid "7 days"
+msgstr "7 gün"
+
+msgid "80s"
+msgstr "80'ler"
+
+msgid "90s"
+msgstr "90'lar"
+
+msgid "A = {}, set B"
+msgstr "A = {}, şimdi B'yi seçin"
+
+msgid "A double-click also counts as two clicks."
+msgstr "Çift tıklama ayrıca iki tek tıklama olarak da sayılır."
+
+msgid "A fast, minimal media player built on mpv. Plays nearly anything, remembers your place, and stays out of your way."
+msgstr "mpv üzerine kurulu hızlı ve sade bir medya oynatıcı. Neredeyse her şeyi oynatır, kaldığınız yeri hatırlar ve ekranda yer işgal etmez."
+
+msgid "A few keys worth knowing"
+msgstr "İşinize yarayacak birkaç tuş"
+
+msgid "A playlist called “{}” already exists."
+msgstr "“{}” adında bir çalma listesi zaten var."
+
+msgid "A-B Loop"
+msgstr "A-B tekrarı"
+
+msgid "A-B loop cleared"
+msgstr "A-B tekrarı kaldırıldı"
+
+msgid "A-B loop: clear"
+msgstr "A-B tekrarı: kaldır"
+
+msgid "A-B loop: nudge the last set point by one frame"
+msgstr "A-B tekrarı: son noktayı bir kare kaydır"
+
+msgid "A-B loop: set A / set B / clear"
+msgstr "A-B tekrarı: A'yı seç / B'yi seç / kaldır"
+
+msgid "A-B loop: set A here"
+msgstr "A-B tekrarı: A noktasını buraya koy"
+
+msgid "A-B loop: set B here"
+msgstr "A-B tekrarı: B noktasını buraya koy"
+
+msgid "A-B loop: {}"
+msgstr "A-B tekrarı: {}"
+
+msgid "AI agents and scripts"
+msgstr "Yapay zekâ araçları ve betikler"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "About vivi"
+msgstr "vivi hakkında"
+
+msgid "Accent color"
+msgstr "Vurgu rengi"
+
+msgid "Accent colour {}"
+msgstr "Vurgu rengi: {}"
+
+msgid "AcoustID API key"
+msgstr "AcoustID API anahtarı"
+
+msgid "AcoustID match from the plugin: looking up MusicBrainz…"
+msgstr "Eklentiden AcoustID eşleşmesi geldi: MusicBrainz'de aranıyor…"
+
+msgid "AcoustID: no match for the fingerprint"
+msgstr "AcoustID: bu parmak izine uyan kayıt yok"
+
+msgid "Actions"
+msgstr "İşlemler"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "Add Audio Tracks"
+msgstr "Ses parçası ekle"
+
+msgid "Add Audio Track…"
+msgstr "Ses parçası ekle…"
+
+msgid "Add File"
+msgstr "Dosya ekle"
+
+msgid "Add Folder"
+msgstr "Klasör ekle"
+
+msgid "Add Subtitle File…"
+msgstr "Altyazı dosyası ekle…"
+
+msgid "Add Subtitle Tracks"
+msgstr "Altyazı ekle"
+
+msgid "Add Subtitles"
+msgstr "Altyazı ekle"
+
+msgid "Add a folder to the library"
+msgstr "Kitaplığa klasör ekle"
+
+msgid "Add a vivi-mcp entry to {path} (a .bak backup is kept)."
+msgstr "{path} dosyasına vivi-mcp kaydı ekler (.bak yedeği saklanır)."
+
+msgid "Add audio track"
+msgstr "Ses parçası ekle"
+
+msgid "Add audio tracks"
+msgstr "Ses parçası ekle"
+
+msgid "Add bookmark"
+msgstr "Yer imi ekle"
+
+msgid "Add bookmark (Ctrl+B)"
+msgstr "Yer imi ekle (Ctrl+B)"
+
+msgid "Add files"
+msgstr "Dosya ekle"
+
+msgid "Add files or drop them on the window."
+msgstr "Dosya ekleyin veya dosyaları pencereye bırakın."
+
+msgid "Add files to the playlist"
+msgstr "Çalma listesine dosya ekle"
+
+msgid "Add files to the queue"
+msgstr "Sıraya dosya ekle"
+
+msgid "Add file…"
+msgstr "Dosya ekle…"
+
+msgid "Add folder"
+msgstr "Klasör ekle"
+
+msgid "Add folders"
+msgstr "Klasör ekle"
+
+msgid "Add folders in Settings → Library, or open a file to start this collection."
+msgstr "Ayarlar → Kitaplık bölümünden klasör ekleyin veya bir dosya açın."
+
+msgid "Add folder…"
+msgstr "Klasör ekle…"
+
+msgid "Add library folder"
+msgstr "Kitaplığa klasör ekle"
+
+msgid "Add recent stream {}"
+msgstr "Son açılan yayını ekle: {}"
+
+msgid "Add subtitle file"
+msgstr "Altyazı dosyası ekle"
+
+msgid "Add subtitle tracks"
+msgstr "Altyazı ekle"
+
+msgid "Add subtitles"
+msgstr "Altyazı ekle"
+
+msgid "Add the folders that hold your videos and music. Vivi scans them, including sub-folders."
+msgstr "Videolarınızın ve müziklerinizin bulunduğu klasörleri ekleyin. Vivi bunları alt klasörleriyle birlikte tarar."
+
+msgid "Add to My playlists"
+msgstr "Çalma listelerime ekle"
+
+msgid "Add to Playlist"
+msgstr "Çalma listesine ekle"
+
+msgid "Add to Queue"
+msgstr "Sıraya ekle"
+
+msgid "Add to favorites"
+msgstr "Favorilere ekle"
+
+msgid "Add to queue"
+msgstr "Sıraya ekle"
+
+msgid "Add to queue: {}"
+msgstr "Sıraya ekle: {}"
+
+msgid "Add {}"
+msgstr "Ekle: {}"
+
+msgid "Added to My playlists. It refreshes itself; see the My playlists source."
+msgstr "Çalma listelerim'e eklendi. Kendiliğinden yenilenir; Çalma listelerim kaynağından ulaşabilirsiniz."
+
+msgid "Added to the ReplayGain value."
+msgstr "ReplayGain değerine eklenir."
+
+msgid "Added to “{}”"
+msgstr "“{}” listesine eklendi"
+
+msgid "Added {artist} — {title} to the queue"
+msgstr "Sıraya eklendi: {artist} - {title}"
+
+msgid "Added {artist} — {title} to the queue (downloaded copy)"
+msgstr "Sıraya eklendi: {artist} - {title} (indirilmiş kopya)"
+
+msgid "Added {n} item to the queue"
+msgid_plural "Added {n} items to the queue"
+msgstr[0] "{n} öğe sıraya eklendi"
+msgstr[1] "{n} öğe sıraya eklendi"
+
+msgid "Added {} to the queue"
+msgstr "{} sıraya eklendi"
+
+msgid "Added “{}” to the queue"
+msgstr "“{}” sıraya eklendi"
+
+msgid "Adds LRCLIB lyrics to the review: MP3 gets SYLT + USLT, FLAC/Ogg/Opus a LYRICS comment, M4A ©lyr (LRC text)."
+msgstr "İncelemeye LRCLIB şarkı sözlerini ekler: MP3'e SYLT + USLT, FLAC/Ogg/Opus'a LYRICS alanı, M4A'ya ©lyr (LRC metni) yazılır."
+
+msgid "Adjustments"
+msgstr "Görüntü ayarları"
+
+msgid "Advanced Options"
+msgstr "Gelişmiş seçenekler"
+
+msgid "After N items"
+msgstr "N öğe sonra"
+
+msgid "After a delay"
+msgstr "Bir süre sonra"
+
+msgid "After you skip an intro or credits by hand, the button offers to skip them automatically for that show from now on."
+msgstr "İntroyu veya jeneriği elle atladığınızda düğme, o dizide bundan sonra otomatik atlamayı önerir."
+
+msgid "Album"
+msgstr "Albüm"
+
+msgid "Album A-Z"
+msgstr "Albüm (A-Z)"
+
+msgid "Album Z-A"
+msgstr "Albüm (Z-A)"
+
+msgid "Album art"
+msgstr "Albüm kapağı"
+
+msgid "Album art: the visuals take up to five main colors of the playing song's cover (a gradient from bass to treble), made readable on the theme; a cover with one clear color gives that color, and covers without one (black and white, grey) keep the theme accent. Frequency: a hue per frequency, warm bass to cool treble."
+msgstr "Albüm kapağı: görseller, çalan şarkının kapağındaki en fazla beş ana rengi alır (bastan tize renk geçişi) ve temada okunacak biçimde ayarlar. Tek belirgin rengi olan kapak o rengi verir; renksiz kapaklarda (siyah beyaz, gri) temanın vurgu rengi kalır. Frekans: her frekansın bir rengi vardır, baslar sıcak, tizler soğuk tonlardadır."
+
+msgid "Album artist"
+msgstr "Albüm sanatçısı"
+
+msgid "Album: {}"
+msgstr "Albüm: {}"
+
+msgid "Albums"
+msgstr "Albümler"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "All / Marketplace"
+msgstr "Tümü / Mağaza"
+
+msgid "All files"
+msgstr "Tüm dosyalar"
+
+msgid "All shortcuts: press ? at any time."
+msgstr "Tüm kısayollar için istediğiniz zaman ? tuşuna basın."
+
+msgid "All sources"
+msgstr "Tüm kaynaklar"
+
+msgid "Allow & install"
+msgstr "İzin ver ve kur"
+
+msgid "Allow AI agents and scripts"
+msgstr "Yapay zekâ araçlarına ve betiklere izin ver"
+
+msgid "Already bookmarked at {}"
+msgstr "Burada zaten yer imi var: {}"
+
+msgid "Already in My playlists"
+msgstr "Zaten Çalma listelerim'de"
+
+msgid "Already in the download queue"
+msgstr "Zaten indirme sırasında"
+
+msgid "Also add files whose names start with a dot."
+msgstr "Adı noktayla başlayan dosyaları da ekler."
+
+msgid "Also store lyrics found on LRCLIB with the song: a .lrc file next to it (never replaces one) or embedded in its tags (a tag backup is kept, Auto-tagger → Restore)."
+msgstr "LRCLIB'de bulunan sözleri şarkıyla birlikte de saklar: yanına .lrc dosyası olarak (var olanın üzerine yazmaz) veya etiketlerine gömerek (etiketler yedeklenir, Otomatik Etiketleyici → Geri yükle)."
+
+msgid "Alternatives: {}"
+msgstr "Diğer değerler: {}"
+
+msgid "Always"
+msgstr "Her zaman"
+
+msgid "Always (fastest, lowest quality)"
+msgstr "Her zaman (en hızlı, en düşük kalite)"
+
+msgid "Always skip the {} of this show"
+msgstr "{} kısmını bu dizide hep atla"
+
+msgid "Ambient"
+msgstr "Ambient"
+
+msgid "Animation"
+msgstr "Animasyon"
+
+msgid "Another plugin is being installed"
+msgstr "Şu anda başka bir eklenti kuruluyor"
+
+msgid "Any bitrate"
+msgstr "Her bit hızı"
+
+msgid "Any country"
+msgstr "Her ülke"
+
+msgid "Any genre"
+msgstr "Her tür"
+
+msgid "Any group"
+msgstr "Her grup"
+
+msgid "Any key"
+msgstr "Herhangi bir tuşla"
+
+msgid "Any key shows the controls for the whole delay. Seek and volume keys can show them for about a second and a half instead, and other keys not at all."
+msgstr "Herhangi bir tuş, kontrolleri gizlenme süresi boyunca gösterir. İsterseniz sarma ve ses tuşları kontrolleri yaklaşık bir buçuk saniye gösterir, diğer tuşlar hiç göstermez."
+
+msgid "Any language"
+msgstr "Her dil"
+
+msgid "Any length"
+msgstr "Her uzunluk"
+
+msgid "Any licence"
+msgstr "Her lisans"
+
+msgid "Any mood"
+msgstr "Her ruh hâli"
+
+msgid "Any mouse movement"
+msgstr "Her fare hareketinde"
+
+msgid "App"
+msgstr "Uygulama"
+
+msgid "AppImage"
+msgstr "AppImage"
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "Apply all"
+msgstr "Tümünü uygula"
+
+msgid "Apply field"
+msgstr "Alanı uygula"
+
+msgid "Apply selected"
+msgstr "Seçilenleri uygula"
+
+msgid "Arabic"
+msgstr "Arapça"
+
+msgid "Artist"
+msgstr "Sanatçı"
+
+msgid "Artist (optional)"
+msgstr "Sanatçı (isteğe bağlı)"
+
+msgid "Artist A-Z"
+msgstr "Sanatçı (A-Z)"
+
+msgid "Artist Z-A"
+msgstr "Sanatçı (Z-A)"
+
+msgid "Artist: {}"
+msgstr "Sanatçı: {}"
+
+msgid "Artists"
+msgstr "Sanatçılar"
+
+msgid "Ask GitHub for a newer Vivi release when Vivi starts. Nothing else is sent. Settings → About can also check now."
+msgstr "Vivi açılırken GitHub'da yeni sürüm olup olmadığına bakar. Başka hiçbir veri göndermez. Dilediğiniz zaman Ayarlar → Hakkında bölümünden de denetleyebilirsiniz."
+
+msgid "Asking more sources and fetching cover art…"
+msgstr "Diğer kaynaklara soruluyor, kapaklar getiriliyor…"
+
+msgid "Aspect Ratio"
+msgstr "En boy oranı"
+
+msgid "Aspect ratio"
+msgstr "En boy oranı"
+
+msgid "Attack"
+msgstr "Devreye girme"
+
+msgid "Attribution (Copy credit; also saved in the tags and a .licence.txt):"
+msgstr "Eser sahibi bilgisi (Künyeyi kopyala; etiketlere ve .licence.txt dosyasına da yazılır):"
+
+msgid "Attribution copied to the clipboard"
+msgstr "Künye panoya kopyalandı"
+
+msgid "Audio"
+msgstr "Ses"
+
+msgid "Audio Delay"
+msgstr "Ses gecikmesi"
+
+msgid "Audio Settings…"
+msgstr "Ses ayarları…"
+
+msgid "Audio Visualizer"
+msgstr "Ses görselleştirici"
+
+msgid "Audio menu"
+msgstr "Ses menüsü"
+
+msgid "Audio only"
+msgstr "Yalnızca ses"
+
+msgid "Audio visualizer"
+msgstr "Ses görselleştirici"
+
+msgid "Audio visualizer, {}"
+msgstr "Ses görselleştirici, {}"
+
+msgid "Audio: {}"
+msgstr "Ses: {}"
+
+msgid "Australia"
+msgstr "Avustralya"
+
+msgid "Austria"
+msgstr "Avusturya"
+
+msgid "Auto"
+msgstr "Otomatik"
+
+msgid "Auto pre-amp / prevent clipping"
+msgstr "Otomatik ön amfi / ses patlamasını önle"
+
+msgid "Auto-hide"
+msgstr "Otomatik gizleme"
+
+msgid "Auto-load exact matches"
+msgstr "Birebir uyanı otomatik yükle"
+
+msgid "Auto-sync (plugin)"
+msgstr "Otomatik hizala (eklenti)"
+
+msgid "Auto-sync to audio"
+msgstr "Sese göre otomatik hizala"
+
+msgid "Auto-tag the playing file"
+msgstr "Çalan dosyayı otomatik etiketle"
+
+msgid "Auto-tag this file…"
+msgstr "Bu dosyayı otomatik etiketle…"
+
+msgid "Auto-tagger"
+msgstr "Otomatik Etiketleyici"
+
+msgid "Auto-tagger · Done"
+msgstr "Otomatik Etiketleyici · Bitti"
+
+msgid "Auto-tagger · Review changes"
+msgstr "Otomatik Etiketleyici · Değişiklikleri incele"
+
+msgid "Auto-tagger: could not clear the cache: {}"
+msgstr "Otomatik Etiketleyici: saklanan sonuçlar silinemedi: {}"
+
+msgid "Auto-tagger: forgot the cached results of {}"
+msgstr "Otomatik Etiketleyici: saklanan sonuçlar silindi ({})"
+
+msgid "Auto-tagger: identifying untagged songs needs an AcoustID key (Extensions → Auto-tagger)"
+msgstr "Otomatik Etiketleyici: etiketsiz şarkıları tanımak için AcoustID anahtarı gerekiyor (Eklentiler → Otomatik Etiketleyici)"
+
+msgid "Auto-tagger: the identified file is gone"
+msgstr "Otomatik Etiketleyici: tanınan dosya artık yerinde değil"
+
+msgid "Auto-tagger: {tagged} tagged, {failed} failed"
+msgstr "Otomatik Etiketleyici: {tagged} etiketlendi, {failed} başarısız"
+
+msgid "Auto-tagger: {} tagged"
+msgstr "Otomatik Etiketleyici: {} etiketlendi"
+
+msgid "Auto-tag…"
+msgstr "Otomatik etiketle…"
+
+msgid "Automatic"
+msgstr "Otomatik"
+
+msgid "Automatic (any method)"
+msgstr "Otomatik (herhangi bir yöntem)"
+
+msgid "Automatic (safe)"
+msgstr "Otomatik (güvenli)"
+
+msgid "Available items"
+msgstr "Eklenebilecek öğeler"
+
+msgid "Available plugins"
+msgstr "Kurulabilecek eklentiler"
+
+msgid "B = {}, set A"
+msgstr "B = {}, şimdi A'yı seçin"
+
+msgid "BOTTOM BAR  (left → right)"
+msgstr "ALT ÇUBUK  (soldan sağa)"
+
+msgid "BUILD"
+msgstr "DERLEME"
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Back 10 s"
+msgstr "10 sn geri"
+
+msgid "Back 10s"
+msgstr "10 sn geri"
+
+msgid "Back button (4)"
+msgstr "Geri düğmesi (4)"
+
+msgid "Back to the player"
+msgstr "Oynatıcıya dön"
+
+msgid "Back to {}"
+msgstr "Geri dön: {}"
+
+msgid "Background"
+msgstr "Arka plan"
+
+msgid "Backups kept in ~/.local/share/vivi/tag-backups · Undo restores tags, covers and names"
+msgstr "Yedekler ~/.local/share/vivi/tag-backups klasöründe · Geri al; etiketleri, kapakları ve adları eski hâline getirir"
+
+msgid "Backward 10s"
+msgstr "10 sn geri"
+
+msgid "Banding Removal Radius"
+msgstr "Renk bantlarını giderme yarıçapı"
+
+msgid "Bar"
+msgstr "Çubuk"
+
+msgid "Bar density"
+msgstr "Çubuk yoğunluğu"
+
+msgid "Bars"
+msgstr "Çubuklar"
+
+msgid "Bass"
+msgstr "Bas"
+
+msgid "Behind the lyrics: None, blurred breathing Cover art, or any music visualizer mode dimmed under the text."
+msgstr "Sözlerin arkası: Yok, bulanık ve hareketli Kapak görseli veya metnin altında karartılmış bir müzik görselleştirici modu."
+
+msgid "Belgium"
+msgstr "Belçika"
+
+msgid "Best available"
+msgstr "En iyisi"
+
+msgid "Best match"
+msgstr "En iyi eşleşme"
+
+msgid "Between tracks"
+msgstr "Parça geçişleri"
+
+msgid "Bg"
+msgstr "Zemin"
+
+msgid "Bitrate: {} kbps"
+msgstr "Bit hızı: {} kbps"
+
+msgid "Bold"
+msgstr "Kalın"
+
+msgid "Bookmark"
+msgstr "Yer imi"
+
+msgid "Bookmark at {}"
+msgstr "Yer imi: {}"
+
+msgid "Bookmark name"
+msgstr "Yer iminin adı"
+
+msgid "Bookmark note"
+msgstr "Yer imi notu"
+
+msgid "Bookmarked {}"
+msgstr "Yer imi eklendi: {}"
+
+msgid "Bookmarks"
+msgstr "Yer imleri"
+
+msgid "Border around the letters."
+msgstr "Harflerin çevresindeki çizgi."
+
+msgid "Bottom"
+msgstr "Alt"
+
+msgid "Brazil"
+msgstr "Brezilya"
+
+msgid "Brightens or darkens the mid-tones."
+msgstr "Orta tonları açar veya koyulaştırır."
+
+msgid "Brightness"
+msgstr "Parlaklık"
+
+msgid "Browse"
+msgstr "Göz at"
+
+msgid "Browser view"
+msgstr "Gezinme görünümü"
+
+msgid "Browse…"
+msgstr "Göz at…"
+
+msgid "Buffer: {} s"
+msgstr "Ara bellek: {} sn"
+
+msgid "Buffering"
+msgstr "Ara belleğe alma"
+
+msgid "Buffering. {}"
+msgstr "Ara belleğe alınıyor. {}"
+
+msgid "Buffering…"
+msgstr "Ara belleğe alınıyor…"
+
+msgid "Build date"
+msgstr "Derleme tarihi"
+
+msgid "Built-in"
+msgstr "Yerleşik"
+
+msgid "Built-in (tags, cover, licence)"
+msgstr "Yerleşik (etiketler, kapak, lisans)"
+
+msgid "Built-in saves tags, cover, licence and attribution. Offline Downloads (plugin) adds the file to its queue instead, without tags."
+msgstr "Yerleşik yöntem etiketleri, kapağı, lisansı ve eser sahibi bilgisini de kaydeder. Offline Downloads eklentisi dosyayı kendi sırasına ekler, etiket yazmaz."
+
+msgid "Buttons on the video"
+msgstr "Video üzerindeki tıklamalar"
+
+msgid "CC0 / public domain"
+msgstr "CC0 / kamu malı"
+
+msgid "CREDITS"
+msgstr "EMEĞİ GEÇENLER"
+
+msgid "Cache"
+msgstr "Önbellek"
+
+msgid "Can {}"
+msgstr "İzinler: {}"
+
+msgid "Canada"
+msgstr "Kanada"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+msgid "Cancelled · {}"
+msgstr "İptal edildi · {}"
+
+msgid "Cancelled “{}”"
+msgstr "“{}” iptal edildi"
+
+msgid "Cartoon"
+msgstr "Çizgi film"
+
+msgid "Catalog updated: {n} plugin, everything is up to date"
+msgid_plural "Catalog updated: {n} plugins, everything is up to date"
+msgstr[0] "Katalog güncellendi: {n} eklenti, hepsi güncel"
+msgstr[1] "Katalog güncellendi: {n} eklenti, hepsi güncel"
+
+msgid "Catalog: {url}. Last checked {when}."
+msgstr "Katalog: {url}. Son denetim: {when}."
+
+msgid "Changed"
+msgstr "Değişti"
+
+msgid "Changelog"
+msgstr "Sürüm notları"
+
+msgid "Changes undone"
+msgstr "Değişiklikler geri alındı"
+
+msgid "Channel name; the filters pick a country or category"
+msgstr "Kanal adı; filtrelerle ülke veya kategori seçebilirsiniz"
+
+msgid "Channel or station name, e.g. news, jazz, bbc"
+msgstr "Kanal veya istasyon adı, örn. TRT, haber, jazz"
+
+msgid "Chapter {}: {}"
+msgstr "Bölüm {}: {}"
+
+msgid "Chapters"
+msgstr "Bölümler"
+
+msgid "Chapters named Intro, Opening, OP, Credits, Ending or ED. Markers like “End of intro” and post-credits scenes are not skipped."
+msgstr "Intro, Opening, OP, Credits, Ending veya ED adlı bölümleri kullanır. “End of intro” gibi işaretler ve jenerik sonrası sahneler atlanmaz."
+
+msgid "Chapters saved to {}"
+msgstr "Bölümler kaydedildi: {}"
+
+msgid "Character set of text subtitles; Detect automatically suits most files. Change it when letters show up garbled."
+msgstr "Metin altyazılarının karakter kümesi. Otomatik algıla çoğu dosyada doğru çalışır. ğ, ş, ı gibi harfler bozuk görünüyorsa değiştirin."
+
+msgid "Check automatically on startup"
+msgstr "Açılışta otomatik denetle"
+
+msgid "Check for plugin updates daily"
+msgstr "Eklenti güncellemelerini her gün denetle"
+
+msgid "Check for updates"
+msgstr "Güncellemeleri denetle"
+
+msgid "Check for updates automatically"
+msgstr "Güncellemeleri otomatik denetle"
+
+msgid "Check now"
+msgstr "Şimdi denetle"
+
+msgid "Checking for plugin updates…"
+msgstr "Eklenti güncellemeleri denetleniyor…"
+
+msgid "Checking for updates…"
+msgstr "Güncellemeler denetleniyor…"
+
+msgid "Checking…"
+msgstr "Denetleniyor…"
+
+msgid "Chinese"
+msgstr "Çince"
+
+msgid "Chinese (GB18030)"
+msgstr "Çince (GB18030)"
+
+msgid "Choose a folder…"
+msgstr "Klasör seç…"
+
+msgid "Choose an audio file or a folder"
+msgstr "Bir ses dosyası veya klasör seçin"
+
+msgid "Choose cover image"
+msgstr "Kapak görseli seç"
+
+msgid "Choose download folder"
+msgstr "İndirme klasörünü seç"
+
+msgid "Choose file…"
+msgstr "Dosya seç…"
+
+msgid "Choose folder"
+msgstr "Klasör seç"
+
+msgid "Choose folder: {}"
+msgstr "Klasör seç: {}"
+
+msgid "Choose, order and remove bottom-bar buttons."
+msgstr "Alt çubuktaki düğmeleri seçin, sıralayın veya kaldırın."
+
+msgid "Choose…"
+msgstr "Seç…"
+
+msgid "Cividis"
+msgstr "Cividis"
+
+msgid "Classic"
+msgstr "Klasik"
+
+msgid "Classic (full width on top)"
+msgstr "Klasik (üstte, tam genişlik)"
+
+msgid "Classical"
+msgstr "Klasik"
+
+msgid "Claude Desktop, Cursor and VS Code were not found. Add vivi-mcp by hand from viviplayer.app/ai-agents.html, or with the Add to Cursor / Add to VS Code buttons there."
+msgstr "Claude Desktop, Cursor ve VS Code bulunamadı. vivi-mcp'yi viviplayer.app/ai-agents.html adresindeki yönergelerle elle veya oradaki Add to Cursor / Add to VS Code düğmeleriyle ekleyin."
+
+msgid "Clear"
+msgstr "Temizle"
+
+msgid "Clear A-B range"
+msgstr "A-B aralığını kaldır"
+
+msgid "Clear Progress"
+msgstr "İlerlemeyi sıfırla"
+
+msgid "Clear Queue"
+msgstr "Sırayı temizle"
+
+msgid "Clear Recent"
+msgstr "Son açılanları temizle"
+
+msgid "Clear URL history"
+msgstr "Adres geçmişini temizle"
+
+msgid "Clear bookmarks"
+msgstr "Yer imlerini sil"
+
+msgid "Clear cache"
+msgstr "Saklananları temizle"
+
+msgid "Clear finished"
+msgstr "Bitenleri temizle"
+
+msgid "Clear history"
+msgstr "Geçmişi temizle"
+
+msgid "Clear image cache"
+msgstr "Saklanan görselleri temizle"
+
+msgid "Clear play history"
+msgstr "Oynatma geçmişini temizle"
+
+msgid "Clear queue"
+msgstr "Sırayı temizle"
+
+msgid "Clear recent files"
+msgstr "Son açılan dosyaları temizle"
+
+msgid "Clear recent streams"
+msgstr "Son açılan yayınları temizle"
+
+msgid "Clear resume positions"
+msgstr "Kalınan yerleri temizle"
+
+msgid "Clear search"
+msgstr "Aramayı temizle"
+
+msgid "Clears its marked ranges and automatic skipping."
+msgstr "İşaretlenen aralıkları ve otomatik atlamayı siler."
+
+msgid "Click a line to jump   ·   [  ]  offset ±0.1 s   ·   - / =  pitch ±1 st   ·   0  reset   ·   L  mode   ·   Ctrl L  search"
+msgstr "Atlamak için satıra tıklayın   ·   [  ]  kaydırma ±0,1 sn   ·   - / =  ton ±1 st   ·   0  sıfırla   ·   L  mod   ·   Ctrl L  ara"
+
+msgid "Click a line to re-sync   ·   [  ]  fine-tune ±0.1 s   ·   Shift  ±0.5 s   ·   L  Off / Text / Karaoke"
+msgstr "Yeniden eşleştirmek için satıra tıklayın   ·   [  ]  ince ayar ±0,1 sn   ·   Shift  ±0,5 sn   ·   L  Kapalı / Metin / Karaoke"
+
+msgid "Click a line to sync"
+msgstr "Satıra tıklayıp eşleştir"
+
+msgid "Click or Enter on the line being sung to sync   ·   L  Off / Text / Karaoke   ·   Ctrl L  search"
+msgstr "Eşleştirmek için söylenen satıra tıklayın veya Enter'a basın   ·   L  Kapalı / Metin / Karaoke   ·   Ctrl L  ara"
+
+msgid "Click the line being sung to sync the lyrics first"
+msgstr "Sözleri senkronize etmek için önce o an söylenen satıra tıklayın"
+
+msgid "Clock synchronisation"
+msgstr "Zaman eşitlemesi"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Close media"
+msgstr "Medyayı kapat"
+
+msgid "Close media (Ctrl+W)"
+msgstr "Medyayı kapat (Ctrl+W)"
+
+msgid "Close Equalizer"
+msgstr "Ekolayzeri kapat"
+
+msgid "Close button"
+msgstr "Kapat düğmesi"
+
+msgid "Close command palette"
+msgstr "Komut paletini kapat"
+
+msgid "Close drawer"
+msgstr "Paneli kapat"
+
+msgid "Close enlarged cover"
+msgstr "Büyütülmüş kapağı kapat"
+
+msgid "Close extensions"
+msgstr "Eklentileri kapat"
+
+msgid "Close karaoke"
+msgstr "Karaokeyi kapat"
+
+msgid "Close panel"
+msgstr "Paneli kapat"
+
+msgid "Close settings"
+msgstr "Ayarları kapat"
+
+msgid "Close the top dialog or panel, then leave miniplayer / fullscreen"
+msgstr "Önce en üstteki pencereyi veya paneli kapat, sonra mini oynatıcıdan / tam ekrandan çık"
+
+msgid "Club"
+msgstr "Kulüp"
+
+msgid "Codec"
+msgstr "Codec"
+
+msgid "Collapse Settings"
+msgstr "Ayarları daralt"
+
+msgid "Color"
+msgstr "Renk"
+
+msgid "Color Extraction"
+msgstr "Renk ayıklama"
+
+msgid "Color Threshold"
+msgstr "Renk eşiği"
+
+msgid "Colors"
+msgstr "Renkler"
+
+msgid "Colors & effects"
+msgstr "Renkler ve efektler"
+
+msgid "Comedy"
+msgstr "Komedi"
+
+msgid "Coming soon"
+msgstr "Yakında"
+
+msgid "Comma-separated codes, e.g. en,uk (also picked in the dialog)."
+msgstr "Virgülle ayrılmış dil kodları, örn. tr,en (pencereden de seçilebilir)."
+
+msgid "Command palette"
+msgstr "Komut paleti"
+
+msgid "Command palette (Ctrl+K)"
+msgstr "Komut paleti (Ctrl+K)"
+
+msgid "Comment"
+msgstr "Yorum"
+
+msgid "Commercial use OK"
+msgstr "Ticari kullanıma açık"
+
+msgid "Commit"
+msgstr "Commit"
+
+msgid "Compact"
+msgstr "Kompakt"
+
+msgid "Compact inline"
+msgstr "Kompakt, satır içinde"
+
+msgid "Compressor"
+msgstr "Kompresör"
+
+msgid "Cone"
+msgstr "Koni"
+
+msgid "Connect"
+msgstr "Bağla"
+
+msgid "Connect to…"
+msgstr "Şuna bağla…"
+
+msgid "Connected"
+msgstr "Bağlı"
+
+msgid "Connected {name} to {path}"
+msgstr "{name} bağlandı: {path}"
+
+msgid "Contacts api.github.com once per launch. Off by default."
+msgstr "Her açılışta bir kez api.github.com'a bağlanır. Varsayılan olarak kapalıdır."
+
+msgid "Context menu"
+msgstr "Sağ tık menüsü"
+
+msgid "Continue Watching"
+msgstr "İzlemeye devam et"
+
+msgid "Continue every file where you left off."
+msgstr "Her dosyaya bıraktığınız yerden devam edersiniz."
+
+msgid "Continue watching"
+msgstr "İzlemeye devam et"
+
+msgid "Contrast"
+msgstr "Kontrast"
+
+msgid "Control"
+msgstr "Kontrol"
+
+msgid "Control Vivi from a phone or tablet browser on the same network (QR pairing, PIN). Installs the Remote Control extension."
+msgstr "Vivi'yi aynı ağdaki telefon veya tabletin tarayıcısından yönetin (karekodla eşleştirme, PIN). Remote Control eklentisini kurar."
+
+msgid "Control Vivi from a phone or tablet browser on the same network (QR pairing, PIN). The Remote Control extension is installed but off."
+msgstr "Vivi'yi aynı ağdaki telefon veya tabletin tarayıcısından yönetin (karekodla eşleştirme, PIN). Remote Control eklentisi kurulu ama kapalı."
+
+msgid "Control bar (Customize Player)"
+msgstr "Kontrol çubuğu (Oynatıcıyı özelleştir)"
+
+msgid "Controls"
+msgstr "Kontroller"
+
+msgid "Copied ✓"
+msgstr "Kopyalandı ✓"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Copy credit"
+msgstr "Künyeyi kopyala"
+
+msgid "Copy system info"
+msgstr "Sistem bilgisini kopyala"
+
+msgid "Copyright"
+msgstr "Telif hakkı"
+
+msgid "Could not check for updates"
+msgstr "Güncellemeler denetlenemedi"
+
+msgid "Could not connect: {}"
+msgstr "Bağlanamadı: {}"
+
+msgid "Could not embed lyrics: {}"
+msgstr "Şarkı sözleri gömülemedi: {}"
+
+msgid "Could not install {name}: {error}"
+msgstr "{name} kurulamadı: {error}"
+
+msgid "Could not load the plugin catalog: {}"
+msgstr "Eklenti kataloğu yüklenemedi: {}"
+
+msgid "Could not open {name}: {why}"
+msgstr "{name} açılamadı: {why}"
+
+msgid "Could not reach OpenSubtitles; check the internet connection"
+msgstr "OpenSubtitles'a ulaşılamadı; internet bağlantınızı kontrol edin"
+
+msgid "Could not roll back: {}"
+msgstr "Önceki sürüme dönülemedi: {}"
+
+msgid "Could not save lyrics: {}"
+msgstr "Şarkı sözleri kaydedilemedi: {}"
+
+msgid "Could not save the playlist: {}"
+msgstr "Çalma listesi kaydedilemedi: {}"
+
+msgid "Could not save: {}"
+msgstr "Kaydedilemedi: {}"
+
+msgid "Could not uninstall {name}: {error}"
+msgstr "{name} kaldırılamadı: {error}"
+
+msgid "Could not uninstall: {}"
+msgstr "Kaldırılamadı: {}"
+
+msgid "Count the songs and videos you play, on this computer only. Smart playlists such as Top this week and Most played are built from it."
+msgstr "Oynattığınız şarkı ve videoları sayar; kayıtlar yalnızca bu bilgisayarda kalır. Bu hafta en çok çalınanlar ve En çok çalınanlar gibi akıllı çalma listeleri bundan oluşturulur."
+
+msgid "Counting the current one"
+msgstr "Şu an çalan dahil"
+
+msgid "Country"
+msgstr "Ülke"
+
+msgid "Country or code, e.g. Ukraine or UA"
+msgstr "Ülke kodu veya İngilizce adı, örn. TR veya Germany"
+
+msgid "Cover"
+msgstr "Kapak"
+
+msgid "Cover art"
+msgstr "Kapak görseli"
+
+msgid "Cover image"
+msgstr "Kapak görseli"
+
+msgid "Cover:  embedded"
+msgstr "Kapak:  dosyaya gömüldü"
+
+msgid "Cover:  front cover from the Cover Art Archive, if there is one"
+msgstr "Kapak:  varsa Cover Art Archive'daki ön kapak"
+
+msgid "Cover:  replaced"
+msgstr "Kapak:  değiştirildi"
+
+msgid "Create playlist"
+msgstr "Çalma listesi oluştur"
+
+msgid "Credit the artist"
+msgstr "Sanatçıyı belirtin"
+
+msgid "Crop"
+msgstr "Kırpma"
+
+msgid "Crossfade (s)"
+msgstr "Yumuşak geçiş (sn)"
+
+msgid "Crossfeed"
+msgstr "Kanallar arası geçiş"
+
+msgid "Culture"
+msgstr "Kültür"
+
+msgid "Current"
+msgstr "Şu anki"
+
+msgid "Current\n{}"
+msgstr "Şu anki\n{}"
+
+msgid "Current · {}"
+msgstr "Şu anki · {}"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Customize"
+msgstr "Özelleştir"
+
+msgid "Customize Home"
+msgstr "Ana Sayfa'yı özelleştir"
+
+msgid "Customize Player"
+msgstr "Oynatıcıyı özelleştir"
+
+msgid "Customize on Home"
+msgstr "Ana Sayfa'da özelleştir"
+
+msgid "Customize player"
+msgstr "Oynatıcıyı özelleştir"
+
+msgid "Customize…"
+msgstr "Özelleştir…"
+
+msgid "Cyrillic (Windows-1251)"
+msgstr "Kiril (Windows-1251)"
+
+msgid "Czechia"
+msgstr "Çekya"
+
+msgid "Damp"
+msgstr "Sönümleme"
+
+msgid "Dance"
+msgstr "Dans"
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "Data sources: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
+msgstr "Veri kaynakları: LRCLIB, OpenSubtitles, Jamendo, Internet Archive, AcoustID / MusicBrainz, Discogs, Deezer, iTunes, Last.fm"
+
+msgid "Date"
+msgstr "Tarih"
+
+msgid "Decode video on the graphics card. Automatic (safe) uses it where it is known to work; Off decodes on the processor."
+msgstr "Videonun kodunu ekran kartında çözer. Otomatik (güvenli), sorunsuz çalıştığı bilinen yerlerde kullanır; Kapalı, işlemcide çözer."
+
+msgid "Decoding"
+msgstr "Kod çözme"
+
+msgid "Decoding threads"
+msgstr "Kod çözme iş parçacıkları"
+
+msgid "Deezer / iTunes / Last.fm / Discogs / lyrics {i}/{total}…"
+msgstr "Deezer / iTunes / Last.fm / Discogs / şarkı sözleri {i}/{total}…"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Default aspect"
+msgstr "Varsayılan en boy oranı"
+
+msgid "Default audio delay (s)"
+msgstr "Varsayılan ses gecikmesi (sn)"
+
+msgid "Default playback speed"
+msgstr "Varsayılan oynatma hızı"
+
+msgid "Deinterlacing"
+msgstr "Geçmeli görüntüyü düzeltme (deinterlace)"
+
+msgid "Delay"
+msgstr "Gecikme"
+
+msgid "Delay / Echo"
+msgstr "Gecikme / yankı"
+
+msgid "Delay Time"
+msgstr "Gecikme süresi"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Delete Bookmark"
+msgstr "Yer imini sil"
+
+msgid "Delete Playlist"
+msgstr "Çalma listesini sil"
+
+msgid "Delete Smart Playlist"
+msgstr "Akıllı çalma listesini sil"
+
+msgid "Delete cached lyrics, including songs remembered as not found and your manual picks."
+msgstr "Saklanan şarkı sözlerini siler. Bulunamadı olarak işaretlenen şarkılar ve elle yaptığınız seçimler de silinir."
+
+msgid "Delete every saved bookmark and its saved frame (asks first)."
+msgstr "Kayıtlı tüm yer imlerini ve kaydedilen karelerini siler (önce onay ister)."
+
+msgid "Delete playlist"
+msgstr "Çalma listesini sil"
+
+msgid "Delete playlist {}"
+msgstr "Çalma listesini sil: {}"
+
+msgid "Delete {n} bookmark?"
+msgid_plural "Delete {n} bookmarks?"
+msgstr[0] "{n} yer imi silinsin mi?"
+msgstr[1] "{n} yer imi silinsin mi?"
+
+msgid "Delete {}"
+msgstr "Sil: {}"
+
+msgid "Deleted “{}”"
+msgstr "“{}” silindi"
+
+msgid "Denmark"
+msgstr "Danimarka"
+
+msgid "Deprecated — {}"
+msgstr "Artık geliştirilmiyor: {}"
+
+msgid "Deprecated: {}"
+msgstr "Artık geliştirilmiyor: {}"
+
+msgid "Design inspired by Juxtopposed's VLC redesign."
+msgstr "Tasarım, Juxtopposed'un VLC yeniden tasarımından esinlenmiştir."
+
+msgid "Desktop notifications"
+msgstr "Masaüstü bildirimleri"
+
+msgid "Desktop notifications from extensions"
+msgstr "Eklentilerden masaüstü bildirimleri"
+
+msgid "Detect automatically"
+msgstr "Otomatik algıla"
+
+msgid "Detect from chapter names"
+msgstr "Bölüm adlarından algıla"
+
+msgid "Diagnostics"
+msgstr "Sorun giderme"
+
+msgid "Dialog"
+msgstr "İletişim penceresi"
+
+msgid "Direct3D 11 (Windows)"
+msgstr "Direct3D 11 (Windows)"
+
+msgid "Disabled"
+msgstr "Devre dışı"
+
+msgid "Discard (stop and delete what was saved)"
+msgstr "Vazgeç (durdurur ve inen kısmı siler)"
+
+msgid "Discarded"
+msgstr "Vazgeçildi"
+
+msgid "Discarded: {}"
+msgstr "İndirmeden vazgeçildi: {}"
+
+msgid "Discogs token"
+msgstr "Discogs erişim anahtarı"
+
+msgid "Discover free music"
+msgstr "Ücretsiz müzik keşfet"
+
+msgid "Dismiss"
+msgstr "Kapat"
+
+msgid "Dismiss menu"
+msgstr "Menüyü kapat"
+
+msgid "Dismiss {}"
+msgstr "Kapat: {}"
+
+msgid "Dismiss: {}"
+msgstr "Kapat: {}"
+
+msgid "Display"
+msgstr "Görünüm"
+
+msgid "Documentary"
+msgstr "Belgesel"
+
+msgid "Don't save"
+msgstr "Hiçbir yere kaydetme"
+
+msgid "Don't show again"
+msgstr "Bir daha gösterme"
+
+msgid "Don't synchronise"
+msgstr "Hiçbirine uyma"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Done · {}"
+msgstr "Bitti · {}"
+
+msgid "Dots"
+msgstr "Noktalar"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid "Download failed"
+msgstr "İndirme başarısız oldu"
+
+msgid "Download finished"
+msgstr "İndirme tamamlandı"
+
+msgid "Download folder"
+msgstr "İndirme klasörü"
+
+msgid "Download for offline"
+msgstr "Çevrimdışı için indir"
+
+msgid "Download the front cover from the Cover Art Archive."
+msgstr "Ön kapağı Cover Art Archive'dan indirir."
+
+msgid "Download the plugin catalog at most once a day when Vivi starts. Nothing else is sent."
+msgstr "Vivi açılırken eklenti kataloğunu günde en fazla bir kez indirir. Başka hiçbir veri göndermez."
+
+msgid "Download with"
+msgstr "İndirme yöntemi"
+
+msgid "Download {}"
+msgstr "İndir: {}"
+
+msgid "Downloaded"
+msgstr "İndirilen"
+
+msgid "Downloaded lyrics"
+msgstr "İndirilen şarkı sözleri"
+
+msgid "Downloading {name} {version}…"
+msgstr "{name} {version} indiriliyor…"
+
+msgid "Downloading “{title}” {pct}%"
+msgstr "“{title}” indiriliyor, %{pct}"
+
+msgid "Downloading…"
+msgstr "İndiriliyor…"
+
+msgid "Downloads"
+msgstr "İndirmeler"
+
+msgid "Downloads ({n} active)"
+msgid_plural "Downloads ({n} active)"
+msgstr[0] "İndirmeler ({n} etkin)"
+msgstr[1] "İndirmeler ({n} etkin)"
+
+msgid "Downloads from Free Music, Offline Downloads and other extensions show up here."
+msgstr "Ücretsiz Müzik, Offline Downloads ve diğer eklentilerin indirmeleri burada görünür."
+
+msgid "Downloads panel"
+msgstr "İndirmeler paneli"
+
+msgid "Downloads panel button"
+msgstr "İndirmeler paneli düğmesi"
+
+msgid "Downloads panel: paste a link"
+msgstr "İndirmeler paneli: bağlantı yapıştır"
+
+msgid "Downloads to {}"
+msgstr "İndirme klasörü: {}"
+
+msgid "Downloads: {}"
+msgstr "İndirmeler: {}"
+
+msgid "Drag files into the box or click here to select files."
+msgstr "Dosyaları kutuya sürükleyin veya seçmek için buraya tıklayın."
+
+msgid "Drag sideways or use the move buttons"
+msgstr "Yana sürükleyin veya taşıma düğmelerini kullanın"
+
+msgid "Drag the handle or use the arrows. The switch hides a widget."
+msgstr "Tutamağı sürükleyin veya okları kullanın. Anahtar, widget'ı gizler."
+
+msgid "Drag to move {}"
+msgstr "Taşımak için sürükleyin: {}"
+
+msgid "Drag to re-order {}"
+msgstr "Sırasını değiştirmek için sürükleyin: {}"
+
+msgid "Drop files"
+msgstr "Dosyaları sürükleyip bırak"
+
+msgid "Drop frames when the system can't keep up"
+msgstr "Sistem yetişemeyince kare atla"
+
+msgid "Drop shadow under the text."
+msgstr "Metnin altına düşen gölge."
+
+msgid "Dry"
+msgstr "Efektsiz ses"
+
+msgid "Dry Mix"
+msgstr "Efektsiz ses oranı"
+
+msgid "Dutch"
+msgstr "Felemenkçe"
+
+msgid "Each file's AcoustID answer is remembered (by path, size and modification time, at most 300 files) so identifying it again, playing it again or tagging its folder needs no new fingerprint. Clear it to look every file up again."
+msgstr "Her dosya için AcoustID'den gelen yanıt saklanır (dosya yolu, boyut ve değişiklik zamanına göre, en fazla 300 dosya). Böylece dosyayı yeniden tanırken, çalarken veya klasörünü etiketlerken parmak izi yeniden çıkarılmaz. Tüm dosyaların baştan aranması için temizleyin."
+
+msgid "Each plugin has a tab in the Extensions window (Ctrl+E) with its actions and settings."
+msgstr "Her eklentinin Eklentiler penceresinde (Ctrl+E) işlemlerini ve ayarlarını gösteren bir sekmesi vardır."
+
+msgid "Edit Audio Tracks"
+msgstr "Ses parçalarını düzenle"
+
+msgid "Edit Subtitle Tracks"
+msgstr "Altyazıları düzenle"
+
+msgid "Education"
+msgstr "Eğitim"
+
+msgid "Effects"
+msgstr "Efektler"
+
+msgid "Eight visualizer modes for music and radio (anything without video), drawn from what mpv plays, so the equalizer shows: Spectrometer, Scope, Spectrum (Bars, LED, Mountain, Dots), Envelope, Radial (Rays, Cover), Particles, Pitch and VU Meter. Pick a mode with the dropdown or V (Shift+V goes back); Spectrum and Radial have a style picker. Colors follow the theme accent, the song's album art or the frequency."
+msgstr "Müzik ve radyo (görüntüsü olmayan her şey) için sekiz görselleştirici modu. Görseller mpv'nin çaldığı sesten çizilir, yani ekolayzerin etkisi de görünür: Spektrometre, Osiloskop, Spektrum (Çubuklar, LED, Dağ, Noktalar), Dalga zarfı, Dairesel (Işınlar, Kapak), Parçacıklar, Ton ve VU metre. Modu açılır listeden veya V ile seçin (Shift+V geri gider); Spektrum ve Dairesel için stil de seçebilirsiniz. Renkler temanın vurgu rengini, albüm kapağını veya frekansı izler."
+
+msgid "Elapsed time"
+msgstr "Geçen süre"
+
+msgid "Electronic"
+msgstr "Elektronik"
+
+msgid "Embed"
+msgstr "Dosyaya göm"
+
+msgid "Embed cover art"
+msgstr "Kapağı dosyaya göm"
+
+msgid "Embed in tags"
+msgstr "Etiketlere göm"
+
+msgid "Embed in the file's tags"
+msgstr "Dosyanın etiketlerine göm"
+
+msgid "Embed synced lyrics"
+msgstr "Senkronize sözleri dosyaya göm"
+
+msgid "Embedded tags"
+msgstr "Dosyadaki etiketler"
+
+msgid "Empty"
+msgstr "Boş"
+
+msgid "Enable"
+msgstr "Etkinleştir"
+
+msgid "Enable audio"
+msgstr "Sesi etkinleştir"
+
+msgid "Enable subtitles"
+msgstr "Altyazıları etkinleştir"
+
+msgid "Enable video"
+msgstr "Görüntüyü etkinleştir"
+
+msgid "Enable {}"
+msgstr "Etkinleştir: {}"
+
+msgid "Enabled Chapter Thumbnails"
+msgstr "Chapter Thumbnails etkinleştirildi"
+
+msgid "Enabled Remote Control"
+msgstr "Remote Control etkinleştirildi"
+
+msgid "Enabled Scrobbler"
+msgstr "Scrobbler etkinleştirildi"
+
+msgid "End of chapter"
+msgstr "Bölümün sonu"
+
+msgid "End of file"
+msgstr "Dosyanın sonu"
+
+msgid "Energetic"
+msgstr "Enerjik"
+
+msgid "English"
+msgstr "İngilizce"
+
+msgid "Enlarge cover"
+msgstr "Kapağı büyüt"
+
+msgid "Enter a title."
+msgstr "Şarkı adını girin."
+
+msgid "Enter an artist and a title."
+msgstr "Sanatçı ve şarkı adını girin."
+
+msgid "Enter at least one link."
+msgstr "En az bir bağlantı girin."
+
+msgid "Entertainment"
+msgstr "Eğlence"
+
+msgid "Envelope"
+msgstr "Dalga zarfı"
+
+msgid "Epic"
+msgstr "Epik"
+
+msgid "Equalizer"
+msgstr "Ekolayzer"
+
+msgid "Equalizer band {}"
+msgstr "Ekolayzer bandı {}"
+
+msgid "Equalizer off"
+msgstr "Ekolayzer kapalı"
+
+msgid "Equalizer on / off"
+msgstr "Ekolayzeri aç / kapat"
+
+msgid "Equalizer on: {}"
+msgstr "Ekolayzer açık: {}"
+
+msgid "Equalizer preset"
+msgstr "Ekolayzer ayarı"
+
+msgid "Equalizer: {}"
+msgstr "Ekolayzer: {}"
+
+msgid "Error: {}"
+msgstr "Hata: {}"
+
+msgid "Errors only"
+msgstr "Yalnızca hatalar"
+
+msgid "Estonia"
+msgstr "Estonya"
+
+msgid "Even out the volume between tracks with the ReplayGain tags in the files: per track, or per album so an album keeps its own dynamics. Album uses the track value where a file has no album value."
+msgstr "Parçalar arasındaki ses farkını dosyalardaki ReplayGain etiketleriyle dengeler. Parça seçeneği her parçayı ayrı ayarlar; Albüm seçeneği albümün kendi içindeki ses farklarını korur. Dosyada albüm değeri yoksa parça değeri kullanılır."
+
+msgid "Every bookmark is already a chapter"
+msgstr "Tüm yer imleri zaten bölüm olarak ekli"
+
+msgid "Every element is movable: drag a tile (or use ‹ ›) to re-order the bottom bar (left → right) and × to remove an item. Click an item below to add it; buttons from your extensions come after the built-in items. The bar under this dialog is a live preview."
+msgstr "Her öğe taşınabilir: alt çubuktaki sırayı (soldan sağa) değiştirmek için kutucukları sürükleyin veya ‹ › düğmelerini kullanın, kaldırmak için × düğmesine basın. Eklemek için aşağıdaki öğelerden birine tıklayın; eklentilerinizin düğmeleri yerleşik öğelerden sonra gelir. Bu pencerenin altındaki çubuk canlı önizlemedir."
+
+msgid "Every item is already in the player."
+msgstr "Tüm öğeler zaten oynatıcıda."
+
+msgid "Every saved bookmark of every file and its saved frame is deleted. This cannot be undone."
+msgstr "Tüm dosyalardaki kayıtlı yer imleri ve kaydedilen kareleri silinir. Bu işlem geri alınamaz."
+
+msgid "Every subtitle file in the folder"
+msgstr "Klasördeki tüm altyazı dosyaları"
+
+msgid "Everything"
+msgstr "Her şey"
+
+msgid "Exact-match subtitles loaded: {lang}{note}"
+msgstr "Bu dosyaya birebir uyan altyazı yüklendi: {lang}{note}"
+
+msgid "Exact-match subtitles loaded{}"
+msgstr "Bu dosyaya birebir uyan altyazı yüklendi{}"
+
+msgid "Exit fullscreen (F)"
+msgstr "Tam ekrandan çık (F)"
+
+msgid "Expand Settings"
+msgstr "Ayarları genişlet"
+
+msgid "Export Playlist"
+msgstr "Çalma listesini dışa aktar"
+
+msgid "Export equalizer presets"
+msgstr "Ekolayzer ayarlarını dışa aktar"
+
+msgid "Export playlist"
+msgstr "Çalma listesini dışa aktar"
+
+msgid "Export presets (JSON)…"
+msgstr "Hazır ayarları dışa aktar (JSON)…"
+
+msgid "Exported to {}"
+msgstr "Dışa aktarıldı: {}"
+
+msgid "Extensions"
+msgstr "Eklentiler"
+
+msgid "Extensions (Ctrl+E)"
+msgstr "Eklentiler (Ctrl+E)"
+
+msgid "Extensions window"
+msgstr "Eklentiler penceresi"
+
+msgid "Extensions: All / Marketplace"
+msgstr "Eklentiler: Tümü / Mağaza"
+
+msgid "Extensions…"
+msgstr "Eklentiler…"
+
+msgid "FFmpeg metadata"
+msgstr "FFmpeg meta verisi"
+
+msgid "Fade"
+msgstr "Soluklaşma"
+
+msgid "Fade Out"
+msgstr "Sesi yavaşça kısma"
+
+msgid "Fade out before pausing"
+msgstr "Duraklatmadan önce sesi kısma"
+
+msgid "Fade the ending track out and the next one in, half of this time each (a short dip, not an overlap). Music only; skipped between tracks of the same album while gapless playback is on."
+msgstr "Biten parçanın sesi kısılır, sonrakinin sesi yükselir; sürenin yarısı birine, yarısı diğerine ayrılır (parçalar üst üste binmez, ses kısa süre alçalır). Yalnızca müzikte çalışır. Kesintisiz çalma açıkken aynı albümün parçaları arasında uygulanmaz."
+
+msgid "Failed"
+msgstr "Başarısız"
+
+msgid "Failed to load: {}"
+msgstr "Yüklenemedi: {}"
+
+msgid "Failed · {}"
+msgstr "Başarısız · {}"
+
+msgid "Fast"
+msgstr "Hızlı"
+
+msgid "Fast, lightweight media player built on libmpv and Slint."
+msgstr "libmpv ve Slint ile geliştirilmiş hızlı ve hafif medya oynatıcı."
+
+msgid "Faster decoding of H.264 video on slow systems, at some cost in picture quality."
+msgstr "Yavaş bilgisayarlarda H.264 videolar daha hızlı çözülür, görüntü kalitesi biraz düşer."
+
+msgid "Favorite"
+msgstr "Favorilere ekle"
+
+msgid "Favorites"
+msgstr "Favoriler"
+
+msgid "Feature"
+msgstr "Özellik"
+
+msgid "Featured"
+msgstr "Öne çıkanlar"
+
+msgid "Features"
+msgstr "Özellikler"
+
+msgid "Feedback Gain"
+msgstr "Geri besleme kazancı"
+
+msgid "Fetching covers {i}/{total}…"
+msgstr "Kapaklar getiriliyor {i}/{total}…"
+
+msgid "Fetching preview…"
+msgstr "Önizleme getiriliyor…"
+
+msgid "Fewer"
+msgstr "Daha az"
+
+msgid "Field"
+msgstr "Alan"
+
+msgid "Fields: {artist} {title} {album} {albumartist} {year} {date} {track} {genre}."
+msgstr "Alanlar: {artist} {title} {album} {albumartist} {year} {date} {track} {genre}."
+
+msgid "File"
+msgstr "Dosya"
+
+msgid "File name"
+msgstr "Dosya adı"
+
+msgid "File name pattern"
+msgstr "Dosya adı şablonu"
+
+msgid "File or folder to tag"
+msgstr "Etiketlenecek dosya veya klasör"
+
+msgid "File: {}"
+msgstr "Dosya: {}"
+
+msgid "Files"
+msgstr "Dosyalar"
+
+msgid "Files without tags (dB)"
+msgstr "Etiketsiz dosyalar (dB)"
+
+msgid "Fill"
+msgstr "Doldur"
+
+msgid "Fill 50%"
+msgstr "%50 doldur"
+
+msgid "Fill album, track, date and add a 1000 px cover from Deezer (no account needed)."
+msgstr "Albüm, parça no ve tarihi doldurur, Deezer'dan 1000 piksellik kapak ekler (hesap gerekmez)."
+
+msgid "Fill album, track, date, genre and add a 1400 px cover from the iTunes Search API (no account needed)."
+msgstr "Albüm, parça no, tarih ve türü doldurur, iTunes Search API'den 1400 piksellik kapak ekler (hesap gerekmez)."
+
+msgid "Filled in by that offer. Format: show name = intro, credits; other show = intro"
+msgstr "Bu öneriyi kabul ettikçe dolar. Biçim: dizi adı = intro, credits; başka dizi = intro"
+
+msgid "Film Grain Variance"
+msgstr "Film greni miktarı"
+
+msgid "Filter SomaFM channels by name or genre"
+msgstr "SomaFM kanallarını ada veya türe göre süzün"
+
+msgid "Filter categories, then channels by name (Go = back to categories)"
+msgstr "Önce kategorileri, sonra kanalları ada göre süzün (Ara = kategorilere dön)"
+
+msgid "Filter countries, then channels by name (Go = back to countries)"
+msgstr "Önce ülkeleri, sonra kanalları ada göre süzün (Ara = ülkelere dön)"
+
+msgid "Filter genres, then stations (Go = back to genres)"
+msgstr "Önce türleri, sonra istasyonları süzün (Ara = türlere dön)"
+
+msgid "Filter your playlists, then channels (Go = back). Add one from the M3U source."
+msgstr "Önce çalma listelerinizi, sonra kanalları süzün (Ara = geri). M3U kaynağından yeni liste ekleyebilirsiniz."
+
+msgid "Filters"
+msgstr "Filtreler"
+
+msgid "Find Lyrics"
+msgstr "Şarkı sözü bul"
+
+msgid "Find free music"
+msgstr "Ücretsiz müzik bul"
+
+msgid "Find lyrics"
+msgstr "Şarkı sözü bul"
+
+msgid "Find lyrics…"
+msgstr "Şarkı sözü bul…"
+
+msgid "Find online…"
+msgstr "İnternette bul…"
+
+msgid "Find subtitles on OpenSubtitles in the Add Subtitles dialog: by file hash first, then by name, episode (S01E05), year or IMDb id, with a text preview. The pick is remembered per file, and exact matches can load by themselves when a video opens without subtitles."
+msgstr "OpenSubtitles altyazılarını Altyazı ekle penceresinden bulun. Önce dosya hash'iyle, sonra ada, bölüme (S01E05), yıla veya IMDb kimliğine göre arar ve metni önizler. Seçiminiz dosyaya özel hatırlanır. Video altyazısız açılırsa birebir uyan altyazı kendiliğinden yüklenebilir."
+
+msgid "Find the track in Free Music again to download it"
+msgstr "İndirmek için parçayı Ücretsiz Müzik'te yeniden bulun"
+
+msgid "Finds confident matches for every audio file; you review before writing."
+msgstr "Her ses dosyası için güvenilir eşleşmeler bulur; siz incelemeden bir şey yazılmaz."
+
+msgid "Fingerprint: AcoustID plugin (fpcalc)"
+msgstr "Parmak izi: AcoustID eklentisi (fpcalc)"
+
+msgid "Fingerprinted by the AcoustID plugin"
+msgstr "Parmak izini AcoustID eklentisi çıkardı"
+
+msgid "Fingerprinting and looking up AcoustID…"
+msgstr "Parmak izi çıkarılıyor, AcoustID'de aranıyor…"
+
+msgid "Finland"
+msgstr "Finlandiya"
+
+msgid "First video only"
+msgstr "Yalnızca ilk videoda"
+
+msgid "Fixed actions"
+msgstr "Değiştirilemeyen işlemler"
+
+msgid "Flat"
+msgstr "Düz"
+
+msgid "Flat bar"
+msgstr "Düz çubuk"
+
+msgid "Flatpak"
+msgstr "Flatpak"
+
+msgid "Flexible space"
+msgstr "Esnek boşluk"
+
+msgid "Flip"
+msgstr "Aynala"
+
+msgid "Folder"
+msgstr "Klasör"
+
+msgid "Folder for Tag library folder; empty = first library folder."
+msgstr "“Kitaplık klasörünü etiketle” için kullanılacak klasör. Boşsa ilk kitaplık klasörü kullanılır."
+
+msgid "Folder for snapshots of the video."
+msgstr "Videodan alınan ekran görüntülerinin klasörü."
+
+msgid "Folder with subtitles"
+msgstr "Altyazıların bulunduğu klasör"
+
+msgid "Folders are set in Settings → Library."
+msgstr "Klasörler Ayarlar → Kitaplık bölümünden seçilir."
+
+msgid "Folk"
+msgstr "Folk"
+
+msgid "Follow the audio"
+msgstr "Sese uy"
+
+msgid "Follow the display, adjust the audio"
+msgstr "Ekrana uy, sesi ayarla"
+
+msgid "Follow the display, drop frames"
+msgstr "Ekrana uy, kare atla"
+
+msgid "Font"
+msgstr "Yazı tipi"
+
+msgid "Font family name, e.g. Noto Sans."
+msgstr "Yazı tipi ailesinin adı, örn. Noto Sans."
+
+msgid "Font size"
+msgstr "Yazı boyutu"
+
+msgid "For Jamendo (the biggest catalogue; searched together with the Internet Archive once set). Get a free client ID at https://devportal.jamendo.com (sign up → My Apps → Add application). Only the public client ID is needed, never the secret. The Internet Archive needs no key."
+msgstr "Jamendo içindir (en büyük katalog; kimlik girilince Internet Archive ile birlikte aranır). Ücretsiz istemci kimliğini https://devportal.jamendo.com adresinden alın (kaydolun → My Apps → Add application). Yalnızca herkese açık istemci kimliği (client ID) gerekir, gizli anahtarı girmeyin. Internet Archive için anahtar gerekmez."
+
+msgid "Force these settings on ASS subs"
+msgstr "Bu ayarları ASS altyazılara da uygular"
+
+msgid "Forget"
+msgstr "Unut"
+
+msgid "Forget cached results"
+msgstr "Saklanan sonuçları unut"
+
+msgid "Forget the list on the start screen."
+msgstr "Başlangıç ekranındaki listeyi siler."
+
+msgid "Forget this show"
+msgstr "Bu diziyi unut"
+
+msgid "Forget where you left off in every file."
+msgstr "Dosyalarda kaldığınız yerleri unutur."
+
+msgid "Forget which files you played and how often. Smart playlists start over (asks first)."
+msgstr "Hangi dosyaları kaç kez oynattığınızı siler. Akıllı çalma listeleri sıfırdan başlar (önce onay ister)."
+
+msgid "Forget {n} play?"
+msgid_plural "Forget {n} plays?"
+msgstr[0] "{n} oynatma kaydı silinsin mi?"
+msgstr[1] "{n} oynatma kaydı silinsin mi?"
+
+msgid "Forgot ranges and automatic skipping for “{}”"
+msgstr "“{}” için aralıklar ve otomatik atlama silindi"
+
+msgid "Format"
+msgstr "Biçim"
+
+msgid "Format: show name = 0:30-2:00, 21:10-end; other show = …  The show name is the file name without the episode number."
+msgstr "Biçim: dizi adı = 0:30-2:00, 21:10-end; başka dizi = …  Dizi adı, dosya adının bölüm numarası olmadan yazılışıdır. end, dosyanın sonu demektir."
+
+msgid "Forward"
+msgstr "İleri"
+
+msgid "Forward 10 s"
+msgstr "10 sn ileri"
+
+msgid "Forward 10s"
+msgstr "10 sn ileri"
+
+msgid "Forward button (5)"
+msgstr "İleri düğmesi (5)"
+
+msgid "Frame previews on the seek bar come from the Chapter Thumbnails extension. Without it, the first hover over the seek bar of a video offers to install it (once per session)."
+msgstr "İlerleme çubuğundaki kare önizlemeleri Chapter Thumbnails eklentisinden gelir. Eklenti yoksa, fareyle bir videonun ilerleme çubuğuna ilk geldiğinizde kurmanız önerilir (her oturumda bir kez)."
+
+msgid "Frame previews — enable Chapter Thumbnails"
+msgstr "Kare önizlemeleri: Chapter Thumbnails eklentisini etkinleştirin"
+
+msgid "Frame previews — install Chapter Thumbnails"
+msgstr "Kare önizlemeleri: Chapter Thumbnails eklentisini kurun"
+
+msgid "Frame rate: {} fps"
+msgstr "Kare hızı: {} fps"
+
+msgid "Framing"
+msgstr "Kadraj"
+
+msgid "France"
+msgstr "Fransa"
+
+msgid "Free Music"
+msgstr "Ücretsiz Müzik"
+
+msgid "Free Music  ›  {}"
+msgstr "Ücretsiz Müzik  ›  {}"
+
+msgid "Free Music download folder"
+msgstr "Ücretsiz Müzik indirme klasörü"
+
+msgid "Free Music downloads go to {}"
+msgstr "Ücretsiz Müzik indirmeleri artık buraya kaydedilecek: {}"
+
+msgid "French"
+msgstr "Fransızca"
+
+msgid "Frequency"
+msgstr "Frekans"
+
+msgid "Frequently Listened Artists"
+msgstr "Sık dinlenen sanatçılar"
+
+msgid "Frequently Visited Folders"
+msgstr "Sık açılan klasörler"
+
+msgid "Frequently Visited Playlists"
+msgstr "Sık açılan çalma listeleri"
+
+msgid "From"
+msgstr "Kaynak"
+
+msgid "From Computer"
+msgstr "Bilgisayardan"
+
+msgid "From OpenSubtitles"
+msgstr "OpenSubtitles'dan"
+
+msgid "From computer…"
+msgstr "Bilgisayardan…"
+
+msgid "Full"
+msgstr "Tam"
+
+msgid "Full bass"
+msgstr "Tam bas"
+
+msgid "Full bass & treble"
+msgstr "Tam bas ve tiz"
+
+msgid "Full player (P)"
+msgstr "Tam oynatıcı (P)"
+
+msgid "Full treble"
+msgstr "Tam tiz"
+
+msgid "Fullscreen"
+msgstr "Tam ekran"
+
+msgid "Fullscreen (F)"
+msgstr "Tam ekran (F)"
+
+msgid "Fullscreen (default, Settings → Controls → Mouse)"
+msgstr "Tam ekran (varsayılan, Ayarlar → Kontroller → Fare)"
+
+msgid "Fwd 10s"
+msgstr "10 sn ileri"
+
+msgid "Gain for files that have no ReplayGain tags."
+msgstr "ReplayGain etiketi olmayan dosyalara uygulanacak kazanç."
+
+msgid "Gamma"
+msgstr "Gama"
+
+msgid "Gapless playback"
+msgstr "Kesintisiz çalma"
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Genre"
+msgstr "Tür"
+
+msgid "Genre tag, e.g. folk, rock, news"
+msgstr "İngilizce tür etiketi, örn. folk, rock, news"
+
+msgid "Genres"
+msgstr "Türler"
+
+msgid "Geometry"
+msgstr "Geometri"
+
+msgid "German"
+msgstr "Almanca"
+
+msgid "Germany"
+msgstr "Almanya"
+
+msgid "Get started"
+msgstr "Vivi'yi aç"
+
+msgid "GitHub answered HTTP {}."
+msgstr "GitHub, HTTP {} yanıtını verdi."
+
+msgid "Go to Source"
+msgstr "Kaynağa git"
+
+msgid "Gradient"
+msgstr "Renk geçişi"
+
+msgid "Greece"
+msgstr "Yunanistan"
+
+msgid "Grid"
+msgstr "Izgara"
+
+msgid "Grid View"
+msgstr "Izgara görünümü"
+
+msgid "Grid view"
+msgstr "Izgara görünümü"
+
+msgid "Group front"
+msgstr "Grubun ön kapağı"
+
+msgid "Guide id: {}"
+msgstr "Yayın akışı kimliği: {}"
+
+msgid "Guide off"
+msgstr "Yayın akışı kapalı"
+
+msgid "Guide on"
+msgstr "Yayın akışı açık"
+
+msgid "HDR"
+msgstr "HDR"
+
+msgid "HTTP proxy"
+msgstr "HTTP vekil sunucusu (proxy)"
+
+msgid "Happy"
+msgstr "Neşeli"
+
+msgid "Hardware Decoding"
+msgstr "Donanımla kod çözme"
+
+msgid "Hardware-accelerated decoding"
+msgstr "Donanım hızlandırmalı kod çözme"
+
+msgid "Headphones"
+msgstr "Kulaklık"
+
+msgid "Heat"
+msgstr "Isı"
+
+msgid "Hidden. Turn it on to show it here."
+msgstr "Gizli. Burada göstermek için açın."
+
+msgid "Hide / show the interface"
+msgstr "Arayüzü gizle / göster"
+
+msgid "Hide UI"
+msgstr "Arayüzü gizle"
+
+msgid "Hide controls"
+msgstr "Kontrolleri gizle"
+
+msgid "Hide items"
+msgstr "Öğeleri gizle"
+
+msgid "Hide preset"
+msgstr "Diziye özel ayarları gizle"
+
+msgid "Hide the bottom bar"
+msgstr "Alt çubuğu gizle"
+
+msgid "Hide the mouse pointer"
+msgstr "Fare imlecini gizle"
+
+msgid "Hide the top bar"
+msgstr "Üst çubuğu gizle"
+
+msgid "Hide window"
+msgstr "Pencereyi gizle"
+
+msgid "Hide {}"
+msgstr "Gizle: {}"
+
+msgid "High"
+msgstr "Yüksek"
+
+msgid "Highlight color for sliders, toggles and selection."
+msgstr "Kaydırıcıların, anahtarların ve seçimin rengi."
+
+msgid "Hints"
+msgstr "İpuçları"
+
+msgid "Hip-hop"
+msgstr "Hip-hop"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Home"
+msgstr "Ana Sayfa"
+
+msgid "Homepage"
+msgstr "Web sayfası"
+
+msgid "Horizontal"
+msgstr "Yatay"
+
+msgid "How Vivi introduces itself to web servers. Empty uses mpv's default."
+msgstr "Vivi'nin web sunucularına kendini nasıl tanıtacağı. Boş bırakılırsa mpv'nin varsayılanı kullanılır."
+
+msgid "How far the volume goes. Above 100% makes quiet files louder but may distort."
+msgstr "Sesin ne kadar açılabileceği. %100'ün üzeri kısık sesli dosyaları güçlendirir ama ses bozulabilir."
+
+msgid "How fast the Spectrometer scrolls."
+msgstr "Spektrometrenin ne kadar hızlı kayacağı."
+
+msgid "How many bars or dots the Spectrum styles draw across the window."
+msgstr "Spektrum stillerinin pencere genişliğine kaç çubuk veya nokta çizeceği."
+
+msgid "How much of a stream is loaded ahead: Low 32 MiB, Normal 150 MiB, High 512 MiB."
+msgstr "Yayının ne kadarının önceden yükleneceği: Düşük 32 MiB, Normal 150 MiB, Yüksek 512 MiB."
+
+msgid "How much of the video shows through the player's top and bottom bars, the library, the side panel and plugin drawers. Solid hides the video behind them."
+msgstr "Videonun; oynatıcının üst ve alt çubuklarından, kitaplıktan, yan panelden ve eklenti panellerinden ne kadar görüneceği. Opak seçeneğinde arkadaki video görünmez."
+
+msgid "How much the log records."
+msgstr "Günlüğe ne kadar ayrıntı yazılacağı."
+
+msgid "How often saved M3U playlist URLs are downloaded again. A broken link keeps the last good copy."
+msgstr "Kayıtlı M3U listelerinin ne sıklıkla yeniden indirileceği. Bağlantı bozuksa çalışan son kopya korunur."
+
+msgid "How strong the colors are; -100 is black and white."
+msgstr "Renklerin canlılığı; -100 siyah beyazdır."
+
+msgid "How strongly the visuals react to the level: Low for loud masters, High for quiet recordings."
+msgstr "Görsellerin ses düzeyine ne kadar tepki vereceği: yüksek sesli kayıtlar için Düşük, kısık kayıtlar için Yüksek."
+
+msgid "How the bars hide and come back."
+msgstr "Çubukların nasıl gizlenip geri geleceği."
+
+msgid "Hue"
+msgstr "Renk tonu"
+
+msgid "Icon + percent"
+msgstr "Simge + yüzde"
+
+msgid "Icons on the player's top and bottom bars: two-tone with an accent detail, or single-tone. Other icons stay two-tone; small icons are always single-tone."
+msgstr "Oynatıcının üst ve alt çubuklarındaki simgeler: vurgu renkli ayrıntıyla çift tonlu veya tek tonlu. Diğer simgeler çift tonlu kalır; küçük simgeler her zaman tek tonludur."
+
+msgid "Identified: {title} ({score}%)"
+msgstr "Tanındı: {title} (%{score})"
+
+msgid "Identifies songs by their audio (AcoustID fingerprint) or tags, looks them up on MusicBrainz, Deezer, iTunes, Last.fm and Discogs and writes tags, hi-res covers and optional LRCLIB synced lyrics after a preview that shows each field's source. Originals are backed up."
+msgstr "Şarkıları sesinden (AcoustID parmak izi) veya etiketlerinden tanır; MusicBrainz, Deezer, iTunes, Last.fm ve Discogs'da arar. Her alanın hangi kaynaktan geldiğini gösteren bir önizlemeden sonra etiketleri, yüksek çözünürlüklü kapağı ve isterseniz LRCLIB'deki senkronize şarkı sözlerini yazar. Özgün etiketler yedeklenir."
+
+msgid "Identify"
+msgstr "Tanı"
+
+msgid "Identify untagged songs while playing"
+msgstr "Etiketsiz şarkıları çalarken tanı"
+
+msgid "Image"
+msgstr "Görsel"
+
+msgid "Image cache cleared"
+msgstr "Saklanan görseller temizlendi"
+
+msgid "Images"
+msgstr "Görseller"
+
+msgid "Import a playlist"
+msgstr "Çalma listesini içe aktar"
+
+msgid "Import equalizer presets"
+msgstr "Ekolayzer ayarlarını içe aktar"
+
+msgid "Import presets (JSON)…"
+msgstr "Hazır ayarları içe aktar (JSON)…"
+
+msgid "In the player"
+msgstr "Oynatıcıda"
+
+msgid "Include file"
+msgstr "Dosyayı dahil et"
+
+msgid "Include hidden files"
+msgstr "Gizli dosyaları da ekle"
+
+msgid "Info"
+msgstr "Bilgi"
+
+msgid "Install"
+msgstr "Kur"
+
+msgid "Install Subtitle Auto-Sync (Settings → Extensions → Browse) to align subtitles to the audio"
+msgstr "Altyazıyı sese göre hizalamak için Subtitle Auto-Sync eklentisini kurun (Ayarlar → Eklentiler → Göz at)"
+
+msgid "Install type"
+msgstr "Kurulum türü"
+
+msgid "Install, update, enable and disable plugins"
+msgstr "Eklentileri kurun, güncelleyin, açın veya kapatın"
+
+msgid "Installed"
+msgstr "Kurulu"
+
+msgid "Installed plugins or the downloadable catalog."
+msgstr "Kurulu eklentiler veya indirilebilir katalog."
+
+msgid "Installed {name} {version}"
+msgstr "{name} {version} kuruldu"
+
+msgid "Installed {name} {version} (enable it to load)"
+msgstr "{name} {version} kuruldu (kullanmak için etkinleştirin)"
+
+msgid "Installed {}"
+msgstr "{} kurulu"
+
+msgid "Installed {} · update available"
+msgstr "{} kurulu · güncellemesi var"
+
+msgid "Installed: v{version} ({install})"
+msgstr "Kurulu sürüm: v{version} ({install})"
+
+msgid "Instant"
+msgstr "Anında"
+
+msgid "Instrumental track: LRCLIB lists no lyrics for it."
+msgstr "Enstrümantal parça: LRCLIB'de bu parça için söz yok."
+
+msgid "Instrumental · LRCLIB"
+msgstr "Enstrümantal · LRCLIB"
+
+msgid "Interface"
+msgstr "Arayüz"
+
+msgid "Interface hidden · press {} to show it again"
+msgstr "Arayüz gizlendi · yeniden göstermek için {} tuşuna basın"
+
+msgid "Interface language"
+msgstr "Arayüz dili"
+
+msgid "Internet radio (radio-browser.info, SomaFM), iptv-org TV by country and category, your own M3U/IPTV playlists that refresh themselves, favorites, Search all (TV + radio), group and category chips, channel logos as a list or a grid, an XMLTV program guide (now / next) and stream info."
+msgstr "İnternet radyosu (radio-browser.info, SomaFM), ülkeye ve kategoriye göre iptv-org TV kanalları ve kendiliğinden yenilenen kendi M3U/IPTV listeleriniz. Favoriler, tümünde arama (TV + radyo), grup ve kategori filtreleri, liste veya ızgara hâlinde kanal logoları, XMLTV yayın akışı (şimdi / sonra) ve yayın bilgisi sunar."
+
+msgid "Interrupted when Vivi closed"
+msgstr "Vivi kapanınca yarıda kaldı"
+
+msgid "Italian"
+msgstr "İtalyanca"
+
+msgid "Italy"
+msgstr "İtalya"
+
+msgid "Items"
+msgstr "Öğe sayısı"
+
+msgid "Its settings and downloaded data are removed."
+msgstr "Ayarları ve indirdiği veriler de silinir."
+
+msgid "Its settings and downloaded data stay, ready if you install it again."
+msgstr "Ayarları ve indirdiği veriler silinmez; yeniden kurarsanız kaldığınız yerden devam edersiniz."
+
+msgid "JSON"
+msgstr "JSON"
+
+msgid "Jamendo client ID"
+msgstr "Jamendo istemci kimliği"
+
+msgid "Jamendo is off (no client ID in the settings)."
+msgstr "Jamendo kapalı (ayarlarda istemci kimliği yok)."
+
+msgid "Jamendo needs a client ID (free at devportal.jamendo.com → Settings → Extensions → Free Music). Showing the Internet Archive only."
+msgstr "Jamendo için istemci kimliği gerekiyor (devportal.jamendo.com adresinden ücretsiz alıp Ayarlar → Eklentiler → Ücretsiz Müzik bölümüne girin). Şimdilik yalnızca Internet Archive gösteriliyor."
+
+msgid "Jamendo tracks stream here; download them on jamendo.com (Open on Jamendo). Jamendo's API terms do not allow in-app downloads."
+msgstr "Jamendo parçaları burada yalnızca dinlenir; indirmek için jamendo.com'a gidin (Jamendo'da aç). Jamendo'nun API koşulları uygulama içinden indirmeye izin vermiyor."
+
+msgid "Jamendo: failed"
+msgstr "Jamendo: başarısız oldu"
+
+msgid "Japan"
+msgstr "Japonya"
+
+msgid "Japanese"
+msgstr "Japonca"
+
+msgid "Japanese (Shift JIS)"
+msgstr "Japonca (Shift JIS)"
+
+msgid "Jazz"
+msgstr "Caz"
+
+msgid "Jump Back In"
+msgstr "Kaldığınız yere dönün"
+
+msgid "Jump over intros and credits without asking; an Undo button shows for a few seconds (Alt+Shift+K undoes later too). Segments from extensions follow the extension's own setting."
+msgstr "İntro ve jeneriği sormadan atlar; birkaç saniyeliğine Geri al düğmesi görünür (Alt+Shift+K ile sonradan da geri alabilirsiniz). Eklentilerden gelen kısımlarda eklentinin kendi ayarı geçerlidir."
+
+msgid "Jump to this line: "
+msgstr "Bu satıra atla: "
+
+msgid "Jump to this line: instrumental"
+msgstr "Bu satıra atla: enstrümantal"
+
+msgid "Jump to this line: {}"
+msgstr "Bu satıra atla: {}"
+
+msgid "Jump to {}, {}"
+msgstr "Atla: {}, {}"
+
+msgid "Karaoke"
+msgstr "Karaoke"
+
+msgid "Karaoke Background"
+msgstr "Karaoke arka planı"
+
+msgid "Karaoke Style"
+msgstr "Karaoke stili"
+
+msgid "Karaoke background"
+msgstr "Karaoke arka planı"
+
+msgid "Karaoke background: {}"
+msgstr "Karaoke arka planı: {}"
+
+msgid "Karaoke lyrics view"
+msgstr "Karaoke görünümü"
+
+msgid "Karaoke style: {}"
+msgstr "Karaoke stili: {}"
+
+msgid "Karaoke text style"
+msgstr "Karaoke metin stili"
+
+msgid "Karaoke: Next background"
+msgstr "Karaoke: Sonraki arka plan"
+
+msgid "Karaoke: Next text style"
+msgstr "Karaoke: Sonraki metin stili"
+
+msgid "Karaoke: {}"
+msgstr "Karaoke: {}"
+
+msgid "Karaoke: {}, {}"
+msgstr "Karaoke: {}, {}"
+
+msgid "Keep a play history"
+msgstr "Oynatma geçmişi tut"
+
+msgid "Keep a read-ahead cache. Automatic uses it for network streams only."
+msgstr "İleriyi önceden yükleyip önbellekte tutar. Otomatik, bunu yalnızca ağ yayınlarında yapar."
+
+msgid "Keep current"
+msgstr "Şu ankini koru"
+
+msgid "Keep downloaded lyrics"
+msgstr "İndirilen şarkı sözlerini sakla"
+
+msgid "Keep downloaded subtitles as <video>.<lang>.srt beside the file (else in the cache)."
+msgstr "İndirilen altyazıları dosyanın yanına <video>.<dil>.srt olarak kaydeder (kapalıyken geçici olarak saklanır)."
+
+msgid "Keep its data"
+msgstr "Verileri kalsın"
+
+msgid "Keep pitch shift across tracks"
+msgstr "Ton değişikliğini parçalar arasında koru"
+
+msgid "Keep shown for audio only"
+msgstr "Yalnızca ses çalarken görünür tut"
+
+msgid "Keep shown while a panel or menu is open"
+msgstr "Panel veya menü açıkken görünür tut"
+
+msgid "Keep shown while paused"
+msgstr "Duraklatılınca görünür tut"
+
+msgid "Keep shown while the pointer is over a bar"
+msgstr "İmleç çubuğun üzerindeyken görünür tut"
+
+msgid "Keep the current semitone pitch shift when opening the next track instead of resetting to 0 st."
+msgstr "Sonraki parçaya geçince ton 0 st'ye dönmez, ayarladığınız yarım ses farkı korunur."
+
+msgid "Keep the screen on while a video plays."
+msgstr "Video oynarken ekranı açık tutar."
+
+msgid "Keep window above other windows"
+msgstr "Pencereyi hep üstte tut"
+
+msgid "Keeps the picture in time with the sound on slow systems."
+msgstr "Yavaş bilgisayarlarda görüntünün sesle uyumunu korur."
+
+msgid "Keyboard Shortcuts"
+msgstr "Klavye kısayolları"
+
+msgid "Keyboard shortcuts"
+msgstr "Klavye kısayolları"
+
+msgid "Kids"
+msgstr "Çocuk"
+
+msgid "Knee Radius"
+msgstr "Diz (knee) yarıçapı"
+
+msgid "Korean"
+msgstr "Korece"
+
+msgid "L cycles Off, Text and Karaoke"
+msgstr "L tuşu Kapalı, Metin ve Karaoke arasında geçiş yapar"
+
+msgid "LED"
+msgstr "LED"
+
+msgid "LED peak caps"
+msgstr "LED tepe göstergeleri"
+
+msgid "LRCLIB (cached)"
+msgstr "LRCLIB (saklanan)"
+
+msgid "LRCLIB plain"
+msgstr "LRCLIB düz metin"
+
+msgid "LRCLIB synced"
+msgstr "LRCLIB senkronize"
+
+msgid "Land on the exact frame instead of the nearest keyframe. Slower on some files."
+msgstr "En yakın anahtar kareye değil, tam istenen kareye gider. Bazı dosyalarda daha yavaştır."
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Language codes in order of preference, separated by commas, e.g. uk,en."
+msgstr "Tercih sırasına göre, virgülle ayrılmış dil kodları, örn. tr,en."
+
+msgid "Language of menus and dialogs."
+msgstr "Menülerin ve pencerelerin dili."
+
+msgid "Language: {lang}  ·  {downloads}"
+msgstr "Dil: {lang}  ·  {downloads}"
+
+msgid "Languages"
+msgstr "Diller"
+
+msgid "Large"
+msgstr "Büyük"
+
+msgid "Large hall"
+msgstr "Büyük salon"
+
+msgid "Largest First"
+msgstr "En büyük önce"
+
+msgid "Last.fm API key"
+msgstr "Last.fm API anahtarı"
+
+msgid "Latvia"
+msgstr "Letonya"
+
+msgid "Left"
+msgstr "Sol"
+
+msgid "Left click"
+msgstr "Sol tık"
+
+msgid "Left double-click"
+msgstr "Sol çift tık"
+
+msgid "Length"
+msgstr "Süre"
+
+msgid "Library"
+msgstr "Kitaplık"
+
+msgid "Library folder"
+msgstr "Kitaplık klasörü"
+
+msgid "Library folder: {}"
+msgstr "Kitaplık klasörü: {}"
+
+msgid "Library folders"
+msgstr "Kitaplık klasörleri"
+
+msgid "Licence"
+msgstr "Lisans"
+
+msgid "Licence unknown: check the source page before reusing."
+msgstr "Lisansı bilinmiyor: kullanmadan önce kaynak sayfasına bakın."
+
+msgid "Licence: {}"
+msgstr "Lisans: {}"
+
+msgid "License"
+msgstr "Lisans"
+
+msgid "Light"
+msgstr "Açık"
+
+msgid "Light (non-reference frames)"
+msgstr "Hafif (referans olmayan kareler)"
+
+msgid "Line {n}: “{url}” is not a stream URL (http, https, rtsp, rtmp, udp, srt…)."
+msgstr "{n}. satır: “{url}” bir yayın adresi değil (http, https, rtsp, rtmp, udp, srt…)."
+
+msgid "Link crop sides"
+msgstr "Karşılıklı kenarları birlikte kırp"
+
+msgid "Link to download"
+msgstr "İndirilecek bağlantı"
+
+msgid "List"
+msgstr "Liste"
+
+msgid "List View"
+msgstr "Liste görünümü"
+
+msgid "List this plugin under Sources in the sidebar and on Home."
+msgstr "Bu eklentiyi kenar çubuğundaki ve Ana Sayfa'daki Kaynaklar listesinde gösterir."
+
+msgid "List view"
+msgstr "Liste görünümü"
+
+msgid "Listen Again"
+msgstr "Yeniden dinle"
+
+msgid "Lithuania"
+msgstr "Litvanya"
+
+msgid "Live"
+msgstr "Canlı performans"
+
+msgid "Live stream · click the line being sung to sync"
+msgstr "Canlı yayın · eşleştirmek için söylenen satıra tıklayın"
+
+msgid "Lo-fi"
+msgstr "Lo-fi"
+
+msgid "Load"
+msgstr "Yükle"
+
+msgid "Load add-ons on startup"
+msgstr "Eklentileri açılışta yükle"
+
+msgid "Load enabled mpv scripts and downloaded plugins when Vivi starts."
+msgstr "Etkin mpv betiklerini ve indirilen eklentileri Vivi açılırken yükler."
+
+msgid "Load exact matches automatically"
+msgstr "Birebir uyan altyazıyı otomatik yükle"
+
+msgid "Load exact matches automatically when a video opens without subtitles"
+msgstr "Video altyazısız açılırsa birebir uyan altyazıyı otomatik yükle"
+
+msgid "Load from Computer…"
+msgstr "Bilgisayardan yükle…"
+
+msgid "Load more"
+msgstr "Daha fazla yükle"
+
+msgid "Load playlist {}"
+msgstr "Çalma listesini yükle: {}"
+
+msgid "Load subtitle files (.srt, .ass, …) found next to the video."
+msgstr "Videonun yanında bulunan altyazı dosyalarını (.srt, .ass, …) yükler."
+
+msgid "Load subtitle files automatically"
+msgstr "Altyazı dosyalarını otomatik yükle"
+
+msgid "Load {}"
+msgstr "Yükle: {}"
+
+msgid "Loaded"
+msgstr "Yüklü"
+
+msgid "Loaded {}"
+msgstr "{} yüklendi"
+
+msgid "Loading countries…"
+msgstr "Ülkeler yükleniyor…"
+
+msgid "Loading playlist…"
+msgstr "Liste yükleniyor…"
+
+msgid "Loading subtitles"
+msgstr "Altyazıların yüklenmesi"
+
+msgid "Loading the catalog…"
+msgstr "Katalog yükleniyor…"
+
+msgid "Loading {}…"
+msgstr "{} yükleniyor…"
+
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+msgid "Location"
+msgstr "Konum"
+
+msgid "Log details"
+msgstr "Günlük ayrıntısı"
+
+msgid "Log file"
+msgstr "Günlük dosyası"
+
+msgid "Logged-in users get more downloads per day."
+msgstr "Oturum açan kullanıcıların günlük indirme hakkı daha fazladır."
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Long skip"
+msgstr "Uzun atlama"
+
+msgid "Long skip backward"
+msgstr "Uzun geri atlama"
+
+msgid "Long skip forward"
+msgstr "Uzun ileri atlama"
+
+msgid "Longest"
+msgstr "En uzun"
+
+msgid "Look of the current mode"
+msgstr "Geçerli modun görünümü"
+
+msgid "Looking for lyrics…"
+msgstr "Şarkı sözleri aranıyor…"
+
+msgid "Loop File"
+msgstr "Dosyayı tekrarla"
+
+msgid "Loop end"
+msgstr "Tekrar sonu"
+
+msgid "Loop end 0.5 s later"
+msgstr "Tekrar sonunu 0,5 sn ileriye kaydır"
+
+msgid "Loop point {point}: {time}"
+msgstr "Tekrar noktası {point}: {time}"
+
+msgid "Loop point {point}: {time} (set {next} next)"
+msgstr "Tekrar noktası {point}: {time} (sırada {next} var)"
+
+msgid "Loop start"
+msgstr "Tekrar başı"
+
+msgid "Loop start 0.5 s earlier"
+msgstr "Tekrar başını 0,5 sn geriye kaydır"
+
+msgid "Loop {a} → {b} ({point} set)"
+msgstr "Tekrar aralığı: {a} → {b} ({point} ayarlandı)"
+
+msgid "Looping {a} → {b}"
+msgstr "Tekrarlanıyor: {a} → {b}"
+
+msgid "Loudness normalization is on"
+msgstr "Ses yüksekliği eşitleme açık"
+
+msgid "Low"
+msgstr "Düşük"
+
+msgid "Lower the gain where ReplayGain would push the peaks of a track past full scale."
+msgstr "ReplayGain parçanın en yüksek seslerini sınırın üzerine çıkaracaksa (clipping) kazancı düşürür."
+
+msgid "Lowers the volume before pausing"
+msgstr "Duraklatmadan önce sesi kısar"
+
+msgid "Lyrics"
+msgstr "Şarkı sözleri"
+
+msgid "Lyrics cache cleared"
+msgstr "Saklanan şarkı sözleri temizlendi"
+
+msgid "Lyrics display"
+msgstr "Şarkı sözü görünümü"
+
+msgid "Lyrics display: Off / Text / Karaoke"
+msgstr "Şarkı sözü görünümü: Kapalı / Metin / Karaoke"
+
+msgid "Lyrics embedded in the file's tags"
+msgstr "Şarkı sözleri dosyanın etiketlerine gömüldü"
+
+msgid "Lyrics offset +0.1 s"
+msgstr "Şarkı sözü kaydırması +0,1 sn"
+
+msgid "Lyrics offset +{} s"
+msgstr "Şarkı sözü kaydırması: +{} sn"
+
+msgid "Lyrics offset {}"
+msgstr "Şarkı sözü kaydırması: {}"
+
+msgid "Lyrics offset {} (double-click to reset)"
+msgstr "Şarkı sözü kaydırması: {} (sıfırlamak için çift tıklayın)"
+
+msgid "Lyrics offset {} s"
+msgstr "Şarkı sözü kaydırması: {} sn"
+
+msgid "Lyrics offset −0.1 s"
+msgstr "Şarkı sözü kaydırması −0,1 sn"
+
+msgid "Lyrics saved for this track"
+msgstr "Şarkı sözleri bu parça için kaydedildi"
+
+msgid "Lyrics timing offset ±0.1 s (Shift: 0.5 s)"
+msgstr "Şarkı sözü kaydırması ±0,1 sn (Shift: 0,5 sn)"
+
+msgid "Lyrics: {}"
+msgstr "Şarkı sözleri: {}"
+
+msgid "M3U / IPTV playlist"
+msgstr "M3U / IPTV listesi"
+
+msgid "MIT License"
+msgstr "MIT Lisansı"
+
+msgid "Machine"
+msgstr "Makine çevirisi"
+
+msgid "Magma"
+msgstr "Magma"
+
+msgid "Make quiet and loud passages more even while playing (dynamic range compression)."
+msgstr "Oynatırken kısık ve yüksek sesli yerleri birbirine yaklaştırır (dinamik aralık sıkıştırma)."
+
+msgid "Make video thumbnails and album covers with ffmpeg (if installed), cached in ~/.cache/vivi/thumbs."
+msgstr "Video küçük resimlerini ve albüm kapaklarını ffmpeg ile (kuruluysa) oluşturur ve ~/.cache/vivi/thumbs klasöründe saklar."
+
+msgid "Makeup Gain"
+msgstr "Telafi kazancı"
+
+msgid "Manage"
+msgstr "Yönet"
+
+msgid "Manual lyrics removed"
+msgstr "Elle seçilen şarkı sözleri kaldırıldı"
+
+msgid "Mark"
+msgstr "İşaretle"
+
+msgid "Mark as Unwatched"
+msgstr "İzlenmedi olarak işaretle"
+
+msgid "Mark as Watched"
+msgstr "İzlendi olarak işaretle"
+
+msgid "Mark intro / credits here"
+msgstr "İntroyu / jeneriği buradan işaretle"
+
+msgid "Mark range for this show"
+msgstr "Bu dizi için aralık işaretle"
+
+msgid "Maximum volume"
+msgstr "En yüksek ses düzeyi"
+
+msgid "Media"
+msgstr "Medya"
+
+msgid "Media files"
+msgstr "Medya dosyaları"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Medium (B-frames)"
+msgstr "Orta (B kareleri)"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Metadata and artwork"
+msgstr "Meta veriler ve kapaklar"
+
+msgid "Metal"
+msgstr "Metal"
+
+msgid "Middle click"
+msgstr "Orta tık"
+
+msgid "Mini player"
+msgstr "Mini oynatıcı"
+
+msgid "Minimal"
+msgstr "Sade"
+
+msgid "Minimize to tray"
+msgstr "Sistem tepsisine küçült"
+
+msgid "Minimize to tray keeps music and radio playing with an icon in the system tray (click it to bring Vivi back). Without a system tray, closing quits."
+msgstr "Sistem tepsisine küçült seçilirse müzik ve radyo çalmaya devam eder; tepsideki simgeye tıklayınca Vivi geri gelir. Sistem tepsisi yoksa kapat düğmesi uygulamadan çıkar."
+
+msgid "Miniplayer"
+msgstr "Mini oynatıcı"
+
+msgid "Miniplayer (P)"
+msgstr "Mini oynatıcı (P)"
+
+msgid "Miniplayer on / off"
+msgstr "Mini oynatıcıyı aç / kapat"
+
+msgid "Minutes"
+msgstr "Dakika"
+
+msgid "Moldova"
+msgstr "Moldova"
+
+msgid "Mono"
+msgstr "Mono"
+
+msgid "More"
+msgstr "Diğer"
+
+msgid "More Settings"
+msgstr "Diğer ayarlar"
+
+msgid "More information"
+msgstr "Daha fazla bilgi"
+
+msgid "More options (several URLs, playlist name)"
+msgstr "Diğer seçenekler (birden fazla adres, çalma listesi adı)"
+
+msgid "More options: {}"
+msgstr "Diğer seçenekler: {}"
+
+msgid "Most played"
+msgstr "En çok çalınanlar"
+
+msgid "Most played right now"
+msgstr "Şu an en çok dinlenenler"
+
+msgid "Most voted stations"
+msgstr "En çok oy alan istasyonlar"
+
+msgid "Mountain"
+msgstr "Dağ"
+
+msgid "Mouse"
+msgstr "Fare"
+
+msgid "Mouse movement, ignoring small bumps"
+msgstr "Fare hareketinde, küçük titremeleri yok sayarak"
+
+msgid "Mouse near the top or bottom edge"
+msgstr "Fare üst veya alt kenara yaklaşınca"
+
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+msgid "Move left"
+msgstr "Sola taşı"
+
+msgid "Move right"
+msgstr "Sağa taşı"
+
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+msgid "Move {} down"
+msgstr "Aşağı taşı: {}"
+
+msgid "Move {} up"
+msgstr "Yukarı taşı: {}"
+
+msgid "Movies"
+msgstr "Film"
+
+msgid "Music"
+msgstr "Müzik"
+
+msgid "Music Visualizer"
+msgstr "Müzik Görselleştirici"
+
+msgid "Music and radio (no video)"
+msgstr "Müzik ve radyo (video yok)"
+
+msgid "Music and radio without a video track."
+msgstr "Görüntüsü olmayan müzik ve radyo."
+
+msgid "Music: SomaFM"
+msgstr "Müzik: SomaFM"
+
+msgid "Music: genres"
+msgstr "Müzik: türler"
+
+msgid "MusicBrainz recording"
+msgstr "MusicBrainz kaydı"
+
+msgid "MusicBrainz release"
+msgstr "MusicBrainz yayını"
+
+msgid "MusicBrainz search"
+msgstr "MusicBrainz araması"
+
+msgid "Mute"
+msgstr "Sesi kapat"
+
+msgid "Mute {}"
+msgstr "{} kısmını sustur"
+
+msgid "My playlists"
+msgstr "Çalma listelerim"
+
+msgid "NOW PLAYING"
+msgstr "ŞU AN ÇALAN"
+
+msgid "NVDEC (NVIDIA)"
+msgstr "NVDEC (NVIDIA)"
+
+msgid "Names containing the video's name"
+msgstr "Adında videonun adı geçenler"
+
+msgid "Needs Vivi {} or newer"
+msgstr "Vivi {} veya daha yenisi gerekiyor"
+
+msgid "Negate Colors"
+msgstr "Renkleri ters çevir"
+
+msgid "Neon"
+msgstr "Neon"
+
+msgid "Netherlands"
+msgstr "Hollanda"
+
+msgid "Network"
+msgstr "Ağ"
+
+msgid "Network Streams"
+msgstr "Ağ Yayınları"
+
+msgid "Network URL"
+msgstr "Ağ adresi"
+
+msgid "Network streams: lyrics are looked up when the stream title changes. The song's start is unknown, so they start as a list; with synced lyrics, click the line being sung to sync them."
+msgstr "Ağ yayınlarında, yayın başlığı değişince şarkı sözleri aranır. Şarkının ne zaman başladığı bilinmediği için sözler önce liste olarak gelir. Senkronize sözlerde, o an söylenen satıra tıklayarak eşleştirebilirsiniz."
+
+msgid "Never"
+msgstr "Asla"
+
+msgid "Never played"
+msgstr "Hiç çalınmayanlar"
+
+msgid "New"
+msgstr "Yeni"
+
+msgid "New Playlist"
+msgstr "Yeni çalma listesi"
+
+msgid "New Playlist…"
+msgstr "Yeni çalma listesi…"
+
+msgid "New Preset"
+msgstr "Yeni hazır ayar"
+
+msgid "New playlist"
+msgstr "Yeni çalma listesi"
+
+msgid "Newest"
+msgstr "En yeni"
+
+msgid "Newest First"
+msgstr "En yeni önce"
+
+msgid "News"
+msgstr "Haber"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "Next / previous in queue"
+msgstr "Sırada sonraki / önceki"
+
+msgid "Next / previous visualizer mode (music and radio)"
+msgstr "Sonraki / önceki görselleştirici modu (müzik ve radyo)"
+
+msgid "Next Item"
+msgstr "Sonraki öğe"
+
+msgid "Next equalizer preset (turns it on)"
+msgstr "Sonraki ekolayzer ayarı (ekolayzeri de açar)"
+
+msgid "Next in queue"
+msgstr "Sırada sonraki"
+
+msgid "Next visualizer mode"
+msgstr "Sonraki görselleştirici modu"
+
+msgid "Night"
+msgstr "Gece"
+
+msgid "No A-B loop point to move (Alt+A sets A)"
+msgstr "Kaydırılacak A-B noktası yok (Alt+A ile A'yı seçin)"
+
+msgid "No OpenGL driver: software rendering, video may be slow"
+msgstr "OpenGL sürücüsü yok: yazılımla işleniyor, video yavaş olabilir"
+
+msgid "No OpenGL driver: video output is off, audio still plays"
+msgstr "OpenGL sürücüsü yok: görüntü kapalı, ses çalmaya devam ediyor"
+
+msgid "No audio tracks"
+msgstr "Ses parçası yok"
+
+msgid "No bookmarks to clear"
+msgstr "Silinecek yer imi yok"
+
+msgid "No bookmarks yet"
+msgstr "Henüz yer imi yok"
+
+msgid "No candidates"
+msgstr "Aday yok"
+
+msgid "No chapters"
+msgstr "Bölüm yok"
+
+msgid "No cover"
+msgstr "Kapak yok"
+
+msgid "No downloaded plugins yet. Open Browse to install some."
+msgstr "Henüz indirilmiş eklenti yok. Kurmak için Göz at'ı açın."
+
+msgid "No downloads yet"
+msgstr "Henüz indirme yok"
+
+msgid "No fade"
+msgstr "Kısma yok"
+
+msgid "No favorite streams yet"
+msgstr "Henüz favori yayın yok"
+
+msgid "No favorites yet"
+msgstr "Henüz favori yok"
+
+msgid "No folders yet"
+msgstr "Henüz klasör yok"
+
+msgid "No keys"
+msgstr "Hiçbir tuşla"
+
+msgid "No lyrics"
+msgstr "Şarkı sözü yok"
+
+msgid "No lyrics for this track yet."
+msgstr "Bu parça için henüz şarkı sözü yok."
+
+msgid "No lyrics found"
+msgstr "Şarkı sözü bulunamadı"
+
+msgid "No lyrics found. Try another spelling, or only the title."
+msgstr "Şarkı sözü bulunamadı. Farklı bir yazım deneyin veya yalnızca şarkı adını yazın."
+
+msgid "No lyrics to embed"
+msgstr "Gömülecek şarkı sözü yok"
+
+msgid "No lyrics to save"
+msgstr "Kaydedilecek şarkı sözü yok"
+
+msgid "No lyrics to shift for this track"
+msgstr "Bu parçada kaydırılacak şarkı sözü yok"
+
+msgid "No match found on MusicBrainz"
+msgstr "MusicBrainz'de eşleşme bulunamadı"
+
+msgid "No matching commands."
+msgstr "Eşleşen komut yok."
+
+msgid "No matching files"
+msgstr "Eşleşen dosya yok"
+
+msgid "No matching settings"
+msgstr "Eşleşen ayar yok"
+
+msgid "No music services"
+msgstr "Müzik servisi yok"
+
+msgid "No network stream is playing. Pick a radio station or TV channel in Library → Streams."
+msgstr "Şu an çalan bir ağ yayını yok. Kitaplık → Yayınlar bölümünden bir radyo istasyonu veya TV kanalı seçin."
+
+msgid "No playlists yet"
+msgstr "Henüz çalma listesi yok"
+
+msgid "No playlists yet. Load an M3U URL in the M3U / IPTV source, then Add to My playlists."
+msgstr "Henüz çalma listesi yok. M3U / IPTV listesi kaynağında bir M3U bağlantısı açın, ardından Çalma listelerime ekle'yi seçin."
+
+msgid "No plugin offers a drawer panel: turn one on in Extensions"
+msgstr "Gösterilecek eklenti paneli yok: Eklentiler bölümünden panel sunan bir eklentiyi açın"
+
+msgid "No presets yet. Save one from the side panel → Subtitles."
+msgstr "Henüz kayıtlı ayar yok. Yan panel → Altyazılar bölümünden kaydedebilirsiniz."
+
+msgid "No recent streams"
+msgstr "Son açılan yayın yok"
+
+msgid "No recent streams yet"
+msgstr "Henüz son açılan yayın yok"
+
+msgid "No releases published yet."
+msgstr "Henüz yayımlanmış bir sürüm yok."
+
+msgid "No rights reserved: use it for anything."
+msgstr "Hiçbir hakkı saklı değil: istediğiniz gibi kullanabilirsiniz."
+
+msgid "No saved playlists"
+msgstr "Kayıtlı çalma listesi yok"
+
+msgid "No scripts yet. Put mpv .lua or .js scripts in {} and press Rescan."
+msgstr "Henüz betik yok. .lua veya .js uzantılı mpv betiklerini {} klasörüne koyup Yeniden tara'ya basın."
+
+msgid "No settings"
+msgstr "Ayar yok"
+
+msgid "No special permissions"
+msgstr "Özel izin gerekmiyor"
+
+msgid "No subtitle file"
+msgstr "Altyazı dosyası yok"
+
+msgid "No subtitle files in this folder."
+msgstr "Bu klasörde altyazı dosyası yok."
+
+msgid "No subtitle tracks"
+msgstr "Altyazı yok"
+
+msgid "No subtitles found. Try another query, an IMDb id (tt…) or more languages."
+msgstr "Altyazı bulunamadı. Başka bir arama, IMDb kimliği (tt…) veya daha fazla dil deneyin."
+
+msgid "No such file"
+msgstr "Böyle bir dosya yok"
+
+msgid "No tag backup for this file"
+msgstr "Bu dosyanın etiket yedeği yok"
+
+msgid "No videos in this folder."
+msgstr "Bu klasörde video yok."
+
+msgid "None"
+msgstr "Yok"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Normal speed"
+msgstr "Normal hız"
+
+msgid "Normalize loudness"
+msgstr "Ses yüksekliğini eşitle"
+
+msgid "Norway"
+msgstr "Norveç"
+
+msgid "Not available for {} yet"
+msgstr "{} için henüz yok"
+
+msgid "Not loaded: \"Load add-ons on startup\" is off"
+msgstr "Yüklenmedi: \"Eklentileri açılışta yükle\" kapalı"
+
+msgid "Not loaded: disabled"
+msgstr "Yüklenmedi: devre dışı"
+
+msgid "Not played for a month"
+msgstr "Bir aydır çalınmayanlar"
+
+msgid "Not set"
+msgstr "Girilmedi"
+
+msgid "Note (optional)"
+msgstr "Not (isteğe bağlı)"
+
+msgid "Notes: {}"
+msgstr "Notlar: {}"
+
+msgid "Nothing"
+msgstr "Hiçbir şey yapma"
+
+msgid "Nothing found"
+msgstr "Sonuç bulunamadı"
+
+msgid "Nothing found. Try other words, another genre or fewer filters."
+msgstr "Sonuç yok. Başka kelimeler veya başka bir tür deneyin ya da filtreleri azaltın."
+
+msgid "Nothing here yet"
+msgstr "Burada henüz bir şey yok"
+
+msgid "Nothing here yet. It fills in as you use Vivi."
+msgstr "Henüz bir şey yok. Vivi'yi kullandıkça dolar."
+
+msgid "Nothing in the library matches “{}”. Try another search, or add more folders."
+msgstr "Kitaplıkta “{}” ile eşleşen bir şey yok. Başka bir arama deneyin veya yeni klasör ekleyin."
+
+msgid "Nothing is playing"
+msgstr "Şu an çalan bir şey yok"
+
+msgid "Nothing matches yet"
+msgstr "Henüz uyan bir şey yok"
+
+msgid "Nothing on Home"
+msgstr "Ana Sayfa boş"
+
+msgid "Nothing playing"
+msgstr "Çalan bir şey yok"
+
+msgid "Nothing selected to change"
+msgstr "Değiştirmek için bir şey seçmediniz"
+
+msgid "Nothing to change: tags already match"
+msgstr "Değişecek bir şey yok: etiketler zaten aynı"
+
+msgid "Nothing to skip here"
+msgstr "Burada atlanacak bir şey yok"
+
+msgid "Nothing to undo"
+msgstr "Geri alınacak bir şey yok"
+
+msgid "Nothing was written"
+msgstr "Hiçbir şey yazılmadı"
+
+msgid "Nothing yet"
+msgstr "Henüz bir şey yok"
+
+msgid "Now playing: {}"
+msgstr "Şu an çalan: {}"
+
+msgid "Now playing: {}, {}"
+msgstr "Şu an çalan: {}, {}"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "OLED"
+msgstr "OLED"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Off (decode on the processor)"
+msgstr "Kapalı (işlemcide çöz)"
+
+msgid "Off hides lyrics, Text is the overlay on the player, Karaoke is the full-screen view. L cycles the three."
+msgstr "Kapalı, sözleri gizler; Metin, oynatıcının üzerinde gösterir; Karaoke, tam ekran görünümdür. L tuşu üçü arasında geçiş yapar."
+
+msgid "Off hides the controls of a paused video too."
+msgstr "Kapalıyken, duraklatılmış videonun kontrolleri de gizlenir."
+
+msgid "Off plays only the sound of video files."
+msgstr "Kapalıyken video dosyalarının yalnızca sesi çalar."
+
+msgid "Off plays video without sound."
+msgstr "Kapalıyken video sessiz oynar."
+
+msgid "Off, repeat the current file, or repeat the whole queue."
+msgstr "Kapalı, geçerli dosyayı tekrarla veya tüm sırayı tekrarla."
+
+msgid "Off: files open paused, ready to play."
+msgstr "Kapalıyken dosyalar duraklatılmış olarak açılır."
+
+msgid "Offer to always skip for a show"
+msgstr "Dizi için hep atlamayı öner"
+
+msgid "Offline Downloads is not enabled; using the built-in downloader."
+msgstr "Offline Downloads etkin değil; yerleşik indirici kullanılıyor."
+
+msgid "Offline Downloads queue"
+msgstr "Offline Downloads sırası"
+
+msgid "Offset"
+msgstr "Kaydırma"
+
+msgid "Oldest First"
+msgstr "En eski önce"
+
+msgid "One"
+msgstr "Tek"
+
+msgid "One Skip button for intros, credits and the segments extensions such as SponsorBlock find: from chapter names, your per-show ranges or the extension. Skip, ask or off per category, Undo after automatic skips, Alt+K / Alt+Shift+K."
+msgstr "İntro, jenerik ve SponsorBlock gibi eklentilerin bulduğu kısımlar için tek bir Atla düğmesi. Kısımları bölüm adlarından, dizi için işaretlediğiniz aralıklardan veya eklentiden öğrenir. Her kategori için atla, sor veya kapalı seçilebilir. Otomatik atlamaların ardından Geri al düğmesi çıkar. Kısayollar: Alt+K / Alt+Shift+K."
+
+msgid "One frame back / forward (paused; 1 s while playing)"
+msgstr "Bir kare geri / ileri (duraklatılmışken; oynatılırken 1 sn)"
+
+msgid "Online video"
+msgstr "Çevrimiçi video"
+
+msgid "Only in fullscreen"
+msgstr "Yalnızca tam ekranda"
+
+msgid "Opacity of the text color."
+msgstr "Metin renginin opaklığı."
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Open Advanced Settings"
+msgstr "Gelişmiş ayarları aç"
+
+msgid "Open Equalizer"
+msgstr "Ekolayzeri aç"
+
+msgid "Open Extensions"
+msgstr "Eklentileri aç"
+
+msgid "Open File(s)"
+msgstr "Dosya aç"
+
+msgid "Open Folder"
+msgstr "Klasör aç"
+
+msgid "Open Media"
+msgstr "Medya aç"
+
+msgid "Open Music"
+msgstr "Müzik'i aç"
+
+msgid "Open Network Stream"
+msgstr "Ağ yayını aç"
+
+msgid "Open Recent"
+msgstr "Son açılanlar"
+
+msgid "Open Source"
+msgstr "Kaynağını aç"
+
+msgid "Open Stream / URL…"
+msgstr "Yayın / bağlantı aç…"
+
+msgid "Open Vivi at the size and place it had when it was closed."
+msgstr "Vivi'yi kapatıldığı boyutta ve konumda açar."
+
+msgid "Open Vivi at the size it had when it was closed. Wayland compositors choose where windows open."
+msgstr "Vivi'yi kapatıldığı boyutta açar. Wayland'de pencerelerin nerede açılacağına masaüstü ortamı karar verir."
+
+msgid "Open a file first"
+msgstr "Önce bir dosya açın"
+
+msgid "Open a file, or add folders in Settings → Library (Ctrl+,). Drop files anywhere to play."
+msgstr "Bir dosya açın veya Ayarlar → Kitaplık (Ctrl+,) bölümünden klasör ekleyin. Oynatmak için dosyaları pencerenin herhangi bir yerine bırakabilirsiniz."
+
+msgid "Open a local control socket for vivi-mcp (MCP server for AI agents). Off: agents and scripts are refused at once."
+msgstr "vivi-mcp (yapay zekâ araçları için MCP sunucusu) için yerel bir denetim soketi açar. Kapalıyken yapay zekâ araçları ve betikler anında reddedilir."
+
+msgid "Open a local file or click the folder bar to choose a folder."
+msgstr "Yerel bir dosya açın veya klasör seçmek için klasör çubuğuna tıklayın."
+
+msgid "Open catalog"
+msgstr "Kataloğu aç"
+
+msgid "Open file"
+msgstr "Dosya aç"
+
+msgid "Open files or add them to the queue"
+msgstr "Dosyaları aç veya sıraya ekle"
+
+msgid "Open folder"
+msgstr "Klasörü aç"
+
+msgid "Open it first, then favorite a stream"
+msgstr "Önce listeyi açın, sonra bir yayını favorilere ekleyin"
+
+msgid "Open media"
+msgstr "Medya aç"
+
+msgid "Open on Internet Archive"
+msgstr "Internet Archive'da aç"
+
+msgid "Open on Jamendo"
+msgstr "Jamendo'da aç"
+
+msgid "Open release page"
+msgstr "Sürüm sayfasını aç"
+
+msgid "Open stream"
+msgstr "Yayın aç"
+
+msgid "Open {}"
+msgstr "Aç: {}"
+
+msgid "Open {} ({})"
+msgstr "Aç: {} ({})"
+
+msgid "OpenSubtitles API key"
+msgstr "OpenSubtitles API anahtarı"
+
+msgid "OpenSubtitles Pick"
+msgstr "OpenSubtitles seçimi"
+
+msgid "OpenSubtitles did not answer in time; try again"
+msgstr "OpenSubtitles zamanında yanıt vermedi; yeniden deneyin"
+
+msgid "OpenSubtitles error {}"
+msgstr "OpenSubtitles hatası: {}"
+
+msgid "OpenSubtitles needs an API key. Get a free one at opensubtitles.com/consumers and enter it in Settings → Extensions → Subtitle Search."
+msgstr "OpenSubtitles için API anahtarı gerekiyor. opensubtitles.com/consumers adresinden ücretsiz bir anahtar alıp Ayarlar → Eklentiler → Altyazı Arama bölümüne girin."
+
+msgid "OpenSubtitles rejected the API key or login"
+msgstr "OpenSubtitles, API anahtarını veya oturum bilgilerini kabul etmedi"
+
+msgid "OpenSubtitles sent an empty subtitle file"
+msgstr "OpenSubtitles boş bir altyazı dosyası gönderdi"
+
+msgid "OpenSubtitles: answer too large"
+msgstr "OpenSubtitles: gelen yanıt çok büyük"
+
+msgid "OpenSubtitles: daily download limit reached"
+msgstr "OpenSubtitles: günlük indirme sınırına ulaşıldı"
+
+msgid "OpenSubtitles: login failed"
+msgstr "OpenSubtitles: oturum açılamadı"
+
+msgid "OpenSubtitles: network error"
+msgstr "OpenSubtitles: ağ hatası"
+
+msgid "OpenSubtitles: too many requests, try again later"
+msgstr "OpenSubtitles: çok fazla istek gönderildi, daha sonra yeniden deneyin"
+
+msgid "OpenSubtitles: unexpected redirect"
+msgstr "OpenSubtitles: beklenmeyen yönlendirme"
+
+msgid "OpenSubtitles: unreadable answer"
+msgstr "OpenSubtitles: gelen yanıt okunamadı"
+
+msgid "OpenSubtitles: {} (check the API key and login)"
+msgstr "OpenSubtitles: {} (API anahtarını ve oturum bilgilerini kontrol edin)"
+
+msgid "Opening. {}"
+msgstr "Açılıyor. {}"
+
+msgid "Opening…"
+msgstr "Açılıyor…"
+
+msgid "Opens a prefilled GitHub issue"
+msgstr "Önceden doldurulmuş bir GitHub bildirimi açar"
+
+msgid "Opens submenu"
+msgstr "Alt menü açar"
+
+msgid "Opens the preview dialog for the current file."
+msgstr "Çalan dosya için önizleme penceresini açar."
+
+msgid "Opens the search and browse dialog."
+msgstr "Arama ve gezinme penceresini açar."
+
+msgid "Optional XMLTV guide URL(s) (.xml or .xml.gz) for channels with a tvg-id, in addition to the playlist's own url-tvg. Only the next 12 hours are kept."
+msgstr "İsteğe bağlı. tvg-id'si olan kanallar için XMLTV yayın akışı adresleri (.xml veya .xml.gz). Listenin kendi url-tvg adresine ek olarak kullanılır. Yalnızca önümüzdeki 12 saat saklanır."
+
+msgid "Optional. Genre from Last.fm's top tags; create a free key at last.fm/api/account/create."
+msgstr "İsteğe bağlı. Türü, Last.fm'de en çok kullanılan etiketlerden alır. Ücretsiz anahtarı last.fm/api/account/create adresinden alabilirsiniz."
+
+msgid "Optional. Register a free application at acoustid.org/new-application for audio fingerprint matching; without it songs are matched by tags or file name."
+msgstr "İsteğe bağlı. Ses parmak iziyle tanıma için acoustid.org/new-application adresinde ücretsiz bir uygulama kaydedin. Anahtar yoksa şarkılar etiketlerine veya dosya adlarına göre eşleştirilir."
+
+msgid "Optional. Year, genre/style and cover from Discogs; personal access token from discogs.com/settings/developers."
+msgstr "İsteğe bağlı. Yıl, tür/stil ve kapağı Discogs'dan alır. Kişisel erişim anahtarını discogs.com/settings/developers adresinden alabilirsiniz."
+
+msgid "Order"
+msgstr "Sıralama"
+
+msgid "Original tags restored"
+msgstr "Özgün etiketler geri yüklendi"
+
+msgid "Other codes…"
+msgstr "Diğer kodlar…"
+
+msgid "Other colors can be set as #RRGGBB in config.toml."
+msgstr "Diğer renkleri config.toml dosyasında #RRGGBB biçiminde ayarlayabilirsiniz."
+
+msgid "Outline Color"
+msgstr "Kenarlık rengi"
+
+msgid "Outline color"
+msgstr "Kenarlık rengi"
+
+msgid "Outline thickness"
+msgstr "Kenarlık kalınlığı"
+
+msgid "Output"
+msgstr "Çıkış"
+
+msgid "Output Device"
+msgstr "Çıkış aygıtı"
+
+msgid "Output device"
+msgstr "Çıkış aygıtı"
+
+msgid "Over 6 min"
+msgstr "6 dakikadan uzun"
+
+msgid "Over the video, together with the bars."
+msgstr "Video üzerindeyken çubuklarla birlikte gizlenir."
+
+msgid "Override Embedded Style"
+msgstr "Altyazının kendi stilini yok say"
+
+msgid "PNG keeps every pixel; JPG and WebP files are smaller."
+msgstr "PNG her pikseli korur; JPG ve WebP dosyaları daha küçüktür."
+
+msgid "Pan & scan to fill"
+msgstr "Ekranı dolduracak kadar kırp"
+
+msgid "Panel transparency"
+msgstr "Panel saydamlığı"
+
+msgid "Particles"
+msgstr "Parçacıklar"
+
+msgid "Party"
+msgstr "Parti"
+
+msgid "Passthrough"
+msgstr "Doğrudan aktar"
+
+msgid "Password (optional)"
+msgstr "Parola (isteğe bağlı)"
+
+msgid "Paste a URL or search"
+msgstr "Adres yapıştırın veya arayın"
+
+msgid "Paste a link to download"
+msgstr "İndirmek için bağlantı yapıştırın"
+
+msgid "Paste a playlist URL or path (.m3u / .m3u8), or Choose file…"
+msgstr "Liste bağlantısını veya dosya yolunu yapıştırın (.m3u / .m3u8) ya da Dosya seç… düğmesini kullanın"
+
+msgid "Paste a stream or video URL, or type to search"
+msgstr "Yayın ya da video adresi yapıştırın veya aramak için yazın"
+
+msgid "Pause"
+msgstr "Duraklat"
+
+msgid "Paused"
+msgstr "Duraklatıldı"
+
+msgid "Paused · {done} of {total}"
+msgstr "Duraklatıldı · {done} / {total}"
+
+msgid "Pausing after {n} file (this one included)"
+msgid_plural "Pausing after {n} files (this one included)"
+msgstr[0] "{n} dosya sonra duraklatılacak (bu dahil)"
+msgstr[1] "{n} dosya sonra duraklatılacak (bu dahil)"
+
+msgid "Pausing at the end of this chapter"
+msgstr "Bu bölüm bitince duraklatılacak"
+
+msgid "Pausing at the end of this file"
+msgstr "Bu dosya bitince duraklatılacak"
+
+msgid "Pausing in {}"
+msgstr "Duraklatmaya {} kaldı"
+
+msgid "Per category or source"
+msgstr "Kategoriye veya kaynağa göre"
+
+msgid "Per-show presets"
+msgstr "Diziye özel ayarlar"
+
+msgid "Per-show ranges"
+msgstr "Diziye özel aralıklar"
+
+msgid "Percent"
+msgstr "Yüzde"
+
+msgid "Performance"
+msgstr "Performans"
+
+msgid "Phone or tablet"
+msgstr "Telefon veya tablet"
+
+msgid "Phone remote control"
+msgstr "Telefonla uzaktan kumanda"
+
+msgid "Pick the download folder with a dialog."
+msgstr "İndirme klasörünü pencereden seçersiniz."
+
+msgid "Pick up scripts added since Vivi started."
+msgstr "Vivi açıldıktan sonra eklenen betikleri bulur."
+
+msgid "Picture"
+msgstr "Görüntü"
+
+msgid "Pitch"
+msgstr "Ton"
+
+msgid "Pitch +1 semitone"
+msgstr "Tonu yarım ses yükselt"
+
+msgid "Pitch +1 semitone (tempo unchanged)"
+msgstr "Tonu yarım ses yükselt (tempo değişmez)"
+
+msgid "Pitch Shift"
+msgstr "Ton kaydırma"
+
+msgid "Pitch {} (double-click to reset)"
+msgstr "Ton: {} (sıfırlamak için çift tıklayın)"
+
+msgid "Pitch −1 semitone"
+msgstr "Tonu yarım ses düşür"
+
+msgid "Pitch −1 semitone (tempo unchanged)"
+msgstr "Tonu yarım ses düşür (tempo değişmez)"
+
+msgid "Pitch: {}"
+msgstr "Ton: {}"
+
+msgid "Plain"
+msgstr "Düz"
+
+msgid "Plain lyrics"
+msgstr "Düz metin sözler"
+
+msgid "Plain lyrics have no timing to shift"
+msgstr "Düz metin sözlerde zaman bilgisi olmadığı için kaydırılamaz"
+
+msgid "Plain thin"
+msgstr "Düz ince"
+
+msgid "Plain, {count}: {first}"
+msgstr "Düz metin, {count}: {first}"
+
+msgid "Play"
+msgstr "Oynat"
+
+msgid "Play / pause"
+msgstr "Oynat / duraklat"
+
+msgid "Play / pause (default, Settings → Controls → Mouse)"
+msgstr "Oynat / duraklat (varsayılan, Ayarlar → Kontroller → Fare)"
+
+msgid "Play a local file first"
+msgstr "Önce yerel bir dosya oynatın"
+
+msgid "Play backwards (mpv play-direction)"
+msgstr "Geriye doğru oynatır (mpv play-direction)"
+
+msgid "Play controls"
+msgstr "Oynatma kontrolleri"
+
+msgid "Play from Here"
+msgstr "Buradan oynat"
+
+msgid "Play music tracks back to back without a gap. Video and streams are not affected."
+msgstr "Müzik parçalarını arada boşluk bırakmadan art arda çalar. Videoları ve yayınları etkilemez."
+
+msgid "Play now"
+msgstr "Şimdi oynat"
+
+msgid "Play {}"
+msgstr "Oynat: {}"
+
+msgid "Playback"
+msgstr "Oynatma"
+
+msgid "Playback by libmpv (mpv.io) · Interface by Slint (slint.dev)"
+msgstr "Oynatma: libmpv (mpv.io) · Arayüz: Slint (slint.dev)"
+
+msgid "Playback controls"
+msgstr "Oynatma kontrolleri"
+
+msgid "Playback speed"
+msgstr "Oynatma hızı"
+
+msgid "Playback speed down / up"
+msgstr "Oynatma hızını düşür / artır"
+
+msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is installed but off."
+msgstr "Çalınan parçaları Scrobbler eklentisi gönderir (Last.fm, ListenBrainz). Eklenti kurulu ama kapalı."
+
+msgid "Played tracks are sent by the Scrobbler extension (Last.fm, ListenBrainz). It is not installed: Install opens it in Extensions, where it asks for its permissions first."
+msgstr "Çalınan parçaları Scrobbler eklentisi gönderir (Last.fm, ListenBrainz). Eklenti kurulu değil: Kur düğmesi onu Eklentiler penceresinde açar, orada önce izinleri sorulur."
+
+msgid "Player"
+msgstr "Oynatıcı"
+
+msgid "Player bar icons"
+msgstr "Oynatıcı çubuğu simgeleri"
+
+msgid "Player side drawer"
+msgstr "Oynatıcının eklenti paneli"
+
+msgid "Playing at {}"
+msgstr "Oynatma hızı: {}"
+
+msgid "Playing {artist} — {title}"
+msgstr "Çalıyor: {artist} - {title}"
+
+msgid "Playing {artist} — {title} (downloaded copy)"
+msgstr "Çalıyor: {artist} - {title} (indirilmiş kopya)"
+
+msgid "Playing {}"
+msgstr "Oynatılıyor: {}"
+
+msgid "Playlist"
+msgstr "Çalma listesi"
+
+msgid "Playlist Details"
+msgstr "Çalma listesi bilgileri"
+
+msgid "Playlist Name"
+msgstr "Çalma listesinin adı"
+
+msgid "Playlist name"
+msgstr "Çalma listesinin adı"
+
+msgid "Playlist path or URL (.m3u / .m3u8), Choose file…, or a TV channel name"
+msgstr "Liste dosyası veya bağlantısı (.m3u / .m3u8), Dosya seç… düğmesi ya da bir TV kanalı adı"
+
+msgid "Playlist thumbnail"
+msgstr "Çalma listesi kapağı"
+
+msgid "Playlists"
+msgstr "Çalma listeleri"
+
+msgid "Plugin"
+msgstr "Eklenti"
+
+msgid "Plugin catalog"
+msgstr "Eklenti kataloğu"
+
+msgid "Plugin catalog on the web"
+msgstr "Web'deki eklenti kataloğu"
+
+msgid "Plugin updates available: {} (Settings → Extensions)"
+msgstr "Güncellenebilecek eklentiler: {} (Ayarlar → Eklentiler)"
+
+msgid "Plugins"
+msgstr "Eklentiler"
+
+msgid "Plugins that can notify (for example when a download finishes) show a system notification. Off: the message shows in the player instead."
+msgstr "Bildirim gönderebilen eklentiler (örneğin bir indirme bitince) sistem bildirimi gösterir. Kapalıyken ileti oynatıcıda görünür."
+
+msgid "Poland"
+msgstr "Polonya"
+
+msgid "Polish"
+msgstr "Lehçe"
+
+msgid "Pop"
+msgstr "Pop"
+
+msgid "Pop-up slider"
+msgstr "Açılır kaydırıcı"
+
+msgid "Popular"
+msgstr "Popüler"
+
+msgid "Popup"
+msgstr "Açılır"
+
+msgid "Portugal"
+msgstr "Portekiz"
+
+msgid "Portuguese (BR)"
+msgstr "Portekizce (Brezilya)"
+
+msgid "Position"
+msgstr "Konum"
+
+msgid "Position in Sources"
+msgstr "Kaynaklar'daki sırası"
+
+msgid "Position on Home"
+msgstr "Ana Sayfa'daki sırası"
+
+msgid "Posterize"
+msgstr "Posterleştir"
+
+msgid "Power"
+msgstr "Gelişmiş"
+
+msgid "Preamp"
+msgstr "Ön amfi"
+
+msgid "Preamp (dB)"
+msgstr "Ön amfi (dB)"
+
+msgid "Preferred audio language"
+msgstr "Tercih edilen ses dili"
+
+msgid "Preferred language"
+msgstr "Tercih edilen dil"
+
+msgid "Preferred video quality"
+msgstr "Tercih edilen video kalitesi"
+
+msgid "Preset name"
+msgstr "Hazır ayarın adı"
+
+msgid "Preset saved for “{}”"
+msgstr "“{}” için ayar kaydedildi"
+
+msgid "Press ? or Esc to close · also in Settings → Controls → Keyboard Shortcuts"
+msgstr "Kapatmak için ? veya Esc'e basın · Ayarlar → Kontroller → Klavye kısayolları bölümünde de var"
+
+msgid "Press Go for the most popular stations"
+msgstr "En popüler istasyonlar için Ara düğmesine basın"
+
+msgid "Press Go to show favorites"
+msgstr "Favorileri görmek için Ara düğmesine basın"
+
+msgid "Press Go to show recently played streams"
+msgstr "Son oynatılan yayınlar için Ara düğmesine basın"
+
+msgid "Press once at the start of the intro (or credits) and again at its end."
+msgstr "İntronun (veya jeneriğin) başında bir kez, sonunda bir kez daha basın."
+
+msgid "Prevent clipping"
+msgstr "Ses patlamasını önle"
+
+msgid "Preview only"
+msgstr "Yalnızca önizleme"
+
+msgid "Preview ready{}"
+msgstr "Önizleme hazır{}"
+
+msgid "Preview text (uses one download)"
+msgstr "Metni önizle (bir indirme hakkı kullanır)"
+
+msgid "Previous"
+msgstr "Önceki"
+
+msgid "Previous Item"
+msgstr "Önceki öğe"
+
+msgid "Previous in queue"
+msgstr "Sırada önceki"
+
+msgid "Previous tags, cover and name restored"
+msgstr "Önceki etiketler, kapak ve dosya adı geri yüklendi"
+
+msgid "Previous tags, covers and file names restored"
+msgstr "Önceki etiketler, kapaklar ve dosya adları geri yüklendi"
+
+msgid "Previous visualizer mode"
+msgstr "Önceki görselleştirici modu"
+
+msgid "Privacy"
+msgstr "Gizlilik"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Profile: {}"
+msgstr "Profil: {}"
+
+msgid "Program guide (XMLTV)"
+msgstr "Yayın akışı (XMLTV)"
+
+msgid "Progress bar"
+msgstr "İlerleme çubuğu"
+
+msgid "Progress bar: {}"
+msgstr "İlerleme çubuğu: {}"
+
+msgid "Properties & Metadata"
+msgstr "Özellikler ve meta veriler"
+
+msgid "Properties: {}"
+msgstr "Özellikler: {}"
+
+msgid "Proposed"
+msgstr "Önerilen"
+
+msgid "Proxy"
+msgstr "Vekil sunucu"
+
+msgid "Public Domain Mark"
+msgstr "Kamu malı işareti (PDM)"
+
+msgid "Public domain"
+msgstr "Kamu malı"
+
+msgid "Puts back the tags of the playing file from before the first auto-tag."
+msgstr "Çalan dosyanın ilk otomatik etiketlemeden önceki etiketlerini geri getirir."
+
+msgid "QR code"
+msgstr "Karekod"
+
+msgid "Quality picked for online videos (links and streams played with yt-dlp)."
+msgstr "Çevrimiçi videolarda seçilecek kalite (yt-dlp ile oynatılan bağlantılar ve yayınlar)."
+
+msgid "Queue"
+msgstr "Sıra"
+
+msgid "Queue is empty"
+msgstr "Sıra boş"
+
+msgid "Queue {}"
+msgstr "Sıra {}"
+
+msgid "Queued"
+msgstr "Sırada"
+
+msgid "Queued {}"
+msgstr "{} sıraya eklendi"
+
+msgid "Queued {}."
+msgstr "Sıraya eklendi: {}."
+
+msgid "Quit"
+msgstr "Çık"
+
+msgid "Quit Vivi"
+msgstr "Vivi'den çık"
+
+msgid "RELEASE NOTES"
+msgstr "SÜRÜM NOTLARI"
+
+msgid "RMS / Peak"
+msgstr "RMS / Tepe"
+
+msgid "Radial"
+msgstr "Dairesel"
+
+msgid "Radio"
+msgstr "Radyo"
+
+msgid "Radio & TV"
+msgstr "Radyo ve TV"
+
+msgid "Radio lyrics"
+msgstr "Radyo şarkı sözleri"
+
+msgid "Radio: by country"
+msgstr "Radyo: ülkeye göre"
+
+msgid "Radio: by genre"
+msgstr "Radyo: türe göre"
+
+msgid "Radio: search"
+msgstr "Radyo: arama"
+
+msgid "Radio: top voted"
+msgstr "Radyo: en çok oy alanlar"
+
+msgid "Range starts at {}; mark again at its end"
+msgstr "Aralığın başı: {}. Bitince yeniden işaretleyin"
+
+msgid "Rating: {rating} / 10 ({votes})"
+msgstr "Puan: {rating} / 10 ({votes})"
+
+msgid "Ratio"
+msgstr "Oran"
+
+msgid "Rays"
+msgstr "Işınlar"
+
+msgid "Read ahead (s)"
+msgstr "Önceden yükleme (sn)"
+
+msgid "Recent"
+msgstr "Son açılanlar"
+
+msgid "Recent files cleared"
+msgstr "Son açılan dosyalar temizlendi"
+
+msgid "Recent streams"
+msgstr "Son açılan yayınlar"
+
+msgid "Recently Added"
+msgstr "Son eklenenler"
+
+msgid "Recently Played"
+msgstr "Son oynatılanlar"
+
+msgid "Recently played"
+msgstr "Son oynatılanlar"
+
+msgid "Recommended"
+msgstr "Önerilen"
+
+msgid "Record"
+msgstr "Kaydı başlat"
+
+msgid "Recording"
+msgstr "Kayıt"
+
+msgid "Recording stopped · saved to {}"
+msgstr "Kayıt durduruldu · kaydedildiği yer: {}"
+
+msgid "Recording to {path} · press {key} to stop"
+msgstr "Kaydediliyor: {path} · durdurmak için {key} tuşuna basın"
+
+msgid "Refresh"
+msgstr "Yenile"
+
+msgid "Refresh my playlists"
+msgstr "Çalma listelerimi yenile"
+
+msgid "Refreshed. {}."
+msgstr "Yenilendi. {}."
+
+msgid "Refreshing your playlists…"
+msgstr "Çalma listeleriniz yenileniyor…"
+
+msgid "Refreshing…"
+msgstr "Yenileniyor…"
+
+msgid "Refuse HTTPS streams whose certificate the system does not trust."
+msgstr "Sistemin güvenmediği bir sertifika kullanan HTTPS yayınlarını reddeder."
+
+msgid "Reggae"
+msgstr "Reggae"
+
+msgid "Relaxing"
+msgstr "Dinlendirici"
+
+msgid "Release"
+msgstr "Bırakma"
+
+msgid "Release: {}"
+msgstr "Sürüm: {}"
+
+msgid "Remember the playback position"
+msgstr "Kalınan yeri hatırla"
+
+msgid "Remember window size and position"
+msgstr "Pencerenin boyutunu ve konumunu hatırla"
+
+msgid "Remix allowed"
+msgstr "Remikslenebilir"
+
+msgid "Remote Control is on: pair a phone, change the port or the PIN in its settings."
+msgstr "Remote Control açık: telefon eşleştirmek, bağlantı noktasını veya PIN'i değiştirmek için ayarlarına girin."
+
+msgid "Remote control: agent socket and phone remote are on"
+msgstr "Uzaktan kumanda: yapay zekâ bağlantısı ve telefon kumandası açık"
+
+msgid "Remote control: the agent socket (vivi-mcp) is on"
+msgstr "Uzaktan kumanda: yapay zekâ bağlantısı (vivi-mcp) açık"
+
+msgid "Remote control: the agent socket is on; the phone remote is turned off and stops after restart"
+msgstr "Uzaktan kumanda: yapay zekâ bağlantısı açık; telefon kumandası kapatıldı, yeniden başlatınca durur"
+
+msgid "Remote control: the phone remote is on"
+msgstr "Uzaktan kumanda: telefon kumandası açık"
+
+msgid "Remote control: the phone remote is turned off and stops after restart"
+msgstr "Uzaktan kumanda: telefon kumandası kapatıldı, yeniden başlatınca durur"
+
+msgid "Remotes"
+msgstr "Uzaktan kumanda"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Remove from Favorites"
+msgstr "Favorilerden çıkar"
+
+msgid "Remove from Recent"
+msgstr "Son açılanlardan kaldır"
+
+msgid "Remove from Recent: {}"
+msgstr "Son açılanlardan kaldır: {}"
+
+msgid "Remove from bar"
+msgstr "Çubuktan kaldır"
+
+msgid "Remove from favorites"
+msgstr "Favorilerden çıkar"
+
+msgid "Remove from list"
+msgstr "Listeden kaldır"
+
+msgid "Remove from queue"
+msgstr "Sıradan çıkar"
+
+msgid "Remove from the library"
+msgstr "Kitaplıktan kaldır"
+
+msgid "Remove selected"
+msgstr "Seçilenleri kaldır"
+
+msgid "Remove the comb-like lines of interlaced video (TV recordings, DVDs). Automatic only does it for interlaced video."
+msgstr "Geçmeli videolardaki (TV kayıtları, DVD'ler) tarak izine benzeyen çizgileri giderir. Otomatik, yalnızca geçmeli videolara uygular."
+
+msgid "Remove {}"
+msgstr "Kaldır: {}"
+
+msgid "Removed playlist {}"
+msgstr "{} adlı çalma listesi kaldırıldı"
+
+msgid "Removed {}"
+msgstr "{} kaldırıldı"
+
+msgid "Removed {} from favorites"
+msgstr "{} favorilerden çıkarıldı"
+
+msgid "Rename"
+msgstr "Yeniden adlandır"
+
+msgid "Rename {}"
+msgstr "Yeniden adlandır: {}"
+
+msgid "Rendering"
+msgstr "Görüntü işleme"
+
+msgid "Reorder {}"
+msgstr "Sırasını değiştir: {}"
+
+msgid "Repeat"
+msgstr "Tekrarla"
+
+msgid "Repeat Queue"
+msgstr "Sırayı tekrarla"
+
+msgid "Replace"
+msgstr "Değiştir"
+
+msgid "Replace cover"
+msgstr "Kapağı değiştir"
+
+msgid "Replay"
+msgstr "Yeniden oynat"
+
+msgid "ReplayGain"
+msgstr "ReplayGain"
+
+msgid "ReplayGain ({}) and loudness normalization are on"
+msgstr "ReplayGain ({}) ve ses yüksekliği eşitleme açık"
+
+msgid "ReplayGain ({}) is on"
+msgstr "ReplayGain ({}) açık"
+
+msgid "Report a bug"
+msgstr "Hata bildir"
+
+msgid "Required. Create a free consumer key at opensubtitles.com/consumers."
+msgstr "Zorunlu. opensubtitles.com/consumers adresinde ücretsiz bir anahtar (consumer key) oluşturun."
+
+msgid "Rescan"
+msgstr "Yeniden tara"
+
+msgid "Rescan scripts"
+msgstr "Betikleri yeniden tara"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Reset Home Widgets"
+msgstr "Ana Sayfa widget'larını sıfırla"
+
+msgid "Reset Home widgets to the defaults?"
+msgstr "Ana Sayfa widget'ları varsayılana döndürülsün mü?"
+
+msgid "Reset offset"
+msgstr "Kaydırmayı sıfırla"
+
+msgid "Reset pick"
+msgstr "Seçimi sıfırla"
+
+msgid "Reset picture"
+msgstr "Görüntüyü sıfırla"
+
+msgid "Reset pitch to 0 st"
+msgstr "Tonu sıfırla (0 st)"
+
+msgid "Reset playback speed (1×)"
+msgstr "Oynatma hızını sıfırla (1×)"
+
+msgid "Reset to default"
+msgstr "Varsayılana döndür"
+
+msgid "Reset {} to default"
+msgstr "Varsayılana döndür: {}"
+
+msgid "Resize window to fit video"
+msgstr "Pencereyi videoya göre boyutlandır"
+
+msgid "Restarts the timer"
+msgstr "Süreyi baştan başlatır"
+
+msgid "Restore"
+msgstr "Geri yükle"
+
+msgid "Restore original tags"
+msgstr "Özgün etiketleri geri yükle"
+
+msgid "Results"
+msgstr "Sonuçlar"
+
+msgid "Results for “{}”"
+msgstr "“{}” için sonuçlar"
+
+msgid "Results, grid"
+msgstr "Sonuçlar, ızgara"
+
+msgid "Resume"
+msgstr "Devam et"
+
+msgid "Resume positions cleared"
+msgstr "Kalınan yerler temizlendi"
+
+msgid "Resume {}"
+msgstr "Devam et: {}"
+
+msgid "Resume ▸"
+msgstr "Devam et ▸"
+
+msgid "Resumed from {}"
+msgstr "Kaldığınız yerden devam ediliyor: {}"
+
+msgid "Resync"
+msgstr "Yeniden eşitle"
+
+msgid "Retry"
+msgstr "Yeniden dene"
+
+msgid "Reverb"
+msgstr "Reverb"
+
+msgid "Reverse"
+msgstr "Ters oynat"
+
+msgid "Reverse scroll direction"
+msgstr "Kaydırma yönünü ters çevir"
+
+msgid "Review all files…"
+msgstr "Tüm dosyaları incele…"
+
+msgid "Review changes…"
+msgstr "Değişiklikleri incele…"
+
+msgid "Review tags"
+msgstr "Etiketleri incele"
+
+msgid "Right"
+msgstr "Sağ"
+
+msgid "Right-click"
+msgstr "Sağ tık"
+
+msgid "Right-click on a library item"
+msgstr "Kitaplık öğesine sağ tık"
+
+msgid "Right-click on the player"
+msgstr "Oynatıcıya sağ tık"
+
+msgid "Rock"
+msgstr "Rock"
+
+msgid "Roll back"
+msgstr "Önceki sürüme dön"
+
+msgid "Rolled back to {}. Restart Vivi to use it"
+msgstr "{} sürümüne dönüldü. Kullanmak için Vivi'yi yeniden başlatın"
+
+msgid "Romania"
+msgstr "Romanya"
+
+msgid "Romantic"
+msgstr "Romantik"
+
+msgid "Rotate"
+msgstr "Döndür"
+
+msgid "Rotate 90°"
+msgstr "90° döndür"
+
+msgid "Run"
+msgstr "Çalıştır"
+
+msgid "Russian"
+msgstr "Rusça"
+
+msgid "S is ⅓ of the row, M is ⅔, L is full width."
+msgstr "S satırın ⅓'ü, M ⅔'ü, L ise tamamıdır."
+
+msgid "Sad"
+msgstr "Hüzünlü"
+
+msgid "Same name as the video"
+msgstr "Videoyla aynı adlı olanlar"
+
+msgid "Saturation"
+msgstr "Doygunluk"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Save .lrc"
+msgstr ".lrc kaydet"
+
+msgid "Save .lrc next to the song"
+msgstr "Şarkının yanına .lrc olarak kaydet"
+
+msgid "Save a log"
+msgstr "Günlük tut"
+
+msgid "Save as .lrc"
+msgstr ".lrc olarak kaydet"
+
+msgid "Save as Playlist"
+msgstr "Çalma listesi olarak kaydet"
+
+msgid "Save bookmarks as chapters"
+msgstr "Yer imlerini bölüm olarak kaydet"
+
+msgid "Save chapters…"
+msgstr "Bölümleri kaydet…"
+
+msgid "Save next to the video"
+msgstr "Videonun yanına kaydet"
+
+msgid "Save preset for this show"
+msgstr "Bu dizi için kaydet"
+
+msgid "Save queue as playlist"
+msgstr "Sırayı çalma listesi olarak kaydet"
+
+msgid "Save recordings to"
+msgstr "Kayıtların kaydedileceği yer"
+
+msgid "Save snapshots to"
+msgstr "Ekran görüntülerinin kaydedileceği yer"
+
+msgid "Save the current queue as a playlist to see it here."
+msgstr "Şu anki sırayı çalma listesi olarak kaydedin; burada görünür."
+
+msgid "Save the queue from the side panel, or create a playlist to see it here."
+msgstr "Yan panelden sırayı kaydedin veya yeni bir çalma listesi oluşturun; burada görünür."
+
+msgid "Saved per file"
+msgstr "Dosyaya özel saklanır"
+
+msgid "Saved per track · [ ] ±0.1 s, Shift ±0.5 s"
+msgstr "Parçaya özel saklanır · [ ] ±0,1 sn, Shift ±0,5 sn"
+
+msgid "Saved the queue as a playlist"
+msgstr "Sıra, çalma listesi olarak kaydedildi"
+
+msgid "Saved to {}"
+msgstr "Kaydedildiği yer: {}"
+
+msgid "Saved {start}–{end} for “{show}”"
+msgstr "“{show}” için kaydedildi: {start} - {end}"
+
+msgid "Saved {}"
+msgstr "Kaydedildi: {}"
+
+msgid "Saved “{}”"
+msgstr "“{}” kaydedildi"
+
+msgid "Saved “{}” to Playlists"
+msgstr "“{}” Çalma listeleri'ne kaydedildi"
+
+msgid "Saves delays, subtitle size/position and track languages for “{}”. Applied automatically to other episodes."
+msgstr "“{}” için gecikmeleri, altyazı boyutunu ve konumunu, ses ve altyazı dillerini kaydeder. Dizinin diğer bölümlerine otomatik uygulanır."
+
+msgid "Scanned for video and music, sub-folders included. Vivi also rescans on start."
+msgstr "Alt klasörleriyle birlikte video ve müzik için taranır. Vivi her açılışta yeniden tarar."
+
+msgid "Scanning folder…"
+msgstr "Klasör taranıyor…"
+
+msgid "Scanning…"
+msgstr "Taranıyor…"
+
+msgid "Scope"
+msgstr "Osiloskop"
+
+msgid "Scripts folder"
+msgstr "Betik klasörü"
+
+msgid "Scrobbling"
+msgstr "Dinleme kaydı (scrobbling)"
+
+msgid "Scroll wheel"
+msgstr "Fare tekerleği"
+
+msgid "Scrolling down raises the volume or speed and seeks forward."
+msgstr "Aşağı kaydırmak sesi veya hızı artırır, videoyu ileri sarar."
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Search (Ctrl+F)"
+msgstr "Ara (Ctrl+F)"
+
+msgid "Search all (TV + radio)"
+msgstr "Tümünde ara (TV + radyo)"
+
+msgid "Search and browse Creative Commons and public-domain music from Jamendo, the Internet Archive and the Free Music Archive: genres, moods, licence filters, album and artist pages, play similar, the licence on every track and on the now-playing card, and Internet Archive downloads with tags, cover and licence attribution that play from disk once saved (Jamendo tracks link to jamendo.com for downloading)."
+msgstr "Jamendo, Internet Archive ve Free Music Archive'daki Creative Commons lisanslı ve kamu malı müzikleri arayın, gezin. Tür, ruh hâli ve lisans filtreleri, albüm ve sanatçı sayfaları, benzerini çalma vardır; her parçada ve şu an çalan kartında lisans görünür. Internet Archive indirmeleri etiket, kapak ve lisans bilgisiyle kaydedilir ve sonra diskten çalar (Jamendo parçalarını indirmek için jamendo.com açılır)."
+
+msgid "Search failed: {}"
+msgstr "Arama başarısız oldu: {}"
+
+msgid "Search library"
+msgstr "Kitaplıkta ara"
+
+msgid "Search lyrics online (LRCLIB)"
+msgstr "Şarkı sözlerini internette ara (LRCLIB)"
+
+msgid "Search lyrics…"
+msgstr "Şarkı sözü ara…"
+
+msgid "Search online…"
+msgstr "İnternette ara…"
+
+msgid "Search settings"
+msgstr "Ayarlarda ara"
+
+msgid "Search songs, artists, albums, genres…"
+msgstr "Şarkı, sanatçı, albüm veya tür arayın…"
+
+msgid "Search subtitles online"
+msgstr "İnternette altyazı ara"
+
+msgid "Search the library"
+msgstr "Kitaplıkta ara"
+
+msgid "Searching"
+msgstr "Aranıyor"
+
+msgid "Searching LRCLIB…"
+msgstr "LRCLIB'de aranıyor…"
+
+msgid "Searching MusicBrainz…"
+msgstr "MusicBrainz'de aranıyor…"
+
+msgid "Searching OpenSubtitles by file hash…"
+msgstr "OpenSubtitles'da dosya hash'iyle aranıyor…"
+
+msgid "Searching OpenSubtitles…"
+msgstr "OpenSubtitles'da aranıyor…"
+
+msgid "Searching TV and radio…"
+msgstr "TV ve radyoda aranıyor…"
+
+msgid "Searching iptv-org channels…"
+msgstr "iptv-org kanalları aranıyor…"
+
+msgid "Searching radio-browser.info…"
+msgstr "radio-browser.info'da aranıyor…"
+
+msgid "Searching {a} and {b}…"
+msgstr "{a} ve {b} üzerinde aranıyor…"
+
+msgid "Searching {}…"
+msgstr "{} üzerinde aranıyor…"
+
+msgid "Search…"
+msgstr "Ara…"
+
+msgid "Seconds of a stream to load ahead."
+msgstr "Yayının kaç saniyesinin önceden yükleneceği."
+
+msgid "Security"
+msgstr "Güvenlik"
+
+msgid "Seek"
+msgstr "Sarma"
+
+msgid "Seek (Shift: long skip)"
+msgstr "Sar (Shift: uzun atlama)"
+
+msgid "Seek and volume keys, briefly"
+msgstr "Sarma ve ses tuşlarıyla, kısa süre"
+
+msgid "Seek back (Shift: long skip)"
+msgstr "Geri sar (Shift: uzun atlama)"
+
+msgid "Seek forward (Shift: long skip)"
+msgstr "İleri sar (Shift: uzun atlama)"
+
+msgid "Seek precisely"
+msgstr "Hassas sarma"
+
+msgid "Seek step for Shift + ← and →."
+msgstr "Shift + ← ve → tuşlarının atlama süresi."
+
+msgid "Seek step for ← and →."
+msgstr "← ve → tuşlarının atlama süresi."
+
+msgid "Seekbar"
+msgstr "İlerleme çubuğu"
+
+msgid "Seeking"
+msgstr "Sarma"
+
+msgid "Seeking & Steps"
+msgstr "Sarma ve adımlar"
+
+msgid "Select Files"
+msgstr "Dosya seç"
+
+msgid "Select a match first"
+msgstr "Önce bir eşleşme seçin"
+
+msgid "Select a result to preview its lyrics."
+msgstr "Sözleri önizlemek için bir sonuç seçin."
+
+msgid "Select a result to see its details. Exact matches were made for this very file and need no syncing."
+msgstr "Ayrıntıları görmek için bir sonuç seçin. Birebir uyan altyazılar tam bu dosya için hazırlanmıştır, hizalama gerektirmez."
+
+msgid "Select a result to see the details."
+msgstr "Ayrıntıları görmek için bir sonuç seçin."
+
+msgid "Select a stream first"
+msgstr "Önce bir yayın seçin"
+
+msgid "Select a subtitle first"
+msgstr "Önce bir altyazı seçin"
+
+msgid "Select a track first"
+msgstr "Önce bir parça seçin"
+
+msgid "Select at least one subtitle file"
+msgstr "En az bir altyazı dosyası seçin"
+
+msgid "Select your preferred theme and color."
+msgstr "Tema ve renk seçin."
+
+msgid "Sends artist, title, album and duration to lrclib.net (radio: the stream title). Results are cached; songs not found are asked again after a week."
+msgstr "Sanatçı, şarkı adı, albüm ve süreyi lrclib.net'e gönderir (radyoda: yayın başlığını). Sonuçlar saklanır; bulunamayan şarkılar bir hafta sonra yeniden sorulur."
+
+msgid "Sensitivity"
+msgstr "Hassasiyet"
+
+msgid "Sent “{}” to Offline Downloads (credit: Copy credit)"
+msgstr "“{}”, Offline Downloads'a gönderildi (künye: Künyeyi kopyala)"
+
+msgid "Sepia Intensity"
+msgstr "Sepya yoğunluğu"
+
+msgid "Series"
+msgstr "Dizi"
+
+msgid "Set A / B"
+msgstr "A / B'yi seç"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Settings (Ctrl+,)"
+msgstr "Ayarlar (Ctrl+,)"
+
+msgid "Settings category"
+msgstr "Ayar kategorisi"
+
+msgid "Settings…"
+msgstr "Ayarlar…"
+
+msgid "Shadow"
+msgstr "Gölge"
+
+msgid "Sharpen Sigma"
+msgstr "Keskinleştirme (sigma)"
+
+msgid "Shift the sound of every file by this much; per-show presets can override it."
+msgstr "Her dosyanın sesini bu kadar kaydırır; diziye özel ayarlar bunun önüne geçebilir."
+
+msgid "Shifts all colors around the color wheel."
+msgstr "Tüm renkleri renk çemberinde kaydırır."
+
+msgid "Short skip"
+msgstr "Kısa atlama"
+
+msgid "Short skip backward"
+msgstr "Kısa geri atlama"
+
+msgid "Short skip forward"
+msgstr "Kısa ileri atlama"
+
+msgid "Shortest"
+msgstr "En kısa"
+
+msgid "Show"
+msgstr "Göster"
+
+msgid "Show Preset"
+msgstr "Diziye özel ayarlar"
+
+msgid "Show Queue"
+msgstr "Sırayı göster"
+
+msgid "Show Statistics"
+msgstr "İstatistikleri göster"
+
+msgid "Show UI"
+msgstr "Arayüzü göster"
+
+msgid "Show all streams"
+msgstr "Tüm yayınları göster"
+
+msgid "Show all {n} item"
+msgid_plural "Show all {n} items"
+msgstr[0] "Tümünü göster ({n} öğe)"
+msgstr[1] "Tümünü göster ({n} öğe)"
+
+msgid "Show all: {}"
+msgstr "Tümünü göster: {}"
+
+msgid "Show in File Explorer"
+msgstr "Dosya gezgininde göster"
+
+msgid "Show in Sources"
+msgstr "Kaynaklar'da göster"
+
+msgid "Show in folder"
+msgstr "Klasörde göster"
+
+msgid "Show on Home"
+msgstr "Ana Sayfa'da göster"
+
+msgid "Show preset"
+msgstr "Diziye özel ayarları göster"
+
+msgid "Show stations as a list or as a grid of logos. The buttons in the browser's header switch it too."
+msgstr "İstasyonları liste veya logo ızgarası olarak gösterir. Gezinme penceresinin üstündeki düğmelerle de değiştirebilirsiniz."
+
+msgid "Show subtitles when a file has them."
+msgstr "Dosyada altyazı varsa gösterir."
+
+msgid "Show the first-run introduction again."
+msgstr "İlk açılıştaki tanıtımı yeniden gösterir."
+
+msgid "Show the picture in this shape. Automatic uses the video's own."
+msgstr "Görüntüyü bu oranda gösterir. Otomatik, videonun kendi oranını kullanır."
+
+msgid "Show this plugin's widgets on the Home screen."
+msgstr "Bu eklentinin widget'larını Ana Sayfa'da gösterir."
+
+msgid "Show window"
+msgstr "Pencereyi göster"
+
+msgid "Show with the keyboard"
+msgstr "Klavyeyle göster"
+
+msgid "Show with the mouse"
+msgstr "Fareyle göster"
+
+msgid "Show {}"
+msgstr "Göster: {}"
+
+msgid "Shows skipped automatically"
+msgstr "Otomatik atlanan diziler"
+
+msgid "Shows the now-playing title, codec, bitrate and buffer of the current stream."
+msgstr "Açık yayında çalan parçanın adını, codec'i, bit hızını ve ara belleği gösterir."
+
+msgid "Shuffle"
+msgstr "Karıştır"
+
+msgid "Shuffle Queue"
+msgstr "Sırayı karıştır"
+
+msgid "Side drawer"
+msgstr "Eklenti paneli"
+
+msgid "Side drawer: {}"
+msgstr "Eklenti paneli: {}"
+
+msgid "Sidebar"
+msgstr "Kenar çubuğu"
+
+msgid "Sidebar → Sources"
+msgstr "Kenar çubuğu → Kaynaklar"
+
+msgid "Similar"
+msgstr "Benzerleri"
+
+msgid "Similar to This Track"
+msgstr "Buna benzer parçalar"
+
+msgid "Similar to {}"
+msgstr "Buna benzer: {}"
+
+msgid "Similarity"
+msgstr "Benzerlik"
+
+msgid "Single-tone"
+msgstr "Tek tonlu"
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "Size of {}"
+msgstr "Boyut: {}"
+
+msgid "Ska"
+msgstr "Ska"
+
+msgid "Skip"
+msgstr "Atla"
+
+msgid "Skip Intro & Credits"
+msgstr "İntro ve Jenerik Atlama"
+
+msgid "Skip automatically"
+msgstr "Otomatik atla"
+
+msgid "Skip intro, credits or segment (the Skip button)"
+msgstr "İntroyu, jeneriği veya bir kısmı atla (Atla düğmesi)"
+
+msgid "Skip segment"
+msgstr "Bu kısmı atla"
+
+msgid "Skip the H.264 loop filter"
+msgstr "H.264 döngü filtresini atla"
+
+msgid "Skip undone: playing the {}"
+msgstr "Atlama geri alındı, oynatılan kısım: {}"
+
+msgid "Skip {}"
+msgstr "{} kısmını atla"
+
+msgid "Skipped"
+msgstr "Atlandı"
+
+msgid "Skipped {}"
+msgstr "{} kısmı atlandı"
+
+msgid "Skipped {} · Undo"
+msgstr "{} kısmı atlandı · Geri al"
+
+msgid "Sleep Timer"
+msgstr "Uyku zamanlayıcısı"
+
+msgid "Sleep after items"
+msgstr "Kaç öğe sonra duraklatılacağı"
+
+msgid "Sleep minutes"
+msgstr "Uyku süresi (dakika)"
+
+msgid "Sleep timer"
+msgstr "Uyku zamanlayıcısı"
+
+msgid "Sleep timer — {}"
+msgstr "Uyku zamanlayıcısı: {}"
+
+msgid "Sleep timer: paused"
+msgstr "Uyku zamanlayıcısı: duraklatıldı"
+
+msgid "Slide"
+msgstr "Kayma"
+
+msgid "Slightly transparent"
+msgstr "Hafif saydam"
+
+msgid "Slovakia"
+msgstr "Slovakya"
+
+msgid "Slow"
+msgstr "Yavaş"
+
+msgid "Small"
+msgstr "Küçük"
+
+msgid "Smart"
+msgstr "Akıllı"
+
+msgid "Smart playlists fill themselves from what you play. Play a few songs and come back."
+msgstr "Akıllı çalma listeleri oynattıklarınıza göre kendiliğinden dolar. Birkaç şarkı çalıp yeniden bakın."
+
+msgid "Smooth playback"
+msgstr "Akıcı oynatma"
+
+msgid "Snapshot"
+msgstr "Ekran görüntüsü"
+
+msgid "Snapshot saved"
+msgstr "Ekran görüntüsü kaydedildi"
+
+msgid "Snapshots"
+msgstr "Ekran görüntüleri"
+
+msgid "Soft"
+msgstr "Yumuşak"
+
+msgid "Soft rock"
+msgstr "Soft rock"
+
+msgid "Solid"
+msgstr "Opak"
+
+msgid "Song title"
+msgstr "Şarkı adı"
+
+msgid "Songs"
+msgstr "Şarkılar"
+
+msgid "Sort"
+msgstr "Sırala"
+
+msgid "Sort by name"
+msgstr "Ada göre sırala"
+
+msgid "Soundtrack"
+msgstr "Film müziği"
+
+msgid "Source"
+msgstr "Kaynak"
+
+msgid "Source code"
+msgstr "Kaynak kodu"
+
+msgid "Source: {}"
+msgstr "Kaynak: {}"
+
+msgid "Sources"
+msgstr "Kaynaklar"
+
+msgid "Sources: {} · lyrics embedding off"
+msgstr "Kaynaklar: {} · şarkı sözü gömme kapalı"
+
+msgid "Sources: {} · lyrics: LRCLIB"
+msgstr "Kaynaklar: {} · şarkı sözleri: LRCLIB"
+
+msgid "Spain"
+msgstr "İspanya"
+
+msgid "Spanish"
+msgstr "İspanyolca"
+
+msgid "Spectrometer"
+msgstr "Spektrometre"
+
+msgid "Spectrum"
+msgstr "Spektrum"
+
+msgid "Spectrum, Bars style: the falling peak caps as glowing LED blocks instead of thin lines."
+msgstr "Spektrum modunun Çubuklar stilinde, düşen tepe göstergeleri ince çizgi yerine parlayan LED blokları olur."
+
+msgid "Speed"
+msgstr "Hız"
+
+msgid "Speed & Chapters…"
+msgstr "Hız ve bölümler…"
+
+msgid "Speed change for < and >, the side panel's speed slider, and the scroll wheel when it is set to Speed (Mouse)."
+msgstr "< ve > tuşlarıyla, yan paneldeki hız kaydırıcısıyla ve Hız'a ayarlıysa fare tekerleğiyle (Fare) hızın ne kadar değişeceği."
+
+msgid "Speed of every file when it opens."
+msgstr "Her dosyanın açılacağı hız."
+
+msgid "Speed step"
+msgstr "Hız adımı"
+
+msgid "Speed {}×"
+msgstr "Hız: {}×"
+
+msgid "Sports"
+msgstr "Spor"
+
+msgid "Stage"
+msgstr "Sahne"
+
+msgid "Stage centres the current line and scrolls smoothly; Classic shows two lines with word or line fill; Neon pulses with the music."
+msgstr "Sahne, söylenen satırı ortalar ve akıcı kayar; Klasik, iki satır gösterir ve kelime kelime ya da satır satır doldurur; Neon, müzikle birlikte parlar."
+
+msgid "Star a stream (★ on its card or in the now-playing card) to keep it here."
+msgstr "Bir yayını burada tutmak için yıldızlayın (kartındaki veya şu an çalan kartındaki ★)."
+
+msgid "Start / stop recording"
+msgstr "Kaydı başlat / durdur"
+
+msgid "Start over"
+msgstr "Baştan başlat"
+
+msgid "Start playing as soon as a file opens"
+msgstr "Dosya açılır açılmaz oynat"
+
+msgid "Starting values for every video. 0 leaves the picture as it is."
+msgstr "Her videonun başlangıç değerleri. 0, görüntüyü olduğu gibi bırakır."
+
+msgid "Startup"
+msgstr "Açılış"
+
+msgid "Startup volume"
+msgstr "Açılıştaki ses düzeyi"
+
+msgid "Station name, e.g. jazz fm"
+msgstr "İstasyon adı, örn. Radyo Eksen"
+
+msgid "Station name; the filters narrow it down"
+msgstr "İstasyon adı; filtrelerle sonuçları daraltabilirsiniz"
+
+msgid "Station: {}"
+msgstr "İstasyon: {}"
+
+msgid "Stay in front of other windows. The miniplayer always does."
+msgstr "Diğer pencerelerin önünde kalır. Mini oynatıcı her zaman üsttedir."
+
+msgid "Stereo"
+msgstr "Stereo"
+
+msgid "Stereo Mode"
+msgstr "Stereo modu"
+
+msgid "Stop"
+msgstr "Durdur"
+
+msgid "Stop Recording"
+msgstr "Kaydı durdur"
+
+msgid "Stop and close the miniplayer"
+msgstr "Durdur ve mini oynatıcıyı kapat"
+
+msgid "Stop recording"
+msgstr "Kaydı durdur"
+
+msgid "Stop the screensaver during playback"
+msgstr "Oynatırken ekran koruyucuyu engelle"
+
+msgid "Stream"
+msgstr "Yayın"
+
+msgid "Stream URL or search"
+msgstr "Yayın adresi veya arama"
+
+msgid "Stream info"
+msgstr "Yayın bilgisi"
+
+msgid "Streams"
+msgstr "Yayınlar"
+
+msgid "Streams hub → Music"
+msgstr "Yayınlar → Müzik"
+
+msgid "Streams you play show here: radio, TV, links you paste and music services."
+msgstr "Oynattığınız yayınlar burada görünür: radyo, TV, yapıştırdığınız bağlantılar ve müzik servisleri."
+
+msgid "Streams: Music → {}"
+msgstr "Yayınlar: Müzik → {}"
+
+msgid "Streams: open a URL"
+msgstr "Yayınlar: bağlantı aç"
+
+msgid "Streams: {}"
+msgstr "Yayınlar: {}"
+
+msgid "Strong (all but keyframes)"
+msgstr "Güçlü (anahtar kareler dışında hepsi)"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Submit played tracks to Last.fm / ListenBrainz"
+msgstr "Çalınan parçaları Last.fm / ListenBrainz'e gönder"
+
+msgid "Subtitle"
+msgstr "Altyazı"
+
+msgid "Subtitle Search"
+msgstr "Altyazı Arama"
+
+msgid "Subtitle Settings…"
+msgstr "Altyazı ayarları…"
+
+msgid "Subtitle Timeline on Seekbar"
+msgstr "İlerleme çubuğunda altyazı zaman çizelgesi"
+
+msgid "Subtitle and audio adjustments saved for a show from the side panel → Subtitles."
+msgstr "Yan panel → Altyazılar bölümünden bir dizi için kaydedilen altyazı ve ses ayarları."
+
+msgid "Subtitle delay +{} s"
+msgstr "Altyazı gecikmesi: +{} sn"
+
+msgid "Subtitle delay {sub_delay} s · audio delay {audio_delay} s · subtitle size {sub_scale} · subtitle position {sub_pos} · subtitle language {sub_lang} · audio language {audio_lang}"
+msgstr "Altyazı gecikmesi {sub_delay} sn · ses gecikmesi {audio_delay} sn · altyazı boyutu {sub_scale} · altyazı konumu {sub_pos} · altyazı dili {sub_lang} · ses dili {audio_lang}"
+
+msgid "Subtitle delay {} (double-click to reset)"
+msgstr "Altyazı gecikmesi: {} (sıfırlamak için çift tıklayın)"
+
+msgid "Subtitle delay {} s"
+msgstr "Altyazı gecikmesi: {} sn"
+
+msgid "Subtitle download failed (HTTP {})"
+msgstr "Altyazı indirilemedi (HTTP {})"
+
+msgid "Subtitle font"
+msgstr "Altyazı yazı tipi"
+
+msgid "Subtitle offset reset"
+msgstr "Altyazı kaydırması sıfırlandı"
+
+msgid "Subtitle offset {}"
+msgstr "Altyazı kaydırması: {}"
+
+msgid "Subtitle offset {} · saved for this file"
+msgstr "Altyazı kaydırması: {} · bu dosya için kaydedildi"
+
+msgid "Subtitle offset ±0.1 s (Alt+Shift: 1 s), per file"
+msgstr "Altyazı kaydırması ±0,1 sn (Alt+Shift: 1 sn), dosyaya özel"
+
+msgid "Subtitle offset ±0.1 s (Shift: 1 s), per file"
+msgstr "Altyazı kaydırması ±0,1 sn (Shift: 1 sn), dosyaya özel"
+
+msgid "Subtitle pick forgotten for this file"
+msgstr "Bu dosya için yapılan altyazı seçimi unutuldu"
+
+msgid "Subtitles"
+msgstr "Altyazılar"
+
+msgid "Subtitles assigned to {n} video"
+msgid_plural "Subtitles assigned to {n} videos"
+msgstr[0] "Altyazılar {n} videoyla eşleştirildi"
+msgstr[1] "Altyazılar {n} videoyla eşleştirildi"
+
+msgid "Subtitles loaded{}"
+msgstr "Altyazı yüklendi{}"
+
+msgid "Subtitles menu"
+msgstr "Altyazılar menüsü"
+
+msgid "Suggest file names"
+msgstr "Dosya adı öner"
+
+msgid "Suggest seek-bar frame previews"
+msgstr "İlerleme çubuğunda kare önizlemesi öner"
+
+msgid "Swap L/R"
+msgstr "Sol/sağ değiştir"
+
+msgid "Sweden"
+msgstr "İsveç"
+
+msgid "Switzerland"
+msgstr "İsviçre"
+
+msgid "Sync"
+msgstr "Eşitle"
+
+msgid "Sync lyrics to this line: "
+msgstr "Sözleri bu satıra eşitle: "
+
+msgid "Synced"
+msgstr "Senkronize"
+
+msgid "Synced lyrics as a karaoke overlay, a full-screen karaoke view with word highlight or a side-drawer list, from your pick, a .lrc file, the file's tags or LRCLIB; click a line to jump there, per-track timing offset, save as .lrc or embed, radio lyrics by stream title, instrumental tracks recognised."
+msgstr "Senkronize şarkı sözlerini video üzerinde karaoke olarak, kelimeleri vurgulayan tam ekran karaoke görünümünde veya eklenti panelinde liste olarak gösterir. Sözler kendi seçiminizden, .lrc dosyasından, dosyanın etiketlerinden veya LRCLIB'den gelir. Bir satıra tıklayınca şarkı oraya atlar; zaman kaydırması parçaya özel saklanır. Sözleri .lrc olarak kaydedebilir veya dosyaya gömebilirsiniz. Radyoda sözleri yayın başlığından bulur, enstrümantal parçaları tanır."
+
+msgid "Synced, {count}: {first}"
+msgstr "Senkronize, {count}: {first}"
+
+msgid "Synchronization"
+msgstr "Eşitleme"
+
+msgid "Syncing “{}”…"
+msgstr "“{}” eşitleniyor…"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "System default"
+msgstr "Sistem varsayılanı"
+
+msgid "System proxy"
+msgstr "Sistemin vekil sunucusu"
+
+msgid "System, Light, Dark or OLED (pure black) interface colors. System follows the desktop color scheme when it can be detected, and Light when it cannot (for example a bare session with no portal)."
+msgstr "Arayüz renkleri: Sistem, Açık, Koyu veya OLED (tam siyah). Sistem, masaüstünün renk düzenine uyar; düzen algılanamazsa (örneğin portal olmayan yalın bir oturumda) Açık kullanılır."
+
+msgid "TV"
+msgstr "TV"
+
+msgid "TV channels"
+msgstr "TV kanalları"
+
+msgid "TV channels named “{}” from iptv-org. Paste a URL or use Choose file… to import a playlist."
+msgstr "iptv-org'da “{}” adlı TV kanalları. Liste içe aktarmak için bağlantı yapıştırın veya Dosya seç… düğmesini kullanın."
+
+msgid "TV: by category"
+msgstr "TV: kategoriye göre"
+
+msgid "TV: by country"
+msgstr "TV: ülkeye göre"
+
+msgid "Tag file…"
+msgstr "Dosyayı etiketle…"
+
+msgid "Tag folder…"
+msgstr "Klasörü etiketle…"
+
+msgid "Tag library folder"
+msgstr "Kitaplık klasörünü etiketle"
+
+msgid "Tag the playing file"
+msgstr "Çalan dosyayı etiketle"
+
+msgid "Tagged"
+msgstr "Etiketlendi"
+
+msgid "Tagged + renamed"
+msgstr "Etiketlendi + yeniden adlandırıldı"
+
+msgid "Tags / group"
+msgstr "Etiketler / grup"
+
+msgid "Tags already match."
+msgstr "Etiketler zaten aynı."
+
+msgid "Tags not written: {}"
+msgstr "Etiketler yazılamadı: {}"
+
+msgid "Tags: {}"
+msgstr "Etiketler: {}"
+
+msgid "Take Snapshot"
+msgstr "Ekran görüntüsü al"
+
+msgid "Target"
+msgstr "Hedef platform"
+
+msgid "Techno"
+msgstr "Tekno"
+
+msgid "Text"
+msgstr "Metin"
+
+msgid "Text Color"
+msgstr "Metin rengi"
+
+msgid "Text color"
+msgstr "Metin rengi"
+
+msgid "Text encoding"
+msgstr "Metin kodlaması"
+
+msgid "Text opacity"
+msgstr "Metin opaklığı"
+
+msgid "Text size"
+msgstr "Metin boyutu"
+
+msgid "Text subtitles only; styled (ASS) subtitles keep their own look."
+msgstr "Yalnızca metin altyazıları için geçerlidir; biçimlendirilmiş (ASS) altyazılar kendi görünümünü korur."
+
+msgid "The Scrobbler extension is on: accounts, filters and the offline queue are in its settings."
+msgstr "Scrobbler eklentisi açık: hesaplar, filtreler ve çevrimdışı sıra eklentinin ayarlarında."
+
+msgid "The artist allows streaming only, no download."
+msgstr "Sanatçı yalnızca dinlemeye izin veriyor, indirmeye değil."
+
+msgid "The artist does not allow downloads of this track (preview only)"
+msgstr "Sanatçı bu parçanın indirilmesine izin vermiyor (yalnızca önizleme)"
+
+msgid "The bar with the title, Open, Library and Settings. Pointing at the top edge still shows it."
+msgstr "Başlığın, Aç, Kitaplık ve Ayarlar düğmelerinin bulunduğu çubuk. Gizliyken fareyi üst kenara götürünce yine görünür."
+
+msgid "The bars stay while you read the seek bar or a button's tooltip."
+msgstr "İlerleme çubuğuna veya bir düğmenin ipucuna bakarken çubuklar kaybolmaz."
+
+msgid "The catalog has not been downloaded yet. Press Check now."
+msgstr "Katalog henüz indirilmedi. Şimdi denetle'ye basın."
+
+msgid "The end must be after the start"
+msgstr "Bitiş, başlangıçtan sonra olmalı"
+
+msgid "The extension that made this download is off"
+msgstr "Bu indirmeyi başlatan eklenti kapalı"
+
+msgid "The extension that made this playlist is off"
+msgstr "Bu çalma listesini oluşturan eklenti kapalı"
+
+msgid "The file is gone"
+msgstr "Dosya artık yerinde değil"
+
+msgid "The play history is empty"
+msgstr "Oynatma geçmişi boş"
+
+msgid "The playlist will be saved and displayed with this title and thumbnail."
+msgstr "Çalma listesi bu ad ve kapakla kaydedilir ve gösterilir."
+
+msgid "The playlist will be saved and displayed with this title."
+msgstr "Çalma listesi bu adla kaydedilir ve gösterilir."
+
+msgid "The seek bar and the playback buttons."
+msgstr "İlerleme çubuğu ve oynatma düğmeleri."
+
+msgid "The side buttons of mice that have them."
+msgstr "Farenizde varsa yan düğmeler."
+
+msgid "The side panel, the library, a plugin drawer or a menu."
+msgstr "Yan panel, kitaplık, eklenti paneli veya bir menü."
+
+msgid "The sleep timer (side panel → Playback) lowers the volume over this many seconds, then pauses and restores it. Off pauses at once."
+msgstr "Uyku zamanlayıcısı (yan panel → Oynatma) bu süre boyunca sesi yavaş yavaş kısar, sonra duraklatıp sesi eski düzeyine getirir. Kapalıyken hemen duraklatır."
+
+msgid "The visualizer shows while music or radio (no video) plays"
+msgstr "Görselleştirici, müzik veya radyo çalarken (video yokken) görünür"
+
+msgid "The {kind} of “{show}” will be skipped automatically (Settings → Skip Intro & Credits)"
+msgstr "{kind} kısmı “{show}” için artık otomatik atlanacak (Ayarlar → İntro ve Jenerik Atlama)"
+
+msgid "The {name} plugin is deprecated: built into Vivi {version}"
+msgstr "{name} eklentisine artık gerek yok: Vivi {version} ile birlikte geliyor"
+
+msgid "The {} plugin is deprecated"
+msgstr "{} eklentisi artık geliştirilmiyor"
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Theme accent"
+msgstr "Tema vurgu rengi"
+
+msgid "These files will be added to the playlist."
+msgstr "Bu dosyalar çalma listesine eklenecek."
+
+msgid "They are saved with the file and shown on the seek bar. Press + or Ctrl+B."
+msgstr "Yer imleri dosyayla birlikte saklanır ve ilerleme çubuğunda görünür. Eklemek için + düğmesine veya Ctrl+B'ye basın."
+
+msgid "Thick"
+msgstr "Kalın"
+
+msgid "Thin"
+msgstr "İnce"
+
+msgid "This file has no bookmarks"
+msgstr "Bu dosyada yer imi yok"
+
+msgid "This file has no chapter markers."
+msgstr "Bu dosyada bölüm işareti yok."
+
+msgid "This plugin has nothing to configure."
+msgstr "Bu eklentinin ayarlanacak bir şeyi yok."
+
+msgid "This plugin is not running yet: restart Vivi"
+msgstr "Bu eklenti henüz çalışmıyor: Vivi'yi yeniden başlatın"
+
+msgid "Threshold"
+msgstr "Eşik"
+
+msgid "Thumbnails"
+msgstr "Küçük resimler"
+
+msgid "Thumbnails, covers and station logos in ~/.cache/vivi use {used} MB (at most {max} MB; oldest go first). They are made again when needed."
+msgstr "~/.cache/vivi içindeki küçük resimler, kapaklar ve istasyon logoları {used} MB yer kaplıyor (en fazla {max} MB; önce en eskiler silinir). Gerektiğinde yeniden oluşturulur."
+
+msgid "Time without mouse movement before the controls hide."
+msgstr "Fare hareket etmedikten ne kadar sonra kontrollerin gizleneceği."
+
+msgid "Timing Offset"
+msgstr "Zaman kaydırması"
+
+msgid "Title"
+msgstr "Başlık"
+
+msgid "Title A-Z"
+msgstr "Başlık (A-Z)"
+
+msgid "Title Z-A"
+msgstr "Başlık (Z-A)"
+
+msgid "Title, episode, or IMDb id (tt0133093)"
+msgstr "Ad, bölüm veya IMDb kimliği (tt0133093)"
+
+msgid "To This File"
+msgstr "Bu dosyaya"
+
+msgid "To This Folder"
+msgstr "Bu klasöre"
+
+msgid "Tone mapping"
+msgstr "Ton eşleme"
+
+msgid "Tone-map to SDR"
+msgstr "SDR'ye ton eşle"
+
+msgid "Toolbar"
+msgstr "Araç çubuğu"
+
+msgid "Toolbar profile"
+msgstr "Araç çubuğu profili"
+
+msgid "Top"
+msgstr "Üst"
+
+msgid "Top this week"
+msgstr "Bu hafta en çok çalınanlar"
+
+msgid "Top this week, Most played and the other smart playlists start over. Your files and playlists are not touched."
+msgstr "Bu hafta en çok çalınanlar, En çok çalınanlar ve diğer akıllı çalma listeleri sıfırdan başlar. Dosyalarınıza ve çalma listelerinize dokunulmaz."
+
+msgid "Top voted"
+msgstr "En çok oy alan"
+
+msgid "Total length"
+msgstr "Toplam süre"
+
+msgid "Total size"
+msgstr "Toplam boyut"
+
+msgid "Total time"
+msgstr "Toplam süre"
+
+msgid "Track"
+msgstr "Parça"
+
+msgid "Track Number Ascending"
+msgstr "Parça no (artan)"
+
+msgid "Track Number Descending"
+msgstr "Parça no (azalan)"
+
+msgid "Track downloads"
+msgstr "Parça indirmeleri"
+
+msgid "Tracks"
+msgstr "Parçalar"
+
+msgid "Tracks and languages"
+msgstr "Altyazı ve dil"
+
+msgid "Transparent"
+msgstr "Saydam"
+
+msgid "Tray menu"
+msgstr "Sistem tepsisi menüsü"
+
+msgid "Trending"
+msgstr "Yükselenler"
+
+msgid "Trusted"
+msgstr "Güvenilir"
+
+msgid "Try a different search, or browse a category in the sidebar."
+msgstr "Başka bir arama deneyin veya kenar çubuğundan bir kategori seçin."
+
+msgid "Try a different search."
+msgstr "Başka bir arama deneyin."
+
+msgid "Turbo"
+msgstr "Turbo"
+
+msgid "Turkey"
+msgstr "Türkiye"
+
+msgid "Turkish"
+msgstr "Türkçe"
+
+msgid "Turn it on with the switch above to use it."
+msgstr "Kullanmak için yukarıdaki anahtarla açın."
+
+msgid "Turn on Free Music or install YouTube Music in Extensions (Ctrl+E)."
+msgstr "Eklentiler penceresinden (Ctrl+E) Ücretsiz Müzik'i açın veya YouTube Music eklentisini kurun."
+
+msgid "Turn on some widgets, or play something so they can fill in."
+msgstr "Birkaç widget açın veya bir şeyler oynatın; widget'lar kendiliğinden dolar."
+
+msgid "Turn on the Auto-tagger plugin to review AcoustID matches"
+msgstr "AcoustID eşleşmelerini incelemek için Otomatik Etiketleyici eklentisini açın"
+
+msgid "Two-tone"
+msgstr "Çift tonlu"
+
+msgid "Type"
+msgstr "Dosya türü"
+
+msgid "Type a command or plugin action"
+msgstr "Bir komut veya eklenti işlemi yazın"
+
+msgid "Type something first"
+msgstr "Önce bir şey yazın"
+
+msgid "URI Ascending"
+msgstr "Dosya yolu (artan)"
+
+msgid "URI Descending"
+msgstr "Dosya yolu (azalan)"
+
+msgid "URL history"
+msgstr "Adres geçmişi"
+
+msgid "Ukraine"
+msgstr "Ukrayna"
+
+msgid "Ukrainian"
+msgstr "Ukraynaca"
+
+msgid "Ukrainian (KOI8-U)"
+msgstr "Ukraynaca (KOI8-U)"
+
+msgid "Unchanged"
+msgstr "Değişmedi"
+
+msgid "Under 3 min"
+msgstr "3 dakikadan kısa"
+
+msgid "Undo"
+msgstr "Geri al"
+
+msgid "Undo all"
+msgstr "Tümünü geri al"
+
+msgid "Undo failed: {}"
+msgstr "Geri alınamadı: {}"
+
+msgid "Undo last skip"
+msgstr "Son atlamayı geri al"
+
+msgid "Undo the last skip or mute"
+msgstr "Son atlamayı veya ses kapatmayı geri al"
+
+msgid "Undone"
+msgstr "Geri alındı"
+
+msgid "Unfavorite"
+msgstr "Favorilerden çıkar"
+
+msgid "Unicode (UTF-8)"
+msgstr "Unicode (UTF-8)"
+
+msgid "Uninstall"
+msgstr "Kaldır"
+
+msgid "Uninstall {}?"
+msgstr "{} kaldırılsın mı?"
+
+msgid "Uninstalled {}. If it is running, it stops when Vivi restarts"
+msgstr "{} kaldırıldı. Şu an çalışıyorsa Vivi yeniden başlatılınca durur"
+
+msgid "Uninstalled. A running script stops when Vivi restarts"
+msgstr "Kaldırıldı. Çalışan betik, Vivi yeniden başlatılınca durur"
+
+msgid "Uninstall…"
+msgstr "Kaldır…"
+
+msgid "United Kingdom"
+msgstr "Birleşik Krallık"
+
+msgid "United States"
+msgstr "Amerika Birleşik Devletleri"
+
+msgid "Unknown licence"
+msgstr "Lisansı bilinmiyor"
+
+msgid "Unmute {}"
+msgstr "{} kısmının sesini aç"
+
+msgid "Unmuted: the segment plays with sound"
+msgstr "Ses açıldı: bu kısım sesli oynatılıyor"
+
+msgid "Unticked in the review"
+msgstr "İncelemede işareti kaldırıldı"
+
+msgid "Unwatched First"
+msgstr "İzlenmeyenler önce"
+
+msgid "Update"
+msgstr "Güncelle"
+
+msgid "Updated {name} to {version}. Restart Vivi to use the new version"
+msgstr "{name}, {version} sürümüne güncellendi. Yeni sürümü kullanmak için Vivi'yi yeniden başlatın"
+
+msgid "Updates"
+msgstr "Güncellemeler"
+
+msgid "Updates available: {}"
+msgstr "Güncellemesi olanlar: {}"
+
+msgid "Uploaded by {user} on {date}"
+msgstr "Yükleyen: {user}, {date}"
+
+msgid "Uploaded by {}"
+msgstr "Yükleyen: {}"
+
+msgid "Uploaded on {}"
+msgstr "Yüklenme tarihi: {}"
+
+msgid "Use as chapters"
+msgstr "Bölüm olarak kullan"
+
+msgid "Use lyrics"
+msgstr "Sözleri kullan"
+
+msgid "Use plain text"
+msgstr "Düz metin olarak kullan"
+
+msgid "User agent"
+msgstr "Kullanıcı aracısı (user agent)"
+
+msgid "Username (optional)"
+msgstr "Kullanıcı adı (isteğe bağlı)"
+
+msgid "VA-API (Linux)"
+msgstr "VA-API (Linux)"
+
+msgid "VU Meter"
+msgstr "VU metre"
+
+msgid "Verify certificates against the system trust store"
+msgstr "Sertifikaları sistemin güvendikleriyle doğrula"
+
+msgid "Version"
+msgstr "Sürüm"
+
+msgid "Version {}"
+msgstr "Sürüm {}"
+
+msgid "Version {} available"
+msgstr "{} sürümü çıktı"
+
+msgid "Vertical"
+msgstr "Dikey"
+
+msgid "Vertical position"
+msgstr "Dikey konum"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Video Adjustments…"
+msgstr "Görüntü ayarları…"
+
+msgid "Video menu"
+msgstr "Video menüsü"
+
+msgid "Video: {}"
+msgstr "Video: {}"
+
+msgid "VideoToolbox (macOS)"
+msgstr "VideoToolbox (macOS)"
+
+msgid "Videos"
+msgstr "Videolar"
+
+msgid "View"
+msgstr "Görünüm"
+
+msgid "Viridis"
+msgstr "Viridis"
+
+msgid "Visualizer"
+msgstr "Görselleştirici"
+
+msgid "Visualizer style"
+msgstr "Görselleştirici stili"
+
+msgid "Vivi Media Player"
+msgstr "Vivi Medya Oynatıcı"
+
+msgid "Vocal"
+msgstr "Vokal"
+
+msgid "Volume"
+msgstr "Ses düzeyi"
+
+msgid "Volume Boost"
+msgstr "Ses güçlendirme"
+
+msgid "Volume and speed"
+msgstr "Ses düzeyi ve hız"
+
+msgid "Volume change for ↑ and ↓."
+msgstr "↑ ve ↓ tuşlarıyla ses düzeyinin ne kadar değişeceği."
+
+msgid "Volume control: {}"
+msgstr "Ses kontrolü: {}"
+
+msgid "Volume down"
+msgstr "Sesi azalt"
+
+msgid "Volume leveling"
+msgstr "Ses düzeyi dengeleme"
+
+msgid "Volume step"
+msgstr "Ses adımı"
+
+msgid "Volume up"
+msgstr "Sesi yükselt"
+
+msgid "Volume when Vivi starts."
+msgstr "Vivi açıldığındaki ses düzeyi."
+
+msgid "Vulkan"
+msgstr "Vulkan"
+
+msgid "Warnings"
+msgstr "Uyarılar"
+
+msgid "Watched"
+msgstr "İzlendi"
+
+msgid "Watched First"
+msgstr "İzlenenler önce"
+
+msgid "Waterfall speed"
+msgstr "Akış hızı"
+
+msgid "Waveform"
+msgstr "Dalga biçimi"
+
+msgid "Waveform (audio)"
+msgstr "Dalga biçimi (ses)"
+
+msgid "Wayland does not let apps keep themselves on top: use your compositor's pin or always-on-top rule instead. Works on X11, Windows and macOS."
+msgstr "Wayland, uygulamaların kendini üstte tutmasına izin vermez. Bunun yerine masaüstü ortamınızın sabitleme veya her zaman üstte kuralını kullanın. X11, Windows ve macOS'te çalışır."
+
+msgid "Web"
+msgstr "Web"
+
+msgid "Web video"
+msgstr "Web videosu"
+
+msgid "Website"
+msgstr "Web sitesi"
+
+msgid "Welcome to Vivi!"
+msgstr "Vivi'ye hoş geldiniz!"
+
+msgid "Welcome to vivi"
+msgstr "vivi'ye hoş geldiniz"
+
+msgid "Welcome tour"
+msgstr "Tanıtım turu"
+
+msgid "Western (ISO-8859-1)"
+msgstr "Batı Avrupa (ISO-8859-1)"
+
+msgid "Western (Windows-1252)"
+msgstr "Batı Avrupa (Windows-1252)"
+
+msgid "Wet"
+msgstr "Efektli ses"
+
+msgid "What brings hidden controls back. Ignoring small bumps helps with a shaky desk or touchpad."
+msgstr "Gizlenen kontrolleri neyin geri getireceği. Masa sallanıyorsa veya dokunmatik yüzey hassassa küçük titremeleri yok saymak işe yarar."
+
+msgid "What keeps the video in time: the sound, or the display's refresh rate."
+msgstr "Videonun zamanlamasını neyin belirleyeceği: ses veya ekranın yenileme hızı."
+
+msgid "What turning the wheel over the video does: volume by the volume step, speed by the speed step, seeking by the short skip (Seeking & Steps)."
+msgstr "Video üzerinde tekerleği çevirince ne olacağı: ses, ses adımı kadar; hız, hız adımı kadar değişir; sarma, kısa atlama kadar ilerler (Sarma ve adımlar)."
+
+msgid "What's new"
+msgstr "Yenilikler"
+
+msgid "What's new: {}"
+msgstr "Yenilikler: {}"
+
+msgid "When a local song without title / artist tags starts, identify it in the background by its audio fingerprint (AcoustID). When the match is at least 70% sure, the player, the now-playing card, MPRIS and extensions show its title, artist and album; the file is not changed until you review and apply the tags."
+msgstr "Başlık veya sanatçı etiketi olmayan yerel bir şarkı başladığında, arka planda ses parmak iziyle (AcoustID) tanır. Eşleşme en az %70 kesinse başlık, sanatçı ve albüm; oynatıcıda, şu an çalan kartında, MPRIS'te ve eklentilerde görünür. Etiketleri inceleyip uygulamadığınız sürece dosya değişmez."
+
+msgid "When a local video opens without subtitles in your languages, load the most downloaded subtitle made for that exact file (hash match). Uses one download per new file."
+msgstr "Yerel bir video, seçtiğiniz dillerde altyazı olmadan açılırsa tam o dosya için hazırlanmış (hash'i eşleşen) altyazılardan en çok indirileni yükler. Her yeni dosya için bir indirme hakkı kullanır."
+
+msgid "When a video starts, size the window to the video (at most 90 % of the screen). Not while full screen or maximized, and not for windows your window manager tiles."
+msgstr "Video başlayınca pencereyi videonun boyutuna getirir (en fazla ekranın %90'ı). Tam ekranda, ekranı kaplamış pencerede veya pencere yöneticinizin döşediği pencerelerde uygulanmaz."
+
+msgid "When the audio fingerprint identifies a song, the review offers a new file name (unticked: renaming is opt-in). Never overwrites a file; characters not allowed in file names become _."
+msgstr "Ses parmak izi bir şarkıyı tanıdığında incelemede yeni dosya adı önerilir (işaretsiz gelir, yeniden adlandırma sizin seçiminizdir). Var olan bir dosyanın üzerine asla yazmaz; dosya adında kullanılamayan karakterler _ olur."
+
+msgid "When the bars and the mouse pointer get out of the way of the video. Never keeps them on screen."
+msgstr "Çubukların ve fare imlecinin videonun önünden ne zaman çekileceği. Asla seçilirse hep ekranda kalırlar."
+
+msgid "Where downloads go (one folder per artist). Add it to the library to see them there."
+msgstr "İndirilenlerin kaydedileceği yer (her sanatçıya ayrı klasör). Kitaplıkta görmek için bu klasörü kitaplığa ekleyin."
+
+msgid "Where it shows up"
+msgstr "Göründüğü yerler"
+
+msgid "Where recordings of live streams (R) are saved. Empty: your Videos folder."
+msgstr "Canlı yayın kayıtlarının (R) kaydedileceği klasör. Boş bırakılırsa Videolar klasörü kullanılır."
+
+msgid "Where the log is written."
+msgstr "Günlüğün yazılacağı yer."
+
+msgid "Where the sound plays. System default follows your desktop's choice."
+msgstr "Sesin nereden çalacağı. Sistem varsayılanı, masaüstünüzde seçili aygıtı kullanır."
+
+msgid "Which buttons appear in the bottom bar. Minimal, Default and Power are built in; Custom is your own layout."
+msgstr "Alt çubukta görünecek düğmeler. Sade, Varsayılan ve Gelişmiş hazır gelir; Özel, kendi düzeninizdir."
+
+msgid "Widgets on the Home screen, in order. Customize Home on the Home screen edits the same list."
+msgstr "Ana Sayfa'daki widget'lar ve sıraları. Ana Sayfa'daki “Ana Sayfa'yı özelleştir” düğmesi de aynı listeyi düzenler."
+
+msgid "Width"
+msgstr "Genişlik"
+
+msgid "Window"
+msgstr "Pencere"
+
+msgid "Write a log of the player to a file, for bug reports (mpv log-file)."
+msgstr "Hata bildirimlerinde kullanmak için oynatıcının günlüğünü dosyaya yazar (mpv log-file)."
+
+msgid "Writing tags {i}/{total}…"
+msgstr "Etiketler yazılıyor {i}/{total}…"
+
+msgid "Writing tags…"
+msgstr "Etiketler yazılıyor…"
+
+msgid "Year"
+msgstr "Yıl"
+
+msgid "You can change this later in Settings → Interface."
+msgstr "Bunu sonra Ayarlar → Arayüz bölümünden değiştirebilirsiniz."
+
+msgid "You can enter multiple links to load. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… Install yt-dlp to play YouTube and other sites."
+msgstr "Birden fazla bağlantı girebilirsiniz. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… YouTube ve diğer siteler için yt-dlp kurun."
+
+msgid "You can enter multiple links to load. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… YouTube and other sites play through yt-dlp."
+msgstr "Birden fazla bağlantı girebilirsiniz. http(s), HLS/DASH, .m3u, rtsp, rtmp, udp… YouTube ve diğer siteler yt-dlp ile oynatılır."
+
+msgid "You have v{}."
+msgstr "Sizdeki sürüm: v{}."
+
+msgid "Your Mixes"
+msgstr "Size özel listeler"
+
+msgid "Your custom layout, sizes and widths go back to the defaults. This cannot be undone."
+msgstr "Kendi düzeniniz, boyutlarınız ve genişlikleriniz varsayılana döner. Bu işlem geri alınamaz."
+
+msgid "Your library is empty"
+msgstr "Kitaplığınız boş"
+
+msgid "Your pattern"
+msgstr "Kendi şablonunuz"
+
+msgid "Your pick"
+msgstr "Sizin seçiminiz"
+
+msgid "Z / X or Alt+Z / X ±0.1 s, Shift ±1 s"
+msgstr "Z / X veya Alt+Z / X ±0,1 sn, Shift ±1 sn"
+
+msgid "Zoom"
+msgstr "Yakınlaştırma"
+
+msgid "album"
+msgstr "albüm"
+
+msgid "ambient"
+msgstr "ambient"
+
+msgid "any length"
+msgstr "her uzunluk"
+
+msgid "artist"
+msgstr "sanatçı"
+
+msgid "audio"
+msgstr "ses"
+
+msgid "blues"
+msgstr "blues"
+
+msgid "cannot create a tag"
+msgstr "etiket oluşturulamıyor"
+
+msgid "chillout"
+msgstr "chillout"
+
+msgid "classical"
+msgstr "klasik"
+
+msgid "commercial use OK"
+msgstr "ticari kullanıma açık"
+
+msgid "connect to the internet"
+msgstr "internete bağlanma"
+
+msgid "country"
+msgstr "country"
+
+msgid "credits"
+msgstr "Jenerik"
+
+msgid "czech"
+msgstr "Çekçe"
+
+msgid "dB · preamp 12 dB = unity"
+msgstr "dB · ön amfi 12 dB = değişiklik yok"
+
+msgid "dB · preamp 12 dB = unity · auto pre-amp {} dB"
+msgstr "dB · ön amfi 12 dB = değişiklik yok · otomatik ön amfi {} dB"
+
+msgid "dance"
+msgstr "dans"
+
+msgid "download failed ({})"
+msgstr "indirilemedi ({})"
+
+msgid "dutch"
+msgstr "Felemenkçe"
+
+msgid "e.g. http://host:3128. Empty uses no proxy."
+msgstr "örn. http://host:3128. Boş bırakılırsa vekil sunucu kullanılmaz."
+
+msgid "e.g. uk,en"
+msgstr "örn. tr,en"
+
+msgid "e.g., Favorite TV Channels"
+msgstr "örn. Favori TV kanalları"
+
+msgid "e.g., Favorite Videos"
+msgstr "örn. Favori videolar"
+
+msgid "e.g., https://www.example.com/stream.avi"
+msgstr "örn. https://www.example.com/stream.avi"
+
+msgid "electronic"
+msgstr "elektronik"
+
+msgid "empty download"
+msgstr "indirilen dosya boş"
+
+msgid "end"
+msgstr "son"
+
+msgid "english"
+msgstr "İngilizce"
+
+msgid "folder"
+msgstr "klasör"
+
+msgid "folk"
+msgstr "folk"
+
+msgid "french"
+msgstr "Fransızca"
+
+msgid "full"
+msgstr "tam"
+
+msgid "genre"
+msgstr "tür"
+
+msgid "german"
+msgstr "Almanca"
+
+msgid "group"
+msgstr "grup"
+
+msgid "hearing impaired (sound descriptions)"
+msgstr "işitme engelliler için (ses betimlemeli)"
+
+msgid "hiphop"
+msgstr "hiphop"
+
+msgid "in the cache"
+msgstr "geçici olarak saklanıyor"
+
+msgid "instrumental"
+msgstr "enstrümantal"
+
+msgid "intro"
+msgstr "İntro"
+
+msgid "italian"
+msgstr "İtalyanca"
+
+msgid "japanese"
+msgstr "Japonca"
+
+msgid "jazz"
+msgstr "caz"
+
+msgid "just now"
+msgstr "az önce"
+
+msgid "like {}"
+msgstr "benzeri: {}"
+
+msgid "local files"
+msgstr "yerel dosyalar"
+
+msgid "longer than {}"
+msgstr "{} üzeri"
+
+msgid "lounge"
+msgstr "lounge"
+
+msgid "machine translated"
+msgstr "makine çevirisi"
+
+msgid "matches this exact file (hash)"
+msgstr "tam bu dosya için hazırlanmış (hash eşleşmesi)"
+
+msgid "metal"
+msgstr "metal"
+
+msgid "mpv Scripts"
+msgstr "mpv betikleri"
+
+msgid "mpv cannot unload scripts: restart Vivi to stop it"
+msgstr "mpv çalışan betikleri kapatamaz: durdurmak için Vivi'yi yeniden başlatın"
+
+msgid "mpv script"
+msgstr "mpv betiği"
+
+msgid "mpv scripts"
+msgstr "mpv betikleri"
+
+msgid "mpv stats overlay"
+msgstr "mpv istatistikleri, video üzerinde"
+
+msgid "never"
+msgstr "asla"
+
+msgid "never played"
+msgstr "hiç çalınmadı"
+
+msgid "news"
+msgstr "haber"
+
+msgid "no remixes / edits"
+msgstr "remikslenemez, değiştirilemez"
+
+msgid "non-commercial use only"
+msgstr "ticari amaçla kullanılamaz"
+
+msgid "not played for {days} days"
+msgstr "{days} gündür çalınmadı"
+
+msgid "not renamed: {}"
+msgstr "yeniden adlandırılamadı: {}"
+
+msgid "oldies"
+msgstr "nostalji"
+
+msgid "pacman package"
+msgstr "pacman paketi"
+
+msgid "plain"
+msgstr "düz metin"
+
+msgid "played in the last {days} days"
+msgstr "son {days} günde çalındı"
+
+msgid "played this month"
+msgstr "bu ay çalındı"
+
+msgid "played this week"
+msgstr "bu hafta çalındı"
+
+msgid "played {times}+ times"
+msgstr "en az {times} kez çalındı"
+
+msgid "playlist"
+msgstr "çalma listesi"
+
+msgid "polish"
+msgstr "Lehçe"
+
+msgid "pop"
+msgstr "pop"
+
+msgid "portuguese"
+msgstr "Portekizce"
+
+msgid "previous {}"
+msgstr "önceki: {}"
+
+msgid "read and write files outside its own folder"
+msgstr "kendi klasörü dışındaki dosyaları okuma ve yazma"
+
+msgid "reggae"
+msgstr "reggae"
+
+msgid "remixes OK"
+msgstr "remikslenebilir"
+
+msgid "remixes must use the same licence"
+msgstr "remiksler aynı lisansla paylaşılmalı"
+
+msgid "request failed (check the client ID)"
+msgstr "istek başarısız oldu (istemci kimliğini kontrol edin)"
+
+msgid "rock"
+msgstr "rock"
+
+msgid "run other programs"
+msgstr "başka programları çalıştırma"
+
+msgid "saved next to the video"
+msgstr "videonun yanına kaydedildi"
+
+msgid "shorter than {}"
+msgstr "{} altı"
+
+msgid "skip, ask or off; overrides the rest. Categories: intro, credits and the ones extensions send (sponsor, selfpromo, outro, filler, …). Sources: chapters, show, or an extension id (sponsorblock). Both: sponsorblock:intro=off."
+msgstr "Değerler: skip (atla), ask (sor) veya off (kapalı). Diğer ayarların önüne geçer. Kategoriler: intro, credits (jenerik) ve eklentilerin gönderdikleri (sponsor, selfpromo, outro, filler, …). Kaynaklar: chapters (bölüm adları), show (diziye özel aralıklar) veya bir eklentinin kimliği (sponsorblock). İkisi birden: sponsorblock:intro=off."
+
+msgid "songs"
+msgstr "şarkılar"
+
+msgid "spanish"
+msgstr "İspanyolca"
+
+msgid "streams"
+msgstr "yayınlar"
+
+msgid "synced"
+msgstr "senkronize"
+
+msgid "talk"
+msgstr "sohbet"
+
+msgid "tarball"
+msgstr "tar arşivi"
+
+msgid "the stream did not respond"
+msgstr "yayın yanıt vermedi"
+
+msgid "track"
+msgstr "parça"
+
+msgid "trusted uploader"
+msgstr "güvenilir yükleyici"
+
+msgid "turkish"
+msgstr "Türkçe"
+
+msgid "ukrainian"
+msgstr "Ukraynaca"
+
+msgid "unknown"
+msgstr "bilinmiyor"
+
+msgid "video"
+msgstr "video"
+
+msgid "videos"
+msgstr "videolar"
+
+msgid "vivi icon"
+msgstr "vivi simgesi"
+
+msgid "vivi is up to date"
+msgstr "vivi güncel"
+
+msgid "vivi-mcp is already in {path}."
+msgstr "vivi-mcp zaten şu dosyada ekli: {path}."
+
+msgid "v{current} is the latest release ({latest})."
+msgstr "En yeni sürümü kullanıyorsunuz: v{current} (yayımlanan: {latest})."
+
+msgid "when the plugin offers it"
+msgstr "eklenti sunduğunda"
+
+msgid "word-synced"
+msgstr "kelime kelime senkronize"
+
+msgid "{channels} · updated {when}"
+msgstr "{channels} · güncellendi: {when}"
+
+msgid "{done} of {total}"
+msgstr "{done} / {total}"
+
+msgid "{favs} · {recents}"
+msgstr "{favs} · {recents}"
+
+msgid "{field}: {value}"
+msgstr "{field}: {value}"
+
+msgid "{files}: {matches} to review, {skipped} unchanged or not found"
+msgstr "{files}: {matches} incelenecek, {skipped} değişmedi veya bulunamadı"
+
+msgid "{h}h {m}m left"
+msgstr "{h} sa {m} dk kaldı"
+
+msgid "{items} · {desc}"
+msgstr "{items} · {desc}"
+
+msgid "{items} · {h}h {m}m"
+msgstr "{items} · {h} sa {m} dk"
+
+msgid "{items} · {m}m"
+msgstr "{items} · {m} dk"
+
+msgid "{lang} · {where}"
+msgstr "{lang} · {where}"
+
+msgid "{line} ({when})"
+msgstr "{line} ({when})"
+
+msgid "{m}m {s}s left"
+msgstr "{m} dk {s} sn kaldı"
+
+msgid "{name} already has vivi-mcp ({path})"
+msgstr "{name} için vivi-mcp zaten ekli ({path})"
+
+msgid "{name} is deprecated: built into Vivi since {version}."
+msgstr "{name} artık geliştirilmiyor: {version} sürümünden beri Vivi'nin içinde geliyor."
+
+msgid "{name} needs Vivi {version}"
+msgstr "{name} için Vivi {version} gerekiyor"
+
+msgid "{name}: {count}. Type to filter, Go to go back."
+msgstr "{name}: {count}. Süzmek için yazın, geri dönmek için Ara düğmesine basın."
+
+msgid "{n} Bookmark"
+msgid_plural "{n} Bookmarks"
+msgstr[0] "{n} yer imi"
+msgstr[1] "{n} yer imi"
+
+msgid "{n} Item in Queue"
+msgid_plural "{n} Items in Queue"
+msgstr[0] "Sırada {n} öğe"
+msgstr[1] "Sırada {n} öğe"
+
+msgid "{n} audio file"
+msgid_plural "{n} audio files"
+msgstr[0] "{n} ses dosyası"
+msgstr[1] "{n} ses dosyası"
+
+msgid "{n} bookmark added as chapters"
+msgid_plural "{n} bookmarks added as chapters"
+msgstr[0] "{n} yer imi bölüm olarak eklendi"
+msgstr[1] "{n} yer imi bölüm olarak eklendi"
+
+msgid "{n} bookmark cleared"
+msgid_plural "{n} bookmarks cleared"
+msgstr[0] "{n} yer imi silindi"
+msgstr[1] "{n} yer imi silindi"
+
+msgid "{n} candidate"
+msgid_plural "{n} candidates"
+msgstr[0] "{n} aday"
+msgstr[1] "{n} aday"
+
+msgid "{n} channel"
+msgid_plural "{n} channels"
+msgstr[0] "{n} kanal"
+msgstr[1] "{n} kanal"
+
+msgid "{n} confident match"
+msgid_plural "{n} confident matches"
+msgstr[0] "{n} güvenilir eşleşme"
+msgstr[1] "{n} güvenilir eşleşme"
+
+msgid "{n} country"
+msgid_plural "{n} countries"
+msgstr[0] "{n} ülke"
+msgstr[1] "{n} ülke"
+
+msgid "{n} day ago"
+msgid_plural "{n} days ago"
+msgstr[0] "{n} gün önce"
+msgstr[1] "{n} gün önce"
+
+msgid "{n} download"
+msgid_plural "{n} downloads"
+msgstr[0] "{n} indirme"
+msgstr[1] "{n} indirme"
+
+msgid "{n} download left today"
+msgid_plural "{n} downloads left today"
+msgstr[0] "bugün {n} indirme hakkı kaldı"
+msgstr[1] "bugün {n} indirme hakkı kaldı"
+
+msgid "{n} exact match for this file · searching by name…"
+msgid_plural "{n} exact matches for this file · searching by name…"
+msgstr[0] "Bu dosyaya birebir uyan {n} altyazı var · ada göre aranıyor…"
+msgstr[1] "Bu dosyaya birebir uyan {n} altyazı var · ada göre aranıyor…"
+
+msgid "{n} favorite"
+msgid_plural "{n} favorites"
+msgstr[0] "{n} favori"
+msgstr[1] "{n} favori"
+
+msgid "{n} favorite stream"
+msgid_plural "{n} favorite streams"
+msgstr[0] "{n} favori yayın"
+msgstr[1] "{n} favori yayın"
+
+msgid "{n} field"
+msgid_plural "{n} fields"
+msgstr[0] "{n} alan"
+msgstr[1] "{n} alan"
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} dosya"
+msgstr[1] "{n} dosya"
+
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} öğe"
+msgstr[1] "{n} öğe"
+
+msgid "{n} line"
+msgid_plural "{n} lines"
+msgstr[0] "{n} satır"
+msgstr[1] "{n} satır"
+
+msgid "{n} matches this exact file"
+msgid_plural "{n} match this exact file"
+msgstr[0] "{n} tanesi bu dosyaya birebir uyuyor"
+msgstr[1] "{n} tanesi bu dosyaya birebir uyuyor"
+
+msgid "{n} mpv script found"
+msgid_plural "{n} mpv scripts found"
+msgstr[0] "{n} mpv betiği bulundu"
+msgstr[1] "{n} mpv betiği bulundu"
+
+msgid "{n} play forgotten"
+msgid_plural "{n} plays forgotten"
+msgstr[0] "{n} oynatma kaydı silindi"
+msgstr[1] "{n} oynatma kaydı silindi"
+
+msgid "{n} playlist"
+msgid_plural "{n} playlists"
+msgstr[0] "{n} çalma listesi"
+msgstr[1] "{n} çalma listesi"
+
+msgid "{n} plugin update available"
+msgid_plural "{n} plugin updates available"
+msgstr[0] "{n} eklenti güncellemesi var"
+msgstr[1] "{n} eklenti güncellemesi var"
+
+msgid "{n} recent stream"
+msgid_plural "{n} recent streams"
+msgstr[0] "{n} son açılan yayın"
+msgstr[1] "{n} son açılan yayın"
+
+msgid "{n} result"
+msgid_plural "{n} results · synced first, then closest duration"
+msgstr[0] "{n} sonuç"
+msgstr[1] "{n} sonuç · önce senkronize olanlar, sonra süresi en yakın olanlar"
+
+msgid "{n} similar track"
+msgid_plural "{n} similar tracks"
+msgstr[0] "{n} benzer parça"
+msgstr[1] "{n} benzer parça"
+
+msgid "{n} song"
+msgid_plural "{n} songs"
+msgstr[0] "{n} şarkı"
+msgstr[1] "{n} şarkı"
+
+msgid "{n} station"
+msgid_plural "{n} stations"
+msgstr[0] "{n} istasyon"
+msgstr[1] "{n} istasyon"
+
+msgid "{n} stream"
+msgid_plural "{n} streams"
+msgstr[0] "{n} yayın"
+msgstr[1] "{n} yayın"
+
+msgid "{n} subtitle"
+msgid_plural "{n} subtitles"
+msgstr[0] "{n} altyazı"
+msgstr[1] "{n} altyazı"
+
+msgid "{n} subtitle file added"
+msgid_plural "{n} subtitle files added"
+msgstr[0] "{n} altyazı dosyası eklendi"
+msgstr[1] "{n} altyazı dosyası eklendi"
+
+msgid "{n} subtitle found"
+msgid_plural "{n} subtitles found"
+msgstr[0] "{n} altyazı bulundu"
+msgstr[1] "{n} altyazı bulundu"
+
+msgid "{n} track"
+msgid_plural "{n} tracks"
+msgstr[0] "{n} parça"
+msgstr[1] "{n} parça"
+
+msgid "{n} video"
+msgid_plural "{n} videos"
+msgstr[0] "{n} video"
+msgstr[1] "{n} video"
+
+msgid "{n} vote"
+msgid_plural "{n} votes"
+msgstr[0] "{n} oy"
+msgstr[1] "{n} oy"
+
+msgid "{pct}% · identifying {i}/{total}: {name} · {found} matched, {skipped} skipped"
+msgstr "%{pct} · tanınıyor {i}/{total}: {name} · {found} eşleşti, {skipped} atlandı"
+
+msgid "{point}: {label}"
+msgstr "{point}: {label}"
+
+msgid "{selected} of {total} files selected · {changes} changes · ⇄ switches to another source's value · 🔍 enlarges a cover"
+msgstr "{total} dosyadan {selected} tanesi seçili · {changes} değişiklik · ⇄ değeri başka bir kaynaktan alır · 🔍 kapağı büyütür"
+
+msgid "{shown} of {total}"
+msgstr "{shown} / {total}"
+
+msgid "{source} · {kind}"
+msgstr "{source} · {kind}"
+
+msgid "{total} · {matched}"
+msgstr "{total} · {matched}"
+
+msgid "{}  ·  click to close"
+msgstr "{}  ·  kapatmak için tıklayın"
+
+msgid "{} (scroll for more). Double-click plays; Download saves with tags and the licence."
+msgstr "{} (devamı için kaydırın). Çift tıklayınca çalar; İndir, etiketleri ve lisansıyla kaydeder."
+
+msgid "{} + cover"
+msgstr "{} + kapak"
+
+msgid "{} Settings"
+msgstr "Ayarlar: {}"
+
+msgid "{} asks for permissions: review and allow"
+msgstr "{} izin istiyor: inceleyip onaylayın"
+
+msgid "{} available"
+msgstr "{} çıktı"
+
+msgid "{} d ago"
+msgstr "{} gün önce"
+
+msgid "{} down"
+msgstr "{}: azalt"
+
+msgid "{} downloading"
+msgstr "{} indiriliyor"
+
+msgid "{} exists again"
+msgstr "{} adında bir dosya yeniden oluşmuş"
+
+msgid "{} failed"
+msgstr "{} başarısız"
+
+msgid "{} fps"
+msgstr "{} fps"
+
+msgid "{} h ago"
+msgstr "{} sa önce"
+
+msgid "{} hex"
+msgstr "{} (hex kodu)"
+
+msgid "{} is already running"
+msgstr "{} zaten çalışıyor"
+
+msgid "{} is deprecated."
+msgstr "{} artık geliştirilmiyor."
+
+msgid "{} is not in the plugin catalog"
+msgstr "{} eklenti kataloğunda yok"
+
+msgid "{} is not running"
+msgstr "{} çalışmıyor"
+
+msgid "{} min"
+msgstr "{} dk"
+
+msgid "{} min ago"
+msgstr "{} dk önce"
+
+msgid "{} more queued"
+msgstr "{} indirme daha sırada"
+
+msgid "{} of {}"
+msgstr "{} / {}"
+
+msgid "{} paused"
+msgstr "{} duraklatıldı"
+
+msgid "{} queued"
+msgstr "{} sırada"
+
+msgid "{} renamed"
+msgstr "{} yeniden adlandırıldı"
+
+msgid "{} s"
+msgstr "{} sn"
+
+msgid "{} saved"
+msgstr "{} kayıtlı"
+
+msgid "{} settings"
+msgstr "Ayarlar: {}"
+
+msgid "{} skipped"
+msgstr "{} atlandı"
+
+msgid "{} tagged"
+msgstr "{} etiketlendi"
+
+msgid "{} undone"
+msgstr "{} geri alındı"
+
+msgid "{} up"
+msgstr "{}: artır"
+
+msgid "{} {}"
+msgstr "{} {}"
+
+msgid "{} · Resume ▸"
+msgstr "{} · Devam et ▸"
+
+msgid "{} — open Audio settings"
+msgstr "{}. Ses ayarlarını aç"
+
+msgid "{}, favorite"
+msgstr "{}, favori"
+
+msgid "{}, smart playlist, {}"
+msgstr "{}, akıllı çalma listesi, {}"
+
+msgid "{}, {}"
+msgstr "{}, {}"
+
+msgid "{}, {}% played"
+msgstr "{}, %{} oynatıldı"
+
+msgid "{}, {}% played, favorite"
+msgstr "{}, %{} oynatıldı, favori"
+
+msgid "{}, {}, downloaded"
+msgstr "{}, {}, indirildi"
+
+msgid "{}. Double-click plays; Download saves with tags and the licence."
+msgstr "{}. Çift tıklayınca çalar; İndir, etiketleri ve lisansıyla kaydeder."
+
+msgid "{}. Double-click to play."
+msgstr "{}. Oynatmak için çift tıklayın."
+
+msgid "{}. Pick one, or use the filters."
+msgstr "{}. Birini seçin veya filtreleri kullanın."
+
+msgid "{}. Plugins run as mpv scripts with your user's rights; install only ones you trust."
+msgstr "{}. Eklentiler mpv betiği olarak sizin kullanıcı yetkilerinizle çalışır; yalnızca güvendiklerinizi kurun."
+
+msgid "{}. Select one to preview the changes."
+msgstr "{}. Değişiklikleri görmek için birini seçin."
+
+msgid "{}/s"
+msgstr "{}/sn"
+
+msgid "{}: {}"
+msgstr "{}: {}"
+
+msgid "{}s left"
+msgstr "{} sn kaldı"
+
+msgid "— Playing —"
+msgstr "· Oynatılan ·"
+
+msgid "— Program guide —"
+msgstr "· Yayın akışı ·"
+
+msgid "“{title}” failed: {err}"
+msgstr "“{title}” indirilemedi: {err}"
+
+msgid "“{}” is already downloaded"
+msgstr "“{}” zaten indirilmiş"
+
+msgid "“{}” is empty"
+msgstr "“{}” boş"
+
+msgid "‹ Back"
+msgstr "‹ Geri"
+
+msgid "↑ ↓ select  ·  Enter run  ·  Esc close  ·  {n} command"
+msgid_plural "↑ ↓ select  ·  Enter run  ·  Esc close  ·  {n} commands"
+msgstr[0] "↑ ↓ seç  ·  Enter çalıştır  ·  Esc kapat  ·  {n} komut"
+msgstr[1] "↑ ↓ seç  ·  Enter çalıştır  ·  Esc kapat  ·  {n} komut"
+
+msgid "− / = ±1 st, 0 reset · tempo unchanged"
+msgstr "− / = ±1 st, 0 sıfırlar · tempo değişmez"
+
+msgid "★ {} added to favorites"
+msgstr "★ {} favorilere eklendi"
+
+msgid "✓ Exact match"
+msgstr "✓ Birebir uyuyor"
+
+msgctxt "panel"
+msgid "Track"
+msgstr "Parça"
+
+msgctxt "subtitle"
+msgid "HI"
+msgstr "İşitme engelli"
+
+msgctxt "toolbar"
+msgid "Elapsed"
+msgstr "Geçen"
+
+msgctxt "toolbar"
+msgid "Space"
+msgstr "Boşluk"
+
+msgctxt "toolbar"
+msgid "Speed"
+msgstr "Hız"
+
+msgctxt "toolbar"
+msgid "Total"
+msgstr "Toplam"
+
+msgid "Controlled by Karaoke background"
+msgstr "Karaoke arka planı ayarına bağlı"
+
+msgid "More karaoke actions"
+msgstr "Diğer karaoke işlemleri"
+
+msgid "Paused while Karaoke is open"
+msgstr "Karaoke açıkken duraklatılır"
+
+msgid "Preview · click a line to jump"
+msgstr "Önizleme · atlamak için satıra tıklayın"
+
+msgid "Install or enable Torrent Streaming to open magnet links"
+msgstr "Magnet bağlantılarını açmak için Torrent Streaming eklentisini kurun veya etkinleştirin"
+
+msgid "Install or enable Torrent Streaming to open .torrent links"
+msgstr ".torrent bağlantılarını açmak için Torrent Streaming eklentisini kurun veya etkinleştirin"
+
+msgid "Default: {key} (leave blank to disable)"
+msgstr "Varsayılan: {key} (devre dışı bırakmak için boş bırakın)"
+
+msgid "Use a shortcut with Alt or Ctrl, e.g. Alt+T"
+msgstr "Alt veya Ctrl içeren bir kısayol kullanın, örn. Alt+T"
