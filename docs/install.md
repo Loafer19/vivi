@@ -27,7 +27,7 @@ Downloads: [Releases](https://github.com/Loafer19/vivi/releases/latest) (each wi
 | NixOS / Nix | `nix run github:Loafer19/vivi` (Linux; or `nix build` / `nix develop` in a checkout) |
 | Windows 10/11 | `vivi-<version>-windows-x64-setup.exe` / `-windows-arm64-setup.exe`: per-user installer (no admin) into `%LOCALAPPDATA%\Programs\Vivi`, Start menu shortcut, uninstall from Settings → Apps; VC++ runtime included |
 | Windows portable | `vivi-<version>-windows-x64-portable.zip` / `-windows-arm64-portable.zip`: unzip, run `vivi.exe` (`libmpv-2.dll` included) |
-| macOS (Apple Silicon, best effort) | `vivi-<version>-macos-arm64.zip`: unsigned `Vivi.app`; right-click → Open the first time |
+| macOS (Apple Silicon, best effort) | `vivi-<version>-macos-arm64.zip`: ad-hoc signed `Vivi.app`; right-click → Open the first time |
 
 The Nix flake wraps the GUI libraries Vivi loads at runtime. It does not bundle `ffmpeg` or `yt-dlp`; both are optional (see below).
 
